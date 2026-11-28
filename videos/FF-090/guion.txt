@@ -1,0 +1,49 @@
+# FF-090 · Finanzas Familiares · EST-01 · Los $255 que no suben desde 1954
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Pago único por muerte del Seguro Social (lump-sum death payment) = 255 $ · https://www.ssa.gov/faqs/en/questions/KA-02083.html
+# Fuente: Año desde el que el monto no cambia = 1954 año · https://www.cnbc.com/2024/09/26/social-security-death-benefit-has-been-255-since-1954-that-may-change.html
+# Fuente: Monto propuesto en el proyecto de ley del Senado (aún no es ley) = 2900 $ · https://www.cnbc.com/2024/09/26/social-security-death-benefit-has-been-255-since-1954-that-may-change.html
+# Fuente: Plazo para pedir el pago después de la muerte = 24 meses · https://www.ssa.gov/faqs/en/questions/KA-02083.html
+# Fuente: Años que lleva sin cambiar el monto (a 2024) = 70 años · https://www.cnbc.com/2024/09/26/social-security-death-benefit-has-been-255-since-1954-that-may-change.html
+# Fuente: Quién cobra: esposa o esposo que vivía contigo; si no hay, un hijo elegible = 1 pago único por familia · https://www.open.ssa.gov/benefits/survivors/ifyou.html
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+El *Seguro Social* le da a tu familia
+[$255|doscientos cincuenta y cinco dólares] cuando mueres. *Un solo pago*.
+Y no cualquiera lo cobra.
+Al final te digo *las dos personas*
+que sí pueden pedirlo.
+Se llama el *pago por muerte*.
+Es el mismo monto desde [1954|mil novecientos cincuenta y cuatro].
+Son más de [70|setenta] años *sin subir*.
+Todo en Estados Unidos sube,
+menos este pago.
+Y aquí viene lo que nadie te dice.
+Si eres *soltero*, no cobra nadie.
+Si tu familia vive de tus *envíos*
+a otro país, tampoco.
+Y solo tienes [24|veinticuatro] *meses* para pedirlo.
+Ahora sí, *las dos personas*:
+tu esposa o esposo *que vivía contigo*,
+o un hijo que califique.
+Y tú tuviste que aportar lo suficiente.
+No alcanza ni para la *renta*.
+Por eso, no cuentes con ese pago.
+Piensa cuánto necesita tu familia cada mes
+si tú faltas.
+Busca algo que *no dependa* del gobierno
+ni del patrón: el [IUL|a yu el],
+un *seguro de vida indexado*.
+Es tuyo, y tu dinero puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde* por eso.
+Tiene *piso cero*.
+Y si tú faltas, tu familia
+recibe *protección* para seguir adelante.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien *mantiene a su familia*.

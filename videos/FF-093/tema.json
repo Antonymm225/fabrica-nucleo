@@ -1,0 +1,119 @@
+{
+ "titulo": "Dos cuentas para un entierro",
+ "angulo": "Los $8,300 que anuncia el funeral no son el precio del entierro: el cementerio manda otra cuenta aparte, y con ella la factura real puede pasar de $13,000.",
+ "explicacion": "El dato que más se cita en Estados Unidos es la mediana de $8,300 de la NFDA (asociación nacional de funerarias) para un funeral con velorio y entierro (2023). Esa cifra no incluye el cementerio, la lápida, las flores ni el obituario. Si el cementerio exige bóveda, la funeraria sube a $9,995. Aparte, el cementerio cobra el terreno, abrir y cerrar la tumba y a veces un cargo de mantenimiento. En total pagas dos cuentas, a dos negocios distintos, casi siempre en pocos días y de un golpe.",
+ "datos": [
+  {
+   "dato": "Mediana de un funeral con velorio y entierro (NFDA 2023), sin cementerio, lápida, flores ni obituario",
+   "valor": 8300,
+   "unidad": "$",
+   "fuente": "https://www.after.com/articles/how-much-funeral-cost"
+  },
+  {
+   "dato": "Mediana de un funeral con velorio y cremación (NFDA 2023)",
+   "valor": 6280,
+   "unidad": "$",
+   "fuente": "https://www.after.com/articles/how-much-funeral-cost"
+  },
+  {
+   "dato": "Bóveda de entierro, mediana NFDA 2023 (muchos cementerios la exigen)",
+   "valor": 1695,
+   "unidad": "$",
+   "fuente": "https://funeralcostanalyzer.com/funeral-cost-breakdown.html"
+  },
+  {
+   "dato": "Total de funeral con entierro más bóveda, mediana NFDA 2023",
+   "valor": 9995,
+   "unidad": "$",
+   "fuente": "https://funeralcostanalyzer.com/funeral-cost-breakdown.html"
+  },
+  {
+   "dato": "Cargo mínimo típico del cementerio (terreno, abrir y cerrar, lápida), estimado de una guía de precios",
+   "valor": 3000,
+   "unidad": "$",
+   "fuente": "https://funeralcostfinder.com/guides/how-much-does-a-burial-cost/"
+  },
+  {
+   "dato": "Cargo máximo típico del cementerio (terreno, abrir y cerrar, lápida), estimado de una guía de precios",
+   "valor": 8000,
+   "unidad": "$",
+   "fuente": "https://funeralcostfinder.com/guides/how-much-does-a-burial-cost/"
+  },
+  {
+   "dato": "Terreno individual: desde $600 en un pueblo chico de Utah hasta $21,000 o más en Brooklyn (precio de lista del cementerio)",
+   "valor": 21000,
+   "unidad": "$",
+   "fuente": "https://endoflifetools.com/blog/burial-cost-usa-by-state"
+  },
+  {
+   "dato": "Derecho FTC: la funeraria debe darte por teléfono los precios si los pides, y una lista de precios escrita y tuya al visitarla. La regla no cubre a cementerios sin funeraria propia.",
+   "valor": 1,
+   "unidad": "regla",
+   "fuente": "https://consumer.ftc.gov/articles/ftc-funeral-rule"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Entierro más bóveda: lo que cobra la funeraria",
+   "expresion": "8300+1695",
+   "resultado": 9995
+  },
+  {
+   "descripcion": "Factura total con cementerio en el rango bajo ($3,000)",
+   "expresion": "9995+3000",
+   "resultado": 12995
+  },
+  {
+   "descripcion": "Factura total con cementerio en el rango alto ($8,000)",
+   "expresion": "9995+8000",
+   "resultado": 17995
+  },
+  {
+   "descripcion": "Cuánto más cuesta el funeral con entierro que con cremación, antes del cementerio",
+   "expresion": "8300-6280",
+   "resultado": 2020
+  },
+  {
+   "descripcion": "Qué parte de la factura baja ($12,995) cae fuera de los $8,300 del titular",
+   "expresion": "round((12995-8300)/12995*100,2)",
+   "resultado": 36.13
+  }
+ ],
+ "consejo": "Pregunta hoy, con calma y no el día del funeral: pide por teléfono la lista de precios (GPL) de una funeraria y llama al cementerio por separado para preguntar terreno, abrir y cerrar, bóveda y lápida. Con esos dos números en papel sabes cuánto necesita tu familia. Ese monto es el piso de lo que un seguro de vida debe cubrir, y se cubre mejor con un seguro que se pague de inmediato que con una colecta. Un agente puede decirte cuál plan alcanza.",
+ "que_no_decir": [
+  "No decir que $8,300 es el costo total del entierro: esa cifra excluye cementerio, lápida, flores y obituario.",
+  "No prometer que el cementerio cuesta lo mismo en todos lados: el rango va de $600 a más de $21,000 según la ciudad.",
+  "No decir que la cuenta total es exactamente $12,995: es un ejemplo con un cementerio de $3,000, y puede subir.",
+  "No repetir los $255 del Seguro Social, la colecta de compañeros ni el costo de traer el cuerpo a otro país: ya están en otros videos.",
+  "No decir que la cremación es la única salida: es una opción más barata, no una recomendación.",
+  "No prometer rendimientos, ni cuánto crece el IUL, ni dar cifras de retiro en este video.",
+  "No decir que la funeraria miente: solo que da su cifra sin el cementerio."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "Un funeral con entierro en Estados Unidos pasa de ocho mil dólares, sin contar el terreno.",
+ "gancho_pedido": "Un funeral con entierro en Estados Unidos pasa de ocho mil dólares, sin contar el terreno.",
+ "ganchos_recientes": [
+  "No necesitas Seguro Social / para comprar casa en Estados Unidos. / Pero hay un número en tu préstamo / que te sube casi $330 cada mes.",
+  "El fraude que más daña entre nosotros / no viene de un extraño. / Viene de un conocido. / Al final te digo la pregunta exacta",
+  "Si te pagan en efectivo y sin registro, / para el Seguro Social no trabajaste. / Al final te digo la página gratis / donde ves tus años de trabajo,",
+  "Dejar tu troca a cuenta parece un favor, / y te puede costar miles de dólares. / Al final te digo los dos precios / que le pides por separado al vendedor.",
+  "Si tu negocio eres tú, / tu familia hereda herramientas, no un negocio. / Y esas herramientas se venden una sola vez. / Al final te digo la cuenta de dos números",
+  "El Seguro Social le da a tu familia / $255 cuando mueres. Un solo pago. / Y no cualquiera lo cobra. / Al final te digo las dos personas",
+  "En una cuadrilla de 8 compañeros, / unos 2 se van a incapacitar antes de retirarse. / Lo dice el Seguro Social, no yo. / Y tu cheque llega tarde y corto.",
+  "El Seguro Social te paga cerca del 40% / de lo que ganabas. No el cien. / Eso deja un hueco en tu retiro / de casi cuatro meses de sueldo cada año."
+ ]
+}

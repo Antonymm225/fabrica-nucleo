@@ -1,0 +1,105 @@
+{
+ "titulo": "El 30% que falta",
+ "angulo": "El Seguro Social no te falla: nunca fue hecho para pagarte todo. La propia SSA dice que reemplaza cerca del 40% y que para vivir cómodo se necesita 70% o más, así que ese 30% de hueco te toca llenarlo a ti.",
+ "explicacion": "El Seguro Social reemplaza en promedio cerca del 40% de lo que ganabas, y la agencia misma dice que no es para ser tu única fuente de ingreso. Los asesores recomiendan 70% o más para vivir cómodo. Si hoy ganas $4,500 al mes, el Seguro Social te daría unos $1,800 y te faltarían unos $1,350 cada mes. Esa diferencia no la pone nadie más. Un IUL puede ser una forma de juntarla: con $200 al mes desde los 35, si se diera el máximo de 10% anual, llegarías a los 65 con unos $434,264.",
+ "datos": [
+  {
+   "dato": "El Seguro Social reemplaza en promedio cerca de este % de tus ingresos antes de retirarte",
+   "valor": 40,
+   "unidad": "%",
+   "fuente": "https://www.ssa.gov/myaccount/assets/materials/workers-61-69.pdf"
+  },
+  {
+   "dato": "Porcentaje de ingresos que muchos asesores dicen que necesitas para vivir cómodo (70% o más)",
+   "valor": 70,
+   "unidad": "%",
+   "fuente": "https://www.ssa.gov/policy/docs/ssb/v68n2/v68n2p1.html"
+  },
+  {
+   "dato": "Porcentaje de trabajadores en EE. UU. que cubre el Seguro Social",
+   "valor": 96,
+   "unidad": "%",
+   "fuente": "https://www.ssa.gov/myaccount/assets/materials/workers-61-69.pdf"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Seguro Social mensual si ganas $4,500 al mes (40%)",
+   "expresion": "4500*0.40",
+   "resultado": 1800.0
+  },
+  {
+   "descripcion": "Ingreso mensual que necesitas para vivir cómodo (70%)",
+   "expresion": "4500*0.70",
+   "resultado": 3150.0
+  },
+  {
+   "descripcion": "Hueco mensual (30% de $4,500)",
+   "expresion": "4500*0.70-4500*0.40",
+   "resultado": 1350.0
+  },
+  {
+   "descripcion": "Hueco anual",
+   "expresion": "(4500*0.70-4500*0.40)*12",
+   "resultado": 16200.0
+  },
+  {
+   "descripcion": "Total que pones tú: $2,400 al año por 30 años (de los 35 a los 65)",
+   "expresion": "2400*30",
+   "resultado": 72000.0
+  },
+  {
+   "descripcion": "Dinero acumulado a los 65 si pones $2,400 al inicio de cada año por 30 años al 10% anual (máximo, no garantizado)",
+   "expresion": "round(2400*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 434264.22
+  },
+  {
+   "descripcion": "Años del hueco anual de $16,200 que cubriría ese dinero, sin contar el interés posterior",
+   "expresion": "round(2400*((1.1**30-1)/0.1)*1.1/16200,2)",
+   "resultado": 26.81
+  }
+ ],
+ "consejo": "Haz tu cuenta de 3 pasos. Uno: entra a my Social Security en ssa.gov y mira cuánto te toca. Dos: calcula el 70% de lo que ganas hoy. Tres: la diferencia es tu meta mensual. Luego empieza con lo que puedas, aunque sea $200 al mes, y pregunta a un agente con licencia si un seguro de vida indexado (IUL) te sirve para juntarla, porque además protege a tu familia.",
+ "que_no_decir": [
+  "Que el Seguro Social 'se va a acabar' o 'no existe'. Se podría recortar, pero no desaparece.",
+  "Que vas a ganar 10% cada año seguro. Es el máximo posible, no una garantía. El piso es cero.",
+  "Que $434,264 es una promesa. Es una proyección con el máximo del 10%.",
+  "Que el 40% aplica igual a todos. Es un promedio y cambia según tu sueldo y tu historial.",
+  "Que el IUL es una inversión o que sustituye al Seguro Social.",
+  "Que el IUL es la única forma de ahorrar para el retiro.",
+  "Que necesitas exactamente 70%. Es una referencia de asesores, no una regla."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "El Seguro Social reemplaza cerca del 40% de lo que ganabas. No el 100.",
+ "gancho_pedido": "El Seguro Social reemplaza cerca del 40% de lo que ganabas. No el 100.",
+ "ganchos_recientes": [
+  "La diabetes no te saca de golpe. / Te va sacando de a poco. / Primero tus horas, luego tu sueldo. / Al final te digo las tres preguntas",
+  "No necesitas Seguro Social / para comprar casa en Estados Unidos. / Pero hay un número en tu préstamo / que te sube casi $330 cada mes.",
+  "El fraude que más daña entre nosotros / no viene de un extraño. / Viene de un conocido. / Al final te digo la pregunta exacta",
+  "Si te pagan en efectivo y sin registro, / para el Seguro Social no trabajaste. / Al final te digo la página gratis / donde ves tus años de trabajo,",
+  "Dejar tu troca a cuenta parece un favor, / y te puede costar miles de dólares. / Al final te digo los dos precios / que le pides por separado al vendedor.",
+  "Si tu negocio eres tú, / tu familia hereda herramientas, no un negocio. / Y esas herramientas se venden una sola vez. / Al final te digo la cuenta de dos números",
+  "El Seguro Social le da a tu familia / $255 cuando mueres. Un solo pago. / Y no cualquiera lo cobra. / Al final te digo las dos personas",
+  "En una cuadrilla de 8 compañeros, / unos 2 se van a incapacitar antes de retirarse. / Lo dice el Seguro Social, no yo. / Y tu cheque llega tarde y corto."
+ ]
+}

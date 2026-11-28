@@ -1,0 +1,112 @@
+{
+ "titulo": "El 1 de cada 4 que empieza a los veinte",
+ "angulo": "El riesgo de incapacitarte no es cosa de viejos: se mide desde los 20 años. Y para que el Seguro Social te considere incapacitado, no puedes ganar más de $1,620 al mes, así que tampoco puedes 'aguantar' con un trabajito.",
+ "explicacion": "El propio Seguro Social dice que más de 1 de cada 4 personas de 20 años se va a incapacitar antes de llegar a la edad de retiro. En una cuadrilla de 8 compañeros, eso son unos 2. Para recibir el cheque por incapacidad no puedes ganar más de $1,620 al mes trabajando, y el cheque promedio es de $1,633.19. Si tu sueldo era de $4,500, ese cheque cubre solo cerca de 36%. Además, la primera respuesta tarda en promedio 231 días, unos 7.6 meses, y casi todo ese tiempo la casa sigue gastando sin tu sueldo.",
+ "datos": [
+  {
+   "dato": "Proporción de personas de 20 años que se incapacitará antes de la edad de retiro (el Seguro Social dice 'más de 1 de cada 4')",
+   "valor": 25,
+   "unidad": "%",
+   "fuente": "https://www.ssa.gov/disabilityfacts/materials/pdf/poster-9.pdf"
+  },
+  {
+   "dato": "Beneficio mensual promedio de Seguro Social por incapacidad (SSDI)",
+   "valor": 1633.19,
+   "unidad": "$",
+   "fuente": "https://www.ssa.gov/policy/docs/statcomps/di_asr/index.html"
+  },
+  {
+   "dato": "Edad promedio de quienes reciben el beneficio por incapacidad",
+   "valor": 56,
+   "unidad": "años",
+   "fuente": "https://www.ssa.gov/policy/docs/statcomps/di_asr/index.html"
+  },
+  {
+   "dato": "Límite de ganancias mensuales (SGA) en 2025: por encima de esto no te consideran incapacitado",
+   "valor": 1620,
+   "unidad": "$",
+   "fuente": "https://www.ssa.gov/redbook/newfor2025.htm"
+  },
+  {
+   "dato": "Espera promedio nacional para la primera decisión de una solicitud de incapacidad, año fiscal 2024",
+   "valor": 231,
+   "unidad": "días",
+   "fuente": "https://www.hillercomerford.com/insights/ssd-wait-times-case-study/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Compañeros que se incapacitarían en una cuadrilla de 8 (1 de cada 4)",
+   "expresion": "8*0.25",
+   "resultado": 2.0
+  },
+  {
+   "descripcion": "Meses de espera de la primera decisión (231 días / 30.4)",
+   "expresion": "round(231/30.4, 2)",
+   "resultado": 7.6
+  },
+  {
+   "descripcion": "Sueldo de ejemplo que se deja de cobrar durante esa espera, con sueldo de $4,500 al mes",
+   "expresion": "round(4500*231/30.4, 2)",
+   "resultado": 34194.08
+  },
+  {
+   "descripcion": "Dinero que falta cada mes: sueldo de $4,500 menos el cheque promedio de $1,633.19",
+   "expresion": "round(4500-1633.19, 2)",
+   "resultado": 2866.81
+  },
+  {
+   "descripcion": "Qué porcentaje del sueldo de $4,500 cubre el cheque promedio",
+   "expresion": "round(1633.19/4500*100, 2)",
+   "resultado": 36.29
+  },
+  {
+   "descripcion": "Máximo que puedes ganar al año sin pasar el límite de $1,620 al mes",
+   "expresion": "1620*12",
+   "resultado": 19440
+  },
+  {
+   "descripcion": "Cheque promedio por incapacidad en un año",
+   "expresion": "round(1633.19*12, 2)",
+   "resultado": 19598.28
+  }
+ ],
+ "consejo": "No esperes a los 50 para pensar en esto: el riesgo se mide desde los 20 y el cheque llega tarde y corto. Pregunta por un seguro de vida indexado (IUL) con beneficios en vida: si te diagnostican una enfermedad crónica, crítica o terminal que no te deja trabajar, puedes usar parte del beneficio mientras estás vivo, sin esperar a que el gobierno responda. Pide que te expliquen por escrito qué enfermedades cubre y cuánto del beneficio puedes usar. Mientras más joven y sano lo contrates, mejor. Revisa también que el seguro de tu trabajo no sea tu única protección.",
+ "que_no_decir": [
+  "Que el IUL te garantiza que vas a poder usar el beneficio en vida: depende de la póliza, del diagnóstico y de las condiciones que firmes.",
+  "Que 1 de cada 4 'va a recibir' el cheque del Seguro Social: es la probabilidad de incapacitarse, y muchos solicitantes son rechazados.",
+  "Que los $1,620 es lo que te pagan: es el límite de lo que puedes ganar trabajando, no el cheque.",
+  "Que el cheque promedio es lo que te toca a ti: es un promedio nacional, y tu cifra depende de tus ingresos reportados.",
+  "Que la espera de 231 días es igual para todos: es un promedio nacional que cambia por estado y por año.",
+  "Prometer rendimientos o decir que el IUL crece 10% todos los años: es un máximo de un año, con piso cero, no una garantía.",
+  "Hablar de retiro o de proyecciones de ahorro: este video es de beneficios en vida si te enfermas.",
+  "Asustar con tono de tragedia o inventar casos: mantener el tono cálido de papá a papá."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "comenta",
+ "idea": "Una de cada cuatro personas de veinte años va a quedar incapacitada antes de retirarse.",
+ "gancho_pedido": "Una de cada cuatro personas de veinte años va a quedar incapacitada antes de retirarse.",
+ "ganchos_recientes": [
+  "Cero intereses por 12 meses / tiene una trampa en el mes 13. / Al final te digo la pregunta exacta / que le haces al vendedor.",
+  "La diabetes no te saca de golpe. / Te va sacando de a poco. / Primero tus horas, luego tu sueldo. / Al final te digo las tres preguntas",
+  "No necesitas Seguro Social / para comprar casa en Estados Unidos. / Pero hay un número en tu préstamo / que te sube casi $330 cada mes.",
+  "El fraude que más daña entre nosotros / no viene de un extraño. / Viene de un conocido. / Al final te digo la pregunta exacta",
+  "Si te pagan en efectivo y sin registro, / para el Seguro Social no trabajaste. / Al final te digo la página gratis / donde ves tus años de trabajo,",
+  "Dejar tu troca a cuenta parece un favor, / y te puede costar miles de dólares. / Al final te digo los dos precios / que le pides por separado al vendedor.",
+  "Si tu negocio eres tú, / tu familia hereda herramientas, no un negocio. / Y esas herramientas se venden una sola vez. / Al final te digo la cuenta de dos números",
+  "El Seguro Social le da a tu familia / $255 cuando mueres. Un solo pago. / Y no cualquiera lo cobra. / Al final te digo las dos personas"
+ ]
+}

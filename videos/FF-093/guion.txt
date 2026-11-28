@@ -1,0 +1,50 @@
+# FF-093 · Finanzas Familiares · EST-01 · Dos cuentas para un entierro
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Mediana de un funeral con velorio y entierro (NFDA 2023), sin cementerio, lápida, flores ni obituario = 8300 $ · https://www.after.com/articles/how-much-funeral-cost
+# Fuente: Mediana de un funeral con velorio y cremación (NFDA 2023) = 6280 $ · https://www.after.com/articles/how-much-funeral-cost
+# Fuente: Bóveda de entierro, mediana NFDA 2023 (muchos cementerios la exigen) = 1695 $ · https://funeralcostanalyzer.com/funeral-cost-breakdown.html
+# Fuente: Total de funeral con entierro más bóveda, mediana NFDA 2023 = 9995 $ · https://funeralcostanalyzer.com/funeral-cost-breakdown.html
+# Fuente: Cargo mínimo típico del cementerio (terreno, abrir y cerrar, lápida), estimado de una guía de precios = 3000 $ · https://funeralcostfinder.com/guides/how-much-does-a-burial-cost/
+# Fuente: Cargo máximo típico del cementerio (terreno, abrir y cerrar, lápida), estimado de una guía de precios = 8000 $ · https://funeralcostfinder.com/guides/how-much-does-a-burial-cost/
+# Fuente: Terreno individual: desde $600 en un pueblo chico de Utah hasta $21,000 o más en Brooklyn (precio de lista del cementerio) = 21000 $ · https://endoflifetools.com/blog/burial-cost-usa-by-state
+# Fuente: Derecho FTC: la funeraria debe darte por teléfono los precios si los pides, y una lista de precios escrita y tuya al visitarla. La regla no cubre a cementerios sin funeraria propia. = 1 regla · https://consumer.ftc.gov/articles/ftc-funeral-rule
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Un funeral con *entierro* en Estados Unidos
+pasa de [$8,000|ocho mil dólares], sin contar el *terreno*.
+Y el terreno lo cobra *otro negocio*.
+Al final te digo el *papel*
+que la ley te da por *teléfono*.
+Se llama la *doble cuenta*.
+Primero llega la cuenta de la *funeraria*.
+Son [$8,300|ocho mil trescientos dólares] de velorio y *entierro*.
+Si el cementerio exige *bóveda*,
+suben a casi [$10,000|diez mil dólares].
+Pero el *cementerio* manda su cuenta aparte.
+Terreno, abrir la tumba y la *lápida*.
+Con un cementerio de [$3,000|tres mil dólares],
+ya son casi [$13,000|trece mil dólares] en *total*.
+Y las pagas en *pocos días*, de un golpe.
+Y el terreno cambia mucho según la *ciudad*.
+En una grande pasa de [$21,000|veintiún mil dólares].
+Ahora sí, el papel: la *lista de precios*.
+Por ley, la funeraria te la da por *teléfono*.
+Y llamas al cementerio *por separado*.
+Preguntas: terreno, abrir y cerrar, *bóveda* y lápida.
+Hazlo hoy, con *calma*, no en el funeral.
+Con esos dos papeles sabes cuánto *necesita* tu familia.
+Ese monto es lo mínimo que debe *cubrir*
+un seguro de vida si tú *faltas*.
+Para eso sirve el [IUL|a yu el],
+un *seguro de vida indexado*.
+Así tu familia no busca dinero a *última hora*.
+Es tuyo y crece *hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde*.
+Tiene *piso cero*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien nunca pensó en el *entierro*.

@@ -1,0 +1,673 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: el Seguro Social paga $1,800 al mes y tú aportas $200 al mes de los 35 a los 65, con crecimiento de hasta 10% al año. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 2,
+  "fondo": "rayas",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu retiro",
+   "contador": "Seguro Social |40%",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 20,
+     "y": 94,
+     "tam": 28,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "cifra",
+     "texto": "40%",
+     "x": 50,
+     "y": 38,
+     "tam": 11,
+     "color": "principal",
+     "etiqueta": "lo que te paga",
+     "en": [
+      0,
+      "40%"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "no el 100%",
+     "color": "principal",
+     "x": 68,
+     "y": 80,
+     "tam": 5,
+     "en": [
+      1,
+      "cien"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "el hueco",
+   "contador": "hueco |4 meses al año",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "gorra"
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 26,
+     "y": 30,
+     "tam": 26,
+     "etiqueta": "TU SUELDO",
+     "en": [
+      2,
+      "hueco"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 74,
+     "y": 30,
+     "tam": 28,
+     "etiqueta": "CASI 4 MESES",
+     "en": [
+      3,
+      "cuatro"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    4
+   ],
+   "capitulo": "tu número",
+   "contador": "página |oficial",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 94,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 1,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "globo",
+     "texto": "¿Cuánto me toca a mí?",
+     "piensa": true,
+     "cola": -1,
+     "x": 28,
+     "y": 22,
+     "en": [
+      5,
+      "cuánto"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "ssa.gov",
+     "color": "principal",
+     "x": 74,
+     "y": 52,
+     "tam": 6,
+     "en": [
+      4,
+      "página"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    6
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "HUECO",
+    "RETIRO"
+   ],
+   "en": [
+    6,
+    "hueco"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "te paga |$1,800",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Tu retiro",
+     "en": [
+      7
+     ],
+     "renglones": [
+      {
+       "texto": "Lo que ganabas",
+       "valor": "100%",
+       "en": [
+        7,
+        "Imagina"
+       ]
+      },
+      {
+       "texto": "Seguro Social",
+       "valor": "$1,800",
+       "en": [
+        8,
+        "1,800"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       8,
+       "mes"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "en": [
+      8,
+      "mes"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "lo que falta",
+   "contador": "te faltan |$1,350",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "torre",
+     "x": 16,
+     "y": 95,
+     "tam": 46,
+     "valor": 1800,
+     "max": 3150,
+     "prefijo": "$",
+     "color": "gris",
+     "etiqueta": "SEGURO SOCIAL",
+     "en": [
+      9,
+      "asesores"
+     ],
+     "hasta": [
+      9,
+      "más"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 44,
+     "y": 95,
+     "tam": 46,
+     "valor": 3150,
+     "max": 3150,
+     "prefijo": "$",
+     "etiqueta": "NECESITAS",
+     "en": [
+      10,
+      "cómodo"
+     ],
+     "hasta": [
+      10,
+      "3,150"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "-$1,350",
+     "x": 80,
+     "y": 34,
+     "tam": 7,
+     "color": "principal",
+     "en": [
+      11,
+      "1,350"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 82,
+     "y": 96,
+     "tam": 22,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "en": [
+      11,
+      "faltan"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    12
+   ],
+   "capitulo": "cada año",
+   "contador": "hueco |$16,200 al año",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 26,
+     "cara": "neutro",
+     "gorro": "casco",
+     "cambia": {
+      "en": [
+       13,
+       "16,200"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "texto",
+     "texto": "lo que nadie te dice",
+     "color": "tinta",
+     "x": 50,
+     "y": 14,
+     "tam": 5,
+     "en": [
+      12,
+      "nadie"
+     ]
+    },
+    {
+     "que": "cifra",
+     "contar": true,
+     "valor": 16200,
+     "prefijo": "$",
+     "x": 50,
+     "y": 42,
+     "tam": 13,
+     "color": "principal",
+     "etiqueta": "de hueco al año",
+     "en": [
+      13,
+      "son"
+     ],
+     "hasta": [
+      13,
+      "16,200"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    14
+   ],
+   "capitulo": "no te falla",
+   "contador": "Seguro Social |no es todo",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 94,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 3,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "objeto",
+     "objeto": "banco",
+     "x": 74,
+     "y": 28,
+     "tam": 28,
+     "etiqueta": "SEGURO SOCIAL",
+     "en": [
+      14,
+      "Seguro"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "no es tu única fuente",
+     "color": "principal",
+     "x": 74,
+     "y": 62,
+     "tam": 4.5,
+     "en": [
+      17,
+      "única"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    18
+   ],
+   "capitulo": "la salida",
+   "contador": "el hueco |es tuyo",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "id": "yo",
+     "x": 22,
+     "y": 94,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       19,
+       "IUL"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "texto",
+     "texto": "ese hueco es tuyo",
+     "color": "tinta",
+     "x": 50,
+     "y": 12,
+     "tam": 5,
+     "en": [
+      18,
+      "toca"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "alcancia",
+     "id": "al",
+     "x": 74,
+     "y": 40,
+     "tam": 28,
+     "etiqueta": "IUL",
+     "en": [
+      19,
+      "IUL"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "yo",
+     "a": "al",
+     "en": [
+      20,
+      "seguro"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "el IUL",
+   "contador": "crece |hasta 10%",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 1,
+     "final": 10,
+     "barras": 12,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "hasta 10% al año",
+     "x": 50,
+     "y": 85,
+     "hasta": [
+      23,
+      "cero"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "piso cero: nunca baja",
+     "color": "verde",
+     "x": 50,
+     "y": 10,
+     "tam": 5,
+     "en": [
+      23,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    24
+   ],
+   "capitulo": "a los 65",
+   "contador": "retiro |a los 65",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "+$434,000",
+    "etiqueta": "para tu retiro",
+    "en": [
+     25,
+     "podrías"
+    ]
+   },
+   "cae": {
+    "objeto": "alcancia",
+    "letrero": "RETIRO",
+    "en": [
+     25,
+     "434,000"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "tu cuenta",
+   "contador": [
+    {
+     "en": [
+      27
+     ],
+     "texto": "paso |1 de 3"
+    },
+    {
+     "en": [
+      29
+     ],
+     "texto": "paso |2 de 3"
+    },
+    {
+     "en": [
+      30
+     ],
+     "texto": "paso |3 de 3"
+    }
+   ],
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 10,
+     "en": [
+      27
+     ],
+     "items": [
+      {
+       "texto": "Entra a ssa.gov y mira tu cifra",
+       "en": [
+        27,
+        "página"
+       ]
+      },
+      {
+       "texto": "Calcula el 70% de lo que ganas",
+       "en": [
+        29,
+        "Luego"
+       ]
+      },
+      {
+       "texto": "La diferencia es tu meta mensual",
+       "en": [
+        30,
+        "diferencia"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 95,
+     "tam": 22,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "en": [
+      30,
+      "meta"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 74,
+     "y": 85,
+     "en": [
+      30,
+      "mensual"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    31
+   ],
+   "capitulo": "tu familia",
+   "contador": "asesor |certificado",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "celular",
+     "id": "cel",
+     "modo": "mensaje",
+     "texto": "Aquí está el link",
+     "x": 26,
+     "y": 42
+    },
+    {
+     "que": "texto",
+     "id": "lk",
+     "texto": "LINK",
+     "color": "principal",
+     "x": 70,
+     "y": 22,
+     "tam": 6,
+     "en": [
+      32,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      32,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 70,
+     "y": 74,
+     "tam": 28,
+     "en": [
+      34,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    35
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    35,
+    "Sígueme"
+   ],
+   "compartir": [
+    36,
+    "compártelo"
+   ]
+  }
+ ]
+}

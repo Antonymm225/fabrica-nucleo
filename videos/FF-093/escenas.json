@@ -1,0 +1,632 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: funeral con entierro de $8,300 más bóveda y un cementerio de $3,000; los precios cambian según la ciudad. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 3,
+  "fondo": "cuadricula",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "el entierro",
+   "contador": "funeral |$8,000",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 92,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "cambia": {
+      "en": [
+       2,
+       "negocio"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "cifra",
+     "texto": "$8,000",
+     "x": 66,
+     "y": 36,
+     "tam": 11,
+     "color": "principal",
+     "en": [
+      1,
+      "8,000"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "SIN EL TERRENO",
+     "x": 66,
+     "y": 62,
+     "color": "gris",
+     "en": [
+      1,
+      "terreno"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "un papel",
+   "contador": "te falta |un papel",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "celular",
+     "modo": "llamada",
+     "x": 28,
+     "y": 50,
+     "en": [
+      3
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "UN PAPEL",
+     "x": 70,
+     "y": 42,
+     "color": "principal",
+     "tam": 6,
+     "en": [
+      3,
+      "papel"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "POR LEY",
+     "x": 70,
+     "y": 68,
+     "color": "verde",
+     "en": [
+      4,
+      "ley"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "DOBLE",
+    "CUENTA"
+   ],
+   "en": [
+    5,
+    "doble"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "cuenta uno",
+   "contador": "funeraria |$9,995",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Cuenta de la funeraria",
+     "en": [
+      6
+     ],
+     "renglones": [
+      {
+       "texto": "Velorio y entierro",
+       "valor": "$8,300",
+       "en": [
+        7,
+        "8,300"
+       ]
+      },
+      {
+       "texto": "Bóveda",
+       "valor": "$1,695",
+       "en": [
+        8,
+        "bóveda"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       8,
+       "bóveda"
+      ],
+      "texto": "¡OJO!"
+     },
+     "total": {
+      "texto": "Total funeraria",
+      "valor": "$9,995",
+      "en": [
+       9,
+       "10,000"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "cuenta dos",
+   "contador": "cementerio |+$3,000",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 25,
+     "y": 28,
+     "tam": 28,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      10,
+      "Pero"
+     ]
+    },
+    {
+     "id": "t",
+     "que": "objeto",
+     "objeto": "tienda",
+     "x": 74,
+     "y": 28,
+     "tam": 28,
+     "etiqueta": "CEMENTERIO",
+     "en": [
+      10,
+      "cementerio"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "c",
+     "a": "t",
+     "en": [
+      12,
+      "3,000"
+     ],
+     "hasta": [
+      13,
+      "total"
+     ]
+    },
+    {
+     "que": "cifra",
+     "contar": true,
+     "valor": 12995,
+     "prefijo": "$",
+     "x": 50,
+     "y": 76,
+     "tam": 10,
+     "color": "principal",
+     "etiqueta": "en total",
+     "en": [
+      13,
+      "casi"
+     ],
+     "hasta": [
+      13,
+      "total"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    14
+   ],
+   "capitulo": "de un golpe",
+   "contador": "pagas |en días",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 92,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "ropa": 2,
+     "en": [
+      14
+     ],
+     "cambia": {
+      "en": [
+       14,
+       "golpe"
+      ],
+      "cara": "enojado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 70,
+     "y": 40,
+     "tam": 30,
+     "etiqueta": "POCOS DIAS",
+     "en": [
+      14,
+      "pocos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "el terreno",
+   "contador": "terreno |hasta $21,000",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "torre",
+     "x": 28,
+     "y": 95,
+     "tam": 55,
+     "valor": 21000,
+     "max": 21000,
+     "prefijo": "$",
+     "etiqueta": "CIUDAD GRANDE",
+     "en": [
+      15,
+      "terreno"
+     ],
+     "hasta": [
+      16,
+      "21,000"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "SEGÚN LA CIUDAD",
+     "x": 72,
+     "y": 40,
+     "color": "principal",
+     "tam": 5,
+     "en": [
+      15,
+      "ciudad"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    17
+   ],
+   "capitulo": "qué hacer",
+   "contador": [
+    {
+     "en": [
+      17
+     ],
+     "texto": "paso |1 de 2"
+    },
+    {
+     "en": [
+      19
+     ],
+     "texto": "paso |2 de 2"
+    }
+   ],
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 12,
+     "en": [
+      17
+     ],
+     "items": [
+      {
+       "texto": "Pide la lista de precios",
+       "en": [
+        17,
+        "lista"
+       ]
+      },
+      {
+       "texto": "Funeraria: por teléfono",
+       "en": [
+        18,
+        "teléfono"
+       ]
+      },
+      {
+       "texto": "Cementerio: por separado",
+       "en": [
+        19,
+        "separado"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "pregunta",
+   "contador": "hoy |con calma",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 3,
+     "en": [
+      20
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Cuánto cuesta abrir?",
+     "piensa": false,
+     "cola": -1,
+     "x": 28,
+     "y": 18,
+     "en": [
+      20,
+      "Preguntas"
+     ]
+    },
+    {
+     "que": "celular",
+     "modo": "llamada",
+     "x": 80,
+     "y": 64,
+     "tam": 22,
+     "en": [
+      20,
+      "terreno"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    22
+   ],
+   "capitulo": "tu cuenta",
+   "contador": "la cuenta |$12,995",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "torre",
+     "x": 28,
+     "y": 95,
+     "tam": 50,
+     "valor": 12995,
+     "max": 12995,
+     "prefijo": "$",
+     "etiqueta": "LA CUENTA",
+     "en": [
+      22
+     ],
+     "hasta": [
+      22,
+      "necesita"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "UN SEGURO DE VIDA",
+     "x": 70,
+     "y": 35,
+     "color": "principal",
+     "tam": 5,
+     "en": [
+      24,
+      "seguro"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 72,
+     "y": 64,
+     "en": [
+      24,
+      "faltas"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    25
+   ],
+   "capitulo": "si faltas",
+   "contador": "tu familia |protegida",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "+$13,000",
+    "etiqueta": "cuenta cubierta",
+    "en": [
+     26,
+     "seguro"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "FAMILIA",
+    "en": [
+     27,
+     "familia"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    28
+   ],
+   "capitulo": "el seguro",
+   "contador": "piso |cero",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 24,
+     "y": 30,
+     "tam": 26,
+     "en": [
+      28
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "hasta 10%",
+     "x": 76,
+     "y": 30,
+     "tam": 8,
+     "color": "verde",
+     "en": [
+      28,
+      "hasta"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "NO PIERDE SI CAE",
+     "x": 50,
+     "y": 62,
+     "color": "verde",
+     "en": [
+      29,
+      "pierde"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "x": 50,
+     "y": 80,
+     "color": "principal",
+     "en": [
+      30,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    31
+   ],
+   "capitulo": "aplica",
+   "contador": "asesor |certificado",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aplica aquí: link",
+     "x": 28,
+     "y": 38,
+     "en": [
+      31
+     ]
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "x": 28,
+     "y": 80,
+     "color": "principal",
+     "en": [
+      32,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      32,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 40,
+     "tam": 28,
+     "en": [
+      34,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    35
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    35,
+    "Sígueme"
+   ],
+   "compartir": [
+    36,
+    "compártelo"
+   ]
+  }
+ ]
+}

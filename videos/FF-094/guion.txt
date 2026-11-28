@@ -1,0 +1,52 @@
+# FF-094 · Finanzas Familiares · EST-01 · El primer «no» del Seguro Social
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Porcentaje de solicitantes de incapacidad (SSDI) aprobados en la primera revisión (promedio del rango de 18% a 21%, solicitudes recientes) = 20 % · https://www.ssa.gov/policy/docs/statcomps/di_asr/2024/sect04.html
+# Fuente: Porcentaje que se aprueba en reconsideración (promedio histórico) = 2 % · https://www.ssa.gov/policy/docs/statcomps/di_asr/2024/sect04.html
+# Fuente: Porcentaje que se aprueba en la audiencia con juez o más arriba (promedio histórico) = 7 % · https://www.ssa.gov/policy/docs/statcomps/di_asr/2024/sect04.html
+# Fuente: Porcentaje de reclamos de incapacidad que terminan denegados (promedio SSA) = 68 % · https://www.ssa.gov/policy/docs/statcomps/di_asr/2024/sect04.html
+# Fuente: Solicitudes iniciales decididas en el año fiscal 2025 que fueron aprobadas (SSDI y SSI juntas, medida distinta a la anterior) = 36 % · https://www.nickortizlaw.com/what-ssa-fy-2025-disability-data-tells-you-about-your-chances/
+# Fuente: Días promedio de espera para la decisión inicial, año fiscal 2024 = 231 días · https://www.hillercomerford.com/insights/ssd-wait-times-case-study/
+# Fuente: Días promedio de espera para la reconsideración, año fiscal 2024 = 231 días · https://www.hillercomerford.com/insights/ssd-wait-times-case-study/
+# Fuente: Días promedio de espera para la audiencia con juez, año fiscal 2024 = 342 días · https://www.hillercomerford.com/insights/ssd-wait-times-case-study/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Si un día tu cuerpo ya no aguanta,
+el Seguro Social le dice *«no»* a la mayoría.
+Y si dejas pasar el *plazo* para apelar,
+empiezas de *cero*.
+Al final te digo cuántos *meses* tienes para apelar.
+Se llama el *primer «no»*.
+Para el Seguro Social, *enfermo* no es *incapacitado*.
+En Estados Unidos, quienes piden *incapacidad*
+la mayoría se topa con un *no*.
+Solo [20%|veinte por ciento] recibe un *sí* a la primera.
+Los otros [80%|ochenta por ciento] reciben el *«no»*.
+Muchos por *papeles*, no por estar sanos.
+Te falta el *expediente médico*,
+ganas más de lo *permitido*,
+o te faltan *créditos de trabajo*.
+Y lo peor: cada *apelación* toma meses.
+Puede pasar de *dos años* sin cheque.
+Mientras tanto, la *renta* sigue llegando
+y el cheque *no*.
+Ahora sí: tienes *dos meses*
+después del *«no»* para apelar.
+Y desde hoy, junta tus *récords médicos*
+y no abandones tu *tratamiento*.
+Pero no dependas de que respondan *rápido*.
+Para eso sirve el [IUL|a yu el],
+un *seguro de vida indexado*.
+Si te diagnostican una enfermedad *crónica*,
+*crítica* o *terminal*,
+puedes usar parte del dinero *en vida*.
+Sin esperar la fila del *gobierno*.
+Es tuyo, y crece *hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde* por esa caída.
+Tiene *piso cero*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien confía en el *Seguro Social*.

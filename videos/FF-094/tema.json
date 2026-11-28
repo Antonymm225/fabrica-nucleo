@@ -1,0 +1,130 @@
+{
+ "titulo": "El primer «no» del Seguro Social",
+ "angulo": "Casi todos creen que si tu cuerpo ya no puede trabajar, el Seguro Social te aprueba. La realidad es que la mayoría recibe un «no» primero, y apelar puede tomar más de dos años sin cheque.",
+ "explicacion": "Para el Seguro Social, «estás enfermo» no es lo mismo que «estás incapacitado». Según los datos de SSA, solo unos 2 de cada 10 solicitantes se aprueban en la primera revisión. Cerca de 7 de cada 10 nunca se aprueban. Muchos rechazos son por papeles: falta de expediente médico, ingresos arriba del límite o pocos créditos de trabajo. Si apelas, cada paso toma meses (reconsideración y luego audiencia), y durante todo ese tiempo la casa sigue gastando sin que entre un cheque.",
+ "datos": [
+  {
+   "dato": "Porcentaje de solicitantes de incapacidad (SSDI) aprobados en la primera revisión (promedio del rango de 18% a 21%, solicitudes recientes)",
+   "valor": 20,
+   "unidad": "%",
+   "fuente": "https://www.ssa.gov/policy/docs/statcomps/di_asr/2024/sect04.html"
+  },
+  {
+   "dato": "Porcentaje que se aprueba en reconsideración (promedio histórico)",
+   "valor": 2,
+   "unidad": "%",
+   "fuente": "https://www.ssa.gov/policy/docs/statcomps/di_asr/2024/sect04.html"
+  },
+  {
+   "dato": "Porcentaje que se aprueba en la audiencia con juez o más arriba (promedio histórico)",
+   "valor": 7,
+   "unidad": "%",
+   "fuente": "https://www.ssa.gov/policy/docs/statcomps/di_asr/2024/sect04.html"
+  },
+  {
+   "dato": "Porcentaje de reclamos de incapacidad que terminan denegados (promedio SSA)",
+   "valor": 68,
+   "unidad": "%",
+   "fuente": "https://www.ssa.gov/policy/docs/statcomps/di_asr/2024/sect04.html"
+  },
+  {
+   "dato": "Solicitudes iniciales decididas en el año fiscal 2025 que fueron aprobadas (SSDI y SSI juntas, medida distinta a la anterior)",
+   "valor": 36,
+   "unidad": "%",
+   "fuente": "https://www.nickortizlaw.com/what-ssa-fy-2025-disability-data-tells-you-about-your-chances/"
+  },
+  {
+   "dato": "Días promedio de espera para la decisión inicial, año fiscal 2024",
+   "valor": 231,
+   "unidad": "días",
+   "fuente": "https://www.hillercomerford.com/insights/ssd-wait-times-case-study/"
+  },
+  {
+   "dato": "Días promedio de espera para la reconsideración, año fiscal 2024",
+   "valor": 231,
+   "unidad": "días",
+   "fuente": "https://www.hillercomerford.com/insights/ssd-wait-times-case-study/"
+  },
+  {
+   "dato": "Días promedio de espera para la audiencia con juez, año fiscal 2024",
+   "valor": 342,
+   "unidad": "días",
+   "fuente": "https://www.hillercomerford.com/insights/ssd-wait-times-case-study/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "De 100 solicitantes, aprobados a la primera",
+   "expresion": "100*0.20",
+   "resultado": 20.0
+  },
+  {
+   "descripcion": "De 100 solicitantes, quienes NO se aprueban a la primera",
+   "expresion": "100-100*0.20",
+   "resultado": 80.0
+  },
+  {
+   "descripcion": "De 100 solicitantes, aprobados en reconsideración o audiencia",
+   "expresion": "100*(0.02+0.07)",
+   "resultado": 9.0
+  },
+  {
+   "descripcion": "De 100 solicitantes, quienes terminan denegados (68%)",
+   "expresion": "100*0.68",
+   "resultado": 68.0
+  },
+  {
+   "descripcion": "Días totales si pasas por decisión inicial, reconsideración y audiencia",
+   "expresion": "231+231+342",
+   "resultado": 804
+  },
+  {
+   "descripcion": "Esos días en meses (30.4 días por mes)",
+   "expresion": "round(804/30.4, 2)",
+   "resultado": 26.45
+  },
+  {
+   "descripcion": "Esos días en años",
+   "expresion": "round(804/365, 2)",
+   "resultado": 2.2
+  }
+ ],
+ "consejo": "No esperes a estar en la cama para prepararte. Si algún día tienes que solicitar, junta desde ya tus récords médicos y los nombres de tus doctores, y no abandones el tratamiento. Si te dan el primer «no», apela dentro de los 60 días, porque dejar pasar ese plazo te manda a empezar de cero. Lo más importante es no depender de que el Seguro Social te responda rápido. Un seguro de vida con beneficios en vida (IUL) te permite usar parte del dinero si te diagnostican una enfermedad crónica, crítica o terminal. Así no dependes de la fila del gobierno. Pide a un agente con licencia que te explique qué enfermedades cubre tu póliza, cuánto de la póliza puedes usar en vida y cómo afecta eso lo que queda para tu familia.",
+ "que_no_decir": [
+  "No digas que el Seguro Social «casi nunca» aprueba ni que «no sirve»: sí aprueba, pero tarda y rechaza mucho al inicio.",
+  "No prometas que el IUL se aprueba o se paga rápido sin revisar qué enfermedades cubre y qué requisitos tiene cada póliza.",
+  "No des el 36%, el 20% y el 68% como si fueran la misma medida: son estadísticas distintas (decisiones de un año vs. solicitantes por etapa). Di siempre «la mayoría se rechaza al inicio».",
+  "No sumes meses de espera como si fueran seguros: el promedio de 26 meses es de tres promedios juntos y no aplica a todos.",
+  "No digas «si te rechazan es porque no estás enfermo»: muchos rechazos son por papeles, ingresos o créditos de trabajo.",
+  "No sustituyas la ayuda de un abogado o consejero para apelar: puedes mencionarlo, pero sin recomendar a nadie en particular.",
+  "No repitas las cifras de los videos ya hechos: los $1,537 al mes, los 5 meses sin pago ni el 1 de cada 4 que se incapacita.",
+  "No prometas rendimiento garantizado del IUL ni hables de cuánto se junta."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "La mayoría de las solicitudes de incapacidad del Seguro Social se rechazan la primera vez.",
+ "gancho_pedido": "La mayoría de las solicitudes de incapacidad del Seguro Social se rechazan la primera vez.",
+ "ganchos_recientes": [
+  "El fraude que más daña entre nosotros / no viene de un extraño. / Viene de un conocido. / Al final te digo la pregunta exacta",
+  "Si te pagan en efectivo y sin registro, / para el Seguro Social no trabajaste. / Al final te digo la página gratis / donde ves tus años de trabajo,",
+  "Dejar tu troca a cuenta parece un favor, / y te puede costar miles de dólares. / Al final te digo los dos precios / que le pides por separado al vendedor.",
+  "Si tu negocio eres tú, / tu familia hereda herramientas, no un negocio. / Y esas herramientas se venden una sola vez. / Al final te digo la cuenta de dos números",
+  "El Seguro Social le da a tu familia / $255 cuando mueres. Un solo pago. / Y no cualquiera lo cobra. / Al final te digo las dos personas",
+  "En una cuadrilla de 8 compañeros, / unos 2 se van a incapacitar antes de retirarse. / Lo dice el Seguro Social, no yo. / Y tu cheque llega tarde y corto.",
+  "El Seguro Social te paga cerca del 40% / de lo que ganabas. No el cien. / Eso deja un hueco en tu retiro / de casi cuatro meses de sueldo cada año.",
+  "Un funeral con entierro en Estados Unidos / pasa de $8,000, sin contar el terreno. / Y el terreno lo cobra otro negocio. / Al final te digo el papel"
+ ]
+}

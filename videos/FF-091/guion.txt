@@ -1,0 +1,50 @@
+# FF-091 · Finanzas Familiares · EST-01 · Dos de tu cuadrilla de ocho
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Proporción de personas de 20 años que se incapacitará antes de la edad de retiro (el Seguro Social dice 'más de 1 de cada 4') = 25 % · https://www.ssa.gov/disabilityfacts/materials/pdf/poster-9.pdf
+# Fuente: Beneficio mensual promedio de Seguro Social por incapacidad (SSDI) = 1633.19 $ · https://www.ssa.gov/policy/docs/statcomps/di_asr/index.html
+# Fuente: Edad promedio de quienes reciben el beneficio por incapacidad = 56 años · https://www.ssa.gov/policy/docs/statcomps/di_asr/index.html
+# Fuente: Límite de ganancias mensuales (SGA) en 2025: por encima de esto no te consideran incapacitado = 1620 $ · https://www.ssa.gov/redbook/newfor2025.htm
+# Fuente: Espera promedio nacional para la primera decisión de una solicitud de incapacidad, año fiscal 2024 = 231 días · https://www.hillercomerford.com/insights/ssd-wait-times-case-study/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+En una cuadrilla de [8|ocho] compañeros,
+unos [2|dos] se van a *incapacitar* antes de retirarse.
+Lo dice el *Seguro Social*, no yo.
+Y tu cheque llega *tarde y corto*.
+Al final te digo las *dos cosas*
+que pides por escrito antes de firmar.
+Se llama el *cheque tardío*.
+Más de una de cada cuatro personas
+de *veinte* años se *incapacita* antes de retirarse.
+No es cosa de *viejos*.
+Y para que te aprueben,
+no puedes ganar más de [$1,620|mil seiscientos veinte dólares] al *mes*.
+O sea, tampoco puedes *aguantar* con un trabajito.
+Pero aquí viene lo que *nadie* te dice.
+La primera respuesta tarda unos [231|doscientos treinta y un] *días*.
+Son casi [8|ocho] *meses* de espera,
+y la casa sigue *gastando*.
+El cheque promedio es de unos [$1,633|mil seiscientos treinta y tres dólares].
+Eso cubre solo el [36%|treinta y seis por ciento]
+de un *sueldo* de cuadrilla.
+Te faltan casi [$2,867|dos mil ochocientos sesenta y siete] cada *mes*.
+Por eso existe el [IUL|a yu el],
+un *seguro de vida indexado*
+con *beneficios en vida*.
+Si te diagnostican una enfermedad *crónica*,
+*crítica* o terminal que no te deja trabajar,
+puedes usar parte del beneficio *mientras vives*,
+sin esperar a que el *gobierno* responda.
+Es tuyo y crece *hasta un* [10%|diez por ciento] al año.
+Y si el mercado cae, tiene *piso cero*.
+Ahora sí, las *dos cosas* por escrito:
+Uno, qué *enfermedades* cubre.
+Dos, cuánto del beneficio *puedes usar*.
+Mientras más joven y sano, *mejor*.
+Comenta la palabra [IUL|a yu el]
+y te mando el *link*.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien trabaja en *cuadrilla*.

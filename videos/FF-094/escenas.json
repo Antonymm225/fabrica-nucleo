@@ -1,0 +1,737 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: el 20% de los solicitantes se aprueba en la primera revisión. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 4,
+  "fondo": "liso",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu cuerpo",
+   "contador": "incapacidad |primer no",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 92,
+     "tam": 36,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       1,
+       "mayoría"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "banco",
+     "x": 72,
+     "y": 38,
+     "tam": 36,
+     "etiqueta": "SEGURO SOCIAL",
+     "en": [
+      1,
+      "Seguro"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "NO",
+     "color": "rojo",
+     "x": 72,
+     "y": 38,
+     "en": [
+      1,
+      "dice"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "el plazo",
+   "contador": "plazo |para apelar",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 94,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 80,
+     "y": 55,
+     "tam": 26,
+     "en": [
+      2,
+      "plazo"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "DE CERO",
+     "color": "rojo",
+     "x": 80,
+     "y": 55,
+     "en": [
+      3,
+      "cero"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Cuántos meses?",
+     "piensa": true,
+     "cola": 1,
+     "x": 28,
+     "y": 16,
+     "en": [
+      4,
+      "cuántos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "PRIMER",
+    "NO"
+   ],
+   "en": [
+    5,
+    "primer"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "dos cosas",
+   "contador": "enfermo |o incapacitado",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 94,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "etiqueta": "ENFERMO"
+    },
+    {
+     "que": "persona",
+     "x": 78,
+     "y": 94,
+     "tam": 34,
+     "cara": "sorprendido",
+     "gorro": "casco",
+     "ropa": 2,
+     "etiqueta": "INCAPACITADO",
+     "en": [
+      6,
+      "incapacitado"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "NO ES LO MISMO",
+     "color": "principal",
+     "x": 50,
+     "y": 32,
+     "en": [
+      6,
+      "no"
+     ],
+     "sale": [
+      7,
+      "En"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "LA MAYORÍA RECIBE NO",
+     "color": "tinta",
+     "x": 50,
+     "y": 32,
+     "en": [
+      7,
+      "Estados"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "los que piden",
+   "contador": "aprobados |20%",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "LOS QUE SOLICITAN",
+     "color": "tinta",
+     "x": 50,
+     "y": 12
+    },
+    {
+     "que": "torre",
+     "x": 30,
+     "y": 95,
+     "tam": 55,
+     "valor": 20,
+     "max": 100,
+     "etiqueta": "SÍ",
+     "en": [
+      9,
+      "20"
+     ],
+     "hasta": [
+      9,
+      "primera"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 70,
+     "y": 95,
+     "tam": 55,
+     "valor": 80,
+     "max": 100,
+     "color": "gris",
+     "etiqueta": "NO",
+     "en": [
+      10,
+      "80"
+     ],
+     "hasta": [
+      10,
+      "reciben"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    11
+   ],
+   "capitulo": "los papeles",
+   "contador": "rechazo |por papeles",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Tu solicitud",
+     "en": [
+      11
+     ],
+     "renglones": [
+      {
+       "texto": "Expediente médico",
+       "valor": "FALTA",
+       "en": [
+        12,
+        "expediente"
+       ]
+      },
+      {
+       "texto": "Ingresos",
+       "valor": "ALTOS",
+       "en": [
+        13,
+        "permitido"
+       ]
+      },
+      {
+       "texto": "Créditos de trabajo",
+       "valor": "POCOS",
+       "en": [
+        14,
+        "créditos"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 2,
+      "en": [
+       14,
+       "trabajo"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 22,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "en": [
+      11,
+      "papeles"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "apelar",
+   "contador": "sin cheque |dos años",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 26,
+     "cara": "neutro",
+     "gorro": "casco",
+     "cambia": {
+      "en": [
+       16,
+       "sin"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 50,
+     "y": 42,
+     "tam": 30,
+     "etiqueta": "CADA PASO",
+     "en": [
+      15,
+      "apelación"
+     ],
+     "sale": [
+      16,
+      "Puede"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "+2 AÑOS",
+     "x": 50,
+     "y": 45,
+     "tam": 13,
+     "etiqueta": "SIN CHEQUE",
+     "color": "principal",
+     "en": [
+      16,
+      "dos"
+     ],
+     "sale": [
+      17,
+      "Mientras"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 25,
+     "y": 40,
+     "tam": 30,
+     "etiqueta": "LA RENTA",
+     "en": [
+      17,
+      "renta"
+     ]
+    },
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 75,
+     "y": 40,
+     "tam": 30,
+     "etiqueta": "TU CHEQUE",
+     "en": [
+      18,
+      "cheque"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "c",
+     "en": [
+      18,
+      "no"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    19
+   ],
+   "capitulo": "el plazo",
+   "contador": "apelas en |2 meses",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "2 MESES",
+    "etiqueta": "para apelar",
+    "en": [
+     19,
+     "dos"
+    ]
+   },
+   "cae": {
+    "objeto": "calendario",
+    "letrero": "APELA",
+    "en": [
+     20,
+     "apelar"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "qué hacer",
+   "contador": [
+    {
+     "en": [
+      21
+     ],
+     "texto": "paso |1 de 3"
+    },
+    {
+     "en": [
+      22
+     ],
+     "texto": "paso |2 de 3"
+    },
+    {
+     "en": [
+      23
+     ],
+     "texto": "paso |3 de 3"
+    }
+   ],
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 10,
+     "en": [
+      21
+     ],
+     "items": [
+      {
+       "texto": "Junta tus récords médicos",
+       "en": [
+        21,
+        "récords"
+       ]
+      },
+      {
+       "texto": "No abandones el tratamiento",
+       "en": [
+        22,
+        "tratamiento"
+       ]
+      },
+      {
+       "texto": "No dependas de su respuesta",
+       "en": [
+        23,
+        "dependas"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 24,
+     "cara": "neutro",
+     "gorro": "casco",
+     "en": [
+      21,
+      "desde"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    24
+   ],
+   "capitulo": "la salida",
+   "contador": "seguro |de vida",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 93,
+     "tam": 36,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       26,
+       "enfermedad"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 42,
+     "tam": 38,
+     "etiqueta": "IUL",
+     "en": [
+      24,
+      "IUL"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "en vida",
+   "contador": "beneficio |en vida",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "id": "h",
+     "x": 28,
+     "y": 28,
+     "tam": 30,
+     "en": [
+      27,
+      "crítica"
+     ]
+    },
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 28,
+     "y": 66,
+     "tam": 26,
+     "etiqueta": "IUL",
+     "en": [
+      27,
+      "terminal"
+     ]
+    },
+    {
+     "id": "p",
+     "que": "persona",
+     "x": 72,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "en": [
+      27,
+      "terminal"
+     ],
+     "cambia": {
+      "en": [
+       28,
+       "vida"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "dinero",
+     "de": "c",
+     "a": "p",
+     "en": [
+      28,
+      "parte"
+     ],
+     "hasta": [
+      29,
+      "gobierno"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "SIN ESPERA",
+     "color": "verde",
+     "x": 28,
+     "y": 28,
+     "en": [
+      29,
+      "Sin"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "tu dinero",
+   "contador": "crece |hasta 10%",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 100,
+     "final": 180,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "x": 50,
+     "y": 88,
+     "en": [
+      30,
+      "Es"
+     ],
+     "hasta": [
+      31,
+      "caída"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "HASTA 10% AL AÑO",
+     "color": "principal",
+     "x": 50,
+     "y": 14,
+     "en": [
+      30,
+      "hasta"
+     ],
+     "sale": [
+      32,
+      "Tiene"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "color": "verde",
+     "x": 50,
+     "y": 14,
+     "en": [
+      32,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    33
+   ],
+   "capitulo": "tu link",
+   "contador": "aplica |con el link",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí está el link",
+     "x": 28,
+     "y": 50
+    },
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 50,
+     "tam": 34,
+     "en": [
+      36,
+      "mejor"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "fam",
+     "en": [
+      36,
+      "opción"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    37
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    37,
+    "Sígueme"
+   ],
+   "compartir": [
+    38,
+    "compártelo"
+   ]
+  }
+ ]
+}

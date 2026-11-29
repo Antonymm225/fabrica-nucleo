@@ -1,0 +1,111 @@
+{
+ "titulo": "Seis meses sin cheque, y luego $1,600",
+ "angulo": "Crees que el Seguro Social por incapacidad es un seguro que responde rápido, pero SSA tarda unos 6 meses solo en decirte sí o no, y el cheque que llega es apenas una parte de tu sueldo.",
+ "explicacion": "Cuando tu cuerpo ya no deja trabajar, el primer paso es pedir el beneficio por incapacidad del Seguro Social. Solo la primera decisión tarda en promedio unos 186 días, o sea más de 6 meses. Además, la ley no paga los primeros 5 meses completos desde que empezó tu incapacidad. Si te aprueban, el cheque promedio ronda $1,600 al mes. Eso es poco más de un tercio de un sueldo de $4,500, y la renta, la troca y la comida siguen llegando cada mes.",
+ "datos": [
+  {
+   "dato": "Pago promedio mensual de SSDI en 2026 (fuente privada; verificar contra SSA)",
+   "valor": 1634,
+   "unidad": "$",
+   "fuente": "https://www.americandisabilityactiongroup.com/disability-benefits/payment-amount/"
+  },
+  {
+   "dato": "Tiempo promedio de proceso de la primera decisión de incapacidad, julio 2026 (SSA)",
+   "valor": 186,
+   "unidad": "días",
+   "fuente": "https://www.ssa.gov/ssa-performance"
+  },
+  {
+   "dato": "Tiempo promedio de proceso de reclamos iniciales en el año fiscal 2025",
+   "valor": 226,
+   "unidad": "días",
+   "fuente": "https://disabilityadvisors.com/how-long-does-it-take-to-get-approved-for-ssdi-2026-timeline-guide"
+  },
+  {
+   "dato": "Meses completos de espera sin pago de SSDI desde la fecha en que empezó la incapacidad",
+   "valor": 5,
+   "unidad": "meses",
+   "fuente": "https://www.americandisabilityactiongroup.com/disability-process/timeline/"
+  },
+  {
+   "dato": "Supuesto del ejemplo: sueldo mensual de un roofer",
+   "valor": 4500,
+   "unidad": "$",
+   "fuente": "https://www.ssa.gov/ssa-performance"
+  },
+  {
+   "dato": "Supuesto del ejemplo: gastos fijos mensuales de la casa",
+   "valor": 3500,
+   "unidad": "$",
+   "fuente": "https://www.ssa.gov/ssa-performance"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Meses que tarda la primera decisión (186 días entre 30.4 días por mes)",
+   "expresion": "round(186/30.4,2)",
+   "resultado": 6.12
+  },
+  {
+   "descripcion": "Meses que tarda según el promedio del año fiscal 2025 (226 días)",
+   "expresion": "round(226/30.4,2)",
+   "resultado": 7.43
+  },
+  {
+   "descripcion": "Gastos de 6 meses sin ningún ingreso (ejemplo de $3,500 al mes)",
+   "expresion": "6*3500",
+   "resultado": 21000
+  },
+  {
+   "descripcion": "Hueco mensual aun con cheque: gastos menos cheque promedio",
+   "expresion": "3500-1634",
+   "resultado": 1866
+  },
+  {
+   "descripcion": "Qué parte de un sueldo de $4,500 representa el cheque de $1,634 (%)",
+   "expresion": "round(1634/4500*100,2)",
+   "resultado": 36.31
+  },
+  {
+   "descripcion": "Cheque al año con el promedio de $1,634",
+   "expresion": "1634*12",
+   "resultado": 19608
+  }
+ ],
+ "consejo": "Antes de que pase algo, haz el cálculo de tu casa: cuánto gastas al mes y cuántos meses aguantas sin cobrar. Si te enfermas, pide el beneficio el mismo día que dejas de trabajar, porque el reloj no empieza hasta que lo pides. Pregunta si tu seguro de vida tiene beneficios en vida por enfermedad crónica, crítica o terminal, que es la salida de este video y se usa mientras esperas. El seguro de vida indexado (IUL) con ese beneficio te deja usar parte del dinero en vida, sin esperar la decisión del gobierno. Habla con un agente con licencia y pide que te explique cuánto puedes usar y bajo qué condiciones.",
+ "que_no_decir": [
+  "No digas que el Seguro Social te rechaza o tarda siempre: 186 días es el promedio y cada caso es distinto.",
+  "No sumes los 5 meses de espera y los 6 meses de trámite como si fueran 11 meses sin cheque: corren a la vez, y si te aprueban pueden pagarte atrasados.",
+  "No prometas que el IUL aprueba a todos ni que paga el beneficio en vida sin condiciones; depende de la póliza y de que cumplas los requisitos médicos.",
+  "No presentes los $4,500 de sueldo ni los $3,500 de gastos como cifras oficiales: son un ejemplo.",
+  "No digas que $1,634 es lo que cobrará cada persona: es un promedio, y el pago depende de lo que cotizaste.",
+  "No hables de rendimientos del IUL ni de proyecciones de ahorro en este video."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "El pago por incapacidad del Seguro Social tarda meses en llegar, y ronda los mil quinientos al mes.",
+ "gancho_pedido": "El pago por incapacidad del Seguro Social tarda meses en llegar, y ronda los mil quinientos al mes.",
+ "ganchos_recientes": [
+  "Si tu negocio eres tú, / tu familia hereda herramientas, no un negocio. / Y esas herramientas se venden una sola vez. / Al final te digo la cuenta de dos números",
+  "El Seguro Social le da a tu familia / $255 cuando mueres. Un solo pago. / Y no cualquiera lo cobra. / Al final te digo las dos personas",
+  "En una cuadrilla de 8 compañeros, / unos 2 se van a incapacitar antes de retirarse. / Lo dice el Seguro Social, no yo. / Y tu cheque llega tarde y corto.",
+  "El Seguro Social te paga cerca del 40% / de lo que ganabas. No el cien. / Eso deja un hueco en tu retiro / de casi cuatro meses de sueldo cada año.",
+  "Un funeral con entierro en Estados Unidos / pasa de $8,000, sin contar el terreno. / Y el terreno lo cobra otro negocio. / Al final te digo el papel",
+  "Si un día tu cuerpo ya no aguanta, / el Seguro Social le dice «no» a la mayoría. / Y si dejas pasar el plazo para apelar, / empiezas de cero.",
+  "Necesitas diez años de trabajo reportado / para cobrar el Seguro Social. / Los años en efectivo no cuentan. / Al final te digo cuántos dólares",
+  "Tu seguro de vida del trabajo / se acaba el día que renuncias. / Y casi nadie te avisa. / Al final te digo las tres preguntas"
+ ]
+}

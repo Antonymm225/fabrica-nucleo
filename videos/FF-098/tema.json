@@ -1,0 +1,110 @@
+{
+ "titulo": "El Seguro Social no se acaba, se recorta",
+ "angulo": "Mucha gente cree que el Seguro Social se queda en cero, pero lo que dice la proyección es otra cosa: no desaparece, te pagarían cerca de 77% de lo prometido, y esa parte que falta te toca a ti.",
+ "explicacion": "Según el informe oficial de 2025, el fondo del Seguro Social de retiro (OASI) se agota en 2033. Aun así, el dinero que sigue entrando alcanzaría para pagar solo 77% de lo prometido. Con el cheque promedio de $2,071 al mes, eso es un recorte de unos $476 al mes. En un año son casi $5,716 menos, y ese hueco lo llena quien se prepara antes. Si hoy tienes 30 años, 30 años de ahorro constante pueden crear ese colchón.",
+ "datos": [
+  {
+   "dato": "Año en que se agota el fondo de retiro del Seguro Social (OASI) según el informe de los Fideicomisarios 2025",
+   "valor": 2033,
+   "unidad": "año",
+   "fuente": "https://www.ssa.gov/oact/TR/2025/II_A_highlights.html"
+  },
+  {
+   "dato": "Porcentaje de los beneficios programados que el ingreso restante podría pagar cuando se agote el fondo OASI",
+   "valor": 77,
+   "unidad": "%",
+   "fuente": "https://www.ssa.gov/oact/TR/2025/II_A_highlights.html"
+  },
+  {
+   "dato": "Año en que se agotaría el fondo combinado (retiro e incapacidad, hipotético)",
+   "valor": 2034,
+   "unidad": "año",
+   "fuente": "https://www.ssa.gov/oact/TR/2025/II_A_highlights.html"
+  },
+  {
+   "dato": "Cheque promedio mensual de un jubilado en 2026 (estimado SSA, tras el aumento de 2.8%)",
+   "valor": 2071,
+   "unidad": "$",
+   "fuente": "https://securitypension.com/2026-social-security-cola-benefit-increase-and-key-amounts/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Cheque mensual promedio si se paga solo 77%",
+   "expresion": "round(2071*0.77, 2)",
+   "resultado": 1594.67
+  },
+  {
+   "descripcion": "Recorte mensual sobre el cheque promedio",
+   "expresion": "round(2071-2071*0.77, 2)",
+   "resultado": 476.33
+  },
+  {
+   "descripcion": "Recorte anual (12 meses)",
+   "expresion": "round((2071-2071*0.77)*12, 2)",
+   "resultado": 5715.96
+  },
+  {
+   "descripcion": "Cheque anual con el recorte (77%)",
+   "expresion": "round(2071*0.77*12, 2)",
+   "resultado": 19136.04
+  },
+  {
+   "descripcion": "Total aportado: $300 al mes ($3,600 al año) de los 30 a los 60 años",
+   "expresion": "round(3600*30, 2)",
+   "resultado": 108000.0
+  },
+  {
+   "descripcion": "Dinero acumulado a los 60 si empiezas a los 30, aportas $3,600 al inicio de cada año por 30 años y el interés es 10% anual (máximo de un año, no garantizado)",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1, 2)",
+   "resultado": 651396.33
+  },
+  {
+   "descripcion": "Parte que es crecimiento y no aporte tuyo",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1-3600*30, 2)",
+   "resultado": 543396.33
+  }
+ ],
+ "consejo": "Haz dos cosas esta semana. Primero, entra a ssa.gov/myaccount y mira tu estimado de cheque. Réstale cerca de 23% para ver un escenario con recorte. Segundo, decide una cantidad fija mensual que puedas apartar para tu retiro. Con $300 al mes, de los 30 a los 60 años, el ejemplo con 10% anual llega a unos $651,396. Pregunta por un seguro de vida indexado (IUL), con piso en cero y crecimiento de hasta 10% al año, como una forma de ahorrar para el retiro.",
+ "que_no_decir": [
+  "Que el Seguro Social va a quebrar o desaparecer: el informe dice que se pagaría cerca de 77%, no cero.",
+  "Que el recorte es seguro: es una proyección, y el Congreso puede cambiar la ley antes de 2033.",
+  "Que el 10% es lo que vas a ganar cada año: es el máximo de un año, no una garantía ni un promedio.",
+  "Que $651,396 es un monto asegurado: es una ilustración con el 10% todos los años.",
+  "Mezclar 77% (solo retiro, 2033) con 81% o 2034 (fondo combinado) sin aclarar de cuál hablas.",
+  "Que el IUL sea el único camino ni que sustituya al Seguro Social."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "Para 2033 el Seguro Social podría pagar solo cerca del 80% de lo prometido.",
+ "gancho_pedido": "Para 2033 el Seguro Social podría pagar solo cerca del 80% de lo prometido.",
+ "ganchos_recientes": [
+  "El Seguro Social le da a tu familia / $255 cuando mueres. Un solo pago. / Y no cualquiera lo cobra. / Al final te digo las dos personas",
+  "En una cuadrilla de 8 compañeros, / unos 2 se van a incapacitar antes de retirarse. / Lo dice el Seguro Social, no yo. / Y tu cheque llega tarde y corto.",
+  "El Seguro Social te paga cerca del 40% / de lo que ganabas. No el cien. / Eso deja un hueco en tu retiro / de casi cuatro meses de sueldo cada año.",
+  "Un funeral con entierro en Estados Unidos / pasa de $8,000, sin contar el terreno. / Y el terreno lo cobra otro negocio. / Al final te digo el papel",
+  "Si un día tu cuerpo ya no aguanta, / el Seguro Social le dice «no» a la mayoría. / Y si dejas pasar el plazo para apelar, / empiezas de cero.",
+  "Necesitas diez años de trabajo reportado / para cobrar el Seguro Social. / Los años en efectivo no cuentan. / Al final te digo cuántos dólares",
+  "Tu seguro de vida del trabajo / se acaba el día que renuncias. / Y casi nadie te avisa. / Al final te digo las tres preguntas",
+  "Si te lastimas en la obra, / el Seguro Social tarda más de 6 meses / solo en decirte sí o no. / Y el cheque que llega ronda $1,600."
+ ]
+}

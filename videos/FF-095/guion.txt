@@ -1,0 +1,53 @@
+# FF-095 · Finanzas Familiares · EST-01 · Diez años que sí cuentan
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Créditos de trabajo necesarios para estar asegurado para retiro = 40 créditos · https://www.ssa.gov/policy/docs/chartbooks/fast_facts/2025/fast_facts25.html
+# Fuente: Ingreso reportado para ganar 1 crédito en 2025 = 1810 $ · https://www.ssa.gov/myaccount/assets/materials/EN-05-10703.pdf
+# Fuente: Máximo de créditos que se ganan en un año = 4 créditos · https://www.ssa.gov/myaccount/assets/materials/EN-05-10703.pdf
+# Fuente: Ingreso reportado en 2025 para los 4 créditos del año = 7240 $ · https://www.ssa.gov/myaccount/assets/materials/EN-05-10703.pdf
+# Fuente: Pagos en efectivo que el patrón nunca reportó no aparecen en tu registro del Seguro Social y no dan créditos = 0 créditos · https://24help.org/social-security/claiming/fix-errors-social-security-earnings/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Necesitas *diez años* de trabajo reportado
+para cobrar el *Seguro Social*.
+Los años en *efectivo* no cuentan.
+Al final te digo cuántos *dólares*
+cuentan como *un año completo*.
+Es menos de lo que *crees*.
+Se llama *créditos de trabajo*.
+Necesitas [40|cuarenta] para cobrar tu *retiro*.
+Y un *año* de trabajo te da [4|cuatro].
+Por eso son *diez años* exactos.
+Un roofer gana mucho, pero todo en *efectivo*.
+Sin *nómina* y sin registro.
+Para el Seguro Social, tiene [0|cero] *créditos*.
+Su compañero gana mucho menos,
+pero su patrón lo *reporta*.
+A los [10|diez] años, uno tiene sus [40|cuarenta] *créditos*
+y el otro sigue en *cero*.
+Y aquí viene lo que *nadie te dice*:
+con [39|treinta y nueve] créditos, no cobras *nada*.
+Ahora sí, los dólares del *año completo*:
+Hoy, cada crédito pide [$1,810|mil ochocientos diez dólares],
+y cuatro créditos son [$7,240|siete mil doscientos cuarenta dólares] *reportados*.
+Esa cifra cambia cada *año*.
+Si tienes patrón, pide *nómina*.
+Si trabajas por tu cuenta, *declara* tus ingresos.
+Revisa tus *créditos* gratis en el Seguro Social.
+Y ese cheque nunca alcanza para *todo*.
+Lo que ahorres tú *aparte* te da libertad.
+Una opción es el [IUL|a yu el],
+un *seguro de vida indexado*.
+Es *tuyo*, y tu dinero puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, no pierdes: *piso cero*.
+Si empiezas joven y aportas parejo,
+podrías llegar a unos [$434,000|cuatrocientos treinta y cuatro mil]
+para tu *retiro*; entre más pronto, más.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien cobra en *efectivo*.

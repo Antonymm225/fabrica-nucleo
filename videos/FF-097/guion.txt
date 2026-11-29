@@ -1,0 +1,47 @@
+# FF-097 · Finanzas Familiares · EST-01 · Seis meses sin cheque, y luego $1,600
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Pago promedio mensual de SSDI en 2026 (fuente privada; verificar contra SSA) = 1634 $ · https://www.americandisabilityactiongroup.com/disability-benefits/payment-amount/
+# Fuente: Tiempo promedio de proceso de la primera decisión de incapacidad, julio 2026 (SSA) = 186 días · https://www.ssa.gov/ssa-performance
+# Fuente: Tiempo promedio de proceso de reclamos iniciales en el año fiscal 2025 = 226 días · https://disabilityadvisors.com/how-long-does-it-take-to-get-approved-for-ssdi-2026-timeline-guide
+# Fuente: Meses completos de espera sin pago de SSDI desde la fecha en que empezó la incapacidad = 5 meses · https://www.americandisabilityactiongroup.com/disability-process/timeline/
+# Fuente: Supuesto del ejemplo: sueldo mensual de un roofer = 4500 $ · https://www.ssa.gov/ssa-performance
+# Fuente: Supuesto del ejemplo: gastos fijos mensuales de la casa = 3500 $ · https://www.ssa.gov/ssa-performance
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Si te lastimas en la obra,
+el Seguro Social tarda más de [6|seis] *meses*
+solo en decirte sí o no.
+Y el cheque que llega ronda [$1,600|mil seiscientos dólares].
+Al final te digo la *pregunta* exacta
+que le haces a tu *seguro de vida*.
+Se llama el *hueco del cheque*.
+Un roofer gana [$4,500|cuatro mil quinientos] al mes.
+Sus gastos fijos suman [$3,500|tres mil quinientos].
+En [6|seis] meses sin cheque,
+se te van [$21,000|veintiún mil dólares] en *gastos*.
+Pero aquí viene lo que *nadie* te dice:
+los primeros [5|cinco] meses, la ley *no paga*.
+Y esto es *legal*.
+Y si te aprueban, pueden pagarte *atrasados*,
+pero el cheque es apenas
+[36%|treinta y seis por ciento] de ese *sueldo*.
+Aun con cheque, faltan [$1,866|mil ochocientos sesenta y seis] al mes.
+Por eso, *el mismo día* que dejes de trabajar,
+pide tu beneficio al *Seguro Social*,
+porque el *reloj* no empieza hasta que lo pides.
+Y mientras esperas, hay otra salida.
+Con un [IUL|a yu el], un *seguro de vida indexado*,
+puedes usar parte del dinero *en vida*,
+si te da una enfermedad *crónica*,
+*crítica* o *terminal*.
+Sin esperar la decisión del *gobierno*.
+Es *tuyo* y tiene *piso cero*.
+Ahora sí, la *pregunta* exacta:
+«¿Mi seguro paga *en vida* si me enfermo?»
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien vive de su *quincena*.

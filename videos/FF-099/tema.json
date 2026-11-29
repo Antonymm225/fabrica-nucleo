@@ -1,0 +1,81 @@
+{
+ "titulo": "Un año contra diez",
+ "angulo": "El seguro del patrón se ve como un monto grande, pero suele ser solo 1 vez tu sueldo, y tu familia necesita cerca de 10 años de ese sueldo.",
+ "explicacion": "Mucho seguro de vida del trabajo paga un monto fijo o una vez tu sueldo. Con un sueldo de $45,000 al año, eso es $45,000: un año de ingreso, cobrado una sola vez. Pero tu familia no gasta un solo año: la renta, la troca, la comida y la escuela siguen por una década o más. Una regla práctica común es 10 veces tu sueldo, o sea $450,000 en este ejemplo, y el seguro del patrón cubre apenas el 10% de eso. La salida es tener tu propio seguro de vida, que no dependa del patrón, con un monto pensado en cuántos años necesita tu familia.",
+ "datos": [
+  {
+   "dato": "El seguro básico de vida del patrón suele ser un monto fijo o 1 vez tu sueldo (AccuQuote, guía de seguro de grupo)",
+   "valor": 1,
+   "unidad": "veces el sueldo",
+   "fuente": "https://accuquote.com/group-life-insurance/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Seguro del patrón con sueldo de $45,000 (1 vez el sueldo, ejemplo)",
+   "expresion": "45000*1",
+   "resultado": 45000
+  },
+  {
+   "descripcion": "Lo que tu familia necesita con la regla de 10 veces el sueldo (regla práctica, sin verificar)",
+   "expresion": "45000*10",
+   "resultado": 450000
+  },
+  {
+   "descripcion": "Lo que falta entre lo que da el patrón y lo que necesita la familia",
+   "expresion": "45000*10-45000*1",
+   "resultado": 405000
+  },
+  {
+   "descripcion": "Porcentaje de la necesidad que cubre el seguro del patrón",
+   "expresion": "round(45000/450000*100,2)",
+   "resultado": 10.0
+  },
+  {
+   "descripcion": "Meses de sueldo que cubre el seguro del patrón",
+   "expresion": "45000/(45000/12)",
+   "resultado": 12.0
+  },
+  {
+   "descripcion": "Meses de sueldo que necesita la familia con 10 años",
+   "expresion": "10*12",
+   "resultado": 120
+  }
+ ],
+ "consejo": "Pregunta en Recursos Humanos cuánto es tu seguro de vida: un monto fijo o un múltiplo de tu sueldo. Multiplica tu sueldo anual por la cantidad de años que tu familia necesitaría (por ejemplo 10) y compara. Si falta, busca un seguro de vida propio, que sea tuyo y no se pierda si cambias de trabajo. Ahí entra el IUL como opción. Pide que un agente con licencia te explique costos y condiciones por escrito.",
+ "que_no_decir": [
+  "No decir que el seguro del patrón no sirve: sirve, pero no alcanza.",
+  "No presentar la regla de 10 veces el sueldo como ley u obligación: es una regla práctica.",
+  "No prometer rendimientos ni cuánto se junta en el IUL, ni hablar de retiro.",
+  "No usar el sueldo de $45,000 como cifra promedio real: es solo un ejemplo.",
+  "No afirmar que todos los patrones dan exactamente 1 vez el sueldo: unos dan un monto fijo y otros dan más.",
+  "No repetir la cifra de $450,000 corto del video FF-018."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "El seguro que te da el patrón suele ser un año de sueldo. Tu familia necesita diez.",
+ "gancho_pedido": "El seguro que te da el patrón suele ser un año de sueldo. Tu familia necesita diez.",
+ "ganchos_recientes": [
+  "En una cuadrilla de 8 compañeros, / unos 2 se van a incapacitar antes de retirarse. / Lo dice el Seguro Social, no yo. / Y tu cheque llega tarde y corto.",
+  "El Seguro Social te paga cerca del 40% / de lo que ganabas. No el cien. / Eso deja un hueco en tu retiro / de casi cuatro meses de sueldo cada año.",
+  "Un funeral con entierro en Estados Unidos / pasa de $8,000, sin contar el terreno. / Y el terreno lo cobra otro negocio. / Al final te digo el papel",
+  "Si un día tu cuerpo ya no aguanta, / el Seguro Social le dice «no» a la mayoría. / Y si dejas pasar el plazo para apelar, / empiezas de cero.",
+  "Necesitas diez años de trabajo reportado / para cobrar el Seguro Social. / Los años en efectivo no cuentan. / Al final te digo cuántos dólares",
+  "Tu seguro de vida del trabajo / se acaba el día que renuncias. / Y casi nadie te avisa. / Al final te digo las tres preguntas",
+  "Si te lastimas en la obra, / el Seguro Social tarda más de 6 meses / solo en decirte sí o no. / Y el cheque que llega ronda $1,600.",
+  "Para 2033, tu cheque del Seguro Social / podría pagar solo 77% de lo prometido. / No desaparece. Se recorta. / Y esa parte que falta, te toca a ti."
+ ]
+}

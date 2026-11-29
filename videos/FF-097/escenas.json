@@ -1,0 +1,633 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: un roofer con sueldo de $4,500 al mes y gastos fijos de $3,500. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 1,
+  "fondo": "rayas",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu caso",
+   "contador": "esperas |6 meses",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 92,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "casco"
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 32,
+     "tam": 30,
+     "en": [
+      1,
+      "meses"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "¿Sí o no?",
+     "x": 72,
+     "y": 62,
+     "tam": 5,
+     "color": "principal",
+     "en": [
+      2,
+      "sí"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "el cheque",
+   "contador": "cheque |$1,600",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 94,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 2
+    },
+    {
+     "que": "cifra",
+     "texto": "$1,600",
+     "x": 75,
+     "y": 62,
+     "tam": 10,
+     "color": "principal",
+     "en": [
+      3,
+      "1,600"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué le pregunto?",
+     "piensa": true,
+     "cola": -1,
+     "x": 26,
+     "y": 16,
+     "en": [
+      4,
+      "pregunta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    6
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "HUECO",
+    "CHEQUE"
+   ],
+   "en": [
+    6,
+    "hueco"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "sueldo |$4,500",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Un mes del roofer",
+     "en": [
+      7
+     ],
+     "renglones": [
+      {
+       "texto": "Sueldo",
+       "valor": "$4,500",
+       "en": [
+        7,
+        "4,500"
+       ]
+      },
+      {
+       "texto": "Gastos fijos",
+       "valor": "$3,500",
+       "en": [
+        8,
+        "3,500"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "neutro",
+     "gorro": "casco",
+     "en": [
+      7,
+      "roofer"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "seis meses",
+   "contador": "gastos |$21,000",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 25,
+     "y": 38,
+     "tam": 30,
+     "etiqueta": "tu dinero",
+     "en": [
+      9
+     ]
+    },
+    {
+     "id": "h",
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 75,
+     "y": 38,
+     "tam": 30,
+     "etiqueta": "la casa",
+     "en": [
+      9,
+      "cheque"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "c",
+     "a": "h",
+     "en": [
+      10,
+      "van"
+     ],
+     "hasta": [
+      10,
+      "gastos"
+     ]
+    },
+    {
+     "que": "cifra",
+     "contar": true,
+     "valor": 21000,
+     "prefijo": "$",
+     "x": 50,
+     "y": 78,
+     "tam": 10,
+     "en": [
+      10,
+      "van"
+     ],
+     "hasta": [
+      10,
+      "gastos"
+     ],
+     "etiqueta": "en gastos fijos"
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    11
+   ],
+   "capitulo": "lo que no dicen",
+   "contador": "espera |5 meses",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 75,
+     "y": 93,
+     "tam": 30,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "ropa": 3
+    },
+    {
+     "id": "cal",
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 24,
+     "y": 52,
+     "tam": 26,
+     "etiqueta": "5 meses",
+     "en": [
+      12,
+      "meses"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "NO PAGA",
+     "color": "rojo",
+     "x": 24,
+     "y": 52,
+     "en": [
+      12,
+      "paga"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "Es legal.",
+     "cola": 1,
+     "x": 76,
+     "y": 14,
+     "en": [
+      13,
+      "legal"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    14
+   ],
+   "capitulo": "el cheque",
+   "contador": "cheque |36%",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "torre",
+     "x": 28,
+     "y": 95,
+     "tam": 50,
+     "valor": 4500,
+     "max": 4500,
+     "prefijo": "$",
+     "etiqueta": "sueldo",
+     "en": [
+      14
+     ],
+     "hasta": [
+      14,
+      "atrasados"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 72,
+     "y": 95,
+     "tam": 50,
+     "valor": 1634,
+     "max": 4500,
+     "prefijo": "$",
+     "color": "gris",
+     "etiqueta": "cheque",
+     "en": [
+      15,
+      "cheque"
+     ],
+     "hasta": [
+      16,
+      "sueldo"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "36%",
+     "x": 50,
+     "y": 55,
+     "tam": 8,
+     "color": "principal",
+     "en": [
+      16,
+      "36"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    17
+   ],
+   "capitulo": "el hueco",
+   "contador": "falta |$1,866",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 1
+    },
+    {
+     "que": "cifra",
+     "texto": "-$1,866",
+     "x": 50,
+     "y": 38,
+     "tam": 13,
+     "color": "principal",
+     "etiqueta": "falta al mes",
+     "en": [
+      17,
+      "1,866"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    18
+   ],
+   "capitulo": "qué hacer",
+   "contador": "paso |1 de 2",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      18
+     ],
+     "items": [
+      {
+       "texto": "Pide tu beneficio el mismo día",
+       "en": [
+        18,
+        "mismo"
+       ]
+      },
+      {
+       "texto": "El reloj empieza cuando lo pides",
+       "en": [
+        20,
+        "reloj"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 4,
+     "en": [
+      19,
+      "beneficio"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "la salida",
+   "contador": "beneficio |en vida",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 28,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "cambia": {
+      "en": [
+       23,
+       "puedes"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 50,
+     "y": 33,
+     "tam": 32,
+     "etiqueta": "IUL",
+     "en": [
+      22,
+      "IUL"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "c",
+     "a": "yo",
+     "en": [
+      23,
+      "dinero"
+     ],
+     "hasta": [
+      23,
+      "vida"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    24
+   ],
+   "capitulo": "si te enfermas",
+   "contador": "beneficio |en vida",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "h",
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 27,
+     "y": 38,
+     "tam": 34,
+     "en": [
+      24
+     ]
+    },
+    {
+     "id": "p",
+     "que": "persona",
+     "x": 73,
+     "y": 94,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "ropa": 2,
+     "cambia": {
+      "en": [
+       26,
+       "Sin"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "dinero",
+     "de": "h",
+     "a": "p",
+     "en": [
+      24,
+      "enfermedad"
+     ],
+     "hasta": [
+      26,
+      "gobierno"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    27
+   ],
+   "capitulo": "piso cero",
+   "contador": "piso |0%",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "0%",
+    "etiqueta": "piso: no pierde",
+    "en": [
+     27,
+     "piso"
+    ]
+   },
+   "cae": {
+    "objeto": "hospital",
+    "letrero": "EN VIDA",
+    "en": [
+     29,
+     "vida"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "tu link",
+   "contador": "asesor |certificado",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí está tu link",
+     "x": 27,
+     "y": 40,
+     "en": [
+      30
+     ]
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "x": 27,
+     "y": 82,
+     "tam": 5,
+     "color": "principal",
+     "en": [
+      31,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      31,
+      "link"
+     ]
+    },
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 73,
+     "y": 50,
+     "tam": 34,
+     "en": [
+      33,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    34
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    34,
+    "Sígueme"
+   ],
+   "compartir": [
+    35,
+    "compártelo"
+   ]
+  }
+ ]
+}

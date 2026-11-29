@@ -1,0 +1,48 @@
+# FF-096 · Finanzas Familiares · EST-01 · Los 31 días del seguro del trabajo
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Días que tienes, desde que termina la cobertura, para pedir convertir el seguro de grupo en una póliza individual = 31 días · https://hr.unc.edu/wp-content/uploads/sites/222/2017/04/2021-MetLife-Life-Conversion-Portability-EE-Sheet.pdf
+# Fuente: Día en que empieza la póliza convertida o portable después de que termina el seguro de grupo = 32 día · https://hr.unc.edu/wp-content/uploads/sites/222/2017/04/2021-MetLife-Life-Conversion-Portability-EE-Sheet.pdf
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Tu *seguro de vida* del trabajo
+se acaba el día que *renuncias*.
+Y casi nadie te *avisa*.
+Al final te digo las *tres preguntas*
+que le haces a Recursos Humanos, *por escrito*.
+Se llama *seguro de grupo*.
+Es un beneficio *del empleo*,
+no una póliza *tuya*.
+Si renuncias o te *despiden*,
+la cobertura *termina* ese día.
+Desde ahí tienes [31|treinta y uno] *días*
+para pedir *convertirlo* en póliza individual.
+Si pasan esos días *sin pedirlo*,
+tu familia queda *sin protección*.
+Digamos que tu seguro cubre
+*un año* de gastos de tu casa.
+Ese año es *tiempo* para que tu familia respire.
+Pero si se acaba, tu familia recibe *cero*.
+Y aquí viene lo que *nadie* te dice.
+Existe la *portabilidad*: seguir con el mismo seguro.
+Pero solo si tu ex patrón *la eligió*.
+Ahora sí, las tres *preguntas*:
+Uno: ¿tiene *conversión* o *portabilidad*?
+Dos: ¿cuántos *días* tengo?
+Tres: ¿cuánto *cuesta*?
+Y apunta la *fecha* en tu calendario.
+Mejor aún, ten un seguro *tuyo*,
+un [IUL|a yu el], un *seguro de vida indexado*.
+Va contigo a *cualquier trabajo*,
+y no se cancela si te *despiden*.
+Si faltas, protege a *tu familia*.
+Tu dinero puede crecer *hasta un* [10%|diez por ciento] al año,
+y si el mercado cae, *no pierde*.
+Tiene *piso cero*.
+Hazlo mientras estás *sano* y trabajando.
+Comenta la palabra [IUL|a yu el]
+y te mando el *link*.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien cambia seguido de *patrón*.

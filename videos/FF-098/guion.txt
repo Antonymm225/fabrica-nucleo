@@ -1,0 +1,46 @@
+# FF-098 · Finanzas Familiares · EST-01 · El Seguro Social no se acaba, se recorta
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Año en que se agota el fondo de retiro del Seguro Social (OASI) según el informe de los Fideicomisarios 2025 = 2033 año · https://www.ssa.gov/oact/TR/2025/II_A_highlights.html
+# Fuente: Porcentaje de los beneficios programados que el ingreso restante podría pagar cuando se agote el fondo OASI = 77 % · https://www.ssa.gov/oact/TR/2025/II_A_highlights.html
+# Fuente: Año en que se agotaría el fondo combinado (retiro e incapacidad, hipotético) = 2034 año · https://www.ssa.gov/oact/TR/2025/II_A_highlights.html
+# Fuente: Cheque promedio mensual de un jubilado en 2026 (estimado SSA, tras el aumento de 2.8%) = 2071 $ · https://securitypension.com/2026-social-security-cola-benefit-increase-and-key-amounts/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Para [2033|dos mil treinta y tres], tu *cheque* del Seguro Social
+podría pagar solo [77%|setenta y siete por ciento] de lo *prometido*.
+No desaparece. Se *recorta*.
+Y esa parte que falta, *te toca a ti*.
+Al final te digo el *número* exacto
+con el que multiplicas tu *estimado*.
+Se llama el *recorte* del retiro.
+Aquí en Estados Unidos, el *fondo de retiro*
+se agota en [2033|dos mil treinta y tres], dice el *informe*.
+Aun así, lo que entra paga [77%|setenta y siete por ciento].
+El *cheque promedio* es de [$2,071|dos mil setenta y un dólares] al mes.
+Con el recorte, te faltan unos [$476|cuatrocientos setenta y seis] al mes.
+Son casi [$5,716|cinco mil setecientos dieciséis] menos al *año*.
+Pero aquí viene lo que *nadie* te dice:
+es una *proyección*, y la ley puede cambiar.
+Y aun así, ese *hueco* lo llenas tú.
+Por eso conviene apartar algo *tuyo* cada mes.
+Una opción es un [IUL|a yu el],
+un *seguro de vida indexado*.
+Es tuyo, y tu dinero puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde* por esa caída.
+Tiene *piso cero*.
+Si empiezas joven y apartas trescientos al mes,
+durante treinta años, podrías llegar a unos
+[$651,000|seiscientos cincuenta y un mil] para tu *retiro*.
+Depende de cuánto aportas y *desde cuándo* empiezas.
+Y esta semana, entra a tu *cuenta oficial*.
+Ahora sí, el número: multiplica por [77%|setenta y siete por ciento]
+tu *estimado*. Así ves tu cheque con recorte.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien depende del *Seguro Social*.

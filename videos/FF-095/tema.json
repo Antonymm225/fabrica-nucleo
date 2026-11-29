@@ -1,0 +1,121 @@
+{
+ "titulo": "Diez años que sí cuentan",
+ "angulo": "Para el Seguro Social no importa cuánto ganaste sino cuánto se reportó: con $7,240 reportados al año ya tienes los 4 créditos, y con $50,000 en efectivo tienes cero.",
+ "explicacion": "Para cobrar retiro del Seguro Social necesitas 40 créditos, que equivalen a 10 años de trabajo reportado. En 2025 cada crédito cuesta $1,810 de ingreso reportado y el máximo es 4 créditos al año, o sea $7,240. Si te pagan en efectivo sin nómina ni declaración, ese dinero no aparece en tu registro y no suma créditos, aunque ganes mucho. Con 39 créditos no cobras nada. Como ese cheque nunca fue tan grande y no alcanza para todo, lo que ahorres tú aparte es lo que te da libertad.",
+ "datos": [
+  {
+   "dato": "Créditos de trabajo necesarios para estar asegurado para retiro",
+   "valor": 40,
+   "unidad": "créditos",
+   "fuente": "https://www.ssa.gov/policy/docs/chartbooks/fast_facts/2025/fast_facts25.html"
+  },
+  {
+   "dato": "Ingreso reportado para ganar 1 crédito en 2025",
+   "valor": 1810,
+   "unidad": "$",
+   "fuente": "https://www.ssa.gov/myaccount/assets/materials/EN-05-10703.pdf"
+  },
+  {
+   "dato": "Máximo de créditos que se ganan en un año",
+   "valor": 4,
+   "unidad": "créditos",
+   "fuente": "https://www.ssa.gov/myaccount/assets/materials/EN-05-10703.pdf"
+  },
+  {
+   "dato": "Ingreso reportado en 2025 para los 4 créditos del año",
+   "valor": 7240,
+   "unidad": "$",
+   "fuente": "https://www.ssa.gov/myaccount/assets/materials/EN-05-10703.pdf"
+  },
+  {
+   "dato": "Pagos en efectivo que el patrón nunca reportó no aparecen en tu registro del Seguro Social y no dan créditos",
+   "valor": 0,
+   "unidad": "créditos",
+   "fuente": "https://24help.org/social-security/claiming/fix-errors-social-security-earnings/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Ingreso reportado mínimo en un año para ganar los 4 créditos (2025)",
+   "expresion": "1810*4",
+   "resultado": 7240
+  },
+  {
+   "descripcion": "Parte de un ingreso de $50,000 en efectivo que bastaría reportar para tener los 4 créditos (%)",
+   "expresion": "round(7240/50000*100,2)",
+   "resultado": 14.48
+  },
+  {
+   "descripcion": "Seguro Social (12.4% entre patrón y trabajador) sobre $7,240 reportados en un año",
+   "expresion": "round(7240*0.124,2)",
+   "resultado": 897.76
+  },
+  {
+   "descripcion": "Esa misma cuota durante 10 años",
+   "expresion": "round(7240*0.124*10,2)",
+   "resultado": 8977.6
+  },
+  {
+   "descripcion": "Seguro Social que se habría pagado sobre $500,000 en efectivo en 10 años (y no cuenta para nada)",
+   "expresion": "round(500000*0.124,2)",
+   "resultado": 62000.0
+  },
+  {
+   "descripcion": "IUL: $2,400 al año al inicio de cada año, de los 35 a los 65 (30 años), al 10% anual",
+   "expresion": "round(2400*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 434264.22
+  },
+  {
+   "descripcion": "Total que aportó la persona en 30 años",
+   "expresion": "2400*30",
+   "resultado": 72000
+  },
+  {
+   "descripcion": "Ganancia por interés de la proyección (valor final menos aportes)",
+   "expresion": "round(2400*((1.1**30-1)/0.1)*1.1-72000,2)",
+   "resultado": 362264.22
+  }
+ ],
+ "consejo": "Entra a ssa.gov/myaccount (es gratis), crea tu cuenta y revisa año por año cuánto aparece reportado y cuántos créditos tienes. Si trabajas por tu cuenta, declara tus ingresos y paga el impuesto de autoempleo, porque así sí se registran. Si trabajas para un patrón, pide nómina con W-2. Aparte, ahorra tú una cantidad fija cada mes para llenar lo que el Seguro Social no cubre; un IUL es una opción para eso, y puedes platicar con un agente con licencia.",
+ "que_no_decir": [
+  "No prometas que el IUL va a dar 10% cada año: es el máximo de un año, con piso de cero.",
+  "No digas que reportar el ingreso es obligatorio solo para cobrar el Seguro Social, ni des consejos legales sobre impuestos o inmigración.",
+  "No sugieras que se puede corregir el registro con pagos en efectivo que nunca se reportaron: el SSA no los acredita después.",
+  "No digas cuánto cobrarás de Seguro Social ni que el IUL lo reemplaza.",
+  "No uses la cifra del crédito de 2025 como si fuera la de 2026, que cambia cada año.",
+  "No repitas el ejemplo de $300 al mes desde los 45 ni los datos de FF-087."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "Necesitas diez años de créditos para cobrar Seguro Social. Los años en efectivo no cuentan.",
+ "gancho_pedido": "Necesitas diez años de créditos para cobrar Seguro Social. Los años en efectivo no cuentan.",
+ "ganchos_recientes": [
+  "Si te pagan en efectivo y sin registro, / para el Seguro Social no trabajaste. / Al final te digo la página gratis / donde ves tus años de trabajo,",
+  "Dejar tu troca a cuenta parece un favor, / y te puede costar miles de dólares. / Al final te digo los dos precios / que le pides por separado al vendedor.",
+  "Si tu negocio eres tú, / tu familia hereda herramientas, no un negocio. / Y esas herramientas se venden una sola vez. / Al final te digo la cuenta de dos números",
+  "El Seguro Social le da a tu familia / $255 cuando mueres. Un solo pago. / Y no cualquiera lo cobra. / Al final te digo las dos personas",
+  "En una cuadrilla de 8 compañeros, / unos 2 se van a incapacitar antes de retirarse. / Lo dice el Seguro Social, no yo. / Y tu cheque llega tarde y corto.",
+  "El Seguro Social te paga cerca del 40% / de lo que ganabas. No el cien. / Eso deja un hueco en tu retiro / de casi cuatro meses de sueldo cada año.",
+  "Un funeral con entierro en Estados Unidos / pasa de $8,000, sin contar el terreno. / Y el terreno lo cobra otro negocio. / Al final te digo el papel",
+  "Si un día tu cuerpo ya no aguanta, / el Seguro Social le dice «no» a la mayoría. / Y si dejas pasar el plazo para apelar, / empiezas de cero."
+ ]
+}

@@ -1,0 +1,78 @@
+{
+ "titulo": "Los 31 días del seguro del trabajo",
+ "angulo": "Crees que el seguro de vida del trabajo te cubre mientras tengas trabajo, pero se acaba el día que lo dejas, y para conservarlo tienes solo 31 días para pedirlo.",
+ "explicacion": "El seguro de vida del trabajo es un beneficio del empleo, no una póliza tuya. Si renuncias, te despiden o te cambian de categoría, la cobertura termina. Según la hoja de MetLife, tienes 31 días desde que termina para pedir convertirla en una póliza individual. La opción de 'portabilidad', que te deja seguir con el mismo seguro, solo existe si tu ex patrón la eligió. Si pasas esos días sin decidir, o sin tener otra póliza, tu familia queda sin protección y casi nadie recibe aviso claro.",
+ "datos": [
+  {
+   "dato": "Días que tienes, desde que termina la cobertura, para pedir convertir el seguro de grupo en una póliza individual",
+   "valor": 31,
+   "unidad": "días",
+   "fuente": "https://hr.unc.edu/wp-content/uploads/sites/222/2017/04/2021-MetLife-Life-Conversion-Portability-EE-Sheet.pdf"
+  },
+  {
+   "dato": "Día en que empieza la póliza convertida o portable después de que termina el seguro de grupo",
+   "valor": 32,
+   "unidad": "día",
+   "fuente": "https://hr.unc.edu/wp-content/uploads/sites/222/2017/04/2021-MetLife-Life-Conversion-Portability-EE-Sheet.pdf"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "EJEMPLO ilustrativo (no es dato): seguro del trabajo de 1 vez un sueldo de $52,000, cubre cuántos meses de gastos si la casa gasta $4,000 al mes",
+   "expresion": "round(52000/4000, 2)",
+   "resultado": 13.0
+  },
+  {
+   "descripcion": "EJEMPLO ilustrativo: cuántos años de gastos de la casa cubre ese seguro de $52,000",
+   "expresion": "round(52000/4000/12, 2)",
+   "resultado": 1.08
+  },
+  {
+   "descripcion": "EJEMPLO ilustrativo: gastos de 10 años de un hijo en la casa a $4,000 al mes, que el seguro de $52,000 no cubre",
+   "expresion": "4000*12*10 - 52000",
+   "resultado": 428000
+  },
+  {
+   "descripcion": "Días sin cobertura si no actúas: de la fecha en que termina a la ventana de 31 días, y la póliza nueva empieza el día 32",
+   "expresion": "32-1",
+   "resultado": 31
+  }
+ ],
+ "consejo": "Antes de renunciar o cambiar de trabajo, pregunta a Recursos Humanos por escrito: ¿mi seguro tiene conversión o portabilidad?, ¿cuántos días tengo?, ¿cuánto cuesta? Apunta la fecha límite en el calendario. Mejor aún, ten una póliza propia que no dependa del patrón. Un seguro de vida indexado (IUL) es tuyo, va contigo a cualquier trabajo y no se cancela si te despiden. Cotiza mientras estás sano y trabajando, porque después de una enfermedad ya no te aprueban igual.",
+ "que_no_decir": [
+  "No decir que todos los trabajos dan seguro de vida: no tengo la cifra con fuente.",
+  "No presentar $52,000 ni $4,000 como promedios nacionales: son un ejemplo.",
+  "No decir que la conversión es barata: normalmente la prima es más alta y no aparece en la fuente.",
+  "No prometer que siempre habrá portabilidad: depende de lo que eligió el ex patrón.",
+  "No dar cifras de lo que crece el dinero del IUL ni proyecciones.",
+  "No repetir el gancho ni la cifra de $450,000 del video FF-018.",
+  "No asustar ni prometer 'tu familia quedará protegida' sin condiciones."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "comenta",
+ "idea": "El seguro de vida del trabajo se acaba el día que dejas el trabajo.",
+ "gancho_pedido": "El seguro de vida del trabajo se acaba el día que dejas el trabajo.",
+ "ganchos_recientes": [
+  "Dejar tu troca a cuenta parece un favor, / y te puede costar miles de dólares. / Al final te digo los dos precios / que le pides por separado al vendedor.",
+  "Si tu negocio eres tú, / tu familia hereda herramientas, no un negocio. / Y esas herramientas se venden una sola vez. / Al final te digo la cuenta de dos números",
+  "El Seguro Social le da a tu familia / $255 cuando mueres. Un solo pago. / Y no cualquiera lo cobra. / Al final te digo las dos personas",
+  "En una cuadrilla de 8 compañeros, / unos 2 se van a incapacitar antes de retirarse. / Lo dice el Seguro Social, no yo. / Y tu cheque llega tarde y corto.",
+  "El Seguro Social te paga cerca del 40% / de lo que ganabas. No el cien. / Eso deja un hueco en tu retiro / de casi cuatro meses de sueldo cada año.",
+  "Un funeral con entierro en Estados Unidos / pasa de $8,000, sin contar el terreno. / Y el terreno lo cobra otro negocio. / Al final te digo el papel",
+  "Si un día tu cuerpo ya no aguanta, / el Seguro Social le dice «no» a la mayoría. / Y si dejas pasar el plazo para apelar, / empiezas de cero.",
+  "Necesitas diez años de trabajo reportado / para cobrar el Seguro Social. / Los años en efectivo no cuentan. / Al final te digo cuántos dólares"
+ ]
+}

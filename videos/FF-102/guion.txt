@@ -1,0 +1,50 @@
+# FF-102 · Finanzas Familiares · EST-01 · Seguro de vida: llega limpio
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Por regla general, el dinero del seguro de vida que recibe el beneficiario por la muerte del asegurado no cuenta como ingreso bruto y no se reporta = 0 % de impuesto sobre la renta sobre el beneficio por muerte · https://www.irs.gov/faqs/interest-dividends-other-types-of-income/life-insurance-disability-insurance-proceeds/life-insurance-disability-insurance-proceeds
+# Fuente: Los intereses que pague la aseguradora sobre el beneficio sí son gravables = 1 excepción: intereses tributan · https://www.irs.gov/faqs/interest-dividends-other-types-of-income/life-insurance-disability-insurance-proceeds/life-insurance-disability-insurance-proceeds
+# Fuente: Cada dólar retirado de un 401(k) o IRA tradicional heredado se grava como ingreso ordinario; el dinero heredado desde 2020 debe retirarse en 10 años = 10 años para vaciar la cuenta heredada · https://www.americanexpress.com/en-us/credit-cards/credit-intel/new-rules-for-inherited-401k-and-ira/
+# Fuente: Exención del impuesto federal a la herencia en 2025 por persona = 13990000 $ · https://www.hrblock.com/tax-center/income/other-income/what-is-estate-tax/
+# Fuente: Si la póliza se vende o transfiere por dinero sin una excepción, parte del beneficio puede volverse ingreso gravable (regla de transferencia por valor) = 1 excepción: transferencia por valor · https://www.westernsouthern.com/life-insurance/transfer-for-value-rule
+# Fuente: Tasa de impuesto supuesta SOLO como ejemplo ilustrativo (tramo federal común de 22%); no es dato de fuente = 22 % (supuesto) · https://www.irs.gov/filing/federal-income-tax-rates-and-brackets
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+El dinero de un *seguro de vida*
+llega a tu familia sin *impuesto sobre la renta*.
+El de tu cuenta de *retiro tradicional*, sí paga.
+Y todo depende de un *papel* sencillo.
+Al final te digo las *dos cosas*
+que tienes que revisar en ese papel.
+Se llama *llegar limpio*.
+Digamos que dejas [$100,000|cien mil dólares]
+en una *cuenta de retiro* tradicional.
+Tu esposa los saca, y cada dólar
+paga *impuesto* como si fuera sueldo.
+Con un tramo de ejemplo de [22%|veintidós por ciento],
+el IRS se lleva [$22,000|veintidós mil dólares].
+Y a tu familia le llegan [$78,000|setenta y ocho mil].
+Y lo peor: tienen [10|diez] años para *vaciarla*.
+Ahora, los mismos [$100,000|cien mil dólares]
+pero de un *seguro de vida*.
+En Estados Unidos, por regla general,
+eso no cuenta como *ingreso*.
+Tu familia recibe los [$100,000|cien mil dólares] *completos*.
+Son [$22,000|veintidós mil dólares] que no se lleva el IRS.
+Hay una salida: el [IUL|a yu el],
+un *seguro de vida indexado*.
+Es tuyo, y puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, tiene *piso cero*.
+Y si tú faltas, tu familia recibe
+el beneficio *sin impuesto sobre la renta*.
+Ahora sí, las *dos cosas* del papel.
+Uno: que el *nombre* de tu esposa
+o de tus hijos esté bien *escrito*.
+Dos: pide el pago *completo de una vez*,
+porque los *intereses* por demora sí pagan.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien tiene una *cuenta de retiro*.

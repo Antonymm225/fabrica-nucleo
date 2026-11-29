@@ -1,0 +1,95 @@
+{
+ "titulo": "El cáncer que sí se cuenta... y se sobrevive",
+ "angulo": "Casi 4 de cada 10 tendrán cáncer, pero la mayoría lo sobrevive: el riesgo real no es solo morir, es vivir meses sin poder trabajar mientras la casa sigue gastando.",
+ "explicacion": "Según el Instituto Nacional del Cáncer (NCI), cerca del 38.9% de las personas recibirá un diagnóstico de cáncer en su vida. Eso es casi 4 de cada 10. Pero hoy hay 18.1 millones de sobrevivientes en Estados Unidos, y se espera que sean 26 millones en 2040. O sea, mucha gente no muere: sigue viva, en tratamiento y sin la fuerza de antes. Un seguro de vida con beneficios en vida (IUL) te deja usar parte del beneficio si te diagnostican una enfermedad crónica, crítica o terminal, y así la casa no se cae mientras te curas.",
+ "datos": [
+  {
+   "dato": "Porcentaje de hombres y mujeres que serán diagnosticados con cáncer alguna vez en su vida (NCI, datos 2018-2021)",
+   "valor": 38.9,
+   "unidad": "%",
+   "fuente": "https://www.cancer.gov/about-cancer/understanding/statistics"
+  },
+  {
+   "dato": "Casos nuevos de cáncer por cada 100,000 personas al año (2018-2022)",
+   "valor": 445.8,
+   "unidad": "por 100,000",
+   "fuente": "https://www.cancer.gov/about-cancer/understanding/statistics"
+  },
+  {
+   "dato": "Muertes por cáncer por cada 100,000 personas al año (2019-2023)",
+   "valor": 145.4,
+   "unidad": "por 100,000",
+   "fuente": "https://www.cancer.gov/about-cancer/understanding/statistics"
+  },
+  {
+   "dato": "Sobrevivientes de cáncer en EE. UU. a enero de 2022",
+   "valor": 18.1,
+   "unidad": "millones",
+   "fuente": "https://www.cancer.gov/about-cancer/understanding/statistics"
+  },
+  {
+   "dato": "Sobrevivientes proyectados para 2040",
+   "valor": 26,
+   "unidad": "millones",
+   "fuente": "https://www.cancer.gov/about-cancer/understanding/statistics"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "De una cuadrilla de 8 compañeros, cuántos tendrán cáncer en su vida (38.9%)",
+   "expresion": "round(8*0.389,2)",
+   "resultado": 3.11
+  },
+  {
+   "descripcion": "De cada 10 personas, cuántas tendrán cáncer en su vida",
+   "expresion": "round(10*0.389,2)",
+   "resultado": 3.89
+  },
+  {
+   "descripcion": "Por cada 100 casos nuevos al año, cuántas muertes ocurren al año (comparación de tasas, aproximada)",
+   "expresion": "round(145.4/445.8*100,2)",
+   "resultado": 32.62
+  },
+  {
+   "descripcion": "Millones de sobrevivientes nuevos que se esperan entre 2022 y 2040",
+   "expresion": "round(26-18.1,2)",
+   "resultado": 7.9
+  }
+ ],
+ "consejo": "Pregunta hoy si tu póliza de vida indexada (IUL) incluye beneficios en vida para enfermedad crónica, crítica o terminal. Pregunta cuánto del beneficio puedes usar, qué diagnósticos cubre y cómo se reduce lo que recibe tu familia si lo usas. Si hoy no tienes nada, cotiza mientras estás sano: después de un diagnóstico ya no te aprueban.",
+ "que_no_decir": [
+  "No digas que el cáncer es una sentencia de muerte: la mayoría sobrevive y ese es justo el punto.",
+  "No digas que vas a tener cáncer: el 38.9% es un riesgo de toda la vida, no una predicción personal.",
+  "No prometas que el seguro paga todo ni que el IUL sustituye tu seguro médico.",
+  "No compares las tasas de muerte y diagnóstico como si fueran una tasa de supervivencia exacta: es solo una comparación aproximada.",
+  "No inventes cifras de costos del tratamiento ni de ingresos perdidos sin una fuente verificada.",
+  "No digas que el beneficio en vida es automático: depende de la póliza y del diagnóstico que cubra."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "Casi cuatro de cada diez personas van a tener cáncer en algún momento de su vida.",
+ "gancho_pedido": "Casi cuatro de cada diez personas van a tener cáncer en algún momento de su vida.",
+ "ganchos_recientes": [
+  "Necesitas diez años de trabajo reportado / para cobrar el Seguro Social. / Los años en efectivo no cuentan. / Al final te digo cuántos dólares",
+  "Tu seguro de vida del trabajo / se acaba el día que renuncias. / Y casi nadie te avisa. / Al final te digo las tres preguntas",
+  "Si te lastimas en la obra, / el Seguro Social tarda más de 6 meses / solo en decirte sí o no. / Y el cheque que llega ronda $1,600.",
+  "Para 2033, tu cheque del Seguro Social / podría pagar solo 77% de lo prometido. / No desaparece. Se recorta. / Y esa parte que falta, te toca a ti.",
+  "¿Cuántos años aguanta tu familia / si mañana tú faltas? / El seguro del patrón paga un año. / Tu familia necesita diez.",
+  "Si te pagan en efectivo, / tu protección por incapacidad se está venciendo. / Y el Seguro Social nunca te avisa. / Al final te digo dónde ver tus créditos, gratis.",
+  "Más de la mitad de los hispanos / no tiene ningún plan de retiro en el trabajo. / Y casi nadie te lo dice. / Al final te digo la pregunta exacta",
+  "El dinero de un seguro de vida / llega a tu familia sin impuesto sobre la renta. / El de tu cuenta de retiro tradicional, sí paga. / Y todo depende de un papel sencillo."
+ ]
+}

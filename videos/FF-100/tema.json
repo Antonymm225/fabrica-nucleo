@@ -1,0 +1,106 @@
+{
+ "titulo": "Créditos recientes para incapacidad",
+ "angulo": "Aunque hayas pagado Seguro Social años atrás, para cobrar incapacidad los créditos tienen que ser recientes: si los últimos años te pagaron en efectivo, tu protección ya se venció sin que lo sepas.",
+ "explicacion": "Para cobrar incapacidad del Seguro Social no basta con haber trabajado mucho. Si te incapacitas a los 31 años o más, necesitas 20 créditos de trabajo ganados en los últimos 10 años. Solo se ganan créditos con el trabajo que se reporta y paga Seguro Social, y cada año da máximo 4. Si en 6 de los últimos 10 años te pagaron en efectivo sin reportar, solo puedes juntar 16 créditos y te faltan 4. Entonces el 'no' llega aunque tu cuerpo ya no aguante, y no cobras el cheque promedio de unos $1,630 al mes.",
+ "datos": [
+  {
+   "dato": "Créditos de trabajo que generalmente se necesitan para incapacidad (a los 31 años o más), ganados en los últimos 10 años",
+   "valor": 20,
+   "unidad": "créditos",
+   "fuente": "https://www.ssa.gov/benefits/disability/qualify.html"
+  },
+  {
+   "dato": "Años de la ventana reciente que revisa el Seguro Social",
+   "valor": 10,
+   "unidad": "años",
+   "fuente": "https://www.ssa.gov/ssi/text-entitle-ussi.htm"
+  },
+  {
+   "dato": "Máximo de créditos que se pueden ganar en un año",
+   "valor": 4,
+   "unidad": "créditos",
+   "fuente": "https://www.ssa.gov/pubs/EN-05-10029.pdf"
+  },
+  {
+   "dato": "Ingreso reportado que da 1 crédito en 2025",
+   "valor": 1810,
+   "unidad": "$",
+   "fuente": "https://www.ssa.gov/policy/docs/chartbooks/fast_facts/2025/fast_facts25.html"
+  },
+  {
+   "dato": "Pago mensual promedio de incapacidad (SSDI) a un trabajador, enero 2026 (estimado por SSA)",
+   "valor": 1630,
+   "unidad": "$",
+   "fuente": "https://www.ssa.gov/news/en/cola/factsheets/2026.html"
+  },
+  {
+   "dato": "SSA no puede pagar beneficios si no tienes suficientes créditos",
+   "valor": 0,
+   "unidad": "$",
+   "fuente": "https://www.ssa.gov/pubs/EN-05-10029.pdf"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Años de trabajo reportado completo que necesitas para juntar 20 créditos (20 créditos / 4 por año)",
+   "expresion": "20/4",
+   "resultado": 5.0
+  },
+  {
+   "descripcion": "Créditos máximos si 6 de los últimos 10 años cobraste en efectivo sin reportar (4 años reportados x 4 créditos)",
+   "expresion": "(10-6)*4",
+   "resultado": 16
+  },
+  {
+   "descripcion": "Créditos que te faltan en ese caso",
+   "expresion": "20-(10-6)*4",
+   "resultado": 4
+  },
+  {
+   "descripcion": "Lo que dejas de cobrar en un año de incapacidad con el cheque promedio de $1,630 al mes",
+   "expresion": "1630*12",
+   "resultado": 19560
+  },
+  {
+   "descripcion": "Ingreso reportado total que equivale a 20 créditos al valor de 2025 (20 x $1,810)",
+   "expresion": "20*1810",
+   "resultado": 36200
+  }
+ ],
+ "consejo": "Entra gratis a tu cuenta 'my Social Security' en ssa.gov y revisa el historial de ganancias de los últimos 10 años. Fíjate en cuántos créditos tienes y en qué años aparece $0. Si trabajaste y no aparece, pide a tu patrón que reporte y paga con W-2 o con contrato declarado, y corrige el error con SSA cuanto antes. Si cobras por tu cuenta, declara tus ingresos y paga el impuesto de trabajo por cuenta propia: así sí ganas créditos. Con ese historial en regla, el beneficio en vida de un seguro de vida indexado (IUL) cubre el hueco si te enfermas y no calificas para el Seguro Social.",
+ "que_no_decir": [
+  "No prometas que con los créditos te aprueban la incapacidad: además se necesita que SSA acepte que tu condición es discapacitante.",
+  "No digas que 'el efectivo es ilegal' ni des consejos legales o de inmigración.",
+  "No digas que 20 créditos aplican a todas las edades: si te incapacitas antes de los 31, piden menos.",
+  "No digas que cobrar en efectivo te quita el Seguro Social de la jubilación para siempre: el tema aquí es incapacidad y la ventana reciente.",
+  "No digas que el IUL reemplaza el Seguro Social ni que paga siempre: el beneficio en vida depende de la póliza y de la enfermedad.",
+  "No hables de proyecciones de ahorro ni de cuánto crece el dinero del IUL en este video."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "Para cobrar incapacidad del Seguro Social necesitas créditos. Si cobras en efectivo, no los tienes.",
+ "gancho_pedido": "Para cobrar incapacidad del Seguro Social necesitas créditos. Si cobras en efectivo, no los tienes.",
+ "ganchos_recientes": [
+  "El Seguro Social te paga cerca del 40% / de lo que ganabas. No el cien. / Eso deja un hueco en tu retiro / de casi cuatro meses de sueldo cada año.",
+  "Un funeral con entierro en Estados Unidos / pasa de $8,000, sin contar el terreno. / Y el terreno lo cobra otro negocio. / Al final te digo el papel",
+  "Si un día tu cuerpo ya no aguanta, / el Seguro Social le dice «no» a la mayoría. / Y si dejas pasar el plazo para apelar, / empiezas de cero.",
+  "Necesitas diez años de trabajo reportado / para cobrar el Seguro Social. / Los años en efectivo no cuentan. / Al final te digo cuántos dólares",
+  "Tu seguro de vida del trabajo / se acaba el día que renuncias. / Y casi nadie te avisa. / Al final te digo las tres preguntas",
+  "Si te lastimas en la obra, / el Seguro Social tarda más de 6 meses / solo en decirte sí o no. / Y el cheque que llega ronda $1,600.",
+  "Para 2033, tu cheque del Seguro Social / podría pagar solo 77% de lo prometido. / No desaparece. Se recorta. / Y esa parte que falta, te toca a ti.",
+  "¿Cuántos años aguanta tu familia / si mañana tú faltas? / El seguro del patrón paga un año. / Tu familia necesita diez."
+ ]
+}

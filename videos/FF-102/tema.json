@@ -1,0 +1,116 @@
+{
+ "titulo": "Seguro de vida: llega limpio",
+ "angulo": "Mucha gente cree que todo dinero que deja el que falta paga impuestos, pero el seguro de vida llega sin impuesto sobre la renta, y una cuenta de retiro tradicional no.",
+ "explicacion": "Por regla general, el dinero que recibe tu familia de un seguro de vida cuando tú faltas no cuenta como ingreso y no se reporta al IRS. Un 401(k) o IRA tradicional que dejas a tu familia funciona distinto: cada dólar que ellos retiran paga impuesto como ingreso normal, y hay que vaciar la cuenta en 10 años. Un impuesto federal a la herencia solo aplica a estates de más de $13.99 millones, así que casi ninguna familia lo paga. Hay excepciones: los intereses que el seguro pague por demora sí pagan impuesto, y si alguien compra la póliza de otra persona, parte del dinero puede pagar impuesto. Con un seguro puesto a nombre de tu esposa o tus hijos, lo que firmas es lo que ellos reciben.",
+ "datos": [
+  {
+   "dato": "Por regla general, el dinero del seguro de vida que recibe el beneficiario por la muerte del asegurado no cuenta como ingreso bruto y no se reporta",
+   "valor": 0,
+   "unidad": "% de impuesto sobre la renta sobre el beneficio por muerte",
+   "fuente": "https://www.irs.gov/faqs/interest-dividends-other-types-of-income/life-insurance-disability-insurance-proceeds/life-insurance-disability-insurance-proceeds"
+  },
+  {
+   "dato": "Los intereses que pague la aseguradora sobre el beneficio sí son gravables",
+   "valor": 1,
+   "unidad": "excepción: intereses tributan",
+   "fuente": "https://www.irs.gov/faqs/interest-dividends-other-types-of-income/life-insurance-disability-insurance-proceeds/life-insurance-disability-insurance-proceeds"
+  },
+  {
+   "dato": "Cada dólar retirado de un 401(k) o IRA tradicional heredado se grava como ingreso ordinario; el dinero heredado desde 2020 debe retirarse en 10 años",
+   "valor": 10,
+   "unidad": "años para vaciar la cuenta heredada",
+   "fuente": "https://www.americanexpress.com/en-us/credit-cards/credit-intel/new-rules-for-inherited-401k-and-ira/"
+  },
+  {
+   "dato": "Exención del impuesto federal a la herencia en 2025 por persona",
+   "valor": 13990000,
+   "unidad": "$",
+   "fuente": "https://www.hrblock.com/tax-center/income/other-income/what-is-estate-tax/"
+  },
+  {
+   "dato": "Si la póliza se vende o transfiere por dinero sin una excepción, parte del beneficio puede volverse ingreso gravable (regla de transferencia por valor)",
+   "valor": 1,
+   "unidad": "excepción: transferencia por valor",
+   "fuente": "https://www.westernsouthern.com/life-insurance/transfer-for-value-rule"
+  },
+  {
+   "dato": "Tasa de impuesto supuesta SOLO como ejemplo ilustrativo (tramo federal común de 22%); no es dato de fuente",
+   "valor": 22,
+   "unidad": "% (supuesto)",
+   "fuente": "https://www.irs.gov/filing/federal-income-tax-rates-and-brackets"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Impuesto federal sobre $100,000 retirados de un 401(k) tradicional heredado, con tasa supuesta de 22%",
+   "expresion": "round(100000*0.22,2)",
+   "resultado": 22000.0
+  },
+  {
+   "descripcion": "Lo que le llega a la familia de esos $100,000 del 401(k) tradicional, antes de impuestos estatales",
+   "expresion": "round(100000-100000*0.22,2)",
+   "resultado": 78000.0
+  },
+  {
+   "descripcion": "Lo que le llega a la familia de $100,000 de beneficio de seguro de vida (0% de impuesto sobre la renta)",
+   "expresion": "round(100000-100000*0,2)",
+   "resultado": 100000.0
+  },
+  {
+   "descripcion": "Diferencia a favor del seguro de vida con los mismos $100,000",
+   "expresion": "round(100000-(100000-100000*0.22),2)",
+   "resultado": 22000.0
+  },
+  {
+   "descripcion": "Lo que tendría que ser un 401(k) tradicional para dejar neto $100,000 con tasa supuesta de 22%",
+   "expresion": "round(100000/(1-0.22),2)",
+   "resultado": 128205.13
+  },
+  {
+   "descripcion": "Impuesto federal sobre un beneficio de seguro de $500,000 (0%)",
+   "expresion": "round(500000*0,2)",
+   "resultado": 0.0
+  },
+  {
+   "descripcion": "Porcentaje del límite de herencia federal que representa un estate de $500,000",
+   "expresion": "round(500000/13990000*100,2)",
+   "resultado": 3.57
+  }
+ ],
+ "consejo": "Pon a tu esposa o a tus hijos como beneficiarios del seguro de vida y revisa que el nombre esté bien escrito. Si dejas dinero en una cuenta de retiro tradicional, recuerda que tu familia no recibirá el monto completo, porque pagará impuesto al retirarlo. Pídele a la aseguradora que le pague el beneficio completo de una vez, para evitar intereses gravables. Cuando cotices, pregunta por el monto que tu familia realmente necesita, no por el monto después de impuestos.",
+ "que_no_decir": [
+  "Que el seguro de vida nunca paga ningún impuesto. Los intereses por demora sí pagan, y la regla de transferencia por valor puede gravar parte del beneficio.",
+  "Que el seguro de vida sirve para evadir impuestos. Es una regla normal del IRS.",
+  "Que la familia no paga impuestos de ningún tipo. El impuesto estatal o federal a la herencia puede aplicar en estates muy grandes, y los impuestos de los estados varían.",
+  "Que el 22% es lo que todos pagarán. Es un supuesto de ejemplo, y el tramo real depende de los ingresos de cada quien.",
+  "Que un 401(k) heredado siempre paga impuesto. Un Roth 401(k) heredado, con condiciones, puede retirarse sin impuesto.",
+  "Cifras de ahorro, retiro o crecimiento del IUL: no van en este video."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "El dinero de un seguro de vida le llega a tu familia sin pagar impuestos sobre la renta.",
+ "gancho_pedido": "El dinero de un seguro de vida le llega a tu familia sin pagar impuestos sobre la renta.",
+ "ganchos_recientes": [
+  "Si un día tu cuerpo ya no aguanta, / el Seguro Social le dice «no» a la mayoría. / Y si dejas pasar el plazo para apelar, / empiezas de cero.",
+  "Necesitas diez años de trabajo reportado / para cobrar el Seguro Social. / Los años en efectivo no cuentan. / Al final te digo cuántos dólares",
+  "Tu seguro de vida del trabajo / se acaba el día que renuncias. / Y casi nadie te avisa. / Al final te digo las tres preguntas",
+  "Si te lastimas en la obra, / el Seguro Social tarda más de 6 meses / solo en decirte sí o no. / Y el cheque que llega ronda $1,600.",
+  "Para 2033, tu cheque del Seguro Social / podría pagar solo 77% de lo prometido. / No desaparece. Se recorta. / Y esa parte que falta, te toca a ti.",
+  "¿Cuántos años aguanta tu familia / si mañana tú faltas? / El seguro del patrón paga un año. / Tu familia necesita diez.",
+  "Si te pagan en efectivo, / tu protección por incapacidad se está venciendo. / Y el Seguro Social nunca te avisa. / Al final te digo dónde ver tus créditos, gratis.",
+  "Más de la mitad de los hispanos / no tiene ningún plan de retiro en el trabajo. / Y casi nadie te lo dice. / Al final te digo la pregunta exacta"
+ ]
+}

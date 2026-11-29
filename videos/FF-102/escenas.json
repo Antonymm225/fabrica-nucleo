@@ -1,0 +1,624 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: $100,000 en una cuenta de retiro tradicional con un impuesto federal supuesto de 22%. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 0,
+  "fondo": "rayas",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "seguro de vida",
+   "contador": "impuesto |0%",
+   "elementos": [
+    {
+     "id": "b",
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 27,
+     "y": 42,
+     "tam": 30
+    },
+    {
+     "id": "f",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 42,
+     "tam": 34,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      1,
+      "familia"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "b",
+     "a": "f",
+     "en": [
+      1,
+      "llega"
+     ],
+     "hasta": [
+      1,
+      "familia"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "SIN IMPUESTO",
+     "color": "verde",
+     "x": 72,
+     "y": 42,
+     "en": [
+      1,
+      "impuesto"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "tu retiro",
+   "contador": "retiro |sí paga",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 32,
+     "tam": 28,
+     "etiqueta": "RETIRO",
+     "en": [
+      2,
+      "cuenta"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "SÍ PAGA",
+     "color": "rojo",
+     "x": 72,
+     "y": 32,
+     "en": [
+      2,
+      "paga"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "UN PAPEL",
+     "color": "principal",
+     "x": 72,
+     "y": 68,
+     "en": [
+      3,
+      "papel"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    6
+   ],
+   "capitulo": "el secreto",
+   "filas": [
+    "LLEGAR",
+    "LIMPIO"
+   ],
+   "en": [
+    6,
+    "limpio"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "retiro |$100,000",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 40,
+     "tam": 34,
+     "etiqueta": "TU RETIRO"
+    },
+    {
+     "id": "p",
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 34,
+     "etiqueta": "TU ESPOSA",
+     "cara": "neutro",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 1,
+     "en": [
+      9,
+      "esposa"
+     ],
+     "cambia": {
+      "en": [
+       10,
+       "impuesto"
+      ],
+      "cara": "enojado"
+     }
+    },
+    {
+     "que": "dinero",
+     "de": "c",
+     "a": "p",
+     "en": [
+      9,
+      "saca"
+     ],
+     "hasta": [
+      10,
+      "impuesto"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "IMPUESTO",
+     "color": "rojo",
+     "x": 72,
+     "y": 40,
+     "en": [
+      10,
+      "impuesto"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    11
+   ],
+   "capitulo": "lo que llega",
+   "contador": "IRS |$22,000",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Retiro heredado",
+     "en": [
+      11
+     ],
+     "renglones": [
+      {
+       "texto": "Lo que sacas",
+       "valor": "$100,000",
+       "en": [
+        11
+       ]
+      },
+      {
+       "texto": "Impuesto de ejemplo",
+       "valor": "22%",
+       "en": [
+        11,
+        "22"
+       ]
+      },
+      {
+       "texto": "Se lo lleva el IRS",
+       "valor": "$22,000",
+       "en": [
+        12,
+        "22,000"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 2,
+      "en": [
+       12,
+       "IRS"
+      ],
+      "texto": "¡OJO!"
+     },
+     "total": {
+      "texto": "Le llega a tu familia",
+      "valor": "$78,000",
+      "en": [
+       13,
+       "78,000"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    14
+   ],
+   "capitulo": "el plazo",
+   "contador": "plazo |10 años",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 28,
+     "y": 42,
+     "tam": 32,
+     "etiqueta": "10 AÑOS"
+    },
+    {
+     "que": "persona",
+     "x": 70,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "TU ESPOSA",
+     "en": [
+      14,
+      "tienen"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "el seguro",
+   "contador": "seguro |$100,000",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "torre",
+     "x": 27,
+     "y": 95,
+     "tam": 55,
+     "valor": 78000,
+     "max": 100000,
+     "prefijo": "$",
+     "color": "gris",
+     "etiqueta": "RETIRO",
+     "en": [
+      15
+     ],
+     "hasta": [
+      15,
+      "100,000"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 73,
+     "y": 95,
+     "tam": 55,
+     "valor": 100000,
+     "max": 100000,
+     "prefijo": "$",
+     "etiqueta": "SEGURO",
+     "en": [
+      16,
+      "seguro"
+     ],
+     "hasta": [
+      18,
+      "ingreso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    19
+   ],
+   "capitulo": "lo que se queda",
+   "contador": "ahorras |$22,000",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "+$22,000",
+    "etiqueta": "se queda en casa",
+    "en": [
+     20,
+     "22,000"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "COMPLETO",
+    "en": [
+     20,
+     "IRS"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "la salida",
+   "contador": "IUL |hasta 10%",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 1,
+     "final": 10,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON EL TIEMPO",
+     "etiqueta": "hasta 10% al año",
+     "en": [
+      21
+     ],
+     "hasta": [
+      24,
+      "año"
+     ],
+     "x": 50,
+     "y": 86
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    25
+   ],
+   "capitulo": "piso cero",
+   "contador": "si faltas |tu familia",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "en": [
+      25
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "Si el mercado cae, no pierdo",
+     "piensa": false,
+     "cola": -1,
+     "x": 30,
+     "y": 22,
+     "en": [
+      25,
+      "piso"
+     ],
+     "sale": [
+      26,
+      "faltas"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 42,
+     "tam": 34,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      26,
+      "familia"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 72,
+     "y": 76,
+     "en": [
+      27,
+      "sin"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    28
+   ],
+   "capitulo": "qué revisar",
+   "contador": [
+    {
+     "en": [
+      28
+     ],
+     "texto": "paso |1 de 2"
+    },
+    {
+     "en": [
+      31
+     ],
+     "texto": "paso |2 de 2"
+    }
+   ],
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 15,
+     "en": [
+      28
+     ],
+     "items": [
+      {
+       "texto": "Nombre bien escrito",
+       "en": [
+        29,
+        "nombre"
+       ]
+      },
+      {
+       "texto": "Pago completo de una vez",
+       "en": [
+        31,
+        "completo"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "en": [
+      28
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "ojo",
+   "contador": "demora |intereses",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "b2",
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 30,
+     "y": 45,
+     "tam": 30,
+     "etiqueta": "POR DEMORA"
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 45,
+     "tam": 30,
+     "en": [
+      32,
+      "demora"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "SÍ PAGAN",
+     "color": "rojo",
+     "x": 30,
+     "y": 45,
+     "en": [
+      32,
+      "pagan"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    33
+   ],
+   "capitulo": "da el paso",
+   "contador": "asesor |certificado",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Tu link aquí",
+     "x": 28,
+     "y": 48
+    },
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 45,
+     "tam": 34,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      34,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "fam",
+     "en": [
+      34,
+      "biografía"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    37
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    37,
+    "Sígueme"
+   ],
+   "compartir": [
+    38,
+    "compártelo"
+   ]
+  }
+ ]
+}

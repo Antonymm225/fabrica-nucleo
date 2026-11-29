@@ -1,0 +1,171 @@
+{
+ "ficha": {
+  "titulo": "Siete de cada diez sin cuenta de retiro",
+  "angulo": "El problema no es que las familias hispanas ahorren poco: la mayoría ni tiene una cuenta de retiro abierta, y dos de cada tres trabajadores hispanos no tienen plan en el trabajo, así que si tú no la abres, nadie lo hace.",
+  "explicacion": "Según la Reserva Federal, solo 27.5% de las familias hispanas tenía una cuenta de retiro en 2022. Eso deja a 72.5% sin ninguna. Parte de la razón es que 66% de los trabajadores hispanos no tiene acceso a un plan de retiro en su empleo, porque muchos trabajan en empresas chicas o por contrato. Si no abres tú la cuenta, no existe. Con $200 al mes (a un 10% anual de crecimiento, que es el máximo del IUL) desde los 30 hasta los 60, pones $72,000 de tu bolsillo y podrías juntar cerca de $434,000. Empezar con $0 no te da nada.",
+  "datos": [
+   {
+    "dato": "Porcentaje de familias hispanas con cuenta de retiro en 2022 (SCF, Reserva Federal)",
+    "valor": 27.5,
+    "unidad": "%",
+    "fuente": "https://www.everycrsreport.com/reports/R48143.html"
+   },
+   {
+    "dato": "Porcentaje de familias blancas no hispanas con cuenta de retiro en 2022",
+    "valor": 61.8,
+    "unidad": "%",
+    "fuente": "https://www.morningstar.com/sustainable-investing/11-charts-examining-racial-wealth-gap"
+   },
+   {
+    "dato": "Porcentaje de trabajadores hispanos sin acceso a un plan de retiro en el trabajo",
+    "valor": 66,
+    "unidad": "%",
+    "fuente": "https://eig.org/retirement-fast-facts/"
+   },
+   {
+    "dato": "Porcentaje de hogares latinos en edad de trabajar sin un dólar en cuenta de retiro (estudio NIRS, dato más antiguo)",
+    "valor": 69,
+    "unidad": "%",
+    "fuente": "https://www.nirsonline.org/research/race-and-retirement-insecurity-in-the-united-states/"
+   },
+   {
+    "dato": "Saldo promedio de las familias hispanas que sí tienen cuenta de retiro (2022)",
+    "valor": 120318,
+    "unidad": "$",
+    "fuente": "https://www.everycrsreport.com/reports/R48143.html"
+   },
+   {
+    "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+    "valor": 10,
+    "unidad": "%",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   },
+   {
+    "dato": "Piso del IUL: no pierde por la caída del mercado",
+    "valor": 0,
+    "unidad": "%",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   },
+   {
+    "dato": "Retiro: 'podrías llegar hasta medio millón'",
+    "valor": 500000,
+    "unidad": "$",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   }
+  ],
+  "calculos": [
+   {
+    "descripcion": "Porcentaje de familias hispanas SIN cuenta de retiro (100 - 27.5)",
+    "expresion": "100-27.5",
+    "resultado": 72.5
+   },
+   {
+    "descripcion": "Total que pones de tu bolsillo: $200 al mes ($2,400 al año) durante 30 años (de los 30 a los 60)",
+    "expresion": "2400*30",
+    "resultado": 72000
+   },
+   {
+    "descripcion": "Dinero acumulado a los 60 con aporte de $2,400 al inicio de cada año, 10% anual, 30 años",
+    "expresion": "round(2400*1.1*((1.1**30-1)/0.1),2)",
+    "resultado": 434264.22
+   },
+   {
+    "descripcion": "Crecimiento ganado por interés compuesto (acumulado menos lo aportado)",
+    "expresion": "round(2400*1.1*((1.1**30-1)/0.1)-72000,2)",
+    "resultado": 362264.22
+   },
+   {
+    "descripcion": "Si dejas pasar la vida sin abrir cuenta: dinero acumulado a los 60",
+    "expresion": "0*30",
+    "resultado": 0
+   }
+  ],
+  "consejo": "No esperes a que el patrón te ofrezca un plan, porque en empresas chicas casi nunca lo hay. Abre tú la cuenta de retiro este mes, aunque sea con $200 mensuales, y pídele a un agente con licencia que te explique el IUL como una opción: piso de cero, crece hasta 10% al año, sin tope en el total acumulado. Lo importante es empezar ya y no dejarlo en cero.",
+  "que_no_decir": [
+   "No prometas que ganarás 10% todos los años: es el máximo de un año, no una garantía (el piso es cero).",
+   "No digas que $434,264 es seguro: es una proyección con el 10% máximo cada año.",
+   "No digas que 'tú no sabes ahorrar' ni culpes a la familia: la falta de plan en el trabajo es parte del problema.",
+   "No mezcles los datos viejos de NIRS (69% sin cuenta) con el 72.5% de 2022 como si fueran la misma cifra.",
+   "No digas que el IUL es una inversión en bolsa ni que es igual a un 401(k).",
+   "No hables del Seguro Social, de la tarjeta, de la troca ni de empezar tarde contra empezar temprano: eso ya está en otros videos.",
+   "No des consejo legal ni fiscal personalizado."
+  ],
+  "con_iul": true,
+  "beneficio_iul": "ahorro para el retiro",
+  "cta_iul": "biografia",
+  "idea": "La mayoría de las familias hispanas no tiene nada ahorrado para el retiro.",
+  "gancho_pedido": "La mayoría de las familias hispanas no tiene nada ahorrado para el retiro.",
+  "ganchos_recientes": [
+   "Tu seguro de vida del trabajo / se acaba el día que renuncias. / Y casi nadie te avisa. / Al final te digo las tres preguntas",
+   "Si te lastimas en la obra, / el Seguro Social tarda más de 6 meses / solo en decirte sí o no. / Y el cheque que llega ronda $1,600.",
+   "Para 2033, tu cheque del Seguro Social / podría pagar solo 77% de lo prometido. / No desaparece. Se recorta. / Y esa parte que falta, te toca a ti.",
+   "¿Cuántos años aguanta tu familia / si mañana tú faltas? / El seguro del patrón paga un año. / Tu familia necesita diez.",
+   "Si te pagan en efectivo, / tu protección por incapacidad se está venciendo. / Y el Seguro Social nunca te avisa. / Al final te digo dónde ver tus créditos, gratis.",
+   "Más de la mitad de los hispanos / no tiene ningún plan de retiro en el trabajo. / Y casi nadie te lo dice. / Al final te digo la pregunta exacta",
+   "El dinero de un seguro de vida / llega a tu familia sin impuesto sobre la renta. / El de tu cuenta de retiro tradicional, sí paga. / Y todo depende de un papel sencillo.",
+   "¿Cuántos de tu cuadrilla de 8 / van a tener cáncer en su vida? / 3. Casi 4 de cada 10. / Y la mayoría lo sobrevive."
+  ]
+ },
+ "video": {
+  "ganchos": [
+   "Error de hoy: Si trabajas por contrato, nadie te abre una cuenta de retiro. / Tienes que abrirla tú. / Al final te digo cuánto juntan doscientos dólares al mes en treinta años.",
+   "Contradicción: No es que las familias hispanas ahorren poco. / Es que casi ninguna tiene dónde guardarlo para el retiro. / Al final te digo cuánto junta quien aporta cada mes.",
+   "Secreto del otro lado: Tu patrón sabe algo del retiro que nunca te cuenta. / Que en empresas chicas casi nunca hay plan. / Al final te digo cuánto juntarías abriéndolo tú.",
+   "Dos personas: Dos roofers ganan lo mismo. / A los sesenta, uno tiene retiro y el otro tiene cero. / Al final te digo qué hizo el primero.",
+   "Reloj: Cada mes sin cuenta de retiro es un mes que no regresa. / Siete de cada diez familias hispanas siguen en cero. / Al final te digo cuánto juntaría quien empieza hoy.",
+   "Pregunta que pica: ¿Cuántas familias hispanas tienen una cuenta de retiro? / Menos de tres de cada diez. / Al final te digo cuánto junta quien la abre hoy.",
+   "Lo que te deben: Hay una cuenta de retiro que nadie abrió a tu nombre. / Y nadie te va a avisar. / Al final te digo cuánto podría juntar.",
+   "Frase prohibida: Nunca digas 'ya me ayudará mi trabajo a retirarme'. / Dos de cada tres hispanos no tienen plan ahí. / Al final te digo la cuenta de todos los meses."
+  ],
+  "gancho_elegido": "Siete de cada diez familias hispanas / no tienen ni una cuenta de retiro. / Y no es que ahorren poco. / Al final te digo cuánto juntan doscientos dólares al mes en treinta años. Frena el scroll porque la cifra habla de su propia familia y el número exacto que se le promete lo obliga a quedarse hasta el final.",
+  "titulo": "Retiro en cero",
+  "lineas": [
+   "Siete de cada diez *familias hispanas*",
+   "no tienen ni una *cuenta de retiro*.",
+   "Y no es que ahorren *poco*.",
+   "Al final te digo cuánto juntan",
+   "[$200|doscientos dólares] al mes en [30|treinta] *años*.",
+   "Se llama el *retiro en cero*.",
+   "Según la Reserva Federal, solo",
+   "[27.5%|veintisiete punto cinco por ciento] de las familias hispanas",
+   "tenía una *cuenta de retiro* en su última encuesta.",
+   "Las otras [72.5%|setenta y dos punto cinco por ciento]",
+   "no tienen *ninguna cuenta*.",
+   "Y aquí viene lo que *nadie* te dice:",
+   "Aquí en Estados Unidos, [66%|sesenta y seis por ciento]",
+   "de los trabajadores hispanos no tiene",
+   "*plan de retiro* en su trabajo.",
+   "Trabajan en empresas chicas o por *contrato*.",
+   "Si tú no abres la cuenta,",
+   "*nadie* la abre por ti.",
+   "Y sin cuenta, a los [60|sesenta] tienes cero.",
+   "Ni para la renta del primer *mes*.",
+   "Una salida es el [IUL|a yu el],",
+   "un *seguro de vida indexado*.",
+   "Es tuyo, y tu dinero puede crecer",
+   "*hasta un* [10%|diez por ciento] al año.",
+   "Si el mercado cae, *no pierdes*",
+   "por esa caída. Tiene *piso cero*.",
+   "Ahora sí, el número que te dije.",
+   "[$200|doscientos dólares] al mes, de los [30|treinta]",
+   "a los [60|sesenta]: pones [$72,000|setenta y dos mil] *tú*.",
+   "Y podrías llegar a unos [$434,000|cuatrocientos treinta y cuatro mil].",
+   "Depende de cuánto aportas,",
+   "y de cuándo *empiezas*.",
+   "Si quieres aplicar a un [IUL|a yu el],",
+   "te dejo el *link* en mi biografía.",
+   "Un *asesor certificado* ve tu caso a detalle",
+   "y busca la mejor *opción* para tu familia.",
+   "*Sígueme* para más videos de finanzas,",
+   "y compártelo con quien no tiene *cuenta de retiro*."
+  ],
+  "escenas_json": "[{\"tipo\":\"lienzo\",\"desde\":[0],\"capitulo\":\"tu familia\",\"contador\":\"sin cuenta |7 de 10\",\"elementos\":[{\"que\":\"objeto\",\"objeto\":\"familia\",\"x\":28,\"y\":34,\"tam\":30},{\"que\":\"cifra\",\"texto\":\"7 de 10\",\"x\":72,\"y\":36,\"tam\":11,\"color\":\"principal\",\"en\":[0,\"diez\"]},{\"que\":\"persona\",\"x\":50,\"y\":94,\"tam\":26,\"cara\":\"preocupado\",\"gorro\":\"casco\",\"en\":[1,\"cuenta\"]}]},{\"tipo\":\"lienzo\",\"desde\":[3],\"capitulo\":\"lo que sigue\",\"contador\":\"ahorro |$200 al mes\",\"entrada\":\"corte\",\"elementos\":[{\"que\":\"persona\",\"id\":\"yo\",\"x\":22,\"y\":94,\"tam\":26,\"cara\":\"feliz\",\"gorro\":\"casco\"},{\"que\":\"globo\",\"texto\":\"¿Cuánto voy a juntar?\",\"piensa\":true,\"cola\":1,\"x\":26,\"y\":16,\"en\":[3,\"juntan\"]},{\"que\":\"objeto\",\"objeto\":\"calendario\",\"x\":80,\"y\":20,\"tam\":14,\"etiqueta\":\"30 AÑOS\",\"en\":[4,\"años\"]},{\"que\":\"cifra\",\"texto\":\"$200 al mes\",\"x\":60,\"y\":50,\"tam\":7,\"color\":\"verde\",\"en\":[4,\"200\"]}]},{\"tipo\":\"tablero\",\"desde\":[5],\"capitulo\":\"la trampa\",\"filas\":[\"RETIRO\",\"CERO\"],\"en\":[5,\"cero\"],\"entrada\":\"destello\"},{\"tipo\":\"lienzo\",\"desde\":[6],\"capitulo\":\"Reserva Federal\",\"contador\":\"con cuenta |27.5%\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"objeto\",\"objeto\":\"cartera\",\"x\":25,\"y\":32,\"tam\":26,\"etiqueta\":\"CUENTA RETIRO\",\"en\":[6]},{\"que\":\"cifra\",\"texto\":\"27.5%\",\"x\":72,\"y\":34,\"tam\":11,\"color\":\"verde\",\"en\":[7,\"27.5\"]},{\"que\":\"persona\",\"x\":50,\"y\":94,\"tam\":26,\"cara\":\"neutro\",\"gorro\":\"sombrero\",\"etiqueta\":\"FAMILIA HISPANA\",\"en\":[7,\"familias\"]}]},{\"tipo\":\"lienzo\",\"desde\":[9],\"capitulo\":\"sin cuenta\",\"contador\":\"sin cuenta |72.5%\",\"entrada\":\"ola\",\"elementos\":[{\"que\":\"cifra\",\"texto\":\"72.5%\",\"x\":50,\"y\":30,\"tam\":14,\"color\":\"gris\",\"en\":[9,\"otras\"]},{\"que\":\"objeto\",\"id\":\"b\",\"objeto\":\"banco\",\"x\":50,\"y\":68,\"tam\":26,\"en\":[9,\"72.5\"]},{\"que\":\"tacha\",\"sobre\":\"b\",\"en\":[10,\"ninguna\"]}]},{\"tipo\":\"lienzo\",\"desde\":[11],\"capitulo\":\"el trabajo\",\"contador\":\"sin plan |66%\",\"entrada\":\"destello\",\"elementos\":[{\"que\":\"persona\",\"x\":50,\"y\":94,\"tam\":30,\"cara\":\"sorprendido\",\"gorro\":\"gorra\"},{\"que\":\"cifra\",\"texto\":\"66%\",\"x\":50,\"y\":28,\"tam\":14,\"color\":\"principal\",\"en\":[12,\"66\"]},{\"que\":\"texto\",\"texto\":\"sin plan en el trabajo\",\"x\":50,\"y\":52,\"tam\":4.5,\"color\":\"tinta\",\"en\":[13,\"trabajadores\"]}]},{\"tipo\":\"lienzo\",\"desde\":[14],\"capitulo\":\"tú decides\",\"contador\":\"tú |abres la cuenta\",\"entrada\":\"corte\",\"elementos\":[{\"que\":\"objeto\",\"id\":\"t\",\"objeto\":\"tienda\",\"x\":22,\"y\":52,\"tam\":24,\"etiqueta\":\"EMPRESA CHICA\"},{\"que\":\"sello\",\"texto\":\"SIN PLAN\",\"color\":\"rojo\",\"x\":22,\"y\":52,\"en\":[14,\"trabajo\"]},{\"que\":\"persona\",\"x\":76,\"y\":94,\"tam\":30,\"cara\":\"preocupado\",\"gorro\":\"gorra\",\"ropa\":2,\"etiqueta\":\"POR CONTRATO\",\"en\":[15,\"empresas\"]},{\"que\":\"globo\",\"texto\":\"Nadie la abre por ti\",\"piensa\":false,\"cola\":-1,\"x\":76,\"y\":16,\"en\":[17,\"nadie\"]}]},{\"tipo\":\"lienzo\",\"desde\":[18],\"capitulo\":\"a los sesenta\",\"contador\":\"a los 60 |cero\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"persona\",\"x\":72,\"y\":94,\"tam\":32,\"cara\":\"preocupado\",\"gorro\":\"casco\",\"etiqueta\":\"A LOS 60\",\"en\":[18]},{\"que\":\"cifra\",\"texto\":\"CERO\",\"x\":28,\"y\":28,\"tam\":13,\"color\":\"gris\",\"en\":[18,\"cero\"]},{\"que\":\"objeto\",\"id\":\"h\",\"objeto\":\"casa\",\"x\":28,\"y\":68,\"tam\":22,\"etiqueta\":\"RENTA\",\"en\":[19,\"renta\"]},{\"que\":\"tacha\",\"sobre\":\"h\",\"en\":[19,\"mes\"]}]},{\"tipo\":\"lienzo\",\"desde\":[20],\"capitulo\":\"una salida\",\"contador\":\"tu opción |IUL\",\"entrada\":\"ola\",\"elementos\":[{\"que\":\"cifra\",\"texto\":\"IUL\",\"x\":50,\"y\":28,\"tam\":14,\"color\":\"principal\",\"en\":[20]},{\"que\":\"texto\",\"texto\":\"seguro de vida indexado\",\"x\":50,\"y\":52,\"tam\":4.5,\"color\":\"tinta\",\"en\":[21,\"seguro\"]},{\"que\":\"persona\",\"x\":50,\"y\":94,\"tam\":24,\"cara\":\"feliz\",\"gorro\":\"gorra\",\"en\":[21,\"vida\"]}]},{\"tipo\":\"lienzo\",\"desde\":[22],\"capitulo\":\"cómo crece\",\"contador\":\"crece |hasta 10%\",\"entrada\":\"corte\",\"elementos\":[{\"que\":\"grafica\",\"inicio\":1,\"final\":10,\"barras\":12,\"desdeTexto\":\"HOY\",\"hastaTexto\":\"A LOS 60\",\"etiqueta\":\"tu dinero\",\"tam\":50,\"x\":50,\"y\":92,\"en\":[22]},{\"que\":\"cifra\",\"texto\":\"hasta 10%\",\"x\":50,\"y\":10,\"tam\":8,\"color\":\"verde\",\"en\":[23,\"hasta\"]},{\"que\":\"texto\",\"texto\":\"piso cero: no baja\",\"x\":50,\"y\":28,\"tam\":4,\"color\":\"gris\",\"en\":[25,\"piso\"]}]},{\"tipo\":\"lienzo\",\"desde\":[26],\"capitulo\":\"las cuentas\",\"contador\":\"aportas |$200 al mes\",\"entrada\":\"destello\",\"elementos\":[{\"que\":\"persona\",\"x\":20,\"y\":94,\"tam\":30,\"cara\":\"feliz\",\"gorro\":\"casco\",\"etiqueta\":\"TÚ\"},{\"que\":\"cifra\",\"texto\":\"$200 al mes\",\"x\":52,\"y\":28,\"tam\":8,\"color\":\"verde\",\"en\":[27,\"200\"]},{\"que\":\"torre\",\"x\":82,\"y\":95,\"tam\":50,\"valor\":72000,\"max\":72000,\"prefijo\":\"$\",\"etiqueta\":\"TÚ PONES\",\"en\":[28,\"pones\"],\"hasta\":[28,\"72,000\"]}]},{\"tipo\":\"oscura\",\"desde\":[29],\"capitulo\":\"tu retiro\",\"contador\":\"podrías |$434,000\",\"entrada\":\"corte\",\"cifra\":{\"texto\":\"+$434,000\",\"etiqueta\":\"para tu retiro\",\"en\":[29,\"434,000\"]},\"cae\":{\"objeto\":\"alcancia\",\"letrero\":\"RETIRO\",\"en\":[30,\"Depende\"]}},{\"tipo\":\"lienzo\",\"desde\":[32],\"capitulo\":\"da el paso\",\"contador\":\"link |en biografía\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"celular\",\"id\":\"cel\",\"modo\":\"mensaje\",\"texto\":\"Tu link aquí\",\"x\":28,\"y\":45},{\"que\":\"objeto\",\"id\":\"fam\",\"objeto\":\"familia\",\"x\":72,\"y\":58,\"tam\":32,\"en\":[32,\"aplicar\"]},{\"que\":\"flecha\",\"de\":\"cel\",\"a\":\"fam\",\"en\":[33,\"link\"]}]},{\"tipo\":\"cierre\",\"desde\":[36],\"capitulo\":\"síguenos\",\"contador\":\"finanzas |familiares\",\"entrada\":\"ola\",\"nombre\":\"Finanzas Familiares\",\"sub\":\"dinero claro para tu familia\",\"seguir\":[36,\"Sígueme\"],\"compartir\":[37,\"compártelo\"]}]",
+  "aviso": "Ejemplo: aportas $200 al mes de los 30 a los 60 años, con crecimiento de hasta 10% al año. Contenido educativo, no es asesoría financiera."
+ },
+ "errores": [
+  "línea 4: la cifra $200 no sale de la ficha del tema (datos o cálculos)",
+  "línea 27: la cifra $200 no sale de la ficha del tema (datos o cálculos)",
+  "escena 1 (lienzo): globo «¿Cuánto voy a juntar?» y objeto «30 AÑOS» se enciman; sepáralos (cambia x/y o tam)",
+  "escena 9 (lienzo): grafica «tu dinero» y texto «piso cero: no baja» se enciman; sepáralos (cambia x/y o tam)"
+ ]
+}

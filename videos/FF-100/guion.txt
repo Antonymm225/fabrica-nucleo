@@ -1,0 +1,52 @@
+# FF-100 · Finanzas Familiares · EST-01 · Créditos vencidos
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Créditos de trabajo que generalmente se necesitan para incapacidad (a los 31 años o más), ganados en los últimos 10 años = 20 créditos · https://www.ssa.gov/benefits/disability/qualify.html
+# Fuente: Años de la ventana reciente que revisa el Seguro Social = 10 años · https://www.ssa.gov/ssi/text-entitle-ussi.htm
+# Fuente: Máximo de créditos que se pueden ganar en un año = 4 créditos · https://www.ssa.gov/pubs/EN-05-10029.pdf
+# Fuente: Ingreso reportado que da 1 crédito en 2025 = 1810 $ · https://www.ssa.gov/policy/docs/chartbooks/fast_facts/2025/fast_facts25.html
+# Fuente: Pago mensual promedio de incapacidad (SSDI) a un trabajador, enero 2026 (estimado por SSA) = 1630 $ · https://www.ssa.gov/news/en/cola/factsheets/2026.html
+# Fuente: SSA no puede pagar beneficios si no tienes suficientes créditos = 0 $ · https://www.ssa.gov/pubs/EN-05-10029.pdf
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Si te pagan *en efectivo*,
+tu protección por *incapacidad* se está venciendo.
+Y el Seguro Social nunca te avisa.
+Al final te digo dónde ver tus *créditos*, gratis.
+Se llama *créditos vencidos*.
+Para cobrar incapacidad, por lo general,
+necesitas [20|veinte] *créditos de trabajo*.
+Y tienen que ser de los últimos [10|diez] años.
+Aquí en Estados Unidos, solo cuenta lo *reportado*.
+Cada año completo da solo [4|cuatro] *créditos*.
+Pero aquí viene lo que *nadie* te dice:
+[20|veinte] créditos son [5|cinco] *años completos* reportados.
+Un roofer trabajó [10|diez] años seguidos.
+En [6|seis] de esos, le pagaron *en efectivo*.
+Solo [4|cuatro] años quedaron reportados.
+Son [16|dieciséis] *créditos*.
+Le faltan [4|cuatro], y el *no* llega.
+Aunque su cuerpo *ya no aguante*.
+Y no cobra el cheque *promedio*,
+unos [$1,630|mil seiscientos treinta] al *mes*.
+Ahora sí, dónde ver tus *créditos*:
+entra gratis a *my Social Security*.
+Revisa tus últimos [10|diez] años de ganancias.
+Un año en *cero* son créditos perdidos.
+Si cobras por tu cuenta, *declara* tus ingresos.
+Y si fue tu patrón, pide que *reporte*.
+Si te enfermas sin esos créditos,
+hay una salida: el [IUL|a yu el],
+un *seguro de vida indexado*.
+Tiene *beneficios en vida*:
+si te da una enfermedad *crónica, crítica o terminal*,
+puedes usar parte del seguro *estando vivo*.
+Es tuyo, y puede crecer
+*hasta un* [10%|diez por ciento] al año,
+con *piso cero* si el mercado cae.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien cobra *en efectivo*.

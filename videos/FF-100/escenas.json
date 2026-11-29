@@ -1,0 +1,700 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: un roofer que cobró en efectivo seis de los últimos diez años y juntó dieciséis de los veinte créditos. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 4,
+  "fondo": "cruces",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu protección",
+   "contador": "te pagan |en efectivo",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 94,
+     "tam": 36,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       1,
+       "venciendo"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 72,
+     "y": 35,
+     "tam": 34,
+     "giro": -8,
+     "en": [
+      0,
+      "efectivo"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "SE VENCE",
+     "color": "rojo",
+     "x": 72,
+     "y": 35,
+     "en": [
+      1,
+      "venciendo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    4
+   ],
+   "capitulo": "la trampa",
+   "contador": "créditos |vencidos",
+   "filas": [
+    "CREDITO",
+    "VENCIDO"
+   ],
+   "en": [
+    4,
+    "créditos"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    5
+   ],
+   "capitulo": "lo que piden",
+   "contador": "créditos |20",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 94,
+     "tam": 28,
+     "cara": "neutro",
+     "gorro": "gorra"
+    },
+    {
+     "que": "texto",
+     "texto": "ÚLTIMOS 10 AÑOS",
+     "x": 50,
+     "y": 18,
+     "color": "tinta",
+     "en": [
+      7,
+      "últimos"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "20",
+     "etiqueta": "créditos",
+     "x": 50,
+     "y": 42,
+     "tam": 12,
+     "color": "principal",
+     "en": [
+      6,
+      "20"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 80,
+     "y": 85,
+     "en": [
+      8,
+      "reportado"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "créditos al año",
+   "contador": "cada año |4 créditos",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 26,
+     "y": 28,
+     "tam": 26,
+     "etiqueta": "UN AÑO",
+     "en": [
+      9,
+      "año"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "SOLO 4 CRÉDITOS",
+     "x": 74,
+     "y": 28,
+     "color": "principal",
+     "en": [
+      9,
+      "solo"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "5 AÑOS",
+     "etiqueta": "para 20 créditos",
+     "x": 50,
+     "y": 66,
+     "tam": 12,
+     "color": "verde",
+     "en": [
+      11,
+      "completos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    12
+   ],
+   "capitulo": "el roofer",
+   "contador": "10 años |6 en efectivo",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 20,
+     "y": 94,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "casco",
+     "ropa": 2,
+     "etiqueta": "EL ROOFER",
+     "cambia": {
+      "en": [
+       13,
+       "efectivo"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 70,
+     "y": 24,
+     "tam": 24,
+     "etiqueta": "6 EN EFECTIVO",
+     "en": [
+      13,
+      "efectivo"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 68,
+     "y": 60,
+     "tam": 24,
+     "etiqueta": "4 REPORTADOS",
+     "en": [
+      14,
+      "reportados"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 90,
+     "y": 60,
+     "en": [
+      14,
+      "reportados"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "te faltan",
+   "contador": "tienes |16 de 20",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 16,
+     "y": 94,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "cambia": {
+      "en": [
+       16,
+       "llega"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "torre",
+     "x": 50,
+     "y": 94,
+     "tam": 45,
+     "valor": 16,
+     "max": 20,
+     "color": "gris",
+     "etiqueta": "TIENE 16",
+     "en": [
+      15,
+      "Son"
+     ],
+     "hasta": [
+      15,
+      "créditos"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 82,
+     "y": 94,
+     "tam": 45,
+     "valor": 20,
+     "max": 20,
+     "etiqueta": "NECESITA 20",
+     "en": [
+      16,
+      "faltan"
+     ],
+     "hasta": [
+      16,
+      "llega"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    18
+   ],
+   "capitulo": "lo que pierdes",
+   "contador": "cheque |$1,630",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "$1,630",
+    "etiqueta": "cheque al mes",
+    "en": [
+     19,
+     "1,630"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "NO LLEGA",
+    "en": [
+     19,
+     "mes"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "tu cuenta",
+   "contador": "es |gratis",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "my Social Security",
+     "en": [
+      20
+     ],
+     "renglones": [
+      {
+       "texto": "Año reportado",
+       "valor": "4",
+       "en": [
+        22,
+        "años"
+       ]
+      },
+      {
+       "texto": "Año en efectivo",
+       "valor": "0",
+       "en": [
+        23,
+        "cero"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       23,
+       "cero"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "en": [
+      21,
+      "gratis"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    24
+   ],
+   "capitulo": "la salida",
+   "contador": [
+    {
+     "en": [
+      24
+     ],
+     "texto": "paso |1 de 2"
+    },
+    {
+     "en": [
+      25
+     ],
+     "texto": "paso |2 de 2"
+    }
+   ],
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 20,
+     "y": 94,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "globo",
+     "texto": "Yo declaro",
+     "cola": -1,
+     "x": 22,
+     "y": 12,
+     "en": [
+      24,
+      "declara"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 80,
+     "y": 94,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "etiqueta": "TU PATRÓN",
+     "en": [
+      25,
+      "patrón"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "Yo reporto",
+     "cola": 1,
+     "x": 78,
+     "y": 32,
+     "en": [
+      25,
+      "reporte"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 50,
+     "y": 70,
+     "en": [
+      25,
+      "reporte"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    26
+   ],
+   "capitulo": "una salida",
+   "contador": "seguro |IUL",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 94,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "ropa": 1
+    },
+    {
+     "que": "globo",
+     "texto": "¿Y si me enfermo?",
+     "piensa": true,
+     "cola": -1,
+     "x": 22,
+     "y": 14,
+     "en": [
+      26,
+      "enfermas"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 76,
+     "y": 55,
+     "tam": 30,
+     "en": [
+      26,
+      "enfermas"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "IUL",
+     "color": "verde",
+     "x": 76,
+     "y": 55,
+     "en": [
+      27,
+      "IUL"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    29
+   ],
+   "capitulo": "en vida",
+   "contador": "beneficio |en vida",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 26,
+     "y": 30,
+     "tam": 30
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 34,
+     "tam": 26,
+     "etiqueta": "TU IUL",
+     "id": "s",
+     "en": [
+      29,
+      "beneficios"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 70,
+     "y": 94,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "id": "yo",
+     "cambia": {
+      "en": [
+       31,
+       "vivo"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "dinero",
+     "de": "s",
+     "a": "yo",
+     "en": [
+      31,
+      "puedes"
+     ],
+     "hasta": [
+      31,
+      "vivo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "tu dinero",
+   "contador": "hasta |10% al año",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 50,
+     "y": 18,
+     "tam": 24,
+     "etiqueta": "ES TUYO"
+    },
+    {
+     "que": "cifra",
+     "texto": "hasta 10%",
+     "etiqueta": "al año",
+     "x": 50,
+     "y": 48,
+     "tam": 12,
+     "color": "verde",
+     "en": [
+      33,
+      "hasta"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "x": 40,
+     "y": 84,
+     "color": "verde",
+     "en": [
+      34,
+      "piso"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 74,
+     "y": 84,
+     "en": [
+      34,
+      "cero"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    35
+   ],
+   "capitulo": "tu paso",
+   "contador": "link |biografía",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Tu link para aplicar",
+     "x": 28,
+     "y": 45,
+     "id": "cel"
+    },
+    {
+     "que": "texto",
+     "texto": "LINK",
+     "x": 72,
+     "y": 22,
+     "color": "principal",
+     "id": "lk",
+     "en": [
+      36,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      36,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 68,
+     "tam": 30,
+     "en": [
+      38,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    39
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    39,
+    "Sígueme"
+   ],
+   "compartir": [
+    40,
+    "compártelo"
+   ]
+  }
+ ]
+}

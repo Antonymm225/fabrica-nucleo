@@ -1,0 +1,709 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: una cuadrilla de ocho compañeros con 38.9% de riesgo de cáncer en la vida (NCI). Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 1,
+  "fondo": "cuadricula",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu cuadrilla",
+   "contador": "cuadrilla |de 8",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 15,
+     "y": 94,
+     "tam": 26,
+     "cara": "neutro",
+     "gorro": "casco",
+     "ropa": 1,
+     "cambia": {
+      "en": [
+       2,
+       "3"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 38,
+     "y": 94,
+     "tam": 26,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "piel": 1,
+     "en": [
+      0,
+      "cuadrilla"
+     ],
+     "cambia": {
+      "en": [
+       2,
+       "3"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 61,
+     "y": 94,
+     "tam": 26,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "piel": 2,
+     "en": [
+      0,
+      "8"
+     ],
+     "cambia": {
+      "en": [
+       2,
+       "3"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 84,
+     "y": 94,
+     "tam": 26,
+     "cara": "neutro",
+     "gorro": "casco",
+     "ropa": 4,
+     "piel": 3,
+     "en": [
+      1,
+      "van"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "3 de 8",
+     "x": 50,
+     "y": 45,
+     "tam": 12,
+     "color": "principal",
+     "en": [
+      2,
+      "3"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 84,
+     "y": 28,
+     "en": [
+      3,
+      "sobrevive"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    4
+   ],
+   "capitulo": "sin trabajar",
+   "contador": "sin sueldo |por meses",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "casco",
+     "cambia": {
+      "en": [
+       4,
+       "meses"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 42,
+     "tam": 30,
+     "etiqueta": "SIN SUELDO",
+     "en": [
+      4,
+      "meses"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Cuál es la frase?",
+     "piensa": true,
+     "cola": 1,
+     "x": 28,
+     "y": 22,
+     "en": [
+      5,
+      "frase"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    7
+   ],
+   "capitulo": "el problema",
+   "filas": [
+    "SIN",
+    "SUELDO"
+   ],
+   "en": [
+    7,
+    "vivir"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    8
+   ],
+   "capitulo": "sobrevivientes",
+   "contador": "vivos |más de 18 millones",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "cifra",
+     "contar": true,
+     "valor": 18,
+     "prefijo": "",
+     "x": 50,
+     "y": 47,
+     "tam": 13,
+     "color": "principal",
+     "etiqueta": "millones",
+     "en": [
+      8
+     ],
+     "hasta": [
+      8,
+      "millones"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "EN ESTADOS UNIDOS",
+     "x": 50,
+     "y": 22,
+     "color": "tinta",
+     "en": [
+      9,
+      "Estados"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 94,
+     "tam": 26,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 1,
+     "en": [
+      9,
+      "sobrevivientes"
+     ],
+     "cambia": {
+      "en": [
+       10,
+       "tratamiento"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 26,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "ropa": 3,
+     "piel": 2,
+     "en": [
+      9,
+      "Estados"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 75,
+     "y": 94,
+     "tam": 26,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 4,
+     "piel": 1,
+     "en": [
+      10,
+      "Gente"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    11
+   ],
+   "capitulo": "lo que nadie dice",
+   "contador": "la casa |sigue gastando",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       12,
+       "nadie"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "Ya no tengo la fuerza de antes",
+     "piensa": false,
+     "cola": 1,
+     "x": 50,
+     "y": 22,
+     "en": [
+      11,
+      "fuerza"
+     ],
+     "sale": [
+      13,
+      "renta"
+     ]
+    },
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 6,
+     "tam": 82,
+     "titulo": "Lo que llega igual",
+     "en": [
+      13
+     ],
+     "renglones": [
+      {
+       "texto": "La renta",
+       "valor": "¡llega!",
+       "en": [
+        13,
+        "renta"
+       ]
+      },
+      {
+       "texto": "Los biles",
+       "valor": "¡llegan!",
+       "en": [
+        13,
+        "biles"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       13,
+       "igual"
+      ],
+      "texto": "¡OJO!"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "más adelante",
+   "contador": "vivos |26 millones",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "grafica",
+     "x": 50,
+     "y": 85,
+     "inicio": 18,
+     "final": 26,
+     "barras": 9,
+     "desdeTexto": "HOY",
+     "hastaTexto": "DESPUÉS",
+     "etiqueta": "millones vivos",
+     "en": [
+      15,
+      "espera"
+     ],
+     "hasta": [
+      16,
+      "sobrevivientes"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    17
+   ],
+   "capitulo": "la salida",
+   "contador": "[IUL] |en vida",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 2,
+     "cambia": {
+      "en": [
+       19,
+       "frase"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "texto",
+     "texto": "IUL: seguro de vida indexado",
+     "x": 50,
+     "y": 14,
+     "color": "tinta",
+     "en": [
+      17,
+      "IUL"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 78,
+     "y": 64,
+     "tam": 26,
+     "en": [
+      18,
+      "enfermas"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "BENEFICIOS EN VIDA",
+     "x": 50,
+     "y": 40,
+     "tam": 6,
+     "color": "principal",
+     "en": [
+      20,
+      "beneficios"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "cómo funciona",
+   "contador": "usas |en vida",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "p",
+     "que": "persona",
+     "x": 25,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       24,
+       "vivo"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 72,
+     "y": 34,
+     "tam": 28,
+     "en": [
+      21,
+      "enfermedad"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "crónica, crítica o terminal",
+     "x": 72,
+     "y": 62,
+     "color": "tinta",
+     "en": [
+      21,
+      "crónica"
+     ]
+    },
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 25,
+     "y": 36,
+     "tam": 22,
+     "etiqueta": "BENEFICIO",
+     "en": [
+      23,
+      "beneficio"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "c",
+     "a": "p",
+     "en": [
+      23,
+      "usar"
+     ],
+     "hasta": [
+      24,
+      "vivo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    25
+   ],
+   "capitulo": "tu casa",
+   "contador": "casa |en pie",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "EN VIDA",
+    "etiqueta": "cuando lo necesitas",
+    "en": [
+     25,
+     "Así"
+    ]
+   },
+   "cae": {
+    "objeto": "casa",
+    "letrero": "EN PIE",
+    "en": [
+     25,
+     "casa"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "qué preguntar",
+   "contador": "revisa |tu póliza",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 12,
+     "en": [
+      27,
+      "Depende"
+     ],
+     "items": [
+      {
+       "texto": "Qué diagnósticos cubre",
+       "en": [
+        28,
+        "diagnósticos"
+       ]
+      },
+      {
+       "texto": "Cuánto se descuenta a tu familia",
+       "en": [
+        29,
+        "descuenta"
+       ]
+      },
+      {
+       "texto": "No sustituye tu seguro médico",
+       "en": [
+        30,
+        "seguro"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "en": [
+      28,
+      "Pregunta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    31
+   ],
+   "capitulo": "piso cero",
+   "contador": "crece |hasta 10%",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "x": 50,
+     "y": 14,
+     "color": "verde",
+     "en": [
+      32,
+      "piso"
+     ]
+    },
+    {
+     "que": "grafica",
+     "x": 50,
+     "y": 88,
+     "tam": 70,
+     "inicio": 5,
+     "final": 20,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "AÑOS",
+     "etiqueta": "hasta 10% al año",
+     "en": [
+      31,
+      "crece"
+     ],
+     "hasta": [
+      33,
+      "caída"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    35
+   ],
+   "capitulo": "tu link",
+   "contador": "link |en biografía",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí está tu link",
+     "x": 28,
+     "y": 48
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "x": 72,
+     "y": 28,
+     "color": "principal",
+     "en": [
+      36,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      36,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 72,
+     "tam": 28,
+     "en": [
+      38,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    39
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    39,
+    "Sígueme"
+   ],
+   "compartir": [
+    40,
+    "compártelo"
+   ]
+  }
+ ]
+}

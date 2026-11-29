@@ -1,0 +1,114 @@
+{
+ "titulo": "Sin plan en el trabajo: nadie aparta tu retiro",
+ "angulo": "Casi nadie sabe que ahorrar para el retiro no depende de ti sino de si tu patrón ofrece un plan, y en empresas chicas (donde trabaja mucho hispano) la mayoría no lo ofrece; el plan lo tienes que abrir tú.",
+ "explicacion": "Un plan de retiro en el trabajo (como el 401(k)) lo ofrece el patrón, no el gobierno. Más de la mitad de los trabajadores hispanos no tiene acceso a uno: AARP dice 63% y EIG dice 66%. En empresas chicas es peor: unas 78% de las que tienen menos de 10 empleados no ofrecen plan. Sin plan, nadie te descuenta nada del cheque, y el ahorro no pasa solo. La salida es abrir tú tu propio ahorro, y el IUL es una opción: crece hasta un 10% al año, con piso cero. Ejemplo: $200 al mes (o $2,400 al año) desde los 30 hasta los 60 pueden llegar a $434,264.22 a un 10% anual. Tú pondrías $72,000 y lo demás sería crecimiento.",
+ "datos": [
+  {
+   "dato": "Porcentaje de trabajadores hispanos sin acceso a un plan de retiro en el trabajo (AARP, informe de diciembre 2024)",
+   "valor": 63,
+   "unidad": "%",
+   "fuente": "https://www.aarp.org/money/retirement/latino-retirement-questions-answered/"
+  },
+  {
+   "dato": "Porcentaje de trabajadores hispanos sin acceso a un plan en el trabajo (EIG, datos del Census SIPP)",
+   "valor": 66,
+   "unidad": "%",
+   "fuente": "https://eig.org/retirement-fast-facts/"
+  },
+  {
+   "dato": "Porcentaje de empleados en empresas de menos de 10 trabajadores que no tienen plan (AARP)",
+   "valor": 78,
+   "unidad": "%",
+   "fuente": "https://docs.house.gov/meetings/ED/ED02/20260107/118793/HHRG-119-ED02-20260107-SD002.pdf"
+  },
+  {
+   "dato": "Acceso a beneficios de retiro en empresas privadas con menos de 100 empleados (BLS, marzo 2025)",
+   "valor": 59,
+   "unidad": "%",
+   "fuente": "https://www.planadviser.com/bls-tracks-small-changes-in-retirement-benefits-access/"
+  },
+  {
+   "dato": "Acceso a beneficios de retiro en empresas privadas con 500 empleados o más (BLS, marzo 2025)",
+   "valor": 90,
+   "unidad": "%",
+   "fuente": "https://www.planadviser.com/bls-tracks-small-changes-in-retirement-benefits-access/"
+  },
+  {
+   "dato": "Trabajadores hispanos que reciben aporte o match del patrón a un plan (Census SIPP, vía 401k Specialist)",
+   "valor": 33,
+   "unidad": "%",
+   "fuente": "https://401kspecialistmag.com/4-in-10-working-americans-lack-retirement-plan-access-census-bureau-data-shows/"
+  },
+  {
+   "dato": "Solo 24% de los adultos hispanos no jubilados cree que va bien encaminado para su retiro (AARP)",
+   "valor": 24,
+   "unidad": "%",
+   "fuente": "https://www.aarp.org/money/retirement/latino-retirement-questions-answered/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Aporte anual: $200 al mes por 12 meses",
+   "expresion": "200*12",
+   "resultado": 2400
+  },
+  {
+   "descripcion": "Total que pones de tu bolsillo de los 30 a los 60 (30 años)",
+   "expresion": "2400*30",
+   "resultado": 72000
+  },
+  {
+   "descripcion": "Dinero acumulado a los 60 si empiezas a los 30, con aporte de $2,400 al inicio de cada año y 10% anual (máximo, no garantizado)",
+   "expresion": "round(2400*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 434264.22
+  },
+  {
+   "descripcion": "Parte que es crecimiento (acumulado menos lo que aportaste)",
+   "expresion": "round(2400*((1.1**30-1)/0.1)*1.1-72000,2)",
+   "resultado": 362264.22
+  }
+ ],
+ "consejo": "Pregunta en tu trabajo: «¿hay plan de retiro y el patrón pone algo?». Si no hay, no esperes a que alguien lo aparte por ti. Abre tú tu propio ahorro y pon un monto fijo desde el día que te pagan, aunque empieces con poco. Una opción es el IUL: crece hasta un 10% al año con piso cero, y el dinero que se junta no tiene tope. Habla con un agente con licencia para ver cuánto te cuesta y qué te conviene.",
+ "que_no_decir": [
+  "No decir que el 10% está garantizado: es el máximo de un año. El piso es cero y algunos años puede crecer menos.",
+  "No decir que la mitad exacta es la cifra oficial: según el estudio es entre 55% y 66%. Decir «más de la mitad».",
+  "No decir que el IUL es una inversión en bolsa ni que es el mejor plan para todos.",
+  "No decir que con $200 al mes te retiras rico ni prometer el resultado de $434,264.22: es una proyección a 10% todos los años.",
+  "No decir que el patrón está haciendo algo ilegal: la ley no obliga a las empresas privadas a ofrecer un plan.",
+  "No comparar empezar a los 30 contra empezar más tarde: ese tema ya está en videos hechos (FF-006, FF-079).",
+  "No repetir el tema del Seguro Social, pues ya hay varios videos hechos (FF-008, FF-038, FF-092, FF-098)."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "comenta",
+ "idea": "La mitad de los trabajadores hispanos no tiene ningún plan de retiro en su trabajo.",
+ "gancho_pedido": "La mitad de los trabajadores hispanos no tiene ningún plan de retiro en su trabajo.",
+ "ganchos_recientes": [
+  "Un funeral con entierro en Estados Unidos / pasa de $8,000, sin contar el terreno. / Y el terreno lo cobra otro negocio. / Al final te digo el papel",
+  "Si un día tu cuerpo ya no aguanta, / el Seguro Social le dice «no» a la mayoría. / Y si dejas pasar el plazo para apelar, / empiezas de cero.",
+  "Necesitas diez años de trabajo reportado / para cobrar el Seguro Social. / Los años en efectivo no cuentan. / Al final te digo cuántos dólares",
+  "Tu seguro de vida del trabajo / se acaba el día que renuncias. / Y casi nadie te avisa. / Al final te digo las tres preguntas",
+  "Si te lastimas en la obra, / el Seguro Social tarda más de 6 meses / solo en decirte sí o no. / Y el cheque que llega ronda $1,600.",
+  "Para 2033, tu cheque del Seguro Social / podría pagar solo 77% de lo prometido. / No desaparece. Se recorta. / Y esa parte que falta, te toca a ti.",
+  "¿Cuántos años aguanta tu familia / si mañana tú faltas? / El seguro del patrón paga un año. / Tu familia necesita diez.",
+  "Si te pagan en efectivo, / tu protección por incapacidad se está venciendo. / Y el Seguro Social nunca te avisa. / Al final te digo dónde ver tus créditos, gratis."
+ ]
+}

@@ -1,0 +1,605 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: promedio de unos $21,800 por póliza encontrada por el buscador gratis; el IUL crece hasta un 10% al año, con piso cero. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 5,
+  "fondo": "rayas",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "seguro olvidado",
+   "contador": "seguro |sin cobrar",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Seguro de vida",
+     "en": [
+      0
+     ],
+     "renglones": [
+      {
+       "texto": "Compañía",
+       "valor": "¿?",
+       "en": [
+        0,
+        "seguros"
+       ]
+      },
+      {
+       "texto": "Monto",
+       "valor": "¿?",
+       "en": [
+        1,
+        "familia"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       1,
+       "existían"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      2,
+      "tuyo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "la hoja",
+   "contador": "hoja |4 datos",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "cifra",
+     "texto": "4",
+     "x": 50,
+     "y": 38,
+     "tam": 16,
+     "color": "principal",
+     "etiqueta": "datos en la hoja"
+    },
+    {
+     "que": "persona",
+     "x": 80,
+     "y": 95,
+     "tam": 26,
+     "cara": "neutro",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "TU ESPOSA",
+     "en": [
+      4,
+      "esposa"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "SEGURO",
+    "OLVIDO"
+   ],
+   "en": [
+    5,
+    "seguro"
+   ],
+   "entrada": "cuadritos"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "el buscador",
+   "contador": "buscador |gratis",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 6,
+     "tam": 82,
+     "titulo": "Buscador gratis",
+     "en": [
+      6
+     ],
+     "renglones": [
+      {
+       "texto": "Costo",
+       "valor": "$0",
+       "en": [
+        6,
+        "gratis"
+       ]
+      },
+      {
+       "texto": "Pólizas encontradas",
+       "valor": "780,000",
+       "en": [
+        8,
+        "780,000"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 50,
+     "y": 78,
+     "tam": 30,
+     "en": [
+      7,
+      "familias"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    10
+   ],
+   "capitulo": "por póliza",
+   "contador": "promedio |$21,800",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "$21,800",
+    "etiqueta": "por póliza",
+    "en": [
+     10,
+     "21,800"
+    ]
+   },
+   "cae": {
+    "objeto": "billete",
+    "letrero": "OLVIDADO",
+    "en": [
+     11,
+     "cobrando"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    12
+   ],
+   "capitulo": "la encuesta",
+   "contador": "encuesta |beneficiarios",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 20,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "sombrero",
+     "ropa": 1,
+     "piel": 2,
+     "etiqueta": "BENEFICIARIO"
+    },
+    {
+     "que": "cifra",
+     "texto": "1 de 4",
+     "x": 68,
+     "y": 32,
+     "tam": 9,
+     "color": "principal",
+     "etiqueta": "sabe el monto",
+     "en": [
+      13,
+      "1"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "1 de 3",
+     "x": 68,
+     "y": 62,
+     "tam": 9,
+     "color": "gris",
+     "etiqueta": "sabe compañía",
+     "en": [
+      14,
+      "1"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    16
+   ],
+   "capitulo": "el cajón",
+   "contador": "papeles |¿de quién?",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 72,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "TU ESPOSA"
+    },
+    {
+     "que": "globo",
+     "texto": "¿De quién es el seguro?",
+     "piensa": true,
+     "cola": -1,
+     "x": 68,
+     "y": 24,
+     "en": [
+      17,
+      "quién"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 28,
+     "y": 58,
+     "tam": 28,
+     "etiqueta": "ESPERANDO",
+     "en": [
+      18,
+      "esperando"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    19
+   ],
+   "capitulo": "protección",
+   "contador": "si faltas |tu familia",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 50,
+     "y": 50,
+     "tam": 44,
+     "en": [
+      19
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "PROTEGIDA",
+     "color": "verde",
+     "x": 50,
+     "y": 50,
+     "en": [
+      20,
+      "tiene"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "el IUL",
+   "contador": "crece |hasta 10%",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 100,
+     "final": 180,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON EL TIEMPO",
+     "etiqueta": "hasta 10% al año",
+     "x": 50,
+     "y": 86,
+     "en": [
+      21
+     ],
+     "hasta": [
+      23,
+      "cae"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "color": "verde",
+     "x": 50,
+     "y": 14,
+     "tam": 6,
+     "en": [
+      23,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    24
+   ],
+   "capitulo": "beneficiario",
+   "contador": "paso |beneficiario",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 93,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "persona",
+     "x": 76,
+     "y": 93,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "TU ESPOSA",
+     "en": [
+      24,
+      "cobra"
+     ],
+     "cambia": {
+      "en": [
+       25,
+       "sepa"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "Eres mi beneficiaria",
+     "cola": 1,
+     "x": 24,
+     "y": 13,
+     "en": [
+      25,
+      "beneficiario"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué seguro?",
+     "piensa": true,
+     "cola": -1,
+     "x": 78,
+     "y": 32,
+     "en": [
+      24,
+      "solo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    26
+   ],
+   "capitulo": "la hoja",
+   "contador": "hoja |4 datos",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 12,
+     "en": [
+      26
+     ],
+     "items": [
+      {
+       "texto": "Nombre de la compañía",
+       "en": [
+        27,
+        "compañía"
+       ]
+      },
+      {
+       "texto": "Número de póliza",
+       "en": [
+        28,
+        "póliza"
+       ]
+      },
+      {
+       "texto": "El monto",
+       "en": [
+        29,
+        "monto"
+       ]
+      },
+      {
+       "texto": "Teléfono del agente",
+       "en": [
+        29,
+        "teléfono"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "qué hacer",
+   "contador": "guárdala |a la vista",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 20,
+     "y": 93,
+     "tam": 32,
+     "cara": "feliz",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "TU ESPOSA"
+    },
+    {
+     "que": "check",
+     "x": 42,
+     "y": 70,
+     "en": [
+      30,
+      "encuentre"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "BUSCADOR GRATIS",
+     "color": "verde",
+     "x": 72,
+     "y": 20,
+     "tam": 5,
+     "en": [
+      32,
+      "buscador"
+     ]
+    },
+    {
+     "id": "bil",
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 72,
+     "y": 58,
+     "tam": 24,
+     "etiqueta": "COBRO",
+     "en": [
+      33,
+      "nunca"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "bil",
+     "en": [
+      33,
+      "pagues"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    34
+   ],
+   "capitulo": "tu familia",
+   "contador": "link |biografía",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí está tu link",
+     "x": 27,
+     "y": 48,
+     "en": [
+      34
+     ]
+    },
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 58,
+     "tam": 32,
+     "en": [
+      34
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "fam",
+     "en": [
+      35,
+      "link"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    38
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    38,
+    "Sígueme"
+   ],
+   "compartir": [
+    39,
+    "compártelo"
+   ]
+  }
+ ]
+}

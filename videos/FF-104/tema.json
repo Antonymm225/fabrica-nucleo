@@ -1,0 +1,91 @@
+{
+ "titulo": "Seguro de vida: sin corte",
+ "angulo": "Todo lo que dejas sin papeles se atora hasta 20 meses en la corte, pero el seguro de vida con beneficiario nombrado va directo a quien tú escribiste.",
+ "explicacion": "Cuando alguien falta, lo que está solo a su nombre (cuenta del banco, troca, a veces la casa) puede pasar por un proceso en la corte llamado probate. En promedio dura unos 20 meses, y puede ir de 6 a 24. Solo 2% de la gente sabe eso. El seguro de vida con beneficiario nombrado normalmente no pasa por ahí: se le paga directo a la persona que tú escribiste. Ese papel con un nombre vale más que mil palabras dichas a la familia.",
+ "datos": [
+  {
+   "dato": "Duración promedio del probate en EE.UU. (en meses)",
+   "valor": 20,
+   "unidad": "meses",
+   "fuente": "https://trustandwill.com/learn/what-americans-dont-know-about-probate-court-key-stats"
+  },
+  {
+   "dato": "Límite inferior típico de duración del probate",
+   "valor": 6,
+   "unidad": "meses",
+   "fuente": "https://trustandwill.com/learn/what-americans-dont-know-about-probate-court-key-stats"
+  },
+  {
+   "dato": "Límite superior típico de duración del probate",
+   "valor": 24,
+   "unidad": "meses",
+   "fuente": "https://trustandwill.com/learn/what-americans-dont-know-about-probate-court-key-stats"
+  },
+  {
+   "dato": "Porcentaje de estadounidenses que sabía que el probate dura 20 meses en promedio (encuesta de 1,000 personas, de una empresa que vende testamentos)",
+   "valor": 2,
+   "unidad": "%",
+   "fuente": "https://trustandwill.com/learn/what-americans-dont-know-about-probate-court-key-stats"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Los 20 meses promedio del probate, en años",
+   "expresion": "round(20/12,2)",
+   "resultado": 1.67
+  },
+  {
+   "descripcion": "Ejemplo hipotético: una casa que gasta $4,000 al mes, durante 20 meses de espera (no es dato de fuente, es ilustración)",
+   "expresion": "4000*20",
+   "resultado": 80000
+  },
+  {
+   "descripcion": "Ejemplo hipotético: los mismos $4,000 al mes durante el mínimo de 6 meses",
+   "expresion": "4000*6",
+   "resultado": 24000
+  },
+  {
+   "descripcion": "Ejemplo hipotético: los mismos $4,000 al mes durante el máximo de 24 meses",
+   "expresion": "4000*24",
+   "resultado": 96000
+  }
+ ],
+ "consejo": "Revisa quién está nombrado como beneficiario en tu seguro de vida. Si no hay nadie, o aparece una ex pareja o 'mi estate', cámbialo hoy. Nombra también a un beneficiario de respaldo. Si tus hijos son menores, pregunta cómo nombrar a un adulto que administre el dinero para ellos, porque un menor no puede cobrar directo. Si tu familia depende de lo que mandas a otro país, pon ahí el nombre de quien lo recibe. Pide una cotización del IUL y verifica los detalles con el agente.",
+ "que_no_decir": [
+  "Que el seguro de vida nunca pasa por la corte. Si el beneficiario es 'tu estate' o no hay beneficiario vivo, sí puede pasar por probate.",
+  "Que el pago es inmediato o en X días. No tengo ese dato verificado.",
+  "Que el probate siempre dura 20 meses. Es un promedio, y varía de 6 a 24 meses según el estado y el caso.",
+  "Que con el seguro ya no necesitas testamento ni abogado.",
+  "Que el probate cuesta un porcentaje fijo de la casa. No lo pude confirmar.",
+  "Que el dato de 20 meses viene de una fuente oficial. Viene de Trust & Will, una empresa que vende testamentos.",
+  "Los $80,000, $24,000 y $96,000 son un ejemplo hipotético de gastos de $4,000 al mes, no un dato de la fuente. Decirlo así en el video.",
+  "Cifras de crecimiento o de cuánto se junta en el IUL, y comparaciones con el retiro."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "El seguro de vida no pasa por la corte: va directo a quien tú nombraste.",
+ "gancho_pedido": "El seguro de vida no pasa por la corte: va directo a quien tú nombraste.",
+ "ganchos_recientes": [
+  "Tu seguro de vida del trabajo / se acaba el día que renuncias. / Y casi nadie te avisa. / Al final te digo las tres preguntas",
+  "Si te lastimas en la obra, / el Seguro Social tarda más de 6 meses / solo en decirte sí o no. / Y el cheque que llega ronda $1,600.",
+  "Para 2033, tu cheque del Seguro Social / podría pagar solo 77% de lo prometido. / No desaparece. Se recorta. / Y esa parte que falta, te toca a ti.",
+  "¿Cuántos años aguanta tu familia / si mañana tú faltas? / El seguro del patrón paga un año. / Tu familia necesita diez.",
+  "Si te pagan en efectivo, / tu protección por incapacidad se está venciendo. / Y el Seguro Social nunca te avisa. / Al final te digo dónde ver tus créditos, gratis.",
+  "Más de la mitad de los hispanos / no tiene ningún plan de retiro en el trabajo. / Y casi nadie te lo dice. / Al final te digo la pregunta exacta",
+  "El dinero de un seguro de vida / llega a tu familia sin impuesto sobre la renta. / El de tu cuenta de retiro tradicional, sí paga. / Y todo depende de un papel sencillo.",
+  "¿Cuántos de tu cuadrilla de 8 / van a tener cáncer en su vida? / 3. Casi 4 de cada 10. / Y la mayoría lo sobrevive."
+ ]
+}

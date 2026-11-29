@@ -1,0 +1,51 @@
+# FF-106 · Finanzas Familiares · EST-01 · La pensión que ya no existe
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Porcentaje de trabajadores del sector privado con acceso a un plan de pensión de por vida (beneficio definido), 2025 = 14 % · https://www.asppa-net.org/news/2025/9/strong-private-sector-retirement-plan-coverage-says-bls/
+# Fuente: Porcentaje de trabajadores privados con acceso a un plan tipo 401(k) (contribución definida), 2025 = 70 % · https://www.asppa-net.org/news/2025/9/strong-private-sector-retirement-plan-coverage-says-bls/
+# Fuente: Acceso a pensión de por vida en 2010 entre trabajadores privados = 20 % · https://www.bls.gov/spotlight/2024/celebrating-50-years-of-protected-retirement-plans/home.htm
+# Fuente: Trabajadores privados en ocupaciones de servicios con acceso a pensión de por vida (marzo 2023) = 5 % · https://www.bls.gov/spotlight/2024/celebrating-50-years-of-protected-retirement-plans/home.htm
+# Fuente: De los trabajadores con acceso a un 401(k) (67%), solo participa cerca de la mitad (marzo 2023) = 49 % · https://www.planadviser.com/db-dc-participant-access-update/
+# Fuente: Caída en la participación de trabajadores privados en pensiones de por vida desde 1979 hasta 2017 = 71 % · https://www.ebri.org/docs/default-source/ebri-press-release/pr-1244-retplansff-6jun19.pdf?sfvrsn=98a83f2f_4
+# Fuente: Porcentaje de trabajadores privados que participan en una pensión de por vida (2017) = 11 % · https://www.ebri.org/docs/default-source/ebri-press-release/pr-1244-retplansff-6jun19.pdf?sfvrsn=98a83f2f_4
+# Fuente: Trabajadores de tiempo parcial con acceso a un plan 401(k), contra 78% de los de tiempo completo (marzo 2025) = 43 % · https://www.bls.gov/charts/employee-benefits/percent-access-benefits-by-work-status.htm
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Tu papá pudo retirarse con *un cheque*
+de por vida, sin hacer *nada*.
+Hoy ese cheque *casi no existe*.
+Al final te digo cuánto pones tú,
+y cuánto pone *el tiempo* por ti.
+Se llama *el retiro sin pensión*.
+Antes, muchas empresas te pagaban *de por vida*.
+Hoy solo [14%|catorce por ciento] de trabajadores *privados*
+en Estados Unidos tienen *acceso* a una.
+Y en el *roofing* o la jardinería,
+muchas veces ni *un plan* te ofrecen.
+Pero aquí viene lo que *nadie* te dice.
+Aunque tu patrón ofrezca un *plan de retiro*,
+solo cerca de *la mitad* lo usa.
+Porque ahí tú decides si *ahorras*.
+Si no lo haces, el retiro no *se arma*.
+Y por tu cuenta, el retiro lo abres *tú*.
+Una opción es el [IUL|a yu el],
+un *seguro de vida indexado*.
+Es tuyo, y puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierdes* por esa caída.
+Tiene *piso cero*.
+Mira un ejemplo con [$3,000|tres mil dólares] al año.
+Si empiezas a los treinta años,
+a los sesenta podrías llegar a unos
+[$540,000|quinientos cuarenta mil dólares] para tu *retiro*.
+Ahora sí: tú pones [$90,000|noventa mil dólares] en treinta años.
+Lo demás, unos [$450,000|cuatrocientos cincuenta mil dólares],
+lo pone *el tiempo*.
+Depende de cuánto aportes y *cuándo empieces*.
+Comenta la palabra [IUL|a yu el]
+y te mando el *link*.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien aún espera su *pensión*.

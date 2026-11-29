@@ -1,0 +1,120 @@
+{
+ "titulo": "La pensión que ya no existe",
+ "angulo": "Tu papá o tu abuelo pudo contar con una pensión de por vida, pero hoy solo 14 de cada 100 trabajadores privados tienen acceso a una, y el retiro lo armas tú o no lo arma nadie.",
+ "explicacion": "Antes muchas empresas te pagaban una pensión de por vida, sin que tú hicieras nada. Hoy casi ninguna lo hace. Ahora el patrón, cuando ofrece algo, te ofrece una cuenta tipo 401(k) y tú decides si ahorras y cuánto. En oficios como el roofing o la jardinería, muchas veces ni eso hay. Si empiezas a los 30 con $250 al mes y el dinero crece al máximo del 10% anual, a los 60 puedes juntar más de $540,000. Tú habrías puesto solo $90,000.",
+ "datos": [
+  {
+   "dato": "Porcentaje de trabajadores del sector privado con acceso a un plan de pensión de por vida (beneficio definido), 2025",
+   "valor": 14,
+   "unidad": "%",
+   "fuente": "https://www.asppa-net.org/news/2025/9/strong-private-sector-retirement-plan-coverage-says-bls/"
+  },
+  {
+   "dato": "Porcentaje de trabajadores privados con acceso a un plan tipo 401(k) (contribución definida), 2025",
+   "valor": 70,
+   "unidad": "%",
+   "fuente": "https://www.asppa-net.org/news/2025/9/strong-private-sector-retirement-plan-coverage-says-bls/"
+  },
+  {
+   "dato": "Acceso a pensión de por vida en 2010 entre trabajadores privados",
+   "valor": 20,
+   "unidad": "%",
+   "fuente": "https://www.bls.gov/spotlight/2024/celebrating-50-years-of-protected-retirement-plans/home.htm"
+  },
+  {
+   "dato": "Trabajadores privados en ocupaciones de servicios con acceso a pensión de por vida (marzo 2023)",
+   "valor": 5,
+   "unidad": "%",
+   "fuente": "https://www.bls.gov/spotlight/2024/celebrating-50-years-of-protected-retirement-plans/home.htm"
+  },
+  {
+   "dato": "De los trabajadores con acceso a un 401(k) (67%), solo participa cerca de la mitad (marzo 2023)",
+   "valor": 49,
+   "unidad": "%",
+   "fuente": "https://www.planadviser.com/db-dc-participant-access-update/"
+  },
+  {
+   "dato": "Caída en la participación de trabajadores privados en pensiones de por vida desde 1979 hasta 2017",
+   "valor": 71,
+   "unidad": "%",
+   "fuente": "https://www.ebri.org/docs/default-source/ebri-press-release/pr-1244-retplansff-6jun19.pdf?sfvrsn=98a83f2f_4"
+  },
+  {
+   "dato": "Porcentaje de trabajadores privados que participan en una pensión de por vida (2017)",
+   "valor": 11,
+   "unidad": "%",
+   "fuente": "https://www.ebri.org/docs/default-source/ebri-press-release/pr-1244-retplansff-6jun19.pdf?sfvrsn=98a83f2f_4"
+  },
+  {
+   "dato": "Trabajadores de tiempo parcial con acceso a un plan 401(k), contra 78% de los de tiempo completo (marzo 2025)",
+   "valor": 43,
+   "unidad": "%",
+   "fuente": "https://www.bls.gov/charts/employee-benefits/percent-access-benefits-by-work-status.htm"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Aporte anual si pones $250 al mes",
+   "expresion": "250*12",
+   "resultado": 3000
+  },
+  {
+   "descripcion": "Total que pones de tu bolsillo de los 30 a los 60 (30 años)",
+   "expresion": "3000*30",
+   "resultado": 90000
+  },
+  {
+   "descripcion": "Dinero acumulado a los 60 con aporte de $3,000 al inicio de cada año, 10% anual, 30 años (máximo del IUL, no garantizado)",
+   "expresion": "round(3000*((1.1**30-1)/0.1)*1.1, 2)",
+   "resultado": 542830.27
+  },
+  {
+   "descripcion": "Crecimiento ganado por interés compuesto (acumulado menos lo aportado)",
+   "expresion": "round(3000*((1.1**30-1)/0.1)*1.1 - 90000, 2)",
+   "resultado": 452830.27
+  }
+ ],
+ "consejo": "Pregunta hoy en tu trabajo si hay plan de retiro. Si no hay, o si trabajas por tu cuenta, el retiro lo abres tú. Decide una cantidad fija al mes que no te duela, por ejemplo $250, y empieza este mes. Pide que un agente con licencia te muestre un seguro de vida indexado (IUL) con cifras reales: el costo, lo que crece, el piso de cero y que el 10% es el máximo de un año, no una promesa.",
+ "que_no_decir": [
+  "No prometas que ganarás 10% cada año: es el máximo de un año, y el piso es cero.",
+  "No digas que el Seguro Social desaparece o que no habrá nada: eso ya se explicó en otros videos y no es el tema aquí.",
+  "No digas que las pensiones desaparecieron por completo: 14% de los trabajadores privados todavía tiene acceso, y hay pensiones en el gobierno.",
+  "No compares con empezar tarde ni con la espera de 10 años: ese tema ya se hizo.",
+  "No digas que el 401(k) es malo: es una buena opción si tu patrón lo ofrece.",
+  "No hables de $542,830 como garantía: es una proyección con el máximo de 10% anual.",
+  "No des consejo fiscal ni de inversión personalizado."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "comenta",
+ "idea": "Las pensiones de por vida casi desaparecieron. Hoy el retiro lo armas tú.",
+ "gancho_pedido": "Las pensiones de por vida casi desaparecieron. Hoy el retiro lo armas tú.",
+ "ganchos_recientes": [
+  "Para 2033, tu cheque del Seguro Social / podría pagar solo 77% de lo prometido. / No desaparece. Se recorta. / Y esa parte que falta, te toca a ti.",
+  "¿Cuántos años aguanta tu familia / si mañana tú faltas? / El seguro del patrón paga un año. / Tu familia necesita diez.",
+  "Si te pagan en efectivo, / tu protección por incapacidad se está venciendo. / Y el Seguro Social nunca te avisa. / Al final te digo dónde ver tus créditos, gratis.",
+  "Más de la mitad de los hispanos / no tiene ningún plan de retiro en el trabajo. / Y casi nadie te lo dice. / Al final te digo la pregunta exacta",
+  "El dinero de un seguro de vida / llega a tu familia sin impuesto sobre la renta. / El de tu cuenta de retiro tradicional, sí paga. / Y todo depende de un papel sencillo.",
+  "¿Cuántos de tu cuadrilla de 8 / van a tener cáncer en su vida? / 3. Casi 4 de cada 10. / Y la mayoría lo sobrevive.",
+  "Si faltas mañana, tu familia puede esperar / 20 meses a que un juez decida. / Pero hay un papel que normalmente / se salta esa corte.",
+  "La mayoría sobrevive a su primer infarto. / Lo que no sobrevive es la cuenta de ahorros. / Y hay un mes donde te cobran doble. / Al final te digo el papel por escrito."
+ ]
+}

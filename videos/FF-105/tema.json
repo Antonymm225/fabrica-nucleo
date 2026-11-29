@@ -1,0 +1,105 @@
+{
+ "titulo": "La cuenta que no sobrevive al infarto",
+ "angulo": "Casi todos sobreviven al infarto, pero el tope de gastos del seguro médico se reinicia cada enero, así que un infarto en diciembre con terapia en enero te puede cobrar el tope dos veces, y 4 de cada 10 adultos no juntan $400 en efectivo.",
+ "explicacion": "Cada año en Estados Unidos hay unos 805,000 infartos, y la gran mayoría de la gente sale viva del hospital. Si tienes seguro médico del mercado, la ley pone un tope de lo que pagas al año: $9,200 para una persona en 2025. Pero ese tope se reinicia el 1 de enero. Si el infarto es en diciembre y la terapia y las medicinas siguen en enero, puedes pagar el tope dos veces. Y mientras tanto, 37% de los adultos no podría cubrir ni $400 de emergencia en efectivo. Sobrevives tú, pero la cuenta de ahorros no.",
+ "datos": [
+  {
+   "dato": "Infartos al año en Estados Unidos (aprox.)",
+   "valor": 805000,
+   "unidad": "infartos",
+   "fuente": "https://www.cdc.gov/heart-disease/data-research/facts-stats/index.html"
+  },
+  {
+   "dato": "Tope máximo de gastos de bolsillo al año, una persona, planes ACA 2025",
+   "valor": 9200,
+   "unidad": "$",
+   "fuente": "https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/"
+  },
+  {
+   "dato": "Tope máximo de gastos de bolsillo al año, familia, planes ACA 2025",
+   "valor": 18400,
+   "unidad": "$",
+   "fuente": "https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/"
+  },
+  {
+   "dato": "Adultos que cubrirían un gasto de emergencia de $400 con efectivo o su equivalente (Reserva Federal, encuesta SHED)",
+   "valor": 63,
+   "unidad": "%",
+   "fuente": "https://www.federalreserve.gov/publications/2024-economic-well-being-of-us-households-in-2023-dealing-with-unexpected-expenses.htm"
+  },
+  {
+   "dato": "Gasto de emergencia usado como referencia",
+   "valor": 400,
+   "unidad": "$",
+   "fuente": "https://www.federalreserve.gov/publications/2024-economic-well-being-of-us-households-in-2023-dealing-with-unexpected-expenses.htm"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Adultos que NO cubrirían $400 en efectivo (%)",
+   "expresion": "100-63",
+   "resultado": 37
+  },
+  {
+   "descripcion": "Cuántos de cada 10 adultos no cubren $400 (aprox.)",
+   "expresion": "round((100-63)/10,1)",
+   "resultado": 3.7
+  },
+  {
+   "descripcion": "Tope de una persona comparado con los $400 de emergencia (veces)",
+   "expresion": "round(9200/400,2)",
+   "resultado": 23.0
+  },
+  {
+   "descripcion": "Si el infarto es en diciembre y la terapia sigue en enero: tope pagado dos veces, una persona",
+   "expresion": "9200*2",
+   "resultado": 18400
+  },
+  {
+   "descripcion": "Ejemplo: semanas de sueldo que es el tope de $9,200 para quien gana $1,000 a la semana",
+   "expresion": "round(9200/1000,2)",
+   "resultado": 9.2
+  },
+  {
+   "descripcion": "Ejemplo: semanas de sueldo que son $18,400 para quien gana $1,000 a la semana",
+   "expresion": "round(18400/1000,2)",
+   "resultado": 18.4
+  }
+ ],
+ "consejo": "Antes de que pase nada, haz tres cosas. Uno: busca en tu plan médico cuánto es tu tope de gastos al año y en qué mes empieza a contar. Dos: arma un colchón chico, aunque sea por partes, para cubrir al menos ese tope. Tres: pregunta si una póliza de vida indexada (IUL) incluye el beneficio de enfermedad crónica, crítica o terminal, que te deja usar parte del dinero en vida. Pide por escrito qué enfermedades cubre, cuánto puedes usar y cómo se descuenta de lo que recibiría tu familia.",
+ "que_no_decir": [
+  "No decir que el IUL 'paga el infarto' ni que cubre las cuentas del hospital. El beneficio en vida depende de la póliza y de que cumplas sus condiciones.",
+  "No prometer que se aprueba el beneficio. Depende del diagnóstico y de los términos de la póliza.",
+  "No decir 'el 90% sobrevive' si no se confirma la cifra exacta de supervivencia en la fuente. Mejor decir 'la mayoría sobrevive'.",
+  "No decir que el tope de $9,200 aplica a todos. Aplica a planes del mercado ACA de 2025. Los planes del trabajo, Medicaid o quienes no tienen seguro son otro caso.",
+  "No dar proyecciones de crecimiento del IUL ni cifras de retiro en este video.",
+  "No repetir el ángulo de FF-043 (el seguro médico tiene tope y la renta no). El ángulo de este video es el reinicio del tope cada enero y la falta de colchón."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "La mayoría sobrevive a su primer infarto. Lo que no sobrevive es la cuenta de ahorros.",
+ "gancho_pedido": "La mayoría sobrevive a su primer infarto. Lo que no sobrevive es la cuenta de ahorros.",
+ "ganchos_recientes": [
+  "Si te lastimas en la obra, / el Seguro Social tarda más de 6 meses / solo en decirte sí o no. / Y el cheque que llega ronda $1,600.",
+  "Para 2033, tu cheque del Seguro Social / podría pagar solo 77% de lo prometido. / No desaparece. Se recorta. / Y esa parte que falta, te toca a ti.",
+  "¿Cuántos años aguanta tu familia / si mañana tú faltas? / El seguro del patrón paga un año. / Tu familia necesita diez.",
+  "Si te pagan en efectivo, / tu protección por incapacidad se está venciendo. / Y el Seguro Social nunca te avisa. / Al final te digo dónde ver tus créditos, gratis.",
+  "Más de la mitad de los hispanos / no tiene ningún plan de retiro en el trabajo. / Y casi nadie te lo dice. / Al final te digo la pregunta exacta",
+  "El dinero de un seguro de vida / llega a tu familia sin impuesto sobre la renta. / El de tu cuenta de retiro tradicional, sí paga. / Y todo depende de un papel sencillo.",
+  "¿Cuántos de tu cuadrilla de 8 / van a tener cáncer en su vida? / 3. Casi 4 de cada 10. / Y la mayoría lo sobrevive.",
+  "Si faltas mañana, tu familia puede esperar / 20 meses a que un juez decida. / Pero hay un papel que normalmente / se salta esa corte."
+ ]
+}

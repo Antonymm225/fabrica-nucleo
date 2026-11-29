@@ -1,0 +1,49 @@
+# FF-105 · Finanzas Familiares · EST-01 · La cuenta que no sobrevive al infarto
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Infartos al año en Estados Unidos (aprox.) = 805000 infartos · https://www.cdc.gov/heart-disease/data-research/facts-stats/index.html
+# Fuente: Tope máximo de gastos de bolsillo al año, una persona, planes ACA 2025 = 9200 $ · https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/
+# Fuente: Tope máximo de gastos de bolsillo al año, familia, planes ACA 2025 = 18400 $ · https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/
+# Fuente: Adultos que cubrirían un gasto de emergencia de $400 con efectivo o su equivalente (Reserva Federal, encuesta SHED) = 63 % · https://www.federalreserve.gov/publications/2024-economic-well-being-of-us-households-in-2023-dealing-with-unexpected-expenses.htm
+# Fuente: Gasto de emergencia usado como referencia = 400 $ · https://www.federalreserve.gov/publications/2024-economic-well-being-of-us-households-in-2023-dealing-with-unexpected-expenses.htm
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+La mayoría sobrevive a su *primer infarto*.
+Lo que no sobrevive es la *cuenta de ahorros*.
+Y hay un mes donde te cobran *doble*.
+Al final te digo el *papel* por escrito.
+Se llama el *reinicio de enero*.
+Cada año, en Estados Unidos,
+hay unos [805,000|ochocientos cinco mil] *infartos*.
+Y la mayoría sale *viva* del hospital.
+Si tienes seguro del *mercado*,
+la ley frena lo que *pagas* al año
+en [$9,200|nueve mil doscientos dólares] para una *persona*.
+Pero esa cuenta *se reinicia* el primero de enero.
+Si el infarto es en *diciembre*,
+y la terapia sigue en *enero*,
+pagas esa cuenta *dos veces*.
+Y lo peor: son [$18,400|dieciocho mil cuatrocientos dólares].
+Y casi [4|cuatro] de cada [10|diez] adultos
+no juntan [$400|cuatrocientos dólares] en *efectivo*.
+Sobrevives tú, pero tu *ahorro* no.
+Antes de que pase, haz *tres cosas*.
+Uno: busca en qué mes *se reinicia* tu plan.
+Dos: arma un *colchón* chico, por partes.
+Tres: conoce el [IUL|a yu el],
+un *seguro de vida indexado*.
+Si te da una enfermedad *crónica*, *crítica* o *terminal*,
+puedes usar parte del dinero *en vida*.
+Es *tuyo*, no del patrón.
+Puede crecer *hasta un* [10%|diez por ciento] al año,
+y tiene *piso cero*:
+si el mercado cae, *no pierde*.
+Ahora sí, el papel *por escrito*:
+qué enfermedades cubre, cuánto puedes usar,
+y cómo baja lo que recibe tu *familia*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien no tiene *colchón*.

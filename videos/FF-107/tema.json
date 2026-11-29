@@ -1,0 +1,130 @@
+{
+ "titulo": "El seguro que tu familia no sabía que tenía",
+ "angulo": "El seguro de vida no falla por no existir: falla porque la familia no sabe que existe, dónde está ni de qué compañía es, y ese dinero se queda esperando.",
+ "explicacion": "Cada año miles de familias en Estados Unidos no cobran un seguro de vida porque no saben que existe. La NAIC creó un buscador gratis, y desde 2016 ya conectó a familias con más de $16,900 millones en pólizas y anualidades olvidadas. Eso da unos $21,800 por cada póliza encontrada, y era dinero que nadie estaba cobrando. En una encuesta de la NAIC, solo 1 de cada 4 beneficiarios sabía el monto de la póliza, y menos de 1 de cada 3 sabía el nombre de la compañía. Un seguro solo protege si tu familia sabe que lo tiene.",
+ "datos": [
+  {
+   "dato": "Monto total de pólizas de seguro de vida y anualidades que el buscador gratuito de la NAIC ha conectado con familias desde noviembre de 2016, hasta julio de 2026 (según compañías participantes)",
+   "valor": 16991229586,
+   "unidad": "$",
+   "fuente": "https://content.naic.org/article/naic-life-insurance-policy-locator-tool-helps-match-consumers-more-16-billion-lost-and-unclaimed"
+  },
+  {
+   "dato": "Coincidencias (pólizas o anualidades encontradas) reportadas por las compañías, más de 780,000 hasta julio de 2026",
+   "valor": 780000,
+   "unidad": "pólizas",
+   "fuente": "https://content.naic.org/article/naic-life-insurance-policy-locator-tool-helps-match-consumers-more-16-billion-lost-and-unclaimed"
+  },
+  {
+   "dato": "Solicitudes de búsqueda recibidas por el buscador de la NAIC, más de 1.5 millones",
+   "valor": 1500000,
+   "unidad": "solicitudes",
+   "fuente": "https://content.naic.org/article/naic-life-insurance-policy-locator-tool-helps-match-consumers-more-16-billion-lost-and-unclaimed"
+  },
+  {
+   "dato": "Monto conectado a agosto de 2024 (para comparar con 2026)",
+   "valor": 10117434892,
+   "unidad": "$",
+   "fuente": "https://agencychecklists.com/2024/09/30/naic-life-insurance-policy-locator-connects-consumers-with-over-10-billion-in-unclaimed-benefits-72560/"
+  },
+  {
+   "dato": "Pólizas encontradas a agosto de 2024",
+   "valor": 460952,
+   "unidad": "pólizas",
+   "fuente": "https://agencychecklists.com/2024/09/30/naic-life-insurance-policy-locator-connects-consumers-with-over-10-billion-in-unclaimed-benefits-72560/"
+  },
+  {
+   "dato": "Beneficiarios encuestados que saben el monto de la póliza (encuesta NAIC, 2020, más de 1,000 consumidores)",
+   "valor": 25,
+   "unidad": "%",
+   "fuente": "https://insurancenewsnet.com/innarticle/millions-in-life-insurance-benefits-go-unclaimed-annually-naic"
+  },
+  {
+   "dato": "Beneficiarios encuestados que saben el nombre de la compañía de seguros",
+   "valor": 29,
+   "unidad": "%",
+   "fuente": "https://insurancenewsnet.com/innarticle/millions-in-life-insurance-benefits-go-unclaimed-annually-naic"
+  },
+  {
+   "dato": "Millennials (24 a 39 años) que no saben si son beneficiarios en la póliza de alguien",
+   "valor": 20,
+   "unidad": "%",
+   "fuente": "https://insurancenewsnet.com/innarticle/millions-in-life-insurance-benefits-go-unclaimed-annually-naic"
+  },
+  {
+   "dato": "Costo de buscar una póliza perdida con el buscador de la NAIC, MissingMoney.com y los sitios estatales de dinero no reclamado (gratis; nunca pagues a un 'buscador' que te cobre)",
+   "valor": 0,
+   "unidad": "$",
+   "fuente": "https://www.citizenslifegroup.com/find-lost-life-insurance-policy/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Promedio por póliza encontrada en el buscador de la NAIC (monto total entre pólizas encontradas)",
+   "expresion": "round(16991229586/780000,2)",
+   "resultado": 21783.63
+  },
+  {
+   "descripcion": "Dinero adicional conectado entre agosto de 2024 y julio de 2026",
+   "expresion": "16991229586-10117434892",
+   "resultado": 6873794694
+  },
+  {
+   "descripcion": "Pólizas adicionales encontradas entre agosto de 2024 y julio de 2026",
+   "expresion": "780000-460952",
+   "resultado": 319048
+  },
+  {
+   "descripcion": "Porcentaje de beneficiarios que NO sabe el monto de la póliza",
+   "expresion": "100-25",
+   "resultado": 75
+  },
+  {
+   "descripcion": "Porcentaje de beneficiarios que NO sabe el nombre de la compañía",
+   "expresion": "100-29",
+   "resultado": 71
+  },
+  {
+   "descripcion": "Búsquedas por cada póliza encontrada (1,500,000 solicitudes entre 780,000 coincidencias)",
+   "expresion": "round(1500000/780000,2)",
+   "resultado": 1.92
+  }
+ ],
+ "consejo": "Si compras un seguro de vida, incluido el IUL, haz tres cosas el mismo día. Primero, nombra beneficiario y un segundo beneficiario por si el primero falta. Segundo, haz una hoja con el nombre de la compañía, el número de póliza, el monto y el teléfono del agente, y guárdala donde tu esposa o tu familia la encuentre. Tercero, díselo en voz alta a tu pareja o a la persona de confianza. Si te toca buscar la póliza de alguien que falleció, usa gratis el buscador de la NAIC, MissingMoney.com y el sitio de dinero no reclamado de cada estado donde vivió. Nunca le pagues a alguien que te cobre por buscar.",
+ "que_no_decir": [
+  "No digas que 'hay $16,900 millones sin cobrar hoy': es lo que el buscador ya conectó con familias, no el total que sigue sin cobrar.",
+  "No prometas que el buscador siempre encuentra una póliza: solo busca en compañías participantes y a veces no hay nada.",
+  "No digas que el dinero se pierde para siempre: si nadie lo cobra, normalmente pasa al programa de dinero no reclamado del estado, donde se puede reclamar gratis.",
+  "No uses la cifra de 20% de millennials como si fuera de todos los hispanos o de la audiencia: es de una encuesta general de 2020.",
+  "No repitas cifras de otros videos: funeral de $8,300, $255 del Seguro Social, gastos de $6,440 al mes, o el 57% que sobreestima el precio del seguro.",
+  "No prometas que el IUL 'se cobra solo' o que la familia lo recibe automáticamente: necesita beneficiario nombrado y que la familia sepa que existe.",
+  "No calcules ni prometas cuánto se junta en el IUL."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "Hay millones de dólares en seguros de vida sin cobrar porque la familia no sabía que existían.",
+ "gancho_pedido": "Hay millones de dólares en seguros de vida sin cobrar porque la familia no sabía que existían.",
+ "ganchos_recientes": [
+  "¿Cuántos años aguanta tu familia / si mañana tú faltas? / El seguro del patrón paga un año. / Tu familia necesita diez.",
+  "Si te pagan en efectivo, / tu protección por incapacidad se está venciendo. / Y el Seguro Social nunca te avisa. / Al final te digo dónde ver tus créditos, gratis.",
+  "Más de la mitad de los hispanos / no tiene ningún plan de retiro en el trabajo. / Y casi nadie te lo dice. / Al final te digo la pregunta exacta",
+  "El dinero de un seguro de vida / llega a tu familia sin impuesto sobre la renta. / El de tu cuenta de retiro tradicional, sí paga. / Y todo depende de un papel sencillo.",
+  "¿Cuántos de tu cuadrilla de 8 / van a tener cáncer en su vida? / 3. Casi 4 de cada 10. / Y la mayoría lo sobrevive.",
+  "Si faltas mañana, tu familia puede esperar / 20 meses a que un juez decida. / Pero hay un papel que normalmente / se salta esa corte.",
+  "La mayoría sobrevive a su primer infarto. / Lo que no sobrevive es la cuenta de ahorros. / Y hay un mes donde te cobran doble. / Al final te digo el papel por escrito.",
+  "Tu papá pudo retirarse con un cheque / de por vida, sin hacer nada. / Hoy ese cheque casi no existe. / Al final te digo cuánto pones tú,"
+ ]
+}

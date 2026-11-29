@@ -1,0 +1,51 @@
+# FF-104 · Finanzas Familiares · EST-01 · Seguro de vida: sin corte
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Duración promedio del probate en EE.UU. (en meses) = 20 meses · https://trustandwill.com/learn/what-americans-dont-know-about-probate-court-key-stats
+# Fuente: Límite inferior típico de duración del probate = 6 meses · https://trustandwill.com/learn/what-americans-dont-know-about-probate-court-key-stats
+# Fuente: Límite superior típico de duración del probate = 24 meses · https://trustandwill.com/learn/what-americans-dont-know-about-probate-court-key-stats
+# Fuente: Porcentaje de estadounidenses que sabía que el probate dura 20 meses en promedio (encuesta de 1,000 personas, de una empresa que vende testamentos) = 2 % · https://trustandwill.com/learn/what-americans-dont-know-about-probate-court-key-stats
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Si faltas mañana, tu familia puede esperar
+[20|veinte] *meses* a que un juez decida.
+Pero hay un papel que normalmente
+*se salta* esa corte.
+Va directo a quien *tú nombraste*.
+Al final te digo las *tres cosas*
+que ese papel nunca debe decir.
+Se llama el *probate*.
+Lo que está solo a tu nombre,
+como tu *cuenta del banco*, tu troca,
+y a veces la casa, queda *atorado*.
+Es un promedio: va de [6|seis]
+a [24|veinticuatro] *meses*, según el estado.
+Según una empresa de testamentos,
+solo [2%|dos por ciento] de la gente lo sabe.
+Ejemplo: los gastos de tu *casa*
+en [20|veinte] meses pueden sumar [$80,000|ochenta mil dólares].
+Es un *ejemplo*, no un dato oficial.
+Pero los biles no esperan al *juez*.
+Y aquí viene lo que *nadie* te dice:
+un seguro de vida con *beneficiario*
+normalmente no pasa por esa corte.
+Se paga directo a quien *escribiste*.
+Uno es el [IUL|a yu el],
+un *seguro de vida indexado*.
+Es *tuyo*, y tú escribes quién cobra.
+Crece *hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde* por esa caída.
+Tiene *piso cero*.
+Ahora sí, las *tres cosas*
+que ese papel nunca debe decir:
+Primero, que esté *vacío*, sin nombre.
+Segundo, el nombre de una *ex pareja*.
+Tercero, escribir *mi estate*,
+y ahí sí puede volver a la *corte*.
+Revisa *hoy* quién es tu *beneficiario*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien no ha revisado su *beneficiario*.

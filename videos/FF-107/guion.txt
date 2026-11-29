@@ -1,0 +1,54 @@
+# FF-107 · Finanzas Familiares · EST-01 · El seguro que tu familia no sabía que tenía
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Monto total de pólizas de seguro de vida y anualidades que el buscador gratuito de la NAIC ha conectado con familias desde noviembre de 2016, hasta julio de 2026 (según compañías participantes) = 16991229586 $ · https://content.naic.org/article/naic-life-insurance-policy-locator-tool-helps-match-consumers-more-16-billion-lost-and-unclaimed
+# Fuente: Coincidencias (pólizas o anualidades encontradas) reportadas por las compañías, más de 780,000 hasta julio de 2026 = 780000 pólizas · https://content.naic.org/article/naic-life-insurance-policy-locator-tool-helps-match-consumers-more-16-billion-lost-and-unclaimed
+# Fuente: Solicitudes de búsqueda recibidas por el buscador de la NAIC, más de 1.5 millones = 1500000 solicitudes · https://content.naic.org/article/naic-life-insurance-policy-locator-tool-helps-match-consumers-more-16-billion-lost-and-unclaimed
+# Fuente: Monto conectado a agosto de 2024 (para comparar con 2026) = 10117434892 $ · https://agencychecklists.com/2024/09/30/naic-life-insurance-policy-locator-connects-consumers-with-over-10-billion-in-unclaimed-benefits-72560/
+# Fuente: Pólizas encontradas a agosto de 2024 = 460952 pólizas · https://agencychecklists.com/2024/09/30/naic-life-insurance-policy-locator-connects-consumers-with-over-10-billion-in-unclaimed-benefits-72560/
+# Fuente: Beneficiarios encuestados que saben el monto de la póliza (encuesta NAIC, 2020, más de 1,000 consumidores) = 25 % · https://insurancenewsnet.com/innarticle/millions-in-life-insurance-benefits-go-unclaimed-annually-naic
+# Fuente: Beneficiarios encuestados que saben el nombre de la compañía de seguros = 29 % · https://insurancenewsnet.com/innarticle/millions-in-life-insurance-benefits-go-unclaimed-annually-naic
+# Fuente: Millennials (24 a 39 años) que no saben si son beneficiarios en la póliza de alguien = 20 % · https://insurancenewsnet.com/innarticle/millions-in-life-insurance-benefits-go-unclaimed-annually-naic
+# Fuente: Costo de buscar una póliza perdida con el buscador de la NAIC, MissingMoney.com y los sitios estatales de dinero no reclamado (gratis; nunca pagues a un 'buscador' que te cobre) = 0 $ · https://www.citizenslifegroup.com/find-lost-life-insurance-policy/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Hay *seguros de vida* que nadie cobra
+porque la familia no sabía que *existían*.
+Y el tuyo puede ser el *siguiente*.
+Al final te digo los *cuatro datos*
+de la hoja que tu esposa tiene que *encontrar*.
+Se llama el *seguro olvidado*.
+Un buscador gratis en Estados Unidos
+ya conectó a familias con
+más de [780,000|setecientas ochenta mil] pólizas *olvidadas*.
+Cada una con *dinero* adentro.
+En promedio, unos [$21,800|veintiún mil ochocientos dólares] por *póliza*.
+Dinero que nadie estaba *cobrando*.
+Y esto es lo peor:
+solo [1 de cada 4|uno de cada cuatro] sabía el *monto*,
+y menos de [1 de cada 3|uno de cada tres]
+sabía el nombre de la *compañía*.
+Tu esposa busca papeles en el *cajón*.
+No sabe de quién es el *seguro*.
+Y el dinero se queda *esperando*.
+Un seguro solo *protege* a tu familia
+si tu familia sabe que lo *tiene*.
+Un [IUL|a yu el], un *seguro de vida indexado*,
+es tuyo y crece *hasta un* [10%|diez por ciento] al año,
+y si el mercado cae, tiene *piso cero*.
+Pero no se cobra solo.
+Necesita *beneficiario* y que tu familia sepa.
+Ahora sí, la hoja de *cuatro datos*:
+el nombre de la *compañía*,
+el número de *póliza*,
+el *monto* y el teléfono del *agente*.
+Guárdala donde tu esposa la *encuentre*.
+Si buscas la póliza de alguien que faltó,
+usa el buscador *gratis* de tu estado,
+y nunca le pagues a quien te *cobre*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien tiene un seguro *olvidado*.

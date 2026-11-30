@@ -1,0 +1,469 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: aportes de $2,400 al año durante treinta años, con crecimiento de hasta 10% al año. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 1,
+  "fondo": "cruces",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "la bolsa",
+   "contador": "bolsa |casi -20%",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 100,
+     "final": 81,
+     "barras": 8,
+     "desdeTexto": "ENERO",
+     "hastaTexto": "DICIEMBRE",
+     "etiqueta": "un año malo",
+     "en": [
+      0,
+      "Hace"
+     ],
+     "hasta": [
+      0,
+      "20%"
+     ],
+     "x": 50,
+     "y": 85
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    1
+   ],
+   "capitulo": "tu retiro",
+   "contador": "pregunta |siete palabras",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "en": [
+      1,
+      "Pero"
+     ],
+     "cambia": {
+      "en": [
+       2,
+       "depende"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "¿Y si mi retiro también cae?",
+     "piensa": true,
+     "cola": -1,
+     "x": 28,
+     "y": 22,
+     "en": [
+      2,
+      "depende"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 55,
+     "tam": 30,
+     "etiqueta": "TU RETIRO",
+     "en": [
+      2,
+      "tuyo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "la trampa",
+   "contador": "problema |año malo",
+   "filas": [
+    "CAIDA",
+    "BOLSA"
+   ],
+   "en": [
+    5,
+    "caída"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "el golpe",
+   "contador": "baja |$26,800",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "torre",
+     "x": 28,
+     "y": 95,
+     "tam": 52,
+     "valor": 130700,
+     "max": 130700,
+     "prefijo": "$",
+     "etiqueta": "ANTES",
+     "en": [
+      6,
+      "En"
+     ],
+     "hasta": [
+      7,
+      "130,700"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 72,
+     "y": 95,
+     "tam": 52,
+     "valor": 103900,
+     "max": 130700,
+     "prefijo": "$",
+     "color": "gris",
+     "etiqueta": "DESPUÉS",
+     "en": [
+      8,
+      "103,900"
+     ],
+     "hasta": [
+      8,
+      "año"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "el año malo",
+   "contador": "puede llegar |sin aviso",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 45,
+     "tam": 34,
+     "etiqueta": "AÑO MALO"
+    },
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "casco",
+     "ropa": 2,
+     "etiqueta": "TÚ",
+     "en": [
+      11,
+      "Puede"
+     ],
+     "cambia": {
+      "en": [
+       12,
+       "cansado"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "¿Y si cae justo ahora?",
+     "piensa": true,
+     "cola": -1,
+     "x": 28,
+     "y": 22,
+     "en": [
+      11,
+      "falta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "la salida",
+   "contador": "crece |hasta 10%",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 10,
+     "final": 100,
+     "barras": 10,
+     "desdeTexto": "HOY",
+     "hastaTexto": "TU RETIRO",
+     "etiqueta": "hasta 10% al año",
+     "en": [
+      13,
+      "Pero"
+     ],
+     "hasta": [
+      16,
+      "año"
+     ],
+     "x": 50,
+     "y": 85
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    17
+   ],
+   "capitulo": "piso cero",
+   "contador": "ese año |0%",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "cifra",
+     "texto": "0%",
+     "x": 50,
+     "y": 38,
+     "tam": 13,
+     "color": "verde",
+     "etiqueta": "no pierdes"
+    },
+    {
+     "que": "check",
+     "x": 50,
+     "y": 80,
+     "en": [
+      19,
+      "baja"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "tu ahorro",
+   "contador": "pones |$72,000",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "objeto",
+     "objeto": "alcancia",
+     "x": 72,
+     "y": 35,
+     "tam": 28,
+     "etiqueta": "LO QUE JUNTAS",
+     "en": [
+      20,
+      "juntaste"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "$72,000",
+     "x": 72,
+     "y": 75,
+     "tam": 9,
+     "en": [
+      21,
+      "72,000"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    23
+   ],
+   "capitulo": "tu retiro",
+   "contador": "podrías |$434,000",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "$434,000",
+    "etiqueta": "podrías llegar a",
+    "en": [
+     23,
+     "434,000"
+    ]
+   },
+   "cae": {
+    "objeto": "casa",
+    "letrero": "RETIRO",
+    "en": [
+     24,
+     "retiro"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    25
+   ],
+   "capitulo": "la pregunta",
+   "contador": "siete |palabras",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       27,
+       "Hazla"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 75,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 2,
+     "etiqueta": "TU AGENTE",
+     "en": [
+      25,
+      "Ahora"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué pasa con mi saldo si cae?",
+     "cola": 1,
+     "x": 25,
+     "y": 22,
+     "en": [
+      26,
+      "Qué"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    28
+   ],
+   "capitulo": "qué hacer",
+   "contador": "aplica |el link",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aplica aquí",
+     "x": 28,
+     "y": 50,
+     "en": [
+      28,
+      "Si"
+     ]
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "color": "principal",
+     "x": 72,
+     "y": 22,
+     "en": [
+      29,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      29,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 68,
+     "tam": 30,
+     "en": [
+      31,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    32
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    32,
+    "Sígueme"
+   ],
+   "compartir": [
+    33,
+    "compártelo"
+   ]
+  }
+ ]
+}

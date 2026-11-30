@@ -1,0 +1,115 @@
+{
+ "titulo": "El año que la bolsa cayó y tú no",
+ "angulo": "Cuando la bolsa cae casi 20%, quien tiene su retiro en ella pierde años de aportes en 12 meses, pero con piso cero ese año simplemente no pierdes.",
+ "explicacion": "En 2022 el S&P 500 cayó 19.4%, su peor año desde 2008. El saldo promedio de un 401(k) en Fidelity bajó de $130,700 a $103,900 en un año. Con un ahorro de $200 al mes desde los 30, a los 54 años podrías tener unos $233,633 en el escenario de 10%. Un año como 2022 en una cuenta atada a la bolsa te quitaría unos $45,325. Con piso cero, ese año el crédito es 0% y tu saldo no baja por el mercado. El año malo no te borra lo que ya juntaste.",
+ "datos": [
+  {
+   "dato": "Caída del S&P 500 en 2022 (sin dividendos)",
+   "valor": 19.4,
+   "unidad": "%",
+   "fuente": "https://finance.yahoo.com/news/stock-market-live-news-updates-december-30-2022-113654551.html"
+  },
+  {
+   "dato": "Caída del S&P 500 en 2022 incluyendo dividendos",
+   "valor": 18.1,
+   "unidad": "%",
+   "fuente": "https://www.ksl.com/article/50548249/sp-500-closes-out-dismal-year-with-worst-loss-since-2008"
+  },
+  {
+   "dato": "Saldo promedio 401(k) en Fidelity, fin de 2021",
+   "valor": 130700,
+   "unidad": "$",
+   "fuente": "https://www.shrm.org/topics-tools/news/benefits-compensation/401k-balances-plummeted-2022"
+  },
+  {
+   "dato": "Saldo promedio 401(k) en Fidelity, fin de 2022",
+   "valor": 103900,
+   "unidad": "$",
+   "fuente": "https://www.shrm.org/topics-tools/news/benefits-compensation/401k-balances-plummeted-2022"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Saldo a los 54 años: $2,400 al año desde los 30 (24 años), aporte al inicio de cada año, 10% anual",
+   "expresion": "round(2400*((1.1**24-1)/0.1)*1.1, 2)",
+   "resultado": 233632.94
+  },
+  {
+   "descripcion": "Lo que pierde ese saldo en un año como 2022 (-19.4%) si está atado a la bolsa",
+   "expresion": "round(233632.94*0.194, 2)",
+   "resultado": 45324.79
+  },
+  {
+   "descripcion": "Saldo que quedaría después de ese año malo en la bolsa",
+   "expresion": "round(233632.94*(1-0.194), 2)",
+   "resultado": 188308.15
+  },
+  {
+   "descripcion": "Lo que pierdes ese año con piso cero (crédito de 0%)",
+   "expresion": "round(233632.94*0, 2)",
+   "resultado": 0.0
+  },
+  {
+   "descripcion": "Total que habrías puesto de tu bolsa de los 30 a los 60 (30 años)",
+   "expresion": "2400*30",
+   "resultado": 72000
+  },
+  {
+   "descripcion": "Proyección a los 60 años con 10% anual, aporte al inicio de cada año",
+   "expresion": "round(2400*((1.1**30-1)/0.1)*1.1, 2)",
+   "resultado": 434264.22
+  },
+  {
+   "descripcion": "Caída promedio en dólares del 401(k) de Fidelity en 2022",
+   "expresion": "130700-103900",
+   "resultado": 26800
+  },
+  {
+   "descripcion": "Ejemplo simple: $100,000 con -19.4% en bolsa",
+   "expresion": "round(100000*(1-0.194), 2)",
+   "resultado": 80600.0
+  }
+ ],
+ "consejo": "Si tu retiro depende solo de la bolsa, pregúntate qué pasa si el año malo llega cuando ya te falta poco. Pide a un agente con licencia que te muestre una ilustración de un seguro de vida indexado con piso cero. Empieza con una cantidad que puedas sostener, por ejemplo $200 al mes, y pide ver los costos y los años de aportes.",
+ "que_no_decir": [
+  "Que el 10% está garantizado: es el máximo de un año, no una promesa.",
+  "Que el IUL no tiene ningún costo o cargo.",
+  "Que el piso cero significa que siempre ganas: significa que ese año el crédito del índice no baja de 0%.",
+  "Que $434,264 es lo que vas a tener seguro: es una proyección al máximo de 10% todos los años.",
+  "Que la bolsa es mala o que hay que salirse de ella.",
+  "Que el IUL sustituye el 401(k) o que invertir en bolsa es un error."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "En 2022 la bolsa cayó casi 20%. Con piso cero, ese año no pierdes.",
+ "gancho_pedido": "En 2022 la bolsa cayó casi 20%. Con piso cero, ese año no pierdes.",
+ "ganchos_recientes": [
+  "Hay seguros de vida que nadie cobra / porque la familia no sabía que existían. / Y el tuyo puede ser el siguiente. / Al final te digo los cuatro datos",
+  "El derrame cerebral no siempre mata. / Pero es de las primeras causas / de quedar sin poder trabajar. / Y la renta llega igual, cada mes.",
+  "Si sacas de tu plan de retiro por emergencia, / el IRS te cobra la multa igual. / Y en abril te llega otra cuenta. / Hay tres preguntas que casi nadie hace,",
+  "La mayoría cree que un seguro de vida / cuesta el triple de lo que cuesta. / Al final te digo la frase exacta / que le dices al agente para pedir el precio.",
+  "Los hispanos tenemos más diabetes / que casi cualquier otro grupo. / Pero lo que se ve hoy engaña: / en toda la vida, es más de la mitad.",
+  "En 2008, los que iban a retirarse / perdieron más de un tercio en un año. / Hay un número que casi nadie calcula. / Al final te digo cuánto tiene que subir",
+  "Somos de los que menos seguro de vida tenemos, / y de los que más trabajamos en riesgo. / Hay una cosa que tu familia / necesita encontrar en tu casa si faltas.",
+  "Con seguro médico y todo, / puedes pagar más de $9,000 / de tu bolsa en un solo año. / Hay una frase en tu plan"
+ ]
+}

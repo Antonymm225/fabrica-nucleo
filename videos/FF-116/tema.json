@@ -1,0 +1,123 @@
+{
+ "titulo": "Roofing: uno de los oficios más mortales",
+ "angulo": "Casi todos piensan que el techo es 'un trabajo peligroso, pero normal', y los números dicen que un roofer tiene unas 15 veces más riesgo de morir en el trabajo que el trabajador promedio.",
+ "explicacion": "En 2023, la tasa de muertes en el trabajo para roofers fue de 51.8 por cada 100,000 trabajadores de tiempo completo. Para todos los trabajadores fue de 3.5. Eso es casi 15 veces más. Si sumas 30 años de carrera, sale aproximadamente 1 roofer de cada 64. El BLS también registra que en las empresas de roofing, 96 de 120 muertes en 2024 fueron por caídas. Un seguro de vida de $500,000 a 20 años para un hombre sano de 35 años cuesta cerca de $343 al año, unos 94 centavos al día. La familia de quien trabaja en el techo es la que más necesita esa protección, y es la que menos la tiene.",
+ "datos": [
+  {
+   "dato": "Tasa de muertes en el trabajo de roofers en 2023, por cada 100,000 trabajadores de tiempo completo",
+   "valor": 51.8,
+   "unidad": "por 100,000",
+   "fuente": "https://www.victimslawyer.com/blog/the-deadliest-jobs-in-america/"
+  },
+  {
+   "dato": "Tasa de muertes en el trabajo de todos los trabajadores en 2023, por cada 100,000",
+   "valor": 3.5,
+   "unidad": "por 100,000",
+   "fuente": "https://www.victimslawyer.com/blog/the-deadliest-jobs-in-america/"
+  },
+  {
+   "dato": "Roofers muertos en el trabajo en 2023",
+   "valor": 113,
+   "unidad": "muertes",
+   "fuente": "https://www.victimslawyer.com/blog/the-deadliest-jobs-in-america/"
+  },
+  {
+   "dato": "Muertes en empresas de roofing en 2024 (BLS)",
+   "valor": 120,
+   "unidad": "muertes",
+   "fuente": "https://www.bls.gov/iif/fatal-injuries-tables/fatal-occupational-injuries-table-a-1-2024.htm"
+  },
+  {
+   "dato": "De esas, muertes por caídas, resbalones o tropiezos en 2024",
+   "valor": 96,
+   "unidad": "muertes",
+   "fuente": "https://www.bls.gov/iif/fatal-injuries-tables/fatal-occupational-injuries-table-a-1-2024.htm"
+  },
+  {
+   "dato": "Roofers fueron el 3er oficio más mortal en 2023 (después de loggers con 99 y pescadores comerciales con 87 por 100,000)",
+   "valor": 3,
+   "unidad": "lugar",
+   "fuente": "https://bluefieldsafety.com/2024/12/2023-bls-fatality-statistics-not-getting-worse/"
+  },
+  {
+   "dato": "Costo anual de un seguro de vida a término de $500,000 por 20 años, hombre sano de 35 años",
+   "valor": 343,
+   "unidad": "$",
+   "fuente": "https://www.insure.com/life-insurance/35-year-old-life-insurance-cost/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Cuántas veces más riesgo tiene un roofer que el trabajador promedio",
+   "expresion": "round(51.8/3.5, 2)",
+   "resultado": 14.8
+  },
+  {
+   "descripcion": "Porcentaje aproximado de roofers que morirían en 30 años de carrera (tasa anual x 30)",
+   "expresion": "round(51.8*30/100000*100, 2)",
+   "resultado": 1.55
+  },
+  {
+   "descripcion": "Aproximadamente 1 de cada cuántos roofers en 30 años",
+   "expresion": "round(100000/(51.8*30), 2)",
+   "resultado": 64.35
+  },
+  {
+   "descripcion": "Roofers que morirían de cada 1,000 en 30 años (aprox.)",
+   "expresion": "round(1000*51.8*30/100000, 2)",
+   "resultado": 15.54
+  },
+  {
+   "descripcion": "Porcentaje de muertes en roofing por caídas en 2024",
+   "expresion": "round(96/120*100, 2)",
+   "resultado": 80.0
+  },
+  {
+   "descripcion": "Costo del seguro por mes",
+   "expresion": "round(343/12, 2)",
+   "resultado": 28.58
+  },
+  {
+   "descripcion": "Costo del seguro por día",
+   "expresion": "round(343/365, 2)",
+   "resultado": 0.94
+  }
+ ],
+ "consejo": "Si trabajas en techos, o en cualquier oficio de altura, ya sabes que tu familia depende de ti. Ve a ver este mes cuánto seguro de vida tienes de verdad y de quién es: del patrón o tuyo. Pide una cotización de un seguro de vida tuyo, con beneficiario nombrado, que no se pierda si cambias de trabajo. Un IUL puede ser esa salida: protege a la familia si tú faltas, tiene piso cero y puede crecer hasta un 10% al año. Pide que te muestren el costo mensual por escrito.",
+ "que_no_decir": [
+  "No decir que el roofing 'mata a uno de cada 64' como cifra exacta: es una estimación de 30 años con la tasa de 2023.",
+  "No decir que el patrón o el seguro del trabajo cubre a la familia; eso depende de cada caso.",
+  "No prometer que el IUL crece 10% todos los años: es un tope de un año, y el piso es cero.",
+  "No usar miedo ni dramatizar muertes; hablar con respeto, de papá a papá.",
+  "No repetir las cifras de $255 del Seguro Social, $8,300 de funeral ni '1 año contra 10' de videos anteriores.",
+  "No decir que los roofers son 'el oficio más mortal': en 2023 fueron el tercero. Decir 'entre los más mortales'.",
+  "No hablar de proyecciones de ahorro ni de retiro con el IUL."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "comenta",
+ "idea": "Roofing está entre los trabajos con más muertes del país.",
+ "gancho_pedido": "Roofing está entre los trabajos con más muertes del país.",
+ "ganchos_recientes": [
+  "El derrame cerebral no siempre mata. / Pero es de las primeras causas / de quedar sin poder trabajar. / Y la renta llega igual, cada mes.",
+  "Si sacas de tu plan de retiro por emergencia, / el IRS te cobra la multa igual. / Y en abril te llega otra cuenta. / Hay tres preguntas que casi nadie hace,",
+  "La mayoría cree que un seguro de vida / cuesta el triple de lo que cuesta. / Al final te digo la frase exacta / que le dices al agente para pedir el precio.",
+  "Los hispanos tenemos más diabetes / que casi cualquier otro grupo. / Pero lo que se ve hoy engaña: / en toda la vida, es más de la mitad.",
+  "En 2008, los que iban a retirarse / perdieron más de un tercio en un año. / Hay un número que casi nadie calcula. / Al final te digo cuánto tiene que subir",
+  "Somos de los que menos seguro de vida tenemos, / y de los que más trabajamos en riesgo. / Hay una cosa que tu familia / necesita encontrar en tu casa si faltas.",
+  "Con seguro médico y todo, / puedes pagar más de $9,000 / de tu bolsa en un solo año. / Hay una frase en tu plan",
+  "Hace poco, la bolsa cayó casi 20%. / Pero hay un retiro que ese año no perdió. / Si el tuyo depende de la bolsa, / al final te digo las siete palabras"
+ ]
+}

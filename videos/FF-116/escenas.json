@@ -1,0 +1,646 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: roofers con una tasa de muertes en el trabajo de 51.8, frente a 3.5 del trabajador promedio. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 2,
+  "fondo": "puntos",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu oficio",
+   "contador": "riesgo |15 veces",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 25,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       2,
+       "15"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 70,
+     "y": 32,
+     "tam": 34,
+     "en": [
+      0,
+      "techo"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "x15",
+     "x": 68,
+     "y": 72,
+     "tam": 9,
+     "etiqueta": "más riesgo",
+     "en": [
+      2,
+      "15"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "la pregunta",
+   "contador": "pregunta |4 palabras",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "globo",
+     "texto": "¿_ _ _ _?",
+     "piensa": true,
+     "cola": 1,
+     "x": 28,
+     "y": 22,
+     "en": [
+      3,
+      "pregunta"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 60,
+     "tam": 34,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      4,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "el problema",
+   "filas": [
+    "RIESGO",
+    "ALTURA"
+   ],
+   "en": [
+    5,
+    "altura"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "los números",
+   "contador": "roofers |52 vs 3.5",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 14,
+     "y": 95,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "ROOFER",
+     "en": [
+      6
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 38,
+     "y": 95,
+     "tam": 55,
+     "valor": 52,
+     "max": 52,
+     "etiqueta": "52",
+     "en": [
+      6,
+      "tasa"
+     ],
+     "hasta": [
+      6,
+      "52"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 63,
+     "y": 95,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "pelo",
+     "ropa": 3,
+     "etiqueta": "PROMEDIO",
+     "en": [
+      7,
+      "todos"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 87,
+     "y": 95,
+     "tam": 55,
+     "valor": 3.5,
+     "max": 52,
+     "color": "gris",
+     "etiqueta": "3.5",
+     "en": [
+      8,
+      "solo"
+     ],
+     "hasta": [
+      8,
+      "3.5"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "las caídas",
+   "contador": "muertes |96 de 120",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "techo",
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 50,
+     "y": 22,
+     "tam": 28,
+     "giro": 8,
+     "en": [
+      9
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "96 de 120",
+     "x": 50,
+     "y": 58,
+     "tam": 12,
+     "color": "principal",
+     "etiqueta": "en techos",
+     "en": [
+      10,
+      "96"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "CAÍDAS",
+     "color": "rojo",
+     "x": 50,
+     "y": 22,
+     "en": [
+      11,
+      "caídas"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "tu familia",
+   "contador": "si faltas |los biles",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 75,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      13
+     ],
+     "cambia": {
+      "en": [
+       15,
+       "faltas"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 28,
+     "y": 62,
+     "tam": 34,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      14,
+      "familia"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "yo",
+     "a": "fam",
+     "en": [
+      14,
+      "depende"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "Los biles llegan igual",
+     "color": "principal",
+     "x": 50,
+     "y": 20,
+     "tam": 5,
+     "en": [
+      15,
+      "biles"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    16
+   ],
+   "capitulo": "tu seguro",
+   "contador": "seguro |del patrón",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Seguro del trabajo",
+     "en": [
+      16
+     ],
+     "renglones": [
+      {
+       "texto": "Seguro de vida",
+       "valor": "Del patrón",
+       "en": [
+        16,
+        "seguro"
+       ]
+      },
+      {
+       "texto": "Si cambias de trabajo",
+       "valor": "Se pierde",
+       "en": [
+        17,
+        "cambias"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       17,
+       "trabajo"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 22,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "en": [
+      17,
+      "puede"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    18
+   ],
+   "capitulo": "una salida",
+   "contador": "salida |IUL",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "color": "principal",
+     "x": 50,
+     "y": 16,
+     "tam": 12,
+     "en": [
+      18
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 50,
+     "y": 55,
+     "tam": 34,
+     "etiqueta": "TUYO",
+     "en": [
+      19,
+      "seguro"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "No es de tu patrón",
+     "color": "tinta",
+     "x": 50,
+     "y": 88,
+     "tam": 4.5,
+     "en": [
+      20,
+      "patrón"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "protección",
+   "contador": "si faltas |tu familia",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 93,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TÚ",
+     "en": [
+      21
+     ],
+     "cambia": {
+      "en": [
+       22,
+       "recibe"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "Mi esposa y mis hijos",
+     "piensa": false,
+     "cola": 1,
+     "x": 28,
+     "y": 22,
+     "en": [
+      22,
+      "decides"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 52,
+     "tam": 34,
+     "en": [
+      21,
+      "protege"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 72,
+     "y": 84,
+     "en": [
+      21,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    23
+   ],
+   "capitulo": "tu dinero",
+   "contador": "crece |hasta 10%",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "grafica",
+     "x": 50,
+     "y": 88,
+     "inicio": 1,
+     "final": 6,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON EL TIEMPO",
+     "etiqueta": "hasta 10% al año",
+     "en": [
+      23
+     ],
+     "hasta": [
+      24,
+      "caída"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "Piso cero: nunca baja",
+     "color": "verde",
+     "x": 50,
+     "y": 14,
+     "tam": 5,
+     "en": [
+      25,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    26
+   ],
+   "capitulo": "la pregunta",
+   "contador": "cuatro |palabras",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "4 palabras",
+    "etiqueta": "la pregunta",
+    "en": [
+     26,
+     "cuatro"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "FAMILIA",
+    "en": [
+     27,
+     "falto"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    29
+   ],
+   "capitulo": "qué hacer",
+   "contador": "pregunta |hoy",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "globo",
+     "texto": "¿Quién cobra si falto?",
+     "piensa": true,
+     "cola": 1,
+     "x": 28,
+     "y": 22,
+     "en": [
+      29,
+      "sabes"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 58,
+     "tam": 30,
+     "etiqueta": "TUYO",
+     "en": [
+      31,
+      "tuyo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "siguiente paso",
+   "contador": "comenta |IUL",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Quiero info",
+     "x": 28,
+     "y": 58
+    },
+    {
+     "que": "globo",
+     "texto": "IUL",
+     "piensa": false,
+     "cola": 1,
+     "x": 28,
+     "y": 16,
+     "en": [
+      32,
+      "IUL"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 55,
+     "tam": 34,
+     "en": [
+      35,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    36
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    36,
+    "Sígueme"
+   ],
+   "compartir": [
+    37,
+    "compártelo"
+   ]
+  }
+ ]
+}

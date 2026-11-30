@@ -1,0 +1,51 @@
+# FF-114 · Finanzas Familiares · EST-01 · El tope que no es tu deducible
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Tope máximo de gastos de bolsillo 2025, persona sola (ACA) = 9200 $ · https://www.healthinsurance.org/glossary/out-of-pocket-maximum/
+# Fuente: Tope máximo de gastos de bolsillo 2025, familia (ACA) = 18400 $ · https://www.healthinsurance.org/glossary/out-of-pocket-maximum/
+# Fuente: Tope máximo 2026, persona sola = 10600 $ · https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/
+# Fuente: Tope máximo 2026, familia = 21200 $ · https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/
+# Fuente: Deducible promedio 2025, trabajador con seguro del empleo, cobertura individual = 1886 $ · https://www.kff.org/health-costs/2025-employer-health-benefits-survey/
+# Fuente: Lo que el trabajador aporta al año de la prima familiar 2025 (promedio) = 6850 $ · https://njbia.org/kff-family-premiums-for-employer-health-insurance-hit-27k-in-2025/
+# Fuente: Prima anual promedio del seguro familiar del empleo 2025 = 26993 $ · https://www.kff.org/health-costs/2025-employer-health-benefits-survey/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Con *seguro médico* y todo,
+puedes pagar más de [$9,000|nueve mil dólares]
+de tu *bolsa* en un solo año.
+Hay una frase en tu plan
+que dice lo que pagas *de verdad*.
+Al final te la digo, en inglés.
+Se llama el *gasto de bolsillo*.
+Casi todos miran solo el *deducible*.
+El promedio en el trabajo es [$1,886|mil ochocientos ochenta y seis].
+Pero el deducible solo marca
+cuándo el seguro *empieza a ayudar*.
+Tu número real es el *gasto de bolsillo*.
+En [2025|dos mil veinticinco], la ley dejaba
+que llegara a [$9,200|nueve mil doscientos dólares] para una persona.
+Eso es casi *cinco veces* tu deducible.
+Y aquí viene lo que nadie te dice:
+la *prima* de cada mes no cuenta.
+Para una familia, esa cifra sube
+hasta [$18,400|dieciocho mil cuatrocientos dólares].
+Súmale lo que aportas de prima: [$6,850|seis mil ochocientos cincuenta].
+En un mal año, [$25,250|veinticinco mil doscientos cincuenta].
+Ahora sí, la frase:
+Busca [out-of-pocket|aut of póquet]
+en el resumen de tu plan.
+Y pregúntate: ¿puedo pagar *esa cifra*
+si me enfermo un año completo?
+Si una enfermedad te deja sin trabajar,
+ahí entra el [IUL|a yu el], un *seguro de vida indexado*.
+Es tuyo y crece *hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde*: *piso cero*.
+Algunas pólizas dejan usar parte en vida
+si te diagnostican algo *crónico*, *crítico* o *terminal*.
+Así la renta no se paga con *tarjeta*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien solo mira su *deducible*.

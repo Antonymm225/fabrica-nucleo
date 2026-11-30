@@ -1,0 +1,163 @@
+{
+ "titulo": "Más riesgo, menos seguro",
+ "angulo": "Los hispanos son el grupo que menos seguro de vida tiene, y a la vez el que pone miles de muertos al año en el trabajo (1,250 en 2023, 410 de ellos en construcción). Muchos creen que el seguro es caro, pero 75% adivina el precio muy por encima.",
+ "explicacion": "Solo 42% de los hispanos adultos tiene seguro de vida, el nivel más bajo de cualquier grupo. Pero en 2023 murieron 1,250 trabajadores hispanos en el trabajo, y la construcción fue el sector con más muertes (410). Más de la mitad (51%) dice que necesita seguro y no lo tiene completo. La razón principal es que no saben qué comprar ni cuánto, y 75% cree que cuesta más de lo que cuesta. Entonces la familia queda más expuesta justo donde el riesgo es mayor. La salida es una póliza propia, que no dependa del patrón, con beneficiario nombrado.",
+ "datos": [
+  {
+   "dato": "Hispanos adultos en EE. UU. que tienen seguro de vida (el más bajo de cualquier raza o etnia)",
+   "valor": 42,
+   "unidad": "%",
+   "fuente": "https://www.limra.com/en/newsroom/news-releases/2022/new-report-reveals-a-majority-of-hispanic-americans-lack-vital-financial-protection/"
+  },
+  {
+   "dato": "Hispanos que viven con un hueco de cobertura (sin seguro o con seguro insuficiente)",
+   "valor": 51,
+   "unidad": "%",
+   "fuente": "https://www.limra.com/en/newsroom/news-releases/2022/new-report-reveals-a-majority-of-hispanic-americans-lack-vital-financial-protection/"
+  },
+  {
+   "dato": "Hispanos sin ningún seguro de vida",
+   "valor": 40,
+   "unidad": "%",
+   "fuente": "https://www.limra.com/en/newsroom/news-releases/2022/new-report-reveals-a-majority-of-hispanic-americans-lack-vital-financial-protection/"
+  },
+  {
+   "dato": "Hispanos con seguro, pero que dicen necesitar más",
+   "valor": 11,
+   "unidad": "%",
+   "fuente": "https://www.limra.com/en/newsroom/news-releases/2022/new-report-reveals-a-majority-of-hispanic-americans-lack-vital-financial-protection/"
+  },
+  {
+   "dato": "Hispanos que sobreestiman lo que cuesta el seguro de vida",
+   "valor": 75,
+   "unidad": "%",
+   "fuente": "https://www.limra.com/en/newsroom/news-releases/2022/new-report-reveals-a-majority-of-hispanic-americans-lack-vital-financial-protection/"
+  },
+  {
+   "dato": "Hispanos adultos con hueco de cobertura (millones)",
+   "valor": 22,
+   "unidad": "millones de personas",
+   "fuente": "https://www.limra.com/en/newsroom/news-releases/2022/new-report-reveals-a-majority-of-hispanic-americans-lack-vital-financial-protection/"
+  },
+  {
+   "dato": "Muertes de trabajadores hispanos o latinos en el trabajo en 2023",
+   "valor": 1250,
+   "unidad": "muertes",
+   "fuente": "https://www.bls.gov/iif/fatal-injuries-tables/fatal-occupational-injuries-table-a-7-2023.htm"
+  },
+  {
+   "dato": "Muertes de trabajadores hispanos en construcción en 2023 (el sector con más muertes de hispanos)",
+   "valor": 410,
+   "unidad": "muertes",
+   "fuente": "https://bls.gov/news.release/pdf/cfoi.pdf?utm="
+  },
+  {
+   "dato": "Muertes en el trabajo de hispanos nacidos en el extranjero en 2023",
+   "valor": 839,
+   "unidad": "muertes",
+   "fuente": "https://bls.gov/news.release/pdf/cfoi.pdf?utm="
+  },
+  {
+   "dato": "Muertes de trabajadores hispanos por caídas, resbalones y tropiezos en 2023",
+   "valor": 318,
+   "unidad": "muertes",
+   "fuente": "https://www.bls.gov/iif/fatal-injuries-tables/fatal-occupational-injuries-table-a-7-2023.htm"
+  },
+  {
+   "dato": "Tasa de muertes en el trabajo de roofers en 2022, por cada 100,000 trabajadores de tiempo completo (la más alta en construcción)",
+   "valor": 57.5,
+   "unidad": "por 100,000",
+   "fuente": "https://riskandinsurance.com/new-data-sheds-light-on-construction-worker-fatalities/"
+  },
+  {
+   "dato": "Muertes de roofers en el trabajo en 2023",
+   "valor": 134,
+   "unidad": "muertes",
+   "fuente": "https://www.roofingcontractor.com/articles/100253-roofing-remains-a-top-3-deadliest-occupation-in-the-us"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Porcentaje de hispanos SIN seguro de vida",
+   "expresion": "100-42",
+   "resultado": 58
+  },
+  {
+   "descripcion": "Cuántos de una cuadrilla de 8 hispanos tienen seguro de vida (aprox.)",
+   "expresion": "round(8*0.42,2)",
+   "resultado": 3.36
+  },
+  {
+   "descripcion": "Cuántos de una cuadrilla de 8 NO tienen seguro de vida (aprox.)",
+   "expresion": "round(8*0.58,2)",
+   "resultado": 4.64
+  },
+  {
+   "descripcion": "Muertes de trabajadores hispanos en el trabajo por semana en 2023",
+   "expresion": "round(1250/52,2)",
+   "resultado": 24.04
+  },
+  {
+   "descripcion": "Muertes de trabajadores hispanos en el trabajo por día en 2023",
+   "expresion": "round(1250/365,2)",
+   "resultado": 3.42
+  },
+  {
+   "descripcion": "Porcentaje de las muertes de hispanos que fueron en construcción",
+   "expresion": "round(410/1250*100,2)",
+   "resultado": 32.8
+  },
+  {
+   "descripcion": "Porcentaje de las muertes de hispanos que fueron de trabajadores nacidos en el extranjero",
+   "expresion": "round(839/1250*100,2)",
+   "resultado": 67.12
+  },
+  {
+   "descripcion": "Probabilidad de morir en el trabajo en 40 años de roofing, con la tasa de 57.5 por 100,000 al año (aprox., %)",
+   "expresion": "round((1-(1-57.5/100000)**40)*100,2)",
+   "resultado": 2.27
+  },
+  {
+   "descripcion": "Hispanos con seguro insuficiente más sin seguro (debe dar 51)",
+   "expresion": "40+11",
+   "resultado": 51
+  }
+ ],
+ "consejo": "No esperes a que el patrón te lo dé. Cotiza tu propio seguro de vida, uno que sea tuyo y se quede contigo si cambias de trabajo. Primero haz la cuenta de cuánto necesita tu familia al mes y por cuántos años. Luego pide cotización y compara dos o tres compañías, porque casi seguro cuesta menos de lo que imaginas. Nombra a tu beneficiario y dile a tu familia dónde está la póliza.",
+ "que_no_decir": [
+  "No digas que el IUL es gratis, ni que no tiene riesgo, ni que crece 10% garantizado todos los años (es hasta 10% al año, con piso cero).",
+  "No uses la cifra de 42% como si fuera de hoy sin decir que viene del estudio de LIMRA de 2022.",
+  "No digas que los hispanos mueren más en el trabajo que cualquier otro grupo. Los datos que tenemos dan 1,250 muertes y una tasa de 4.4 por 100,000 en 2023, y no comparamos esa tasa con otros grupos.",
+  "No presentes la probabilidad de 2.27% en 40 años como cifra oficial del BLS. Es una cuenta aproximada con la tasa de roofers de 2022, y solo aplica a roofers.",
+  "No asustes ni prometas que 'te vas a morir en el techo'. Habla de proteger a la familia, con calma y de papá a papá.",
+  "No des el precio del seguro como cifra fija. Depende de la edad, la salud y la compañía.",
+  "No hables de ahorro para el retiro, ni de beneficios en vida si te enfermas, ni de ganancias del IUL. No es el tema de este video."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "Los hispanos somos de los que menos seguro de vida tenemos, y de los que más trabajamos en oficios de riesgo.",
+ "gancho_pedido": "Los hispanos somos de los que menos seguro de vida tenemos, y de los que más trabajamos en oficios de riesgo.",
+ "ganchos_recientes": [
+  "La mayoría sobrevive a su primer infarto. / Lo que no sobrevive es la cuenta de ahorros. / Y hay un mes donde te cobran doble. / Al final te digo el papel por escrito.",
+  "Tu papá pudo retirarse con un cheque / de por vida, sin hacer nada. / Hoy ese cheque casi no existe. / Al final te digo cuánto pones tú,",
+  "Hay seguros de vida que nadie cobra / porque la familia no sabía que existían. / Y el tuyo puede ser el siguiente. / Al final te digo los cuatro datos",
+  "El derrame cerebral no siempre mata. / Pero es de las primeras causas / de quedar sin poder trabajar. / Y la renta llega igual, cada mes.",
+  "Si sacas de tu plan de retiro por emergencia, / el IRS te cobra la multa igual. / Y en abril te llega otra cuenta. / Hay tres preguntas que casi nadie hace,",
+  "La mayoría cree que un seguro de vida / cuesta el triple de lo que cuesta. / Al final te digo la frase exacta / que le dices al agente para pedir el precio.",
+  "Los hispanos tenemos más diabetes / que casi cualquier otro grupo. / Pero lo que se ve hoy engaña: / en toda la vida, es más de la mitad.",
+  "En 2008, los que iban a retirarse / perdieron más de un tercio en un año. / Hay un número que casi nadie calcula. / Al final te digo cuánto tiene que subir"
+ ]
+}

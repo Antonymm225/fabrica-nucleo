@@ -1,0 +1,57 @@
+# FF-113 · Finanzas Familiares · EST-01 · Más riesgo, menos seguro
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Hispanos adultos en EE. UU. que tienen seguro de vida (el más bajo de cualquier raza o etnia) = 42 % · https://www.limra.com/en/newsroom/news-releases/2022/new-report-reveals-a-majority-of-hispanic-americans-lack-vital-financial-protection/
+# Fuente: Hispanos que viven con un hueco de cobertura (sin seguro o con seguro insuficiente) = 51 % · https://www.limra.com/en/newsroom/news-releases/2022/new-report-reveals-a-majority-of-hispanic-americans-lack-vital-financial-protection/
+# Fuente: Hispanos sin ningún seguro de vida = 40 % · https://www.limra.com/en/newsroom/news-releases/2022/new-report-reveals-a-majority-of-hispanic-americans-lack-vital-financial-protection/
+# Fuente: Hispanos con seguro, pero que dicen necesitar más = 11 % · https://www.limra.com/en/newsroom/news-releases/2022/new-report-reveals-a-majority-of-hispanic-americans-lack-vital-financial-protection/
+# Fuente: Hispanos que sobreestiman lo que cuesta el seguro de vida = 75 % · https://www.limra.com/en/newsroom/news-releases/2022/new-report-reveals-a-majority-of-hispanic-americans-lack-vital-financial-protection/
+# Fuente: Hispanos adultos con hueco de cobertura (millones) = 22 millones de personas · https://www.limra.com/en/newsroom/news-releases/2022/new-report-reveals-a-majority-of-hispanic-americans-lack-vital-financial-protection/
+# Fuente: Muertes de trabajadores hispanos o latinos en el trabajo en 2023 = 1250 muertes · https://www.bls.gov/iif/fatal-injuries-tables/fatal-occupational-injuries-table-a-7-2023.htm
+# Fuente: Muertes de trabajadores hispanos en construcción en 2023 (el sector con más muertes de hispanos) = 410 muertes · https://bls.gov/news.release/pdf/cfoi.pdf?utm=
+# Fuente: Muertes en el trabajo de hispanos nacidos en el extranjero en 2023 = 839 muertes · https://bls.gov/news.release/pdf/cfoi.pdf?utm=
+# Fuente: Muertes de trabajadores hispanos por caídas, resbalones y tropiezos en 2023 = 318 muertes · https://www.bls.gov/iif/fatal-injuries-tables/fatal-occupational-injuries-table-a-7-2023.htm
+# Fuente: Tasa de muertes en el trabajo de roofers en 2022, por cada 100,000 trabajadores de tiempo completo (la más alta en construcción) = 57.5 por 100,000 · https://riskandinsurance.com/new-data-sheds-light-on-construction-worker-fatalities/
+# Fuente: Muertes de roofers en el trabajo en 2023 = 134 muertes · https://www.roofingcontractor.com/articles/100253-roofing-remains-a-top-3-deadliest-occupation-in-the-us
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Somos de los que menos *seguro de vida* tenemos,
+y de los que más trabajamos en *riesgo*.
+Hay una cosa que tu familia
+necesita encontrar en tu casa si *faltas*.
+Al final te digo cuál es.
+Se llama el *hueco de seguro*.
+Según un estudio de hace unos años,
+solo [42%|cuarenta y dos por ciento] de los hispanos
+tiene *seguro de vida*.
+Pero en un solo año murieron [1,250|mil doscientos cincuenta]
+trabajadores hispanos en el *trabajo*.
+Son más de [3|tres] *cada día*.
+[410|cuatrocientos diez] de ellos eran de *construcción*.
+En tu cuadrilla de [8|ocho] hispanos,
+casi [5|cinco] no tienen *seguro de vida*.
+Pero aquí viene lo que nadie te dice.
+[75%|setenta y cinco por ciento] se imagina el precio
+del seguro muy por encima de lo *real*.
+Sin seguro, tu familia queda *expuesta*
+justo donde el riesgo es *mayor*.
+Si faltas, tu familia paga la *renta* sola.
+Busca una póliza que sea *tuya*,
+que no dependa del *patrón*.
+Una opción es un [IUL|a yu el],
+un *seguro de vida indexado*.
+Si faltas, tu familia cobra un *pago*
+para seguir en su *casa*.
+Tu dinero puede crecer *hasta un* [10%|diez por ciento] al año,
+y si el mercado cae, *no pierde*.
+Tiene *piso cero*.
+Ahora sí, lo que tu familia busca:
+el *papel de tu póliza*,
+con el nombre de tu *beneficiario*.
+Y diles hoy dónde está *guardado*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien trabaja en *oficios de riesgo*.

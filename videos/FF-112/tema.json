@@ -1,0 +1,104 @@
+{
+ "titulo": "2008: el año que le pegó al que ya iba a retirarse",
+ "angulo": "Una caída de 37% no se arregla con una subida de 37%: necesitas subir casi 59% solo para regresar, y quien está por retirarse no tiene años para esperar.",
+ "explicacion": "En 2008 el mercado de Estados Unidos (S&P 500) cayó cerca de 37% en un año. Para alguien de 30 años es una mala noticia que da tiempo de recuperar. Para alguien de 55 a 64 años es distinto: ya juntó su dinero y no tiene tiempo ni aportes futuros para reponerlo. Una cuenta de $200,000 se vuelve $126,000, y para volver a $200,000 tiene que subir casi 59%. Un ahorro con piso de cero no baja cuando el mercado cae, y puede crecer hasta 10% al año en los años buenos. Por eso la mejor defensa es empezar temprano y no depender del mercado justo cuando necesitas el dinero.",
+ "datos": [
+  {
+   "dato": "Rendimiento total del S&P 500 en el año 2008 (caída)",
+   "valor": -37.0,
+   "unidad": "%",
+   "fuente": "https://x.com/stats_feed/status/2124193830870094049"
+  },
+  {
+   "dato": "Promedio aproximado de pérdida de los fondos de retiro con fecha 2010 (para quien se retiraba) en 2008; verificar en la audiencia del Senado/SEC de 2009 antes de usarlo",
+   "valor": 25,
+   "unidad": "%",
+   "fuente": "https://www.sec.gov/spotlight/target-date-funds.shtml"
+  },
+  {
+   "dato": "Año en que el S&P 500 recuperó su máximo de octubre 2007 (verificar con S&P Dow Jones Indices)",
+   "valor": 2013,
+   "unidad": "año",
+   "fuente": "https://www.spglobal.com/spdji/en/indices/equity/sp-500/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Dinero perdido en una cuenta de retiro de $200,000 con caída de 37%",
+   "expresion": "200000*0.37",
+   "resultado": 74000.0
+  },
+  {
+   "descripcion": "Lo que queda de los $200,000 después de perder 37%",
+   "expresion": "200000*(1-0.37)",
+   "resultado": 126000.0
+  },
+  {
+   "descripcion": "Porcentaje que hay que ganar para recuperar una pérdida de 37%",
+   "expresion": "round((1/(1-0.37)-1)*100,2)",
+   "resultado": 58.73
+  },
+  {
+   "descripcion": "Dinero perdido en una cuenta de $500,000 con caída de 37%",
+   "expresion": "500000*0.37",
+   "resultado": 185000.0
+  },
+  {
+   "descripcion": "Ahorro de $3,600 al año ($300 al mes) al inicio de cada año, de los 30 a los 60 años (30 aportes), al 10% anual",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 651396.33
+  },
+  {
+   "descripcion": "Total que aportó de su bolsillo en esos 30 años",
+   "expresion": "3600*30",
+   "resultado": 108000
+  },
+  {
+   "descripcion": "Parte que sale del interés compuesto",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1-3600*30,2)",
+   "resultado": 543396.33
+  }
+ ],
+ "consejo": "Si ya tienes retiro en el mercado y te faltan menos de 10 años, revisa cuánto de tu cuenta está en acciones. Pregúntate cuánto aguantarías perder en un año como 2008. Reparte tu retiro para no depender de un solo año malo. Si empiezas joven, considera sumar un ahorro con piso de cero, como el seguro de vida indexado (IUL), que no baja cuando el mercado cae. Habla con un agente con licencia para ver tus números.",
+ "que_no_decir": [
+  "Que el IUL siempre gana 10% al año: 10% es el tope de un año, no una promesa.",
+  "Que el mercado es una estafa o que no debes invertir.",
+  "Que la caída de 2008 va a repetirse en una fecha concreta.",
+  "Que 'perdiste' dinero si no vendiste: la pérdida es real en papel y se vuelve real al vender.",
+  "Cifras de 2008 de grupos de edad o de fondos específicos sin verificar la fuente.",
+  "Prometer que el IUL no tiene costos: tiene cargos y hay que leer el contrato."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "En 2008, los que estaban por retirarse perdieron más de un tercio en un año.",
+ "gancho_pedido": "En 2008, los que estaban por retirarse perdieron más de un tercio en un año.",
+ "ganchos_recientes": [
+  "Si faltas mañana, tu familia puede esperar / 20 meses a que un juez decida. / Pero hay un papel que normalmente / se salta esa corte.",
+  "La mayoría sobrevive a su primer infarto. / Lo que no sobrevive es la cuenta de ahorros. / Y hay un mes donde te cobran doble. / Al final te digo el papel por escrito.",
+  "Tu papá pudo retirarse con un cheque / de por vida, sin hacer nada. / Hoy ese cheque casi no existe. / Al final te digo cuánto pones tú,",
+  "Hay seguros de vida que nadie cobra / porque la familia no sabía que existían. / Y el tuyo puede ser el siguiente. / Al final te digo los cuatro datos",
+  "El derrame cerebral no siempre mata. / Pero es de las primeras causas / de quedar sin poder trabajar. / Y la renta llega igual, cada mes.",
+  "Si sacas de tu plan de retiro por emergencia, / el IRS te cobra la multa igual. / Y en abril te llega otra cuenta. / Hay tres preguntas que casi nadie hace,",
+  "La mayoría cree que un seguro de vida / cuesta el triple de lo que cuesta. / Al final te digo la frase exacta / que le dices al agente para pedir el precio.",
+  "Los hispanos tenemos más diabetes / que casi cualquier otro grupo. / Pero lo que se ve hoy engaña: / en toda la vida, es más de la mitad."
+ ]
+}

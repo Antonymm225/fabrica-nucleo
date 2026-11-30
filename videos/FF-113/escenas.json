@@ -1,0 +1,713 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: cifras de un estudio sobre hispanos y seguro de vida, y del reporte de muertes en el trabajo, en Estados Unidos. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 5,
+  "fondo": "cuadricula",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu familia",
+   "contador": "seguro de |vida",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 92,
+     "tam": 36,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       1,
+       "riesgo"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 45,
+     "tam": 34,
+     "en": [
+      0,
+      "seguro"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "RIESGO",
+     "color": "principal",
+     "x": 28,
+     "y": 22,
+     "en": [
+      1,
+      "riesgo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "una pista",
+   "contador": "tu casa |si faltas",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 28,
+     "y": 40,
+     "tam": 34
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 26,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "en": [
+      3,
+      "encontrar"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "¿CUÁL ES?",
+     "color": "principal",
+     "x": 72,
+     "y": 40,
+     "tam": 6,
+     "en": [
+      4,
+      "cuál"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "la trampa",
+   "contador": "hueco |de seguro",
+   "filas": [
+    "HUECO",
+    "SEGURO"
+   ],
+   "en": [
+    5,
+    "hueco"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "el estudio",
+   "contador": "con seguro |42%",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Hispanos y seguro de vida",
+     "en": [
+      6
+     ],
+     "renglones": [
+      {
+       "texto": "Con seguro de vida",
+       "valor": "42%",
+       "en": [
+        7,
+        "42%"
+       ]
+      },
+      {
+       "texto": "Sin seguro de vida",
+       "valor": "58%",
+       "en": [
+        8,
+        "seguro"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       8,
+       "vida"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 22,
+     "cara": "preocupado",
+     "gorro": "sombrero",
+     "en": [
+      8,
+      "tiene"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "en el trabajo",
+   "contador": "murieron |en un año",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "cifra",
+     "contar": true,
+     "valor": 1250,
+     "prefijo": "",
+     "x": 50,
+     "y": 38,
+     "tam": 13,
+     "en": [
+      9
+     ],
+     "hasta": [
+      10,
+      "hispanos"
+     ],
+     "etiqueta": "murieron",
+     "color": "principal",
+     "sale": [
+      12,
+      "410"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "410",
+     "x": 50,
+     "y": 38,
+     "tam": 13,
+     "en": [
+      12,
+      "410"
+     ],
+     "etiqueta": "en construcción",
+     "color": "tinta"
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 26,
+     "cara": "sorprendido",
+     "gorro": "casco",
+     "en": [
+      9
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "tu cuadrilla",
+   "contador": "sin seguro |casi 5 de 8",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 14,
+     "y": 95,
+     "tam": 26,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "ropa": 1,
+     "en": [
+      13,
+      "En"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 38,
+     "y": 95,
+     "tam": 26,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 2,
+     "en": [
+      13,
+      "cuadrilla"
+     ],
+     "cambia": {
+      "en": [
+       14,
+       "no"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 62,
+     "y": 95,
+     "tam": 26,
+     "cara": "feliz",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "en": [
+      13,
+      "cuadrilla"
+     ],
+     "cambia": {
+      "en": [
+       14,
+       "no"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 86,
+     "y": 95,
+     "tam": 26,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "ropa": 4,
+     "en": [
+      13,
+      "hispanos"
+     ],
+     "cambia": {
+      "en": [
+       14,
+       "no"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "texto",
+     "texto": "casi 5 de 8 sin seguro",
+     "color": "principal",
+     "x": 50,
+     "y": 30,
+     "tam": 5,
+     "en": [
+      14,
+      "casi"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "lo que se cree",
+   "contador": "lo cree |caro",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 92,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       17,
+       "real"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "¡Seguro está carísimo!",
+     "piensa": true,
+     "cola": 1,
+     "x": 25,
+     "y": 22,
+     "en": [
+      15,
+      "Pero"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "75%",
+     "x": 72,
+     "y": 45,
+     "tam": 12,
+     "etiqueta": "lo cree caro",
+     "color": "principal",
+     "en": [
+      16,
+      "75%"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    18
+   ],
+   "capitulo": "sin protección",
+   "contador": "riesgo |mayor",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 28,
+     "y": 38,
+     "tam": 34,
+     "en": [
+      18
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 72,
+     "y": 38,
+     "tam": 32,
+     "etiqueta": "LA RENTA",
+     "en": [
+      20,
+      "renta"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "SIN SEGURO",
+     "color": "rojo",
+     "x": 28,
+     "y": 44,
+     "en": [
+      19,
+      "riesgo"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 90,
+     "tam": 22,
+     "cara": "preocupado",
+     "gorro": "pelo",
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      20,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "qué hacer",
+   "contador": "póliza |tuya",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 20,
+     "y": 95,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      21
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 50,
+     "y": 35,
+     "tam": 26,
+     "etiqueta": "TU PÓLIZA",
+     "en": [
+      21,
+      "póliza"
+     ],
+     "sale": [
+      23,
+      "Una"
+     ]
+    },
+    {
+     "id": "pat",
+     "que": "persona",
+     "x": 80,
+     "y": 95,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "etiqueta": "EL PATRÓN",
+     "en": [
+      22,
+      "dependa"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "pat",
+     "en": [
+      22,
+      "patrón"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "IUL",
+     "x": 50,
+     "y": 35,
+     "tam": 11,
+     "etiqueta": "vida indexado",
+     "color": "principal",
+     "en": [
+      23,
+      "Una"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    25
+   ],
+   "capitulo": "si faltas",
+   "contador": "tu familia |cobra",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "+ PAGO",
+    "etiqueta": "para tu familia",
+    "en": [
+     25,
+     "pago"
+    ]
+   },
+   "cae": {
+    "objeto": "casa",
+    "letrero": "SU CASA",
+    "en": [
+     26,
+     "casa"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "piso cero",
+   "contador": "tu dinero |hasta 10%",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "moneda",
+     "x": 22,
+     "y": 30,
+     "tam": 26,
+     "etiqueta": "TU DINERO",
+     "en": [
+      27
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "hasta 10% al año",
+     "color": "verde",
+     "x": 76,
+     "y": 16,
+     "tam": 4,
+     "en": [
+      27,
+      "hasta"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 62,
+     "y": 96,
+     "tam": 28,
+     "cara": "feliz",
+     "gorro": "casco",
+     "en": [
+      28,
+      "mercado"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "PISO CERO",
+     "color": "verde",
+     "x": 22,
+     "y": 36,
+     "en": [
+      29,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "qué dejar",
+   "contador": "dónde |está",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      30
+     ],
+     "items": [
+      {
+       "texto": "El papel de tu póliza",
+       "en": [
+        31,
+        "papel"
+       ]
+      },
+      {
+       "texto": "El nombre de tu beneficiario",
+       "en": [
+        32,
+        "beneficiario"
+       ]
+      },
+      {
+       "texto": "Dile a tu familia dónde está",
+       "en": [
+        33,
+        "guardado"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    34
+   ],
+   "capitulo": "da el paso",
+   "contador": "link |en biografía",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Link en mi biografía",
+     "x": 28,
+     "y": 50
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "color": "principal",
+     "x": 72,
+     "y": 22,
+     "en": [
+      35,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      35,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 68,
+     "tam": 30,
+     "en": [
+      37,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    38
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    38,
+    "Sígueme"
+   ],
+   "compartir": [
+    39,
+    "compártelo"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,119 @@
+{
+ "titulo": "El tope que no es tu deducible",
+ "angulo": "Tu deducible suena a $1,886, pero la ley deja que el tope de lo que pagas de tu bolsa llegue a $9,200 al año, casi 5 veces más, y las primas van aparte.",
+ "explicacion": "Mucha gente mira el deducible y cree que ese es el máximo que va a pagar. No lo es. El deducible solo es el punto donde el seguro empieza a ayudar. El tope de gastos de bolsillo es el máximo de verdad. En 2025 la ley permitía que llegara a $9,200 para una persona y $18,400 para una familia, y en 2026 sube a $10,600 y $21,200. Ese tope solo cuenta la atención dentro de la red. La prima mensual no cuenta, ni lo que el plan no cubre, ni casi nada fuera de la red.",
+ "datos": [
+  {
+   "dato": "Tope máximo de gastos de bolsillo 2025, persona sola (ACA)",
+   "valor": 9200,
+   "unidad": "$",
+   "fuente": "https://www.healthinsurance.org/glossary/out-of-pocket-maximum/"
+  },
+  {
+   "dato": "Tope máximo de gastos de bolsillo 2025, familia (ACA)",
+   "valor": 18400,
+   "unidad": "$",
+   "fuente": "https://www.healthinsurance.org/glossary/out-of-pocket-maximum/"
+  },
+  {
+   "dato": "Tope máximo 2026, persona sola",
+   "valor": 10600,
+   "unidad": "$",
+   "fuente": "https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/"
+  },
+  {
+   "dato": "Tope máximo 2026, familia",
+   "valor": 21200,
+   "unidad": "$",
+   "fuente": "https://www.healthcare.gov/glossary/out-of-pocket-maximum-limit/"
+  },
+  {
+   "dato": "Deducible promedio 2025, trabajador con seguro del empleo, cobertura individual",
+   "valor": 1886,
+   "unidad": "$",
+   "fuente": "https://www.kff.org/health-costs/2025-employer-health-benefits-survey/"
+  },
+  {
+   "dato": "Lo que el trabajador aporta al año de la prima familiar 2025 (promedio)",
+   "valor": 6850,
+   "unidad": "$",
+   "fuente": "https://njbia.org/kff-family-premiums-for-employer-health-insurance-hit-27k-in-2025/"
+  },
+  {
+   "dato": "Prima anual promedio del seguro familiar del empleo 2025",
+   "valor": 26993,
+   "unidad": "$",
+   "fuente": "https://www.kff.org/health-costs/2025-employer-health-benefits-survey/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Diferencia entre el tope de 2025 (persona sola) y el deducible promedio",
+   "expresion": "9200-1886",
+   "resultado": 7314
+  },
+  {
+   "descripcion": "Cuántas veces es el tope más grande que el deducible promedio",
+   "expresion": "round(9200/1886,2)",
+   "resultado": 4.88
+  },
+  {
+   "descripcion": "Peor año de una familia en 2025: tope familiar más la parte de la prima que paga el trabajador",
+   "expresion": "18400+6850",
+   "resultado": 25250
+  },
+  {
+   "descripcion": "Peor año de gastos de bolsillo, familia 2026 contra 2025",
+   "expresion": "21200-18400",
+   "resultado": 2800
+  },
+  {
+   "descripcion": "Aumento del tope individual de 2025 a 2026",
+   "expresion": "10600-9200",
+   "resultado": 1400
+  },
+  {
+   "descripcion": "Lo que tendrías que juntar al mes para cubrir el tope individual 2026 en 12 meses",
+   "expresion": "round(10600/12,2)",
+   "resultado": 883.33
+  }
+ ],
+ "consejo": "Antes de escoger o renovar tu seguro médico, no mires solo la prima y el deducible. Busca el «out-of-pocket maximum» en el resumen del plan (SBC) y pregúntate: «si me enfermo un año completo, ¿puedo pagar esa cifra?». Si no puedes, pregunta por un plan con tope más bajo, o por ayuda para cubrir esos meses sin cobrar si una enfermedad grave te deja sin trabajar. Ahí entra el IUL: muchas pólizas dejan usar parte del beneficio en vida si te diagnostican una enfermedad crónica, crítica o terminal. Es para que el tope del seguro médico y la renta no los pagues con tarjeta.",
+ "que_no_decir": [
+  "Que el seguro médico cubre todo después del deducible.",
+  "Que todos pagan el tope: es el máximo posible, no el gasto promedio.",
+  "Que $9,200 es el tope de este año: es 2025; en 2026 es $10,600.",
+  "Mezclar cifras de 2025 y 2026 en una misma suma.",
+  "Que el IUL paga el deducible o el tope del seguro médico, o que lo reemplaza.",
+  "Prometer cuánto va a pagar el beneficio en vida o que todas las pólizas lo incluyen.",
+  "Que las primas cuentan para el tope: no cuentan.",
+  "Repetir el ángulo de «un infarto en diciembre y terapia en enero», que ya se usó."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "Con seguro médico y todo, puedes pagar más de nueve mil dólares al año de tu bolsa.",
+ "gancho_pedido": "Con seguro médico y todo, puedes pagar más de nueve mil dólares al año de tu bolsa.",
+ "ganchos_recientes": [
+  "Tu papá pudo retirarse con un cheque / de por vida, sin hacer nada. / Hoy ese cheque casi no existe. / Al final te digo cuánto pones tú,",
+  "Hay seguros de vida que nadie cobra / porque la familia no sabía que existían. / Y el tuyo puede ser el siguiente. / Al final te digo los cuatro datos",
+  "El derrame cerebral no siempre mata. / Pero es de las primeras causas / de quedar sin poder trabajar. / Y la renta llega igual, cada mes.",
+  "Si sacas de tu plan de retiro por emergencia, / el IRS te cobra la multa igual. / Y en abril te llega otra cuenta. / Hay tres preguntas que casi nadie hace,",
+  "La mayoría cree que un seguro de vida / cuesta el triple de lo que cuesta. / Al final te digo la frase exacta / que le dices al agente para pedir el precio.",
+  "Los hispanos tenemos más diabetes / que casi cualquier otro grupo. / Pero lo que se ve hoy engaña: / en toda la vida, es más de la mitad.",
+  "En 2008, los que iban a retirarse / perdieron más de un tercio en un año. / Hay un número que casi nadie calcula. / Al final te digo cuánto tiene que subir",
+  "Somos de los que menos seguro de vida tenemos, / y de los que más trabajamos en riesgo. / Hay una cosa que tu familia / necesita encontrar en tu casa si faltas."
+ ]
+}

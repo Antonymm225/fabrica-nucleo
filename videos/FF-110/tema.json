@@ -1,0 +1,115 @@
+{
+ "titulo": "El precio que adivinas vs. el precio real",
+ "angulo": "La mayoría adivina el precio del seguro de vida muy por encima, y la protección de $500,000 para tu familia cuesta cerca de $1 al día, que es lo que la gente nunca imagina.",
+ "explicacion": "Casi 3 de cada 4 hispanos creen que el seguro de vida cuesta más de lo que cuesta, y más de la mitad de la gente adivina a ojo. Un hombre sano de 30 años paga en promedio unos $30 al mes por $500,000 de protección por 20 años. Eso es cerca de $1 al día. Si triplicas la cifra que imaginas ($90 al mes), tal vez ni lo cotizas, y tu familia se queda sin nada. Cotizar es gratis y toma minutos. El IUL entra como la opción que protege a tu familia y además junta dinero en vida, con piso cero y crecimiento hasta 10% al año.",
+ "datos": [
+  {
+   "dato": "Porcentaje de hispanos que sobreestima el costo de un seguro de vida a plazo (LIMRA)",
+   "valor": 72,
+   "unidad": "%",
+   "fuente": "https://impact.acli.com/para-todas-las-familias/"
+  },
+  {
+   "dato": "Porcentaje de adultos que sobreestima el costo y dice haber usado instinto o adivinanza (LIMRA / Life Happens 2024)",
+   "valor": 54,
+   "unidad": "%",
+   "fuente": "https://lifehappens.org/research/education-is-key-to-people-getting-the-life-insurance-they-need/"
+  },
+  {
+   "dato": "Veces que adultos de 18 a 30 años sobreestiman el costo mediano de una póliza a plazo de $250,000 por 20 años (mínimo del rango 10-12)",
+   "valor": 10,
+   "unidad": "veces",
+   "fuente": "https://www.limra.com/en/newsroom/news-releases/2025/adults-age-30-and-younger-overestimate-life-insurance-cost-by-1012-times/"
+  },
+  {
+   "dato": "Costo mensual promedio de $500,000 a plazo de 20 años para hombre sano de 30 años",
+   "valor": 30,
+   "unidad": "$",
+   "fuente": "https://www.guardianlife.com/life-insurance/cost"
+  },
+  {
+   "dato": "Costo mensual promedio de $500,000 a plazo de 20 años para mujer sana de 30 años",
+   "valor": 24,
+   "unidad": "$",
+   "fuente": "https://www.moneygeek.com/insurance/life/term-life-insurance-calculator/"
+  },
+  {
+   "dato": "Porcentaje de hispanos que siente que el seguro de vida es demasiado caro",
+   "valor": 44,
+   "unidad": "%",
+   "fuente": "https://www.limra.com/en/newsroom/industry-trends/2024/hispanic-americans-report-greatest-life-insurance-need/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Precio mensual si lo imaginas al triple ($30 x 3)",
+   "expresion": "30*3",
+   "resultado": 90
+  },
+  {
+   "descripcion": "Diferencia mensual entre el precio imaginado (triple) y el real",
+   "expresion": "30*3-30",
+   "resultado": 60
+  },
+  {
+   "descripcion": "Costo anual real del seguro a plazo (hombre, $30 al mes)",
+   "expresion": "30*12",
+   "resultado": 360
+  },
+  {
+   "descripcion": "Costo por día (~$1 al día)",
+   "expresion": "round(30*12/365,2)",
+   "resultado": 0.99
+  },
+  {
+   "descripcion": "Total pagado en los 20 años del plazo",
+   "expresion": "30*12*20",
+   "resultado": 7200
+  },
+  {
+   "descripcion": "Cuántos dólares de protección recibe tu familia por cada dólar pagado en 20 años",
+   "expresion": "round(500000/(30*12*20),2)",
+   "resultado": 69.44
+  },
+  {
+   "descripcion": "Costo mensual para mujer de 30 años, por 20 años",
+   "expresion": "24*12*20",
+   "resultado": 5760
+  }
+ ],
+ "consejo": "Antes de decidir que no te alcanza, cotiza: pide precio de $500,000 a 20 años para tu edad y compara con lo que creías (el triple). Si te gusta la idea de proteger a tu familia y además juntar dinero en vida, pide también la cotización del IUL y compara los dos precios lado a lado. Así decides con el número real, no con el que adivinas.",
+ "que_no_decir": [
+  "No digas que el IUL cuesta $30 al mes: ese precio es del seguro a plazo, y el IUL cuesta más.",
+  "No prometas que a ti te va a costar exactamente $30: depende de edad, salud, si fumas y la cobertura.",
+  "No digas que todos adivinan el triple: la cifra de casi 3 veces viene de un estudio de 2012. Usa mejor el 72% de hispanos que sobreestima, y que los jóvenes adivinan 10 a 12 veces más.",
+  "No uses miedo ni digas que quien no tiene seguro es mal papá.",
+  "No prometas que el IUL siempre crece 10%: es un tope máximo en un año, con piso cero."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "La mayoría cree que un seguro de vida cuesta el triple de lo que cuesta.",
+ "gancho_pedido": "La mayoría cree que un seguro de vida cuesta el triple de lo que cuesta.",
+ "ganchos_recientes": [
+  "El dinero de un seguro de vida / llega a tu familia sin impuesto sobre la renta. / El de tu cuenta de retiro tradicional, sí paga. / Y todo depende de un papel sencillo.",
+  "¿Cuántos de tu cuadrilla de 8 / van a tener cáncer en su vida? / 3. Casi 4 de cada 10. / Y la mayoría lo sobrevive.",
+  "Si faltas mañana, tu familia puede esperar / 20 meses a que un juez decida. / Pero hay un papel que normalmente / se salta esa corte.",
+  "La mayoría sobrevive a su primer infarto. / Lo que no sobrevive es la cuenta de ahorros. / Y hay un mes donde te cobran doble. / Al final te digo el papel por escrito.",
+  "Tu papá pudo retirarse con un cheque / de por vida, sin hacer nada. / Hoy ese cheque casi no existe. / Al final te digo cuánto pones tú,",
+  "Hay seguros de vida que nadie cobra / porque la familia no sabía que existían. / Y el tuyo puede ser el siguiente. / Al final te digo los cuatro datos",
+  "El derrame cerebral no siempre mata. / Pero es de las primeras causas / de quedar sin poder trabajar. / Y la renta llega igual, cada mes.",
+  "Si sacas de tu plan de retiro por emergencia, / el IRS te cobra la multa igual. / Y en abril te llega otra cuenta. / Hay tres preguntas que casi nadie hace,"
+ ]
+}

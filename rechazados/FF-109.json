@@ -1,0 +1,191 @@
+{
+ "ficha": {
+  "titulo": "El 20% que te retienen no es la cuenta completa",
+  "angulo": "Crees que con el 20% que te retiene el plan ya pagaste todo, pero la multa de 10% no viene incluida y en abril te llega otra cuenta; y aunque sea una emergencia, la multa se cobra igual.",
+  "explicacion": "Si sacas dinero de tu 401(k) antes de los 59 y medio, el IRS lo cuenta como ingreso de este año y además te cobra 10% de multa. El plan te retiene 20% para impuestos, pero esa retención no incluye la multa. En abril puedes deber más, según tu tramo de impuestos. Un retiro por dificultad económica, como evitar un desalojo, sigue pagando impuesto, y la multa solo se perdona en casos que la ley enumera. Además pierdes los años de crecimiento: a los 35, $12,000 que dejes ahí pueden ser unos $130,016 a los 60 con 10% al año.",
+  "datos": [
+   {
+    "dato": "Multa adicional del IRS por retiro de un plan de retiro antes de los 59 y medio (se suma al impuesto normal)",
+    "valor": 10,
+    "unidad": "%",
+    "fuente": "https://www.irs.gov/taxtopics/tc558"
+   },
+   {
+    "dato": "Retención obligatoria del plan cuando te pagan el retiro directamente a ti (no incluye la multa)",
+    "valor": 20,
+    "unidad": "%",
+    "fuente": "https://www.irs.gov/retirement-plans/rollovers-of-retirement-plan-and-ira-distributions"
+   },
+   {
+    "dato": "Un retiro por dificultad económica (hardship) sigue pagando impuesto sobre la renta y, salvo excepción, también la multa de 10%",
+    "valor": 10,
+    "unidad": "%",
+    "fuente": "https://www.irs.gov/retirement-plans/retirement-topics-hardship-distributions"
+   },
+   {
+    "dato": "Retiro de emergencia sin multa permitido por SECURE 2.0 (una vez al año, hasta este monto; sigue pagando impuesto)",
+    "valor": 1000,
+    "unidad": "$",
+    "fuente": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-exceptions-to-tax-on-early-distributions"
+   },
+   {
+    "dato": "Edad desde la cual no hay multa si dejas el trabajo en o después del año en que cumples esa edad (regla de los 55, solo del plan de ese empleo)",
+    "valor": 55,
+    "unidad": "años",
+    "fuente": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-exceptions-to-tax-on-early-distributions"
+   },
+   {
+    "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+    "valor": 10,
+    "unidad": "%",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   },
+   {
+    "dato": "Piso del IUL: no pierde por la caída del mercado",
+    "valor": 0,
+    "unidad": "%",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   },
+   {
+    "dato": "Retiro: 'podrías llegar hasta medio millón'",
+    "valor": 500000,
+    "unidad": "$",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   }
+  ],
+  "calculos": [
+   {
+    "descripcion": "Retención del plan (20%) sobre un retiro de $12,000",
+    "expresion": "12000*0.20",
+    "resultado": 2400.0
+   },
+   {
+    "descripcion": "Impuesto sobre la renta si tu tramo es 22%",
+    "expresion": "12000*0.22",
+    "resultado": 2640.0
+   },
+   {
+    "descripcion": "Multa de 10%",
+    "expresion": "12000*0.10",
+    "resultado": 1200.0
+   },
+   {
+    "descripcion": "Total que realmente le debes al IRS (impuesto + multa)",
+    "expresion": "12000*0.22+12000*0.10",
+    "resultado": 3840.0
+   },
+   {
+    "descripcion": "Lo que todavía debes en abril después de la retención de 20%",
+    "expresion": "12000*0.22+12000*0.10-12000*0.20",
+    "resultado": 1440.0
+   },
+   {
+    "descripcion": "Lo que te queda de los $12,000 después de impuesto y multa",
+    "expresion": "12000-(12000*0.22+12000*0.10)",
+    "resultado": 8160.0
+   },
+   {
+    "descripcion": "Porcentaje del retiro que se va entre impuesto y multa",
+    "expresion": "(12000*0.22+12000*0.10)/12000*100",
+    "resultado": 32.0
+   },
+   {
+    "descripcion": "Los $12,000 dejados en la cuenta de los 35 a los 60 al 10% anual (25 años)",
+    "expresion": "round(12000*1.10**25,2)",
+    "resultado": 130016.47
+   },
+   {
+    "descripcion": "Solo los $3,840 que se van en impuesto y multa, si hubieran seguido creciendo 25 años al 10%",
+    "expresion": "round(3840*1.10**25,2)",
+    "resultado": 41605.27
+   }
+  ],
+  "consejo": "Antes de sacar un solo dólar del 401(k), llama al administrador del plan y pregunta tres cosas: si te dejan pedir un préstamo del 401(k) en lugar de un retiro, si tu caso entra en una excepción a la multa (por ejemplo, la regla de los 55 o los $1,000 de emergencia) y cuánto te retendrían de impuestos. Si de todos modos vas a sacar, aparta en una cuenta aparte el dinero para la cuenta de abril. Y arma un colchón chico de efectivo para que la próxima emergencia no te obligue a tocar el retiro. Hay que dejarlo crecer: un seguro de vida indexado (IUL) puede crecer hasta 10% al año con piso de cero y sin multa de 10% por usar el dinero, pero esto depende de la póliza y de sus costos; hay que revisar con un agente licenciado.",
+  "que_no_decir": [
+   "Que la retención de 20% es todo lo que vas a deber",
+   "Que una emergencia siempre te libra de la multa",
+   "Que nunca debes sacar dinero del 401(k) bajo ninguna circunstancia",
+   "Que el 10% anual está garantizado: es el máximo de un año, y el piso es cero",
+   "Que el IUL no tiene costos ni que sacar dinero de la póliza no tiene consecuencias",
+   "Prometer que $12,000 serán $130,016 sin aclarar que es una proyección con un supuesto de 10% anual",
+   "Dar el 22% como el tramo de todos: depende del ingreso y de cómo declaras",
+   "Repetir la cifra de $6,800 de cada $10,000 (ya usada en FF-028)"
+  ],
+  "con_iul": true,
+  "beneficio_iul": "ahorro para el retiro",
+  "cta_iul": "biografia",
+  "idea": "Sacar del 401k antes de los 59 y medio te cuesta impuestos y 10% de multa.",
+  "gancho_pedido": "Sacar del 401k antes de los 59 y medio te cuesta impuestos y 10% de multa.",
+  "ganchos_recientes": [
+   "Más de la mitad de los hispanos / no tiene ningún plan de retiro en el trabajo. / Y casi nadie te lo dice. / Al final te digo la pregunta exacta",
+   "El dinero de un seguro de vida / llega a tu familia sin impuesto sobre la renta. / El de tu cuenta de retiro tradicional, sí paga. / Y todo depende de un papel sencillo.",
+   "¿Cuántos de tu cuadrilla de 8 / van a tener cáncer en su vida? / 3. Casi 4 de cada 10. / Y la mayoría lo sobrevive.",
+   "Si faltas mañana, tu familia puede esperar / 20 meses a que un juez decida. / Pero hay un papel que normalmente / se salta esa corte.",
+   "La mayoría sobrevive a su primer infarto. / Lo que no sobrevive es la cuenta de ahorros. / Y hay un mes donde te cobran doble. / Al final te digo el papel por escrito.",
+   "Tu papá pudo retirarse con un cheque / de por vida, sin hacer nada. / Hoy ese cheque casi no existe. / Al final te digo cuánto pones tú,",
+   "Hay seguros de vida que nadie cobra / porque la familia no sabía que existían. / Y el tuyo puede ser el siguiente. / Al final te digo los cuatro datos",
+   "El derrame cerebral no siempre mata. / Pero es de las primeras causas / de quedar sin poder trabajar. / Y la renta llega igual, cada mes."
+  ]
+ },
+ "video": {
+  "ganchos": [
+   "Error de hoy: Si sacas dinero de tu plan de retiro / antes de los 59 y medio, / te va a llegar otra cuenta en abril. / Al final te digo las tres preguntas que le haces al plan antes de firmar.",
+   "Contradicción: Que te retengan el 20% / no significa que ya pagaste todo. / Falta una multa que nadie te menciona. / Al final te digo la pregunta que le haces al plan antes de firmar.",
+   "Secreto del otro lado: El plan de tu trabajo te retiene 20% / y se queda callado con lo demás. / Esa cuenta te llega en abril. / Al final te digo las tres preguntas que él no quiere que hagas.",
+   "Dos personas: Dos roofers sacan doce mil dólares de su plan de retiro. / Uno aparta dinero para abril, el otro recibe una carta del IRS. / Al final te digo qué aparta el primero.",
+   "Reloj: Si necesitas dinero de tu plan de retiro antes de los 59 y medio, / tienes que saber esto antes de firmar el retiro. / Al final te digo las tres preguntas.",
+   "Pregunta que pica: ¿Cuánto te queda de doce mil dólares si los sacas de tu plan de retiro? / 8,160. / Y la cuenta de abril todavía no llega. / Al final te digo las tres preguntas.",
+   "Lo que te deben (al revés): Hay una cuenta con el IRS que tu plan de retiro no te va a avisar. / Te llega en abril. / Al final te digo las tres preguntas para evitarla.",
+   "Frase prohibida: Nunca le digas al plan 'sácame todo' / sin hacerle antes tres preguntas. / Al final te digo cuáles son."
+  ],
+  "gancho_elegido": "Si sacas dinero de tu plan de retiro / antes de los 59 y medio, / te va a llegar otra cuenta en abril. / Al final te digo las tres preguntas que le haces al plan antes de firmar. Frena el scroll porque le habla directo a quien está pensando en sacar ese dinero, le avisa que le llega una cuenta que nadie le dijo y le promete algo concreto: tres preguntas exactas.",
+  "titulo": "La cuenta de abril de tu retiro",
+  "lineas": [
+   "Si sacas dinero de tu *plan de retiro*",
+   "antes de los [59|cincuenta y nueve] y medio,",
+   "te va a llegar *otra cuenta* en abril.",
+   "Al final te digo las *tres preguntas*",
+   "que le haces al plan *antes* de firmar.",
+   "Se llama la *cuenta de abril*.",
+   "Aquí en Estados Unidos, cuenta como *ingreso*.",
+   "Digamos que sacas [$12,000|doce mil dólares].",
+   "El plan te retiene [20%|veinte por ciento],",
+   "o sea [$2,400|dos mil cuatrocientos dólares].",
+   "Y tú piensas: *ya pagué todo*.",
+   "Pero el IRS suma una *multa*: la décima parte,",
+   "y esa *multa* no venía incluida.",
+   "Si tu tramo es de [22%|veintidós por ciento],",
+   "le debes al IRS [$3,840|tres mil ochocientos cuarenta].",
+   "Menos lo que ya retuvieron,",
+   "en abril debes [$1,440|mil cuatrocientos cuarenta] *más*.",
+   "Y aquí viene lo que nadie te dice:",
+   "aunque sea una *emergencia*,",
+   "la *multa* casi siempre se cobra.",
+   "Te quedan solo [$8,160|ocho mil ciento sesenta].",
+   "Y pierdes los años de *crecimiento*.",
+   "Ahora sí, las *tres preguntas* al plan.",
+   "Uno: ¿hay *préstamo* en vez de retiro?",
+   "Dos: ¿hay *excepción* a la multa?",
+   "Tres: ¿cuánto me *retienen* de impuestos?",
+   "Y para dejar *crecer* tu dinero,",
+   "hay un [IUL|a yu el], un *seguro de vida indexado*.",
+   "Tu dinero puede crecer *hasta un* [10%|diez por ciento] al año.",
+   "Si el mercado cae, *no pierde* por esa caída.",
+   "Tiene *piso cero*.",
+   "Si a los [35|treinta y cinco] guardas ese dinero,",
+   "a los [60|sesenta] podrías llegar a [$130,000|ciento treinta mil].",
+   "Depende de cuánto aportas y *desde cuándo*.",
+   "Si quieres aplicar a un [IUL|a yu el],",
+   "te dejo el *link* en mi biografía.",
+   "Un *asesor certificado* ve tu caso a detalle",
+   "y busca la mejor *opción* para tu familia.",
+   "*Sígueme* para más videos de finanzas,",
+   "y compártelo con quien piensa sacar de su *retiro*."
+  ],
+  "escenas_json": "[{\"tipo\":\"lienzo\",\"desde\":[0],\"capitulo\":\"tu retiro\",\"contador\":\"antes de |59 y medio\",\"elementos\":[{\"id\":\"yo\",\"que\":\"persona\",\"x\":25,\"y\":92,\"tam\":34,\"cara\":\"neutro\",\"gorro\":\"casco\",\"etiqueta\":\"TÚ\",\"cambia\":{\"en\":[2,\"otra\"],\"cara\":\"sorprendido\"}},{\"que\":\"objeto\",\"objeto\":\"cartera\",\"x\":72,\"y\":25,\"tam\":28,\"etiqueta\":\"TU RETIRO\",\"en\":[0,\"dinero\"]},{\"que\":\"objeto\",\"objeto\":\"calendario\",\"x\":72,\"y\":62,\"tam\":24,\"etiqueta\":\"ABRIL\",\"en\":[2,\"abril\"]}]},{\"tipo\":\"lienzo\",\"desde\":[3],\"capitulo\":\"tu plan\",\"contador\":\"tres |preguntas\",\"entrada\":\"corte\",\"elementos\":[{\"que\":\"persona\",\"x\":30,\"y\":93,\"tam\":34,\"cara\":\"preocupado\",\"gorro\":\"gorra\",\"ropa\":2,\"etiqueta\":\"TÚ\"},{\"que\":\"globo\",\"texto\":\"¿Qué le pregunto al plan?\",\"piensa\":true,\"cola\":1,\"x\":34,\"y\":22,\"en\":[3,\"tres\"]},{\"que\":\"texto\",\"texto\":\"tres preguntas\",\"x\":72,\"y\":55,\"tam\":6,\"color\":\"principal\",\"en\":[3,\"preguntas\"]},{\"que\":\"texto\",\"texto\":\"antes de firmar\",\"x\":72,\"y\":75,\"tam\":4.5,\"color\":\"tinta\",\"en\":[4,\"firmar\"]}]},{\"tipo\":\"tablero\",\"desde\":[5],\"capitulo\":\"la trampa\",\"filas\":[\"CUENTA\",\"ABRIL\"],\"en\":[5,\"cuenta\"],\"entrada\":\"destello\"},{\"tipo\":\"lienzo\",\"desde\":[6],\"capitulo\":\"el ejemplo\",\"contador\":\"retención |20%\",\"entrada\":\"ola\",\"elementos\":[{\"que\":\"recibo\",\"x\":50,\"y\":8,\"tam\":82,\"titulo\":\"Retiro de tu plan\",\"en\":[6],\"renglones\":[{\"texto\":\"Retención del plan\",\"valor\":\"20%\",\"en\":[8,\"20%\"]},{\"texto\":\"Ya te retuvieron\",\"valor\":\"$2,400\",\"en\":[9,\"2,400\"]}],\"marca\":{\"fila\":1,\"en\":[9,\"2,400\"],\"texto\":\"¡OJO!\"}},{\"que\":\"persona\",\"x\":50,\"y\":96,\"tam\":22,\"cara\":\"neutro\",\"gorro\":\"gorra\",\"en\":[7,\"sacas\"]}]},{\"tipo\":\"lienzo\",\"desde\":[10],\"capitulo\":\"la multa\",\"contador\":\"multa |extra\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"persona\",\"x\":22,\"y\":93,\"tam\":32,\"cara\":\"feliz\",\"gorro\":\"gorra\",\"etiqueta\":\"TÚ\",\"cambia\":{\"en\":[11,\"multa\"],\"cara\":\"sorprendido\"}},{\"que\":\"globo\",\"texto\":\"Ya pagué todo\",\"piensa\":true,\"cola\":1,\"x\":24,\"y\":16,\"en\":[10,\"piensas\"]},{\"id\":\"irs\",\"que\":\"objeto\",\"objeto\":\"banco\",\"x\":78,\"y\":56,\"tam\":24,\"etiqueta\":\"IRS\",\"en\":[11,\"IRS\"]},{\"que\":\"sello\",\"texto\":\"MULTA\",\"color\":\"rojo\",\"x\":78,\"y\":56,\"en\":[11,\"multa\"]},{\"que\":\"texto\",\"texto\":\"no venía incluida\",\"x\":74,\"y\":86,\"tam\":4,\"color\":\"principal\",\"en\":[12,\"venía\"]}]},{\"tipo\":\"lienzo\",\"desde\":[13],\"capitulo\":\"tu cuenta\",\"contador\":[{\"en\":[13],\"texto\":\"tramo |22%\"},{\"en\":[14],\"texto\":\"debes |$3,840\"},{\"en\":[16],\"texto\":\"abril |$1,440\"}],\"entrada\":\"corte\",\"elementos\":[{\"que\":\"recibo\",\"x\":50,\"y\":6,\"tam\":82,\"titulo\":\"Tu cuenta con el IRS\",\"en\":[13],\"renglones\":[{\"texto\":\"Tu tramo\",\"valor\":\"22%\",\"en\":[13,\"22%\"]},{\"texto\":\"Impuesto + multa\",\"valor\":\"$3,840\",\"en\":[14,\"3,840\"]},{\"texto\":\"Ya retenido\",\"valor\":\"-$2,400\",\"en\":[15,\"retuvieron\"]}],\"total\":{\"texto\":\"Debes en abril\",\"valor\":\"$1,440\",\"en\":[16,\"1,440\"]}},{\"que\":\"persona\",\"x\":50,\"y\":96,\"tam\":22,\"cara\":\"preocupado\",\"gorro\":\"casco\",\"en\":[16,\"debes\"]}]},{\"tipo\":\"lienzo\",\"desde\":[17],\"capitulo\":\"emergencia\",\"contador\":\"emergencia |multa igual\",\"entrada\":\"destello\",\"elementos\":[{\"que\":\"persona\",\"x\":24,\"y\":93,\"tam\":34,\"cara\":\"enojado\",\"gorro\":\"casco\",\"etiqueta\":\"TÚ\",\"cambia\":{\"en\":[19,\"cobra\"],\"cara\":\"preocupado\"}},{\"que\":\"globo\",\"texto\":\"¡Es una emergencia!\",\"piensa\":false,\"cola\":1,\"x\":26,\"y\":14,\"en\":[18,\"sea\"]},{\"que\":\"objeto\",\"objeto\":\"hospital\",\"x\":78,\"y\":58,\"tam\":26,\"etiqueta\":\"EMERGENCIA\",\"en\":[18,\"emergencia\"]},{\"que\":\"sello\",\"texto\":\"SE COBRA\",\"color\":\"rojo\",\"x\":78,\"y\":58,\"en\":[19,\"multa\"]}]},{\"tipo\":\"lienzo\",\"desde\":[20],\"capitulo\":\"lo que queda\",\"contador\":\"te quedan |$8,160\",\"entrada\":\"ola\",\"elementos\":[{\"que\":\"torre\",\"x\":28,\"y\":95,\"tam\":52,\"valor\":8160,\"max\":8160,\"prefijo\":\"$\",\"etiqueta\":\"TE QUEDAN\",\"en\":[20,\"quedan\"],\"hasta\":[20,\"8,160\"]},{\"que\":\"torre\",\"x\":72,\"y\":95,\"tam\":52,\"valor\":3840,\"max\":8160,\"prefijo\":\"$\",\"color\":\"gris\",\"etiqueta\":\"SE FUE\",\"en\":[21,\"pierdes\"],\"hasta\":[21,\"crecimiento\"]},{\"que\":\"texto\",\"texto\":\"pierdes años de crecimiento\",\"x\":50,\"y\":18,\"tam\":4.5,\"color\":\"principal\",\"en\":[21,\"años\"]}]},{\"tipo\":\"lienzo\",\"desde\":[22],\"capitulo\":\"qué hacer\",\"contador\":[{\"en\":[22],\"texto\":\"preguntas |al plan\"},{\"en\":[23],\"texto\":\"pregunta |1 de 3\"},{\"en\":[24],\"texto\":\"pregunta |2 de 3\"},{\"en\":[25],\"texto\":\"pregunta |3 de 3\"}],\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"lista\",\"x\":50,\"y\":8,\"en\":[22],\"items\":[{\"texto\":\"Préstamo en vez de retiro\",\"en\":[23,\"préstamo\"]},{\"texto\":\"Excepción a la multa\",\"en\":[24,\"excepción\"]},{\"texto\":\"Cuánto te retienen\",\"en\":[25,\"retienen\"]}]}]},{\"tipo\":\"lienzo\",\"desde\":[26],\"capitulo\":\"tu retiro\",\"contador\":\"seguro |indexado\",\"entrada\":\"corte\",\"elementos\":[{\"que\":\"persona\",\"x\":25,\"y\":93,\"tam\":32,\"cara\":\"feliz\",\"gorro\":\"sombrero\",\"etiqueta\":\"TÚ\"},{\"que\":\"objeto\",\"objeto\":\"alcancia\",\"x\":72,\"y\":38,\"tam\":30,\"etiqueta\":\"TU RETIRO\",\"en\":[26,\"dejar\"]},{\"que\":\"texto\",\"texto\":\"IUL\",\"x\":72,\"y\":72,\"tam\":7,\"color\":\"principal\",\"en\":[27,\"IUL\"]}]},{\"tipo\":\"lienzo\",\"desde\":[28],\"capitulo\":\"cómo crece\",\"contador\":\"crece |hasta 10%\",\"entrada\":\"destello\",\"elementos\":[{\"que\":\"grafica\",\"x\":50,\"y\":85,\"inicio\":12000,\"final\":130016,\"barras\":12,\"desdeTexto\":\"HOY\",\"hastaTexto\":\"A LOS 60\",\"etiqueta\":\"hasta 10% al año\",\"en\":[28,\"dinero\"],\"hasta\":[30,\"cero\"]},{\"que\":\"texto\",\"texto\":\"piso cero\",\"x\":50,\"y\":16,\"tam\":5,\"color\":\"verde\",\"en\":[30,\"piso\"]}]},{\"tipo\":\"oscura\",\"desde\":[31],\"capitulo\":\"tu retiro\",\"contador\":\"a los 60 |$130,000\",\"entrada\":\"corte\",\"cifra\":{\"texto\":\"+$130,000\",\"etiqueta\":\"a los 60\",\"en\":[32,\"130,000\"]},\"cae\":{\"objeto\":\"alcancia\",\"letrero\":\"RETIRO\",\"en\":[33,\"cuándo\"]}},{\"tipo\":\"lienzo\",\"desde\":[34],\"capitulo\":\"el link\",\"contador\":\"biografía |link\",\"entrada\":\"cuadritos\",\"elementos\":[{\"id\":\"cel\",\"que\":\"celular\",\"modo\":\"mensaje\",\"texto\":\"Aquí está el link\",\"x\":72,\"y\":38,\"en\":[34]},{\"id\":\"fam\",\"que\":\"objeto\",\"objeto\":\"familia\",\"x\":27,\"y\":65,\"tam\":32,\"en\":[36,\"asesor\"]},{\"que\":\"flecha\",\"de\":\"cel\",\"a\":\"fam\",\"en\":[37,\"opción\"]}]},{\"tipo\":\"cierre\",\"desde\":[38],\"capitulo\":\"síguenos\",\"contador\":\"finanzas |familiares\",\"entrada\":\"ola\",\"nombre\":\"Finanzas Familiares\",\"sub\":\"dinero claro para tu familia\",\"seguir\":[38,\"Sígueme\"],\"compartir\":[39,\"compártelo\"]}]",
+  "aviso": "Ejemplo: retiro de $12,000 con tramo de 22% y crecimiento de hasta 10% al año durante 25 años, de los 35 a los 60. Contenido educativo, no es asesoría financiera."
+ },
+ "errores": [
+  "línea 7: la cifra $12,000 no sale de la ficha del tema (datos o cálculos)"
+ ]
+}

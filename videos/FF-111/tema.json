@@ -1,0 +1,101 @@
+{
+ "titulo": "La mitad de nosotros",
+ "angulo": "Se ve como un problema de unos pocos (11.8% hoy), pero el riesgo de toda la vida para un hispano pasa de 50%: es una cuadrilla de 8 donde la mitad lo tendrá.",
+ "explicacion": "Hoy cerca de 12 de cada 100 adultos hispanos tienen diabetes diagnosticada, contra 7 de cada 100 entre blancos no hispanos. Pero esa foto es de hoy, no de toda la vida. El CDC estima que más de la mitad de los hispanos la desarrollará en algún momento. En una cuadrilla de 8, eso son unos 4. Y quien la tiene gasta 2.6 veces más en salud. La salida práctica: un seguro de vida con beneficios en vida, que te deja usar parte del dinero si te diagnostican una enfermedad crónica, crítica o terminal y no puedes trabajar. Mejor contratarlo sano, porque con el diagnóstico ya puesto es más difícil que te aprueben.",
+ "datos": [
+  {
+   "dato": "Adultos hispanos con diabetes diagnosticada (CDC, National Diabetes Statistics Report)",
+   "valor": 11.8,
+   "unidad": "%",
+   "fuente": "https://nationaldppcsc.cdc.gov/s/article/CDC-National-Diabetes-Statistics-Report"
+  },
+  {
+   "dato": "Adultos blancos no hispanos con diabetes diagnosticada (CDC)",
+   "valor": 7.1,
+   "unidad": "%",
+   "fuente": "https://nationaldppcsc.cdc.gov/s/article/CDC-National-Diabetes-Statistics-Report"
+  },
+  {
+   "dato": "Riesgo de por vida de desarrollar diabetes en hombres y mujeres hispanos: más de 50% (se usa 50 como mínimo)",
+   "valor": 50,
+   "unidad": "%",
+   "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6375400/"
+  },
+  {
+   "dato": "Riesgo de por vida para la población adulta en general según CDC",
+   "valor": 40,
+   "unidad": "%",
+   "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6375400/"
+  },
+  {
+   "dato": "Gasto médico de personas con diabetes vs lo esperado sin diabetes (veces)",
+   "valor": 2.6,
+   "unidad": "veces",
+   "fuente": "https://diabetesjournals.org/care/article/47/1/26/153797/Economic-Costs-of-Diabetes-in-the-U-S-in-2022"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Cuántos de una cuadrilla de 8 hispanos tendrán diabetes en su vida (riesgo 50%)",
+   "expresion": "round(8*0.50,2)",
+   "resultado": 4.0
+  },
+  {
+   "descripcion": "Cuántos de una cuadrilla de 8 tienen diabetes diagnosticada hoy (11.8%)",
+   "expresion": "round(8*0.118,2)",
+   "resultado": 0.94
+  },
+  {
+   "descripcion": "Cuántas veces es mayor el riesgo de por vida (50%) que la prevalencia de hoy (11.8%)",
+   "expresion": "round(50/11.8,2)",
+   "resultado": 4.24
+  },
+  {
+   "descripcion": "Cuántas veces es mayor la prevalencia hispana que la de blancos no hispanos hoy",
+   "expresion": "round(11.8/7.1,2)",
+   "resultado": 1.66
+  },
+  {
+   "descripcion": "Por cada $1,000 de gasto médico esperado sin diabetes, cuánto sería con diabetes",
+   "expresion": "round(1000*2.6,2)",
+   "resultado": 2600.0
+  }
+ ],
+ "consejo": "No esperes a que te lo diga el doctor. Pregunta por un seguro de vida que permita usar parte del beneficio en vida si te diagnostican una enfermedad crónica, crítica o terminal, y contrátalo mientras estás sano. Pide también que te expliquen qué enfermedades cubre, cuánto puedes usar y cómo afecta lo que le queda a tu familia. Mientras tanto, hazte la prueba de azúcar una vez al año.",
+ "que_no_decir": [
+  "No digas que todos los hispanos van a tener diabetes: es riesgo de más de 50%, no certeza.",
+  "No mezcles el 11.8% de hoy con el 50% de por vida como si fueran la misma cifra.",
+  "No prometas que el seguro cubre la diabetes ni que aprueban a cualquiera con diagnóstico previo.",
+  "No uses la espera de 5 meses del Seguro Social ni el 'te saca de a poco' (ya están en FF-084 y FF-035).",
+  "No digas que es culpa de la comida o de la cultura hispana.",
+  "No des consejo médico ni prometas que el seguro evita la enfermedad.",
+  "No hables de retiro, de cuánto crece el IUL ni de proyecciones de ahorro."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "comenta",
+ "idea": "Los hispanos tenemos más diabetes que casi cualquier otro grupo.",
+ "gancho_pedido": "Los hispanos tenemos más diabetes que casi cualquier otro grupo.",
+ "ganchos_recientes": [
+  "¿Cuántos de tu cuadrilla de 8 / van a tener cáncer en su vida? / 3. Casi 4 de cada 10. / Y la mayoría lo sobrevive.",
+  "Si faltas mañana, tu familia puede esperar / 20 meses a que un juez decida. / Pero hay un papel que normalmente / se salta esa corte.",
+  "La mayoría sobrevive a su primer infarto. / Lo que no sobrevive es la cuenta de ahorros. / Y hay un mes donde te cobran doble. / Al final te digo el papel por escrito.",
+  "Tu papá pudo retirarse con un cheque / de por vida, sin hacer nada. / Hoy ese cheque casi no existe. / Al final te digo cuánto pones tú,",
+  "Hay seguros de vida que nadie cobra / porque la familia no sabía que existían. / Y el tuyo puede ser el siguiente. / Al final te digo los cuatro datos",
+  "El derrame cerebral no siempre mata. / Pero es de las primeras causas / de quedar sin poder trabajar. / Y la renta llega igual, cada mes.",
+  "Si sacas de tu plan de retiro por emergencia, / el IRS te cobra la multa igual. / Y en abril te llega otra cuenta. / Hay tres preguntas que casi nadie hace,",
+  "La mayoría cree que un seguro de vida / cuesta el triple de lo que cuesta. / Al final te digo la frase exacta / que le dices al agente para pedir el precio."
+ ]
+}

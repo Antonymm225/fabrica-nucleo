@@ -1,0 +1,768 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: retiro de $6,000 con impuesto de 12%; ahorro de $2,400 al año por 20 años, con crecimiento de hasta 10% al año. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 1,
+  "fondo": "liso",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu retiro",
+   "contador": "retiro |antes de tiempo",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 92,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       1,
+       "multa"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 38,
+     "tam": 30,
+     "etiqueta": "TU RETIRO",
+     "en": [
+      0,
+      "retiro"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "MULTA",
+     "color": "rojo",
+     "x": 72,
+     "y": 38,
+     "en": [
+      1,
+      "multa"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 28,
+     "y": 30,
+     "tam": 22,
+     "etiqueta": "ABRIL",
+     "en": [
+      2,
+      "abril"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "tres preguntas",
+   "contador": "preguntas |tres",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 92,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué debo preguntar?",
+     "piensa": true,
+     "cola": 1,
+     "x": 28,
+     "y": 25,
+     "en": [
+      3,
+      "Hay"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "TRES PREGUNTAS",
+     "color": "principal",
+     "x": 70,
+     "y": 50,
+     "tam": 5,
+     "en": [
+      3,
+      "tres"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "AL FINAL",
+     "color": "tinta",
+     "x": 70,
+     "y": 68,
+     "tam": 5,
+     "en": [
+      4,
+      "final"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "RETIRO",
+    "MULTA"
+   ],
+   "en": [
+    5,
+    "retiro"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "retiro |anticipado",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "car",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 25,
+     "y": 50,
+     "tam": 26,
+     "etiqueta": "TU RETIRO",
+     "en": [
+      6
+     ]
+    },
+    {
+     "id": "hogar",
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 75,
+     "y": 50,
+     "tam": 26,
+     "etiqueta": "LA RENTA",
+     "en": [
+      6,
+      "renta"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "car",
+     "a": "hogar",
+     "en": [
+      6,
+      "renta"
+     ],
+     "hasta": [
+      7,
+      "Tienes"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "ANTES DE LOS 59 Y MEDIO",
+     "color": "gris",
+     "x": 50,
+     "y": 86,
+     "tam": 4,
+     "en": [
+      7,
+      "59"
+     ],
+     "sale": [
+      8,
+      "Te"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "RETENCIÓN DEL 20%",
+     "color": "principal",
+     "x": 50,
+     "y": 86,
+     "tam": 4,
+     "en": [
+      8,
+      "20%"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "lo que llega",
+   "contador": "te llegan |$4,800",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "torre",
+     "x": 28,
+     "y": 95,
+     "tam": 50,
+     "valor": 1200,
+     "max": 4800,
+     "prefijo": "$",
+     "color": "gris",
+     "etiqueta": "RETENIDO",
+     "en": [
+      9
+     ],
+     "hasta": [
+      9,
+      "1,200"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "-$1,200",
+     "etiqueta": "ya no ves",
+     "color": "gris",
+     "x": 50,
+     "y": 18,
+     "tam": 9,
+     "en": [
+      9,
+      "1,200"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 72,
+     "y": 95,
+     "tam": 50,
+     "valor": 4800,
+     "max": 4800,
+     "prefijo": "$",
+     "etiqueta": "TE LLEGAN",
+     "en": [
+      10,
+      "Te"
+     ],
+     "hasta": [
+      10,
+      "4,800"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    11
+   ],
+   "capitulo": "la cuenta real",
+   "contador": "total |$1,320",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Lo que debes de verdad",
+     "en": [
+      11
+     ],
+     "renglones": [
+      {
+       "texto": "Impuesto",
+       "valor": "$720",
+       "en": [
+        13,
+        "720"
+       ]
+      },
+      {
+       "texto": "Multa",
+       "valor": "$600",
+       "en": [
+        13,
+        "600"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       13,
+       "multa"
+      ],
+      "texto": "¡OJO!"
+     },
+     "total": {
+      "texto": "Total real",
+      "valor": "$1,320",
+      "en": [
+       14,
+       "1,320"
+      ]
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 22,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "ropa": 3,
+     "en": [
+      14,
+      "suman"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "abril",
+   "contador": "debes |$120",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "cifra",
+     "texto": "+$120",
+     "etiqueta": "en abril",
+     "color": "principal",
+     "x": 50,
+     "y": 20,
+     "tam": 11,
+     "en": [
+      15
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 14,
+     "y": 95,
+     "tam": 28,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "ropa": 1,
+     "etiqueta": "TÚ",
+     "en": [
+      15
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 80,
+     "y": 58,
+     "tam": 24,
+     "etiqueta": "RENTA",
+     "en": [
+      16,
+      "renta"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "MULTA",
+     "color": "rojo",
+     "x": 80,
+     "y": 58,
+     "en": [
+      16,
+      "multa"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    17
+   ],
+   "capitulo": "qué preguntar",
+   "contador": [
+    {
+     "en": [
+      17
+     ],
+     "texto": "pregunta |1 de 3"
+    }
+   ],
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 24,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 4
+    },
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      17
+     ],
+     "items": [
+      {
+       "texto": "¿Califico para una excepción?",
+       "en": [
+        18,
+        "excepción"
+       ]
+      },
+      {
+       "texto": "Regla de los 55: dejas el trabajo",
+       "en": [
+        19,
+        "Separarte"
+       ]
+      },
+      {
+       "texto": "Emergencia: hasta $1,000 sin multa",
+       "en": [
+        20,
+        "1,000"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "tu plan",
+   "contador": [
+    {
+     "en": [
+      21
+     ],
+     "texto": "pregunta |2 de 3"
+    },
+    {
+     "en": [
+      22
+     ],
+     "texto": "pregunta |3 de 3"
+    },
+    {
+     "en": [
+      23
+     ],
+     "texto": "paso |abril"
+    }
+   ],
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 92,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "globo",
+     "texto": "¿Mi plan permite un préstamo?",
+     "piensa": false,
+     "cola": -1,
+     "x": 32,
+     "y": 22,
+     "en": [
+      21,
+      "Dos"
+     ],
+     "sale": [
+      22,
+      "Tres"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Cuánto me van a retener?",
+     "piensa": false,
+     "cola": -1,
+     "x": 32,
+     "y": 22,
+     "en": [
+      22,
+      "cuánto"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 75,
+     "y": 48,
+     "tam": 26,
+     "etiqueta": "ABRIL",
+     "en": [
+      23,
+      "abril"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 75,
+     "y": 80,
+     "tam": 16,
+     "en": [
+      23,
+      "diferencia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    24
+   ],
+   "capitulo": "para el futuro",
+   "contador": "ahorro |retiro",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 92,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 1,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 30,
+     "tam": 24,
+     "etiqueta": "TU RETIRO",
+     "en": [
+      24,
+      "retiro"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "SEGURO INDEXADO",
+     "color": "principal",
+     "x": 70,
+     "y": 54,
+     "tam": 4,
+     "en": [
+      25,
+      "seguro"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "hasta 10%",
+     "color": "verde",
+     "x": 68,
+     "y": 76,
+     "tam": 9,
+     "en": [
+      27,
+      "10%"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    28
+   ],
+   "capitulo": "el retiro",
+   "contador": "aportas |$48,000",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "color": "verde",
+     "x": 50,
+     "y": 12,
+     "tam": 6,
+     "en": [
+      28
+     ]
+    },
+    {
+     "que": "grafica",
+     "x": 50,
+     "y": 88,
+     "tam": 80,
+     "inicio": 2400,
+     "final": 151000,
+     "barras": 20,
+     "desdeTexto": "HOY",
+     "hastaTexto": "EN 20 AÑOS",
+     "etiqueta": "ahorro de retiro",
+     "en": [
+      29,
+      "empiezas"
+     ],
+     "hasta": [
+      30,
+      "48,000"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    31
+   ],
+   "capitulo": "el premio",
+   "contador": "en 20 años |$151,000",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "+$151,000",
+    "etiqueta": "para tu retiro",
+    "en": [
+     31,
+     "151,000"
+    ]
+   },
+   "cae": {
+    "objeto": "alcancia",
+    "letrero": "RETIRO",
+    "en": [
+     31,
+     "retiro"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "siguiente paso",
+   "contador": "asesor |certificado",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí está tu link",
+     "x": 28,
+     "y": 52,
+     "en": [
+      32
+     ]
+    },
+    {
+     "id": "lnk",
+     "que": "texto",
+     "texto": "LINK",
+     "color": "principal",
+     "x": 70,
+     "y": 25,
+     "tam": 8,
+     "en": [
+      33,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lnk",
+     "en": [
+      33,
+      "biografía"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 28,
+     "y": 87,
+     "en": [
+      34,
+      "certificado"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 72,
+     "tam": 28,
+     "en": [
+      35,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    36
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    36,
+    "Sígueme"
+   ],
+   "compartir": [
+    37,
+    "compártelo"
+   ]
+  }
+ ]
+}

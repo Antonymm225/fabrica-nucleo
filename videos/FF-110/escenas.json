@@ -1,0 +1,719 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: hombre sano de 30 años, seguro de vida a plazo de medio millón por veinte años, unos $30 al mes; tu precio cambia con tu edad, salud y cobertura. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 2,
+  "fondo": "cruces",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "el precio",
+   "contador": "seguro |¿cuánto?",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 20,
+     "y": 92,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       1,
+       "triple"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 78,
+     "y": 42,
+     "tam": 26,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      0,
+      "vida"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "x3",
+     "x": 70,
+     "y": 78,
+     "tam": 8,
+     "etiqueta": "lo que adivinas",
+     "en": [
+      1,
+      "triple"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Cuánto cuesta?",
+     "piensa": true,
+     "cola": -1,
+     "x": 30,
+     "y": 18,
+     "en": [
+      2,
+      "frase"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    4
+   ],
+   "capitulo": "el problema",
+   "filas": [
+    "PRECIO",
+    "ADIVINA"
+   ],
+   "en": [
+    4,
+    "adivinado"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    5
+   ],
+   "capitulo": "lo que crees",
+   "contador": "imaginas |$90 al mes",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 92,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       7,
+       "preguntas"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "cifra",
+     "texto": "$90",
+     "x": 72,
+     "y": 52,
+     "tam": 11,
+     "etiqueta": "al mes",
+     "en": [
+      5,
+      "90"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "Eso no me alcanza",
+     "piensa": false,
+     "cola": 1,
+     "x": 30,
+     "y": 22,
+     "en": [
+      6,
+      "alcanza"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    8
+   ],
+   "capitulo": "nadie lo dice",
+   "contador": "hispanos |72%",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "LO QUE NADIE TE DICE",
+     "x": 50,
+     "y": 12,
+     "tam": 5,
+     "color": "principal"
+    },
+    {
+     "que": "cifra",
+     "texto": "72%",
+     "x": 50,
+     "y": 42,
+     "tam": 14,
+     "etiqueta": "adivinan de más",
+     "en": [
+      9,
+      "72"
+     ],
+     "sale": [
+      11,
+      "jóvenes"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 30,
+     "cara": "sorprendido",
+     "gorro": "sombrero",
+     "etiqueta": "HISPANOS",
+     "en": [
+      9,
+      "hispanos"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 76,
+     "y": 93,
+     "tam": 30,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "JÓVENES",
+     "en": [
+      11,
+      "jóvenes"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "10x",
+     "x": 50,
+     "y": 42,
+     "tam": 14,
+     "etiqueta": "más caro",
+     "en": [
+      11,
+      "10"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    12
+   ],
+   "capitulo": "si faltas",
+   "contador": "sin |tu cheque",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "sale": [
+      13,
+      "cheque"
+     ]
+    },
+    {
+     "que": "objeto",
+     "id": "fa",
+     "objeto": "familia",
+     "x": 70,
+     "y": 68,
+     "tam": 30,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      13,
+      "familia"
+     ]
+    },
+    {
+     "que": "objeto",
+     "id": "ch",
+     "objeto": "cartera",
+     "x": 28,
+     "y": 40,
+     "tam": 26,
+     "etiqueta": "tu cheque",
+     "en": [
+      13,
+      "queda"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "ch",
+     "en": [
+      13,
+      "cheque"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 25,
+     "tam": 26,
+     "etiqueta": "RENTA OCTUBRE",
+     "en": [
+      14,
+      "octubre"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "precio real",
+   "contador": "seguro |$30 al mes",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "EL PRECIO REAL",
+     "x": 50,
+     "y": 12,
+     "tam": 5,
+     "color": "verde"
+    },
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 93,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "ropa": 1,
+     "etiqueta": "HOMBRE SANO",
+     "en": [
+      16,
+      "hombre"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "$30",
+     "x": 64,
+     "y": 50,
+     "tam": 11,
+     "etiqueta": "al mes",
+     "en": [
+      17,
+      "30"
+     ],
+     "sale": [
+      18,
+      "medio"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "MEDIO MILLÓN",
+     "x": 64,
+     "y": 50,
+     "tam": 8,
+     "etiqueta": "de protección",
+     "en": [
+      18,
+      "medio"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    19
+   ],
+   "capitulo": "al día",
+   "contador": "cerca de |$1 al día",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "$1 al día",
+    "etiqueta": "cerca de",
+    "en": [
+     20,
+     "1"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "FAMILIA",
+    "en": [
+     21,
+     "tercera"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    22
+   ],
+   "capitulo": "tu precio",
+   "contador": "depende |de ti",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 93,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 3,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 25,
+     "y": 38,
+     "tam": 28,
+     "etiqueta": "tu edad",
+     "en": [
+      22,
+      "edad"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 75,
+     "y": 38,
+     "tam": 28,
+     "etiqueta": "tu salud",
+     "en": [
+      22,
+      "salud"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    24
+   ],
+   "capitulo": "la frase",
+   "contador": "pide |el precio",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "globo",
+     "texto": "Quiero el precio de medio millón a veinte años",
+     "piensa": false,
+     "cola": -1,
+     "x": 34,
+     "y": 22,
+     "en": [
+      24,
+      "Quiero"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 76,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "pelo",
+     "ropa": 3,
+     "etiqueta": "EL AGENTE",
+     "en": [
+      25,
+      "años"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 76,
+     "y": 50,
+     "en": [
+      25,
+      "edad"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    26
+   ],
+   "capitulo": "otra opción",
+   "contador": "familia |protegida",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "EL IUL: SEGURO INDEXADO",
+     "x": 50,
+     "y": 12,
+     "tam": 4.5,
+     "color": "principal"
+    },
+    {
+     "que": "objeto",
+     "id": "fam",
+     "objeto": "familia",
+     "x": 28,
+     "y": 55,
+     "tam": 34,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      28,
+      "familia"
+     ]
+    },
+    {
+     "que": "objeto",
+     "id": "bil",
+     "objeto": "billete",
+     "x": 72,
+     "y": 55,
+     "tam": 24,
+     "etiqueta": "dinero",
+     "en": [
+      28,
+      "dinero"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "bil",
+     "a": "fam",
+     "en": [
+      28,
+      "renta"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 50,
+     "y": 85,
+     "en": [
+      29,
+      "tuyo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "piso cero",
+   "contador": "crece |hasta 10%",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "cifra",
+     "texto": "10%",
+     "x": 50,
+     "y": 38,
+     "tam": 11,
+     "etiqueta": "hasta, cada año",
+     "color": "verde",
+     "en": [
+      30,
+      "hasta"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "EL MERCADO CAE",
+     "x": 50,
+     "y": 14,
+     "tam": 4.5,
+     "color": "tinta",
+     "en": [
+      31,
+      "mercado"
+     ]
+    },
+    {
+     "que": "objeto",
+     "id": "car",
+     "objeto": "cartera",
+     "x": 50,
+     "y": 78,
+     "tam": 26,
+     "etiqueta": "tu dinero",
+     "en": [
+      31,
+      "mercado"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "PISO CERO",
+     "color": "verde",
+     "x": 50,
+     "y": 78,
+     "en": [
+      32,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    33
+   ],
+   "capitulo": "compara",
+   "contador": "pide |los dos",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 93,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       34,
+       "compara"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 76,
+     "y": 40,
+     "tam": 32,
+     "etiqueta": "IUL",
+     "en": [
+      33,
+      "Cuesta"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 24,
+     "y": 40,
+     "tam": 22,
+     "etiqueta": "A PLAZO",
+     "en": [
+      33,
+      "plazo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    35
+   ],
+   "capitulo": "tu opción",
+   "contador": "link |en biografía",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "celular",
+     "id": "cel",
+     "modo": "mensaje",
+     "texto": "Aquí está el link",
+     "x": 28,
+     "y": 50
+    },
+    {
+     "que": "texto",
+     "id": "lk",
+     "texto": "LINK",
+     "x": 72,
+     "y": 22,
+     "tam": 7,
+     "color": "principal",
+     "en": [
+      36,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "lk",
+     "a": "cel",
+     "en": [
+      36,
+      "biografía"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 68,
+     "tam": 30,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      38,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    39
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    39,
+    "Sígueme"
+   ],
+   "compartir": [
+    40,
+    "compártelo"
+   ]
+  }
+ ]
+}

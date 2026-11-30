@@ -1,0 +1,49 @@
+# FF-109 · Finanzas Familiares · EST-01 · La emergencia no quita la multa
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Multa adicional por retiro anticipado del 401k antes de los 59 y medio (se suma al impuesto sobre la renta) = 10 % · https://taxmap.irs.gov/taxmap2018/taxtp/Tt550_18-008.htm
+# Fuente: Retención federal obligatoria en la mayoría de los retiros pagados directo a ti; es un adelanto, no la cuenta final = 20 % · https://www.prudential.com/financial-education/how-to-get-401k-money-without-owing
+# Fuente: El retiro por dificultad (hardship) paga impuesto y además puede llevar el 10% si eres menor de 59 y medio, salvo que califiques para otra excepción = 10 % · https://www.irs.gov/retirement-plans/401k-plan-hardship-distributions-consider-the-consequences
+# Fuente: Excepción de emergencia (SECURE 2.0): máximo por año calendario que se puede sacar sin la multa del 10% (sí paga impuesto) = 1000 $ · https://www.voya.com/voya-insights/irs-issued-guidance-regarding-certain-exceptions-to-10-early-distribution-tax-under-irc-72t
+# Fuente: Regla de los 55: sin multa del 10% si te separas del trabajo en o después del año en que cumples esa edad = 55 años · https://taxmap.irs.gov/taxmap2018/taxtp/Tt550_18-008.htm
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Si sacas de tu *plan de retiro* por emergencia,
+el IRS te cobra la *multa* igual.
+Y en abril te llega *otra cuenta*.
+Hay *tres preguntas* que casi nadie hace,
+y te las digo al final.
+Se llama *retiro anticipado*.
+Digamos que sacas dinero para la *renta*.
+Tienes menos de [59|cincuenta y nueve] y medio.
+Te *retienen* el [20%|veinte por ciento] al momento.
+Son [$1,200|mil doscientos dólares] que ya no ves.
+Te llegan solo [$4,800|cuatro mil ochocientos dólares].
+Pero aquí viene lo que nadie te dice:
+ese [20%|veinte por ciento] es solo un *adelanto*.
+Impuesto de [$720|setecientos veinte dólares] más *multa* de [$600|seiscientos dólares],
+suman [$1,320|mil trescientos veinte dólares].
+Y en abril debes otros [$120|ciento veinte dólares].
+Ni la renta ni un *desalojo* quitan la multa.
+Ahora sí, las *tres preguntas*.
+Una: ¿califico para una *excepción*?
+Separarte del trabajo desde los [55|cincuenta y cinco].
+O sacar hasta [$1,000|mil dólares] al año sin *multa*.
+Dos: ¿mi plan permite un *préstamo*?
+Tres: ¿cuánto me van a *retener*?
+Y si ya sacaste, aparta la *diferencia* para abril.
+Para el futuro, arma un *retiro* propio.
+Ahí entra el [IUL|a yu el], un *seguro de vida indexado*.
+Es tuyo, y tu dinero puede crecer
+*hasta un* [10%|diez por ciento] al año,
+con *piso cero*, no pierdes si cae el mercado.
+Si empiezas hoy y ahorras [20|veinte] años,
+poniendo [$48,000|cuarenta y ocho mil dólares] en total,
+podrías llegar a unos [$151,000|ciento cincuenta y un mil dólares] para tu *retiro*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien piensa sacar de su *retiro*.

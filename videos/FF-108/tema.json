@@ -1,0 +1,84 @@
+{
+ "titulo": "El derrame que te deja vivo, pero sin poder trabajar",
+ "angulo": "Casi todos piensan en el derrame como algo que mata, pero el CDC lo pone entre las primeras causas de incapacidad larga: el golpe real es vivir meses o años sin poder trabajar, con la casa gastando igual.",
+ "explicacion": "El derrame cerebral no siempre mata. Muchas veces te deja vivo, pero con el cuerpo limitado: caminar, hablar, usar la mano. El CDC lo llama una de las principales causas de incapacidad grave y larga en Estados Unidos. Para un hombre que vive de sus manos, eso es meses de terapia sin cobrar, mientras la renta y la troca siguen llegando. Hay seguros de vida indexados (IUL) que permiten usar parte del beneficio en vida si te diagnostican una enfermedad crónica, crítica o terminal.",
+ "datos": [
+  {
+   "dato": "Porcentaje de las muertes por enfermedad cardiovascular en EE.UU. (2022) que fueron por derrame cerebral, o sea 1 de cada 6",
+   "valor": 17.5,
+   "unidad": "%",
+   "fuente": "https://www.cdc.gov/stroke/data-research/facts-stats/index.html"
+  },
+  {
+   "dato": "Costo del derrame cerebral en EE.UU. entre 2019 y 2020, en miles de millones de dólares. El CDC lo reporta como casi $56.2 mil millones",
+   "valor": 56.2,
+   "unidad": "$ miles de millones",
+   "fuente": "https://www.cdc.gov/stroke/data-research/facts-stats/index.html"
+  },
+  {
+   "dato": "Porcentaje de sobrevivientes de derrame de 65 años o más que pierde movilidad. El CDC dice 'más de la mitad', y 50 es el piso",
+   "valor": 50,
+   "unidad": "%",
+   "fuente": "https://www.cdc.gov/stroke/data-research/facts-stats/index.html"
+  },
+  {
+   "dato": "Ejemplo hipotético (no es dato de fuente): gastos fijos mensuales de una familia (renta, troca, comida, servicios)",
+   "valor": 3500,
+   "unidad": "$",
+   "fuente": "https://www.cdc.gov/stroke/data-research/facts-stats/index.html"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Gastos fijos de 6 meses sin cobrar (ejemplo hipotético de $3,500 al mes)",
+   "expresion": "3500*6",
+   "resultado": 21000
+  },
+  {
+   "descripcion": "Gastos fijos de 12 meses sin cobrar (mismo ejemplo)",
+   "expresion": "3500*12",
+   "resultado": 42000
+  },
+  {
+   "descripcion": "Derrames como fracción de las muertes cardiovasculares: 1 de cada 6 en números exactos",
+   "expresion": "round(1/6*100,2)",
+   "resultado": 16.67
+  }
+ ],
+ "consejo": "Aprende las señales del derrame y llama al 911 de inmediato: llegar a emergencias en las primeras 3 horas suele dejar menos discapacidad a los 3 meses. Después, calcula cuánto gasta tu casa en un mes sin tu cheque. Pregunta si tu seguro de vida tiene beneficios en vida para enfermedad crónica, crítica o terminal, y revisa si un IUL con ese beneficio te conviene. Es una póliza de por vida que sirve si te enfermas y no solo si faltas.",
+ "que_no_decir": [
+  "No digas que el IUL paga automáticamente si tienes un derrame. Depende de la póliza, del diagnóstico y de que se cumplan los requisitos.",
+  "No des cifras de cuántos derrames hay al año ni de cuántos regresan a trabajar sin confirmarlas en CDC o AHA.",
+  "No prometas un 10% de crecimiento garantizado: es un máximo de un año, con piso cero.",
+  "No uses el ejemplo de $3,500 al mes como dato oficial: es hipotético.",
+  "No digas que el derrame es solo de gente mayor ni des consejo médico.",
+  "No repitas los temas del Seguro Social: 5 meses de espera, $1,537 al mes o el primer 'no'."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "El derrame cerebral es de las primeras causas de incapacidad larga en este país.",
+ "gancho_pedido": "El derrame cerebral es de las primeras causas de incapacidad larga en este país.",
+ "ganchos_recientes": [
+  "Si te pagan en efectivo, / tu protección por incapacidad se está venciendo. / Y el Seguro Social nunca te avisa. / Al final te digo dónde ver tus créditos, gratis.",
+  "Más de la mitad de los hispanos / no tiene ningún plan de retiro en el trabajo. / Y casi nadie te lo dice. / Al final te digo la pregunta exacta",
+  "El dinero de un seguro de vida / llega a tu familia sin impuesto sobre la renta. / El de tu cuenta de retiro tradicional, sí paga. / Y todo depende de un papel sencillo.",
+  "¿Cuántos de tu cuadrilla de 8 / van a tener cáncer en su vida? / 3. Casi 4 de cada 10. / Y la mayoría lo sobrevive.",
+  "Si faltas mañana, tu familia puede esperar / 20 meses a que un juez decida. / Pero hay un papel que normalmente / se salta esa corte.",
+  "La mayoría sobrevive a su primer infarto. / Lo que no sobrevive es la cuenta de ahorros. / Y hay un mes donde te cobran doble. / Al final te digo el papel por escrito.",
+  "Tu papá pudo retirarse con un cheque / de por vida, sin hacer nada. / Hoy ese cheque casi no existe. / Al final te digo cuánto pones tú,",
+  "Hay seguros de vida que nadie cobra / porque la familia no sabía que existían. / Y el tuyo puede ser el siguiente. / Al final te digo los cuatro datos"
+ ]
+}

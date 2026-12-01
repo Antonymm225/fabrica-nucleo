@@ -1,0 +1,128 @@
+{
+ "titulo": "El asilo cuesta más que toda tu casa gana",
+ "angulo": "Un año de asilo cuesta 1.7 veces lo que gana en un año un hogar hispano típico, y solo 2 de cada 10 personas adivinan lo que cuesta un mes.",
+ "explicacion": "Un cuarto compartido en un asilo cuesta en promedio $111,325 al año, unos $9,277 al mes. Un hogar hispano típico gana $65,540 al año, así que un solo mes de asilo se come 1.7 meses de ingreso de toda la casa. Medicare solo paga estancias cortas de recuperación, hasta 100 días y tras estar internado en el hospital, y no paga el cuidado de todos los días. Medicaid sí puede pagar, pero revisa 5 años atrás: regalarle la casa o el dinero a tus hijos para 'protegerlos' te puede dejar meses sin cobertura. Por eso conviene tener un plan antes de enfermarte, como un seguro de vida con beneficios en vida si te enfermas.",
+ "datos": [
+  {
+   "dato": "Costo anual mediano nacional de un cuarto semiprivado en asilo (2024)",
+   "valor": 111325,
+   "unidad": "$",
+   "fuente": "https://investor.genworth.com/news-events/press-releases/detail/982/genworth-and-carescout-release-cost-of-care-survey-results"
+  },
+  {
+   "dato": "Costo anual mediano nacional de un cuarto privado en asilo (2024)",
+   "valor": 127750,
+   "unidad": "$",
+   "fuente": "https://investor.genworth.com/news-events/press-releases/detail/982/genworth-and-carescout-release-cost-of-care-survey-results"
+  },
+  {
+   "dato": "Ingreso mediano anual de un hogar hispano (2023)",
+   "valor": 65540,
+   "unidad": "$",
+   "fuente": "https://www2.census.gov/library/publications/2024/demo/p60-282.pdf"
+  },
+  {
+   "dato": "Porcentaje de personas que acertó el costo promedio de un mes de asilo (encuesta ASPE)",
+   "valor": 20.2,
+   "unidad": "%",
+   "fuente": "https://aspe.hhs.gov/ltc-experience-knowledge-awareness"
+  },
+  {
+   "dato": "Estancia promedio en asilo de residentes dados de alta (270 días, incluye rehabilitación corta)",
+   "valor": 270,
+   "unidad": "días",
+   "fuente": "https://asprtracie.hhs.gov/documents/aspr-tracie-ta-long-term-care-statistics-6-27-17-508.pdf"
+  },
+  {
+   "dato": "Máximo de días que Medicare cubre en un centro de enfermería especializada por periodo de beneficio (no cubre cuidado de custodia)",
+   "valor": 100,
+   "unidad": "días",
+   "fuente": "https://www.elderlawanswers.com/do-medicare-benefits-cover-skilled-nursing-care-21358"
+  },
+  {
+   "dato": "Meses que Medicaid revisa hacia atrás en regalos y transferencias antes de pagar el asilo",
+   "valor": 60,
+   "unidad": "meses",
+   "fuente": "https://www.seniorliving.org/medicare-medicaid/look-back-period/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Costo mensual de cuarto semiprivado",
+   "expresion": "round(111325/12,2)",
+   "resultado": 9277.08
+  },
+  {
+   "descripcion": "Costo mensual de cuarto privado",
+   "expresion": "round(127750/12,2)",
+   "resultado": 10645.83
+  },
+  {
+   "descripcion": "Costo por día de cuarto semiprivado",
+   "expresion": "round(111325/365,2)",
+   "resultado": 305.0
+  },
+  {
+   "descripcion": "Ingreso mensual de un hogar hispano mediano",
+   "expresion": "round(65540/12,2)",
+   "resultado": 5461.67
+  },
+  {
+   "descripcion": "Cuántas veces un año de asilo semiprivado supera el ingreso anual del hogar hispano mediano",
+   "expresion": "round(111325/65540,2)",
+   "resultado": 1.7
+  },
+  {
+   "descripcion": "Cuánto falta aunque se gaste todo un año de ingreso del hogar en un año de asilo",
+   "expresion": "round(111325-65540,2)",
+   "resultado": 45785.0
+  },
+  {
+   "descripcion": "Costo de una estancia de 270 días en cuarto semiprivado",
+   "expresion": "round(111325*270/365,2)",
+   "resultado": 82350.0
+  },
+  {
+   "descripcion": "Días de asilo semiprivado que paga un año completo de ingreso del hogar hispano mediano",
+   "expresion": "round(65540/(111325/365),1)",
+   "resultado": 214.9
+  }
+ ],
+ "consejo": "Busca hoy el costo de un asilo en tu estado en la herramienta de costos de Genworth/CareScout. Compáralo con lo que gana tu casa en un mes. Pregunta a un agente con licencia si una póliza de seguro de vida con beneficios en vida (enfermedad crónica, crítica o terminal) te deja usar parte del dinero si un día no puedes cuidarte solo. Antes de regalar la casa o el dinero a tus hijos, habla con un abogado: Medicaid revisa 5 años atrás.",
+ "que_no_decir": [
+  "No digas que Medicare no paga el cuidado diario como tema central: ya se hizo en FF-117.",
+  "No prometas que el IUL pagará el asilo completo ni que cubre un monto específico.",
+  "No digas que todos terminan en un asilo ni des probabilidades que no vengan de la fuente.",
+  "No digas que $8,000 es el costo exacto: la cifra real es $9,277 al mes en cuarto semiprivado, y $10,646 en privado.",
+  "No presentes los 270 días como la estancia que te va a tocar; es un promedio que mezcla rehabilitaciones cortas.",
+  "No des asesoría legal sobre Medicaid ni sobre regalar bienes; recomienda consultar a un abogado.",
+  "No hables de proyecciones de ahorro ni de retiro, ni de cuánto crece el dinero en el IUL."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "Un asilo cuesta más de ocho mil dólares al mes.",
+ "gancho_pedido": "Un asilo cuesta más de ocho mil dólares al mes.",
+ "ganchos_recientes": [
+  "En 2008, los que iban a retirarse / perdieron más de un tercio en un año. / Hay un número que casi nadie calcula. / Al final te digo cuánto tiene que subir",
+  "Somos de los que menos seguro de vida tenemos, / y de los que más trabajamos en riesgo. / Hay una cosa que tu familia / necesita encontrar en tu casa si faltas.",
+  "Con seguro médico y todo, / puedes pagar más de $9,000 / de tu bolsa en un solo año. / Hay una frase en tu plan",
+  "Hace poco, la bolsa cayó casi 20%. / Pero hay un retiro que ese año no perdió. / Si el tuyo depende de la bolsa, / al final te digo las siete palabras",
+  "Si trabajas en el techo, / estás entre los trabajos más mortales de Estados Unidos. / Tu riesgo es casi 15 veces el promedio. / Al final te doy una pregunta de cuatro palabras",
+  "Medicare no paga el cuidado de viejos, / y casi todos creen que sí. / Medicare usa una palabra escondida / para no pagarte ese cuidado.",
+  "Dos roofers tenían $100,000 para el retiro. / Tres años malos después, uno quedó con $62,000. / El otro no bajó por la caída. / Al final te digo cuatro palabras",
+  "En la construcción, los hispanos / morimos más que cualquier otro grupo. / Si traes el dinero a casa, / hay un papel que tu familia necesita."
+ ]
+}

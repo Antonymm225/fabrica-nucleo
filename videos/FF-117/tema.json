@@ -1,0 +1,125 @@
+{
+ "titulo": "Medicare no paga el cuidado de largo plazo",
+ "angulo": "Medicare, el seguro que casi todos creen que los cuida de viejos, no paga el cuidado de todos los días (bañarte, vestirte, comer) que es justo lo que más se necesita y lo que más cuesta.",
+ "explicacion": "Medicare paga la parte médica, como el hospital y unas semanas de rehabilitación. No paga el cuidado de todos los días: ayuda para bañarte, vestirte o comer. Ese cuidado casi siempre es 'no médico', y Medicare dice que tú pagas todo. Cerca de 7 de cada 10 personas que cumplen 65 necesitarán algún tipo de cuidado de largo plazo, y 1 de cada 5 lo necesitará más de 5 años. Un cuarto privado en un asilo cuesta unos $10,646 al mes. La salida es no depender de Medicare: un seguro de vida indexado (IUL) con beneficios en vida te deja usar parte del dinero si una enfermedad crónica, crítica o terminal te deja sin poder trabajar.",
+ "datos": [
+  {
+   "dato": "Medicare dice que NO paga el cuidado de largo plazo (cuidado de custodia); tú pagas todos los costos. Tampoco lo paga el Medigap.",
+   "valor": 100,
+   "unidad": "% del costo a cargo tuyo",
+   "fuente": "https://www.medicare.gov/coverage/long-term-care"
+  },
+  {
+   "dato": "Costo mediano anual de un cuarto privado en asilo (nursing home), encuesta Genworth/CareScout 2024",
+   "valor": 127750,
+   "unidad": "$",
+   "fuente": "https://investor.genworth.com/news-events/press-releases/detail/982/genworth-and-carescout-release-cost-of-care-survey-results"
+  },
+  {
+   "dato": "Costo mediano mensual de un cuarto privado en asilo en 2024",
+   "valor": 10646,
+   "unidad": "$",
+   "fuente": "https://seniorhousingnews.com/2025/03/04/assisted-living-resident-fees-up-10-as-inflation-keeps-costs-high/"
+  },
+  {
+   "dato": "Costo mediano anual de una ayudante de salud en casa (home health aide) en 2024",
+   "valor": 77792,
+   "unidad": "$",
+   "fuente": "https://investor.genworth.com/news-events/press-releases/detail/982/genworth-and-carescout-release-cost-of-care-survey-results"
+  },
+  {
+   "dato": "Probabilidad aproximada de que quien cumple 65 necesite algún cuidado de largo plazo (cifra de ACL/HHS, citada por ACLI)",
+   "valor": 70,
+   "unidad": "%",
+   "fuente": "https://www.acli.com/-/media/public/pdf/about-the-industry/101943_010_acli_longtermcareguide_v8r2.pdf"
+  },
+  {
+   "dato": "Promedio de años de cuidado que necesitará quien lo necesite",
+   "valor": 3,
+   "unidad": "años",
+   "fuente": "https://nctr.org/long-term-care-an-update/"
+  },
+  {
+   "dato": "Personas que necesitarán cuidado más de 5 años (1 de cada 5)",
+   "valor": 20,
+   "unidad": "%",
+   "fuente": "https://nctr.org/long-term-care-an-update/"
+  },
+  {
+   "dato": "Medicare solo paga rehabilitación en asilo (skilled nursing) hasta 100 días y después de 3 días de hospital; días 1-20 sin copago. Del día 21 al 100 el copago de 2025 es de unos $209.50 por día (fuente secundaria, confirmar en medicare.gov)",
+   "valor": 209.5,
+   "unidad": "$ por día",
+   "fuente": "https://www.mysagebeam.com/resources/what-medicare-covers-at-a-skilled-nursing-facility"
+  },
+  {
+   "dato": "Medicaid cubre solo 54% del gasto total en cuidado de largo plazo (más de $475 mil millones al año)",
+   "valor": 54,
+   "unidad": "%",
+   "fuente": "https://nctr.org/long-term-care-an-update/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "3 años (el promedio) en cuarto privado de asilo, a $127,750 al año",
+   "expresion": "127750*3",
+   "resultado": 383250
+  },
+  {
+   "descripcion": "3 años de ayudante de salud en casa, a $77,792 al año",
+   "expresion": "77792*3",
+   "resultado": 233376
+  },
+  {
+   "descripcion": "Costo mensual de la ayudante en casa",
+   "expresion": "round(77792/12,2)",
+   "resultado": 6482.67
+  },
+  {
+   "descripcion": "Copago máximo de Medicare del día 21 al 100 (80 días a $209.50)",
+   "expresion": "209.5*80",
+   "resultado": 16760
+  },
+  {
+   "descripcion": "5 años en cuarto privado de asilo (el 1 de cada 5 que necesita más tiempo)",
+   "expresion": "127750*5",
+   "resultado": 638750
+  }
+ ],
+ "consejo": "No cuentes con Medicare para este cuidado. Primero, entra a medicare.gov y lee la página de cuidado de largo plazo. Segundo, ten una conversación con tu familia sobre quién cuidaría a quién y con qué dinero. Tercero, pide a un agente con licencia que te explique un seguro de vida indexado (IUL) con beneficios en vida: si te diagnostican una enfermedad crónica, crítica o terminal y no puedes trabajar, puedes usar parte del beneficio estando vivo. Pregunta qué enfermedades cubre, cuánto puedes usar y cómo se paga.",
+ "que_no_decir": [
+  "No decir que el IUL paga todo el asilo o todo el cuidado: usar parte del beneficio depende de la póliza y de que cumplas sus condiciones.",
+  "No decir que Medicare no cubre NADA: sí cubre hospital y hasta 100 días de rehabilitación en asilo bajo condiciones.",
+  "No presentar los $127,750 o $10,646 como precio fijo: son medianas nacionales y cambian por estado.",
+  "No usar el 70% como certeza ni como cifra para trabajadores de 30-55 años: es la probabilidad aproximada de quien cumple 65.",
+  "No decir que el copago de $209.50 es oficial sin confirmarlo en medicare.gov.",
+  "No prometer rendimientos del IUL ni hablar de retiro; el IUL entra solo como salida para beneficios en vida.",
+  "No asustar con 'vas a terminar en un asilo': hablar de probabilidad y de preparación."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "Medicare no paga el cuidado de largo plazo. Casi todos creen que sí.",
+ "gancho_pedido": "Medicare no paga el cuidado de largo plazo. Casi todos creen que sí.",
+ "ganchos_recientes": [
+  "Si sacas de tu plan de retiro por emergencia, / el IRS te cobra la multa igual. / Y en abril te llega otra cuenta. / Hay tres preguntas que casi nadie hace,",
+  "La mayoría cree que un seguro de vida / cuesta el triple de lo que cuesta. / Al final te digo la frase exacta / que le dices al agente para pedir el precio.",
+  "Los hispanos tenemos más diabetes / que casi cualquier otro grupo. / Pero lo que se ve hoy engaña: / en toda la vida, es más de la mitad.",
+  "En 2008, los que iban a retirarse / perdieron más de un tercio en un año. / Hay un número que casi nadie calcula. / Al final te digo cuánto tiene que subir",
+  "Somos de los que menos seguro de vida tenemos, / y de los que más trabajamos en riesgo. / Hay una cosa que tu familia / necesita encontrar en tu casa si faltas.",
+  "Con seguro médico y todo, / puedes pagar más de $9,000 / de tu bolsa en un solo año. / Hay una frase en tu plan",
+  "Hace poco, la bolsa cayó casi 20%. / Pero hay un retiro que ese año no perdió. / Si el tuyo depende de la bolsa, / al final te digo las siete palabras",
+  "Si trabajas en el techo, / estás entre los trabajos más mortales de Estados Unidos. / Tu riesgo es casi 15 veces el promedio. / Al final te doy una pregunta de cuatro palabras"
+ ]
+}

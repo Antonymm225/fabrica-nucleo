@@ -1,0 +1,109 @@
+{
+ "titulo": "Tres años malos seguidos, piso cero",
+ "angulo": "La gente cree que un mal año de la bolsa es cosa de un golpe, pero entre 2000 y 2002 la bolsa cayó tres años seguidos, y con piso cero esos tres años tu dinero no baja por la caída.",
+ "explicacion": "La bolsa no solo tiene un mal año suelto: entre 2000 y 2002 cayó tres años seguidos. Si tenías $100,000 en ella, quedaste en unos $62,392. Con piso cero, en un año malo el interés es 0% y tu dinero no baja por la caída. Y cuando llega el año bueno, arrancas desde $100,000 y no desde $62,392. Si empiezas a los 30 con $300 al mes y llegas a los 60 con 10% al año, el cálculo da unos $651,396.",
+ "datos": [
+  {
+   "dato": "Retorno total del S&P 500 en 2000",
+   "valor": -9.1,
+   "unidad": "%",
+   "fuente": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html"
+  },
+  {
+   "dato": "Retorno total del S&P 500 en 2001",
+   "valor": -11.89,
+   "unidad": "%",
+   "fuente": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html"
+  },
+  {
+   "dato": "Retorno total del S&P 500 en 2002",
+   "valor": -22.1,
+   "unidad": "%",
+   "fuente": "https://pages.stern.nyu.edu/~adamodar/New_Home_Page/datafile/histretSP.html"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Proyección: empieza a los 30, aporta $3,600 al año ($300 al mes) al inicio de cada año, 10% anual, hasta los 60 (30 años)",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 651396.33
+  },
+  {
+   "descripcion": "Total que la persona puso de su bolsa en 30 años",
+   "expresion": "3600*30",
+   "resultado": 108000
+  },
+  {
+   "descripcion": "Qué quedan de $100,000 en la bolsa tras 2000, 2001 y 2002",
+   "expresion": "round(100000*(1-0.0910)*(1-0.1189)*(1-0.2210),2)",
+   "resultado": 62391.66
+  },
+  {
+   "descripcion": "Dólares perdidos por la caída en esos tres años",
+   "expresion": "round(100000-100000*(1-0.0910)*(1-0.1189)*(1-0.2210),2)",
+   "resultado": 37608.34
+  },
+  {
+   "descripcion": "Con piso cero, los $100,000 después de los tres años malos (0% cada año)",
+   "expresion": "100000*1*1*1",
+   "resultado": 100000
+  },
+  {
+   "descripcion": "Ejemplo de un año bueno siguiente de +10% con la bolsa (arrancando de $62,391.66)",
+   "expresion": "round(62391.66*1.1,2)",
+   "resultado": 68630.83
+  },
+  {
+   "descripcion": "Mismo año bueno de +10% con piso cero (arrancando de $100,000)",
+   "expresion": "round(100000*1.1,2)",
+   "resultado": 110000.0
+  },
+  {
+   "descripcion": "Diferencia entre ambos después del año bueno",
+   "expresion": "round(110000-68630.83,2)",
+   "resultado": 41369.17
+  }
+ ],
+ "consejo": "Si tienes más de 30 años y todo tu retiro está en la bolsa, pregúntate cuánto aguantarías ver caer tres años seguidos. Pide a un agente con licencia que te muestre una ilustración de IUL: cuánto aportas, cuál es el tope de crecimiento, qué cargos tiene y qué pasa en los años de 0%. Empieza con una cantidad que puedas pagar siempre, como $300 al mes.",
+ "que_no_decir": [
+  "Que el IUL nunca pierde dinero: el piso cero protege de la caída de la bolsa, pero la póliza tiene cargos y costos del seguro.",
+  "Que vas a ganar 10% todos los años: 10% es el máximo de un año, no una garantía. Los $651,396 son una proyección, no una promesa.",
+  "Que tu dinero está en la bolsa: en un IUL el dinero no se invierte directamente en ella, solo se usa un índice para calcular el interés.",
+  "Que cobrar o sacar dinero temprano no cuesta: pueden existir cargos por rescate y préstamos con interés.",
+  "Que los números de 2000–2002 son exactos hasta verificarlos en la fuente.",
+  "Usar el 37% ni el 59% de FF-112: ya se hicieron en otro video."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "Piso cero: los años malos de la bolsa tu dinero no baja por la caída.",
+ "gancho_pedido": "Piso cero: los años malos de la bolsa tu dinero no baja por la caída.",
+ "ganchos_recientes": [
+  "La mayoría cree que un seguro de vida / cuesta el triple de lo que cuesta. / Al final te digo la frase exacta / que le dices al agente para pedir el precio.",
+  "Los hispanos tenemos más diabetes / que casi cualquier otro grupo. / Pero lo que se ve hoy engaña: / en toda la vida, es más de la mitad.",
+  "En 2008, los que iban a retirarse / perdieron más de un tercio en un año. / Hay un número que casi nadie calcula. / Al final te digo cuánto tiene que subir",
+  "Somos de los que menos seguro de vida tenemos, / y de los que más trabajamos en riesgo. / Hay una cosa que tu familia / necesita encontrar en tu casa si faltas.",
+  "Con seguro médico y todo, / puedes pagar más de $9,000 / de tu bolsa en un solo año. / Hay una frase en tu plan",
+  "Hace poco, la bolsa cayó casi 20%. / Pero hay un retiro que ese año no perdió. / Si el tuyo depende de la bolsa, / al final te digo las siete palabras",
+  "Si trabajas en el techo, / estás entre los trabajos más mortales de Estados Unidos. / Tu riesgo es casi 15 veces el promedio. / Al final te doy una pregunta de cuatro palabras",
+  "Medicare no paga el cuidado de viejos, / y casi todos creen que sí. / Medicare usa una palabra escondida / para no pagarte ese cuidado."
+ ]
+}

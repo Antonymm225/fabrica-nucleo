@@ -1,0 +1,697 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: cálculo estimado para 40 años de obra, con 2,000 horas al año y la tasa de muerte más reciente. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 5,
+  "fondo": "liso",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "la obra",
+   "contador": "hispanos |más riesgo",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 93,
+     "tam": 36,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       1,
+       "más"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 72,
+     "y": 42,
+     "tam": 32,
+     "en": [
+      0,
+      "construcción"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "MÁS RIESGO",
+     "color": "rojo",
+     "x": 72,
+     "y": 42,
+     "en": [
+      1,
+      "más"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 28,
+     "y": 28,
+     "tam": 22,
+     "en": [
+      2,
+      "dinero"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "el papel",
+   "contador": "tu familia |necesita",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 66,
+     "tam": 30,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      3,
+      "familia"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "3 COSAS",
+     "color": "principal",
+     "x": 50,
+     "y": 22,
+     "tam": 7,
+     "en": [
+      4,
+      "tres"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    6
+   ],
+   "capitulo": "el problema",
+   "contador": "riesgo |que crece",
+   "filas": [
+    "RIESGO",
+    "CRECE"
+   ],
+   "en": [
+    6,
+    "riesgo"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "hace once años",
+   "contador": "muertes |hispanos",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "torre",
+     "x": 22,
+     "y": 95,
+     "tam": 55,
+     "valor": 197,
+     "max": 408,
+     "prefijo": "",
+     "etiqueta": "ANTES",
+     "en": [
+      7,
+      "Hace"
+     ],
+     "hasta": [
+      7,
+      "197"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 50,
+     "y": 95,
+     "tam": 55,
+     "valor": 408,
+     "max": 408,
+     "prefijo": "",
+     "etiqueta": "HOY",
+     "en": [
+      9,
+      "Hoy"
+     ],
+     "hasta": [
+      9,
+      "408"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "+107%",
+     "color": "principal",
+     "x": 80,
+     "y": 40,
+     "tam": 9,
+     "en": [
+      10,
+      "duplicaron"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    11
+   ],
+   "capitulo": "los demás",
+   "contador": "hispanos |+107%",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 93,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "etiqueta": "HISPANOS",
+     "cambia": {
+      "en": [
+       13,
+       "alta"
+      ],
+      "cara": "enojado"
+     }
+    },
+    {
+     "que": "cifra",
+     "texto": "+107%",
+     "color": "principal",
+     "x": 25,
+     "y": 45,
+     "tam": 9
+    },
+    {
+     "que": "persona",
+     "x": 76,
+     "y": 93,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 3,
+     "piel": 2,
+     "etiqueta": "NO HISPANOS",
+     "en": [
+      11,
+      "no"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "+16%",
+     "color": "gris",
+     "x": 76,
+     "y": 45,
+     "tam": 9,
+     "en": [
+      11,
+      "16"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "TASA 17% MÁS ALTA",
+     "color": "principal",
+     "x": 25,
+     "y": 18,
+     "tam": 4.5,
+     "en": [
+      13,
+      "17"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    14
+   ],
+   "capitulo": "el seguro",
+   "contador": "seguro |del patrón",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 7,
+     "tam": 82,
+     "titulo": "Seguro de vida del patrón",
+     "en": [
+      14
+     ],
+     "renglones": [
+      {
+       "texto": "Quién lo paga",
+       "valor": "Patrón",
+       "en": [
+        15,
+        "patrón"
+       ]
+      },
+      {
+       "texto": "Si cambias de trabajo",
+       "valor": "Se acaba",
+       "en": [
+        16,
+        "vas"
+       ]
+      },
+      {
+       "texto": "Si eres por contrato",
+       "valor": "No hay",
+       "en": [
+        17,
+        "contrato"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       16,
+       "vas"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 22,
+     "cara": "neutro",
+     "gorro": "casco",
+     "cambia": {
+      "en": [
+       17,
+       "contrato"
+      ],
+      "cara": "sorprendido"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    18
+   ],
+   "capitulo": "en 40 años",
+   "contador": "cálculo |40 años",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 27,
+     "y": 26,
+     "tam": 28,
+     "etiqueta": "40 AÑOS"
+    },
+    {
+     "que": "cifra",
+     "texto": "1 de 245",
+     "color": "principal",
+     "x": 73,
+     "y": 28,
+     "tam": 9,
+     "en": [
+      19,
+      "245"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "ropa": 1,
+     "etiqueta": "TÚ",
+     "en": [
+      20,
+      "volver"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "tu familia",
+   "contador": "sin |tu quincena",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 27,
+     "y": 30,
+     "tam": 28,
+     "etiqueta": "TU FAMILIA"
+    },
+    {
+     "id": "q",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 73,
+     "y": 30,
+     "tam": 26,
+     "etiqueta": "TU QUINCENA",
+     "en": [
+      21,
+      "aquí"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "q",
+     "en": [
+      22,
+      "quincena"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TÚ",
+     "en": [
+      23,
+      "tuyo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    24
+   ],
+   "capitulo": "la salida",
+   "contador": "tu seguro |IUL",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "IUL",
+    "etiqueta": "seguro indexado",
+    "en": [
+     24,
+     "IUL"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "CUBIERTA",
+    "en": [
+     25,
+     "familia"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    26
+   ],
+   "capitulo": "piso cero",
+   "contador": "crece |hasta 10% al año",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "color": "verde",
+     "x": 50,
+     "y": 10,
+     "tam": 5
+    },
+    {
+     "que": "grafica",
+     "inicio": 10,
+     "final": 40,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "nunca baja",
+     "x": 50,
+     "y": 86,
+     "en": [
+      26,
+      "mercado"
+     ],
+     "hasta": [
+      27,
+      "año"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    28
+   ],
+   "capitulo": "las tres cosas",
+   "contador": [
+    {
+     "en": [
+      28
+     ],
+     "texto": "tu seguro |3 cosas"
+    },
+    {
+     "en": [
+      29
+     ],
+     "texto": "cosa |1 de 3"
+    },
+    {
+     "en": [
+      30
+     ],
+     "texto": "cosa |2 de 3"
+    },
+    {
+     "en": [
+      31
+     ],
+     "texto": "cosa |3 de 3"
+    }
+   ],
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      28
+     ],
+     "items": [
+      {
+       "texto": "A tu nombre",
+       "en": [
+        29,
+        "nombre"
+       ]
+      },
+      {
+       "texto": "Beneficiario escrito",
+       "en": [
+        30,
+        "beneficiario"
+       ]
+      },
+      {
+       "texto": "Se va contigo",
+       "en": [
+        31,
+        "contigo"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 96,
+     "tam": 24,
+     "cara": "feliz",
+     "gorro": "casco"
+    },
+    {
+     "que": "check",
+     "x": 78,
+     "y": 82,
+     "en": [
+      31,
+      "contigo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "avísale",
+   "contador": "hazlo |hoy",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 27,
+     "y": 94,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "globo",
+     "texto": "Aquí está el papel.",
+     "piensa": false,
+     "cola": 1,
+     "x": 26,
+     "y": 18,
+     "en": [
+      32,
+      "dónde"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 74,
+     "tam": 26,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      32,
+      "familia"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 84,
+     "y": 40,
+     "en": [
+      33,
+      "sano"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    34
+   ],
+   "capitulo": "tu opción",
+   "contador": "link |en mi biografía",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Link en mi biografía",
+     "x": 28,
+     "y": 45
+    },
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 68,
+     "tam": 30,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      34,
+      "aplicar"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "fam",
+     "a": "cel",
+     "en": [
+      35,
+      "link"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    38
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    38,
+    "Sígueme"
+   ],
+   "compartir": [
+    39,
+    "compártelo"
+   ]
+  }
+ ]
+}

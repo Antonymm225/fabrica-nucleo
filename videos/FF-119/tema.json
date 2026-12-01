@@ -1,0 +1,143 @@
+{
+ "titulo": "Más hispanos en la obra, más muertes",
+ "angulo": "Las muertes de trabajadores hispanos en la construcción se duplicaron en 11 años (+107%), mientras las de los no hispanos subieron 16%, y hoy su tasa de muerte es más alta que la de los demás.",
+ "explicacion": "Entre 2011 y 2022, las muertes de trabajadores hispanos en la construcción pasaron de 197 a 408. En los no hispanos subieron mucho menos, de 583 a 679. Hoy los hispanos son 37.5% de esas muertes. Su tasa también es más alta: 10.2 contra 8.7 por cada 100,000 trabajadores. Esto no es mala suerte de unos pocos: es un riesgo que crece, y la familia que depende de tu sueldo (aquí o en tu país) es la que paga si tú faltas.",
+ "datos": [
+  {
+   "dato": "Muertes de trabajadores hispanos en construcción en 2011",
+   "valor": 197,
+   "unidad": "personas",
+   "fuente": "https://www.cpwr.com/wp-content/uploads/DataBulletin-July2024.pdf"
+  },
+  {
+   "dato": "Muertes de trabajadores hispanos en construcción en 2022",
+   "valor": 408,
+   "unidad": "personas",
+   "fuente": "https://www.cpwr.com/wp-content/uploads/DataBulletin-July2024.pdf"
+  },
+  {
+   "dato": "Muertes de trabajadores no hispanos en construcción en 2011",
+   "valor": 583,
+   "unidad": "personas",
+   "fuente": "https://mccrarencompliance.com/report-details-surge-in-hispanic-construction-worker-deaths/"
+  },
+  {
+   "dato": "Muertes de trabajadores no hispanos en construcción en 2022",
+   "valor": 679,
+   "unidad": "personas",
+   "fuente": "https://mccrarencompliance.com/report-details-surge-in-hispanic-construction-worker-deaths/"
+  },
+  {
+   "dato": "Tasa de muerte hispanos en construcción 2022 (por 100,000 trabajadores de tiempo completo)",
+   "valor": 10.2,
+   "unidad": "por 100,000",
+   "fuente": "https://www.cpwr.com/wp-content/uploads/DataBulletin-July2024.pdf"
+  },
+  {
+   "dato": "Tasa de muerte no hispanos en construcción 2022 (por 100,000 trabajadores de tiempo completo)",
+   "valor": 8.7,
+   "unidad": "por 100,000",
+   "fuente": "https://www.cpwr.com/wp-content/uploads/DataBulletin-July2024.pdf"
+  },
+  {
+   "dato": "Porcentaje de las muertes en construcción que fueron de hispanos en 2022",
+   "valor": 37.4,
+   "unidad": "%",
+   "fuente": "https://www.cpwr.com/wp-content/uploads/DataBulletin-July2024.pdf"
+  },
+  {
+   "dato": "Porcentaje de hispanos nacidos en otro país entre los trabajadores hispanos de la construcción (aprox. dos de cada tres)",
+   "valor": 66.7,
+   "unidad": "%",
+   "fuente": "https://www.cpwr.com/research/data-center/the-construction-chart-book/interactive-7th/employment-income/foreign-born-hispanic-workers/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Aumento % de muertes de hispanos 2011-2022",
+   "expresion": "round((408/197-1)*100,2)",
+   "resultado": 107.11
+  },
+  {
+   "descripcion": "Aumento % de muertes de no hispanos 2011-2022",
+   "expresion": "round((679/583-1)*100,2)",
+   "resultado": 16.47
+  },
+  {
+   "descripcion": "Muertes de hispanos que se sumaron por año respecto a 2011",
+   "expresion": "round(408-197,0)",
+   "resultado": 211
+  },
+  {
+   "descripcion": "Muertes de no hispanos que se sumaron por año respecto a 2011",
+   "expresion": "round(679-583,0)",
+   "resultado": 96
+  },
+  {
+   "descripcion": "Porcentaje de hispanos entre las muertes (408 de 1,087)",
+   "expresion": "round(408/(408+679)*100,2)",
+   "resultado": 37.53
+  },
+  {
+   "descripcion": "Cuántas veces mayor es la tasa hispana contra la no hispana",
+   "expresion": "round(10.2/8.7,2)",
+   "resultado": 1.17
+  },
+  {
+   "descripcion": "Riesgo estimado en 40 años de trabajo, hispano (% aprox., 2,000 horas al año)",
+   "expresion": "round(10.2*40/100000*100,3)",
+   "resultado": 0.408
+  },
+  {
+   "descripcion": "Riesgo estimado en 40 años de trabajo, no hispano (% aprox.)",
+   "expresion": "round(8.7*40/100000*100,3)",
+   "resultado": 0.348
+  },
+  {
+   "descripcion": "Eso equivale a 1 de cada X trabajadores hispanos en 40 años",
+   "expresion": "round(100000/(10.2*40),0)",
+   "resultado": 245
+  },
+  {
+   "descripcion": "Eso equivale a 1 de cada X trabajadores no hispanos en 40 años",
+   "expresion": "round(100000/(8.7*40),0)",
+   "resultado": 287
+  }
+ ],
+ "consejo": "Si traes el dinero a casa en la construcción, no dejes la protección de tu familia al seguro del trabajo, porque es del patrón y se pierde si cambias de trabajo. Cotiza un seguro de vida indexado (IUL) a tu nombre, con beneficiario escrito, que sea tuyo y se vaya contigo. Cotiza hoy, mientras estás sano y puedes calificar. Dile a tu familia que existe y dónde está el papel.",
+ "que_no_decir": [
+  "No digas que los hispanos 'mueren el doble'. Lo que se duplicó fue el número de muertes entre 2011 y 2022. La tasa es 1.2 veces mayor, es decir, unos 17% más alta.",
+  "No digas que 1 de cada 245 es una cifra oficial. Es una estimación para 40 años de carrera, con 2,000 horas al año.",
+  "No culpes al trabajador ni a su idioma. Las fuentes hablan de falta de entrenamiento y barreras en la obra, pero no prueban una causa única.",
+  "No uses 1,250 ni 410 (cifras de 2023 de FF-113) ni el '15 veces más riesgo' del roofer (FF-116).",
+  "No prometas que el seguro evita accidentes. Solo protege a la familia después.",
+  "No hables de cuánto se junta en el IUL ni de retiro. Este video es solo de protección de la familia."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "En la construcción, los trabajadores hispanos mueren más que cualquier otro grupo.",
+ "gancho_pedido": "En la construcción, los trabajadores hispanos mueren más que cualquier otro grupo.",
+ "ganchos_recientes": [
+  "Los hispanos tenemos más diabetes / que casi cualquier otro grupo. / Pero lo que se ve hoy engaña: / en toda la vida, es más de la mitad.",
+  "En 2008, los que iban a retirarse / perdieron más de un tercio en un año. / Hay un número que casi nadie calcula. / Al final te digo cuánto tiene que subir",
+  "Somos de los que menos seguro de vida tenemos, / y de los que más trabajamos en riesgo. / Hay una cosa que tu familia / necesita encontrar en tu casa si faltas.",
+  "Con seguro médico y todo, / puedes pagar más de $9,000 / de tu bolsa en un solo año. / Hay una frase en tu plan",
+  "Hace poco, la bolsa cayó casi 20%. / Pero hay un retiro que ese año no perdió. / Si el tuyo depende de la bolsa, / al final te digo las siete palabras",
+  "Si trabajas en el techo, / estás entre los trabajos más mortales de Estados Unidos. / Tu riesgo es casi 15 veces el promedio. / Al final te doy una pregunta de cuatro palabras",
+  "Medicare no paga el cuidado de viejos, / y casi todos creen que sí. / Medicare usa una palabra escondida / para no pagarte ese cuidado.",
+  "Dos roofers tenían $100,000 para el retiro. / Tres años malos después, uno quedó con $62,000. / El otro no bajó por la caída. / Al final te digo cuatro palabras"
+ ]
+}

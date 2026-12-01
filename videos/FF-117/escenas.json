@@ -1,0 +1,713 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: tres años en un cuarto privado de asilo, con el costo mediano nacional de $127,750 al año (cambia por estado). Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 3,
+  "fondo": "rayas",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "medicare",
+   "contador": "Medicare |no paga",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 93,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       1,
+       "sí"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 72,
+     "y": 50,
+     "tam": 34,
+     "etiqueta": "MEDICARE",
+     "en": [
+      0,
+      "Medicare"
+     ]
+    },
+    {
+     "id": "g",
+     "que": "globo",
+     "texto": "Medicare me cuida",
+     "piensa": true,
+     "cola": 1,
+     "x": 28,
+     "y": 22,
+     "en": [
+      1,
+      "creen"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "g",
+     "en": [
+      1,
+      "sí"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "la palabra",
+   "contador": "una |palabra",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Tu plan de Medicare",
+     "en": [
+      2
+     ],
+     "renglones": [
+      {
+       "texto": "Hospital",
+       "valor": "Sí",
+       "en": [
+        2,
+        "palabra"
+       ]
+      },
+      {
+       "texto": "Cuidado diario",
+       "valor": "???",
+       "en": [
+        3,
+        "pagarte"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       4,
+       "cuál"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 82,
+     "y": 96,
+     "tam": 22,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "en": [
+      3,
+      "pagarte"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "el nombre",
+   "filas": [
+    "LARGO",
+    "PLAZO"
+   ],
+   "en": [
+    5,
+    "largo"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "cada día",
+   "contador": "ayuda |diaria",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 20,
+     "y": 94,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "texto",
+     "texto": "BAÑARTE",
+     "x": 60,
+     "y": 18,
+     "tam": 5,
+     "color": "principal",
+     "en": [
+      6,
+      "bañarte"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "VESTIRTE",
+     "x": 60,
+     "y": 29,
+     "tam": 5,
+     "en": [
+      7,
+      "vestirte"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "COMER",
+     "x": 60,
+     "y": 40,
+     "tam": 5,
+     "en": [
+      7,
+      "comer"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 82,
+     "y": 74,
+     "tam": 22,
+     "etiqueta": "HOSPITAL",
+     "en": [
+      8,
+      "hospital"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 54,
+     "y": 74,
+     "tam": 22,
+     "etiqueta": "UNAS SEMANAS",
+     "en": [
+      9,
+      "semanas"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "quién paga",
+   "contador": "lo pagas |tú",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 94,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 36,
+     "tam": 30,
+     "etiqueta": "TU BOLSILLO",
+     "en": [
+      10,
+      "ayuda"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "TÚ PAGAS",
+     "color": "rojo",
+     "x": 72,
+     "y": 40,
+     "en": [
+      11,
+      "pagas"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "LO QUE NADIE DICE",
+     "x": 72,
+     "y": 75,
+     "tam": 4,
+     "en": [
+      12,
+      "nadie"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "las cifras",
+   "contador": "cuidado |a los 65",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "cifra",
+     "texto": "7 de 10",
+     "x": 50,
+     "y": 42,
+     "tam": 13,
+     "color": "principal",
+     "etiqueta": "al cumplir 65",
+     "en": [
+      13,
+      "7"
+     ],
+     "sale": [
+      15,
+      "Y"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "1 de 5",
+     "x": 50,
+     "y": 42,
+     "tam": 13,
+     "color": "tinta",
+     "etiqueta": "más de 5 años",
+     "en": [
+      15,
+      "1"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 20,
+     "cara": "preocupado",
+     "gorro": "sombrero"
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    17
+   ],
+   "capitulo": "el asilo",
+   "contador": "asilo |$10,646 al mes",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 26,
+     "y": 32,
+     "tam": 32,
+     "etiqueta": "EL ASILO",
+     "en": [
+      17,
+      "cuarto"
+     ]
+    },
+    {
+     "que": "cifra",
+     "contar": true,
+     "valor": 10646,
+     "prefijo": "$",
+     "x": 70,
+     "y": 32,
+     "tam": 9,
+     "etiqueta": "al mes",
+     "en": [
+      18,
+      "unos"
+     ],
+     "hasta": [
+      18,
+      "mes"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 28,
+     "y": 72,
+     "tam": 28,
+     "etiqueta": "TRES AÑOS",
+     "en": [
+      19,
+      "tres"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "EL PROMEDIO",
+     "x": 72,
+     "y": 72,
+     "tam": 5,
+     "en": [
+      19,
+      "promedio"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    20
+   ],
+   "capitulo": "la cuenta",
+   "contador": "tres años |$383,250",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "$383,250",
+    "etiqueta": "en tres años",
+    "en": [
+     20,
+     "383,250"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "FAMILIA",
+    "en": [
+     21,
+     "familia"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    22
+   ],
+   "capitulo": "la salida",
+   "contador": "la salida |IUL",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "h",
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 75,
+     "y": 30,
+     "tam": 28,
+     "etiqueta": "MEDICARE"
+    },
+    {
+     "que": "tacha",
+     "sobre": "h",
+     "en": [
+      22,
+      "dependas"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "x": 28,
+     "y": 28,
+     "tam": 8,
+     "color": "principal",
+     "en": [
+      23,
+      "IUL"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "EN VIDA",
+     "x": 28,
+     "y": 45,
+     "tam": 5,
+     "color": "verde",
+     "en": [
+      24,
+      "vida"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 94,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "en": [
+      25,
+      "enfermedad"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    26
+   ],
+   "capitulo": "en vida",
+   "contador": "en vida |tuyo",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 72,
+     "y": 28,
+     "tam": 26
+    },
+    {
+     "id": "p",
+     "que": "persona",
+     "x": 72,
+     "y": 94,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "ropa": 2,
+     "cambia": {
+      "en": [
+       27,
+       "vivo"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 28,
+     "y": 36,
+     "tam": 28,
+     "etiqueta": "TU DINERO",
+     "en": [
+      27,
+      "puedes"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "c",
+     "a": "p",
+     "en": [
+      27,
+      "parte"
+     ],
+     "hasta": [
+      28,
+      "tuyo"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "HASTA 10%",
+     "x": 28,
+     "y": 78,
+     "tam": 6,
+     "color": "verde",
+     "en": [
+      29,
+      "hasta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "piso cero",
+   "contador": "piso |cero",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 100,
+     "final": 260,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "PISO CERO",
+     "tam": 42,
+     "hasta": [
+      30,
+      "cero"
+     ],
+     "x": 50,
+     "y": 88
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    33
+   ],
+   "capitulo": "la palabra",
+   "contador": "la palabra |custodia",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Medicare dice",
+     "en": [
+      33
+     ],
+     "renglones": [
+      {
+       "texto": "Hospital",
+       "valor": "Sí",
+       "en": [
+        33,
+        "palabra"
+       ]
+      },
+      {
+       "texto": "Cuidado de custodia",
+       "valor": "NO",
+       "en": [
+        34,
+        "custodia"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       34,
+       "custodia"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 22,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "en": [
+      35,
+      "Donde"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    36
+   ],
+   "capitulo": "da el paso",
+   "contador": "tu caso |con asesor",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí está tu link",
+     "x": 28,
+     "y": 45
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "x": 28,
+     "y": 84,
+     "tam": 6,
+     "color": "principal",
+     "en": [
+      37,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      37,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 60,
+     "tam": 32,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      39,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    40
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    40,
+    "Sígueme"
+   ],
+   "compartir": [
+    41,
+    "compártelo"
+   ]
+  }
+ ]
+}

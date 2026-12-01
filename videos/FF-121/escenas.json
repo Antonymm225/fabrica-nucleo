@@ -1,0 +1,680 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: aportes parejos que suman $90,000, con crecimiento de hasta 10% en todos los años. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 1,
+  "fondo": "puntos",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu retiro",
+   "contador": "crece |hasta 10%",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 93,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "casco",
+     "cambia": {
+      "en": [
+       2,
+       "malo"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "alcancia",
+     "x": 72,
+     "y": 30,
+     "tam": 28,
+     "en": [
+      0,
+      "retiro"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "hasta 10%",
+     "x": 72,
+     "y": 62,
+     "tam": 8,
+     "en": [
+      0,
+      "10%"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "tres escenarios",
+   "contador": "escenarios |tres",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Tu retiro",
+     "en": [
+      3
+     ],
+     "renglones": [
+      {
+       "texto": "Escenario uno",
+       "valor": "?",
+       "en": [
+        3,
+        "tres"
+       ]
+      },
+      {
+       "texto": "Escenario dos",
+       "valor": "?",
+       "en": [
+        3,
+        "escenarios"
+       ]
+      },
+      {
+       "texto": "Escenario tres",
+       "valor": "?",
+       "en": [
+        4,
+        "pedir"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 2,
+      "en": [
+       4,
+       "ver"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 96,
+     "tam": 24,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "ropa": 2,
+     "piel": 1
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "el nombre",
+   "contador": "piso |cero",
+   "filas": [
+    "PISO",
+    "CERO"
+   ],
+   "en": [
+    5,
+    "piso"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "el IUL",
+   "contador": "retiro |tuyo",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 24,
+     "y": 94,
+     "tam": 32,
+     "cara": "feliz",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "piel": 2,
+     "etiqueta": "TÚ"
+    },
+    {
+     "id": "iul",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 28,
+     "tam": 30,
+     "etiqueta": "IUL",
+     "en": [
+      6,
+      "Así"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "yo",
+     "a": "iul",
+     "en": [
+      8,
+      "tuyo"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "hasta 10% al año",
+     "x": 70,
+     "y": 72,
+     "tam": 4.5,
+     "en": [
+      8,
+      "hasta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "mejor y peor",
+   "contador": "mal año |0%",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 94,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "ropa": 1,
+     "piel": 3
+    },
+    {
+     "que": "cifra",
+     "texto": "hasta 10%",
+     "x": 50,
+     "y": 20,
+     "tam": 8,
+     "etiqueta": "mejor año",
+     "color": "verde",
+     "en": [
+      9,
+      "mejor"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "0%",
+     "x": 50,
+     "y": 44,
+     "tam": 8,
+     "etiqueta": "año malo",
+     "color": "tinta",
+     "en": [
+      10,
+      "pierdes"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 78,
+     "tam": 24,
+     "en": [
+      11,
+      "Tiene"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "PISO CERO",
+     "color": "verde",
+     "x": 72,
+     "y": 78,
+     "en": [
+      11,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    12
+   ],
+   "capitulo": "lo que no dicen",
+   "contador": "el promedio |abajo",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 94,
+     "tam": 32,
+     "cara": "sorprendido",
+     "gorro": "casco",
+     "ropa": 4,
+     "piel": 1
+    },
+    {
+     "que": "globo",
+     "texto": "¿Y todos los demás años?",
+     "piensa": true,
+     "cola": -1,
+     "x": 32,
+     "y": 22,
+     "en": [
+      12,
+      "aquí"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 75,
+     "y": 48,
+     "tam": 28,
+     "etiqueta": "CADA AÑO",
+     "en": [
+      13,
+      "años"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "promedio más abajo",
+     "x": 72,
+     "y": 76,
+     "tam": 4,
+     "en": [
+      14,
+      "promedio"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "aportas |cada mes",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 3000,
+     "final": 540000,
+     "barras": 15,
+     "desdeTexto": "HOY",
+     "hastaTexto": "MUCHOS AÑOS",
+     "etiqueta": "APORTE PAREJO",
+     "x": 50,
+     "y": 88,
+     "en": [
+      15,
+      "Si"
+     ],
+     "hasta": [
+      17,
+      "llegar"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    18
+   ],
+   "capitulo": "el premio",
+   "contador": "hasta |$540,000",
+   "entrada": "destello",
+   "cifra": {
+    "texto": "$540,000",
+    "etiqueta": "podrías llegar hasta",
+    "en": [
+     18,
+     "para"
+    ]
+   },
+   "cae": {
+    "objeto": "alcancia",
+    "letrero": "RETIRO",
+    "en": [
+     18,
+     "retiro"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    19
+   ],
+   "capitulo": "lo que pones",
+   "contador": "tú pones |$90,000",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "torre",
+     "x": 28,
+     "y": 95,
+     "tam": 50,
+     "valor": 90000,
+     "max": 540000,
+     "prefijo": "$",
+     "etiqueta": "TÚ PONES",
+     "en": [
+      19,
+      "Y"
+     ],
+     "hasta": [
+      19,
+      "90,000"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 72,
+     "y": 95,
+     "tam": 50,
+     "valor": 540000,
+     "max": 540000,
+     "prefijo": "$",
+     "etiqueta": "CON EL TIEMPO",
+     "en": [
+      20,
+      "resto"
+     ],
+     "hasta": [
+      20,
+      "tiempo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "ojo",
+   "contador": "años |buenos y malos",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "piel": 4,
+     "cambia": {
+      "en": [
+       22,
+       "Con"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "¿Y si no todos los años son buenos?",
+     "piensa": true,
+     "cola": 1,
+     "x": 50,
+     "y": 18,
+     "en": [
+      21,
+      "ojo"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 24,
+     "y": 46,
+     "tam": 24,
+     "etiqueta": "AÑOS BUENOS",
+     "en": [
+      21,
+      "buenos"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "moneda",
+     "x": 76,
+     "y": 46,
+     "tam": 20,
+     "etiqueta": "AÑOS MALOS",
+     "en": [
+      22,
+      "malos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    24
+   ],
+   "capitulo": "qué pedir",
+   "contador": "pide |tres",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 6,
+     "en": [
+      24,
+      "Ahora"
+     ],
+     "items": [
+      {
+       "texto": "El mejor año",
+       "en": [
+        25,
+        "mejor"
+       ]
+      },
+      {
+       "texto": "El promedio",
+       "en": [
+        25,
+        "promedio"
+       ]
+      },
+      {
+       "texto": "El año malo",
+       "en": [
+        25,
+        "malo"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 96,
+     "tam": 24,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 5,
+     "piel": 0
+    },
+    {
+     "que": "check",
+     "x": 72,
+     "y": 74,
+     "en": [
+      26,
+      "hoja"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "tu parte",
+   "contador": "aparta |poco",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 26,
+     "y": 32,
+     "tam": 26,
+     "etiqueta": "LO QUE PUEDES",
+     "en": [
+      27,
+      "Y"
+     ]
+    },
+    {
+     "id": "a",
+     "que": "objeto",
+     "objeto": "alcancia",
+     "x": 74,
+     "y": 58,
+     "tam": 30,
+     "etiqueta": "RETIRO",
+     "en": [
+      27,
+      "aparta"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "c",
+     "a": "a",
+     "en": [
+      27,
+      "aparta"
+     ],
+     "hasta": [
+      28,
+      "constante"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 20,
+     "y": 95,
+     "tam": 26,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "ropa": 3,
+     "piel": 2,
+     "en": [
+      28,
+      "Poco"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    29
+   ],
+   "capitulo": "tu siguiente paso",
+   "contador": "palabra |IUL",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "IUL",
+     "x": 28,
+     "y": 60,
+     "en": [
+      29,
+      "Comenta"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "IUL",
+     "piensa": false,
+     "cola": 1,
+     "x": 30,
+     "y": 16,
+     "en": [
+      29,
+      "palabra"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 62,
+     "tam": 32,
+     "en": [
+      32,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    33
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    33,
+    "Sígueme"
+   ],
+   "compartir": [
+    34,
+    "compártelo"
+   ]
+  }
+ ]
+}

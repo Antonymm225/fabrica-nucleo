@@ -1,0 +1,94 @@
+{
+ "titulo": "El 10% es el tope, no la promesa",
+ "angulo": "El 10% del IUL es el máximo de un buen año, no una tasa fija: la sorpresa es que un año malo vale 0%, no pérdida, y por eso el promedio real casi siempre queda por debajo del 10%.",
+ "explicacion": "Un IUL puede crecer hasta un 10% al año cuando al mercado le va bien. Ese 10% es el tope de un año. En un año malo el piso es cero: no ganas, pero tampoco pierdes lo que ya juntaste. Si empiezas a los 35 con $250 al mes ($3,000 al año), a los 65 el máximo posible es $542,830.27, y tú habrías puesto $90,000. Si cada año no llega al tope, el resultado es menor, así que hay que hacer la cuenta con números más conservadores. Muchos hispanos en oficios llegan a los 50 con muy poco ahorrado, y empezar con una cantidad chica y constante cambia esa historia.",
+ "datos": [
+  {
+   "dato": "Saldo mediano en cuentas de retiro de familias con cuenta, edades 45-54 (Fed, Encuesta de Finanzas del Consumidor 2022)",
+   "valor": 115000,
+   "unidad": "$",
+   "fuente": "https://www.federalreserve.gov/publications/files/scf23.pdf"
+  },
+  {
+   "dato": "Saldo mediano en cuentas de retiro de familias con cuenta, edades 55-64 (Fed, Encuesta de Finanzas del Consumidor 2022)",
+   "valor": 185000,
+   "unidad": "$",
+   "fuente": "https://www.federalreserve.gov/publications/files/scf23.pdf"
+  },
+  {
+   "dato": "Tope de crecimiento anual del IUL según la ficha del producto (no es promesa; el piso es 0%)",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://www.federalreserve.gov/publications/files/scf23.pdf"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Total que aportas en 30 años, de los 35 a los 65, con $3,000 al año ($250 al mes)",
+   "expresion": "3000*30",
+   "resultado": 90000
+  },
+  {
+   "descripcion": "Saldo máximo a los 65 si cada año llegara al tope de 10% (aporte al inicio de cada año, interés anual)",
+   "expresion": "round(3000*((1.10)**30-1)/0.10*1.10,2)",
+   "resultado": 542830.27
+  },
+  {
+   "descripcion": "Parte del saldo máximo que es interés compuesto (saldo menos aportes)",
+   "expresion": "round(3000*((1.10)**30-1)/0.10*1.10-90000,2)",
+   "resultado": 452830.27
+  },
+  {
+   "descripcion": "Escenario más cauteloso: saldo a los 65 si el promedio fuera 6% al año",
+   "expresion": "round(3000*((1.06)**30-1)/0.06*1.06,2)",
+   "resultado": 251405.03
+  },
+  {
+   "descripcion": "Interés ganado en el escenario de 6% al año",
+   "expresion": "round(3000*((1.06)**30-1)/0.06*1.06-90000,2)",
+   "resultado": 161405.03
+  }
+ ],
+ "consejo": "Si tienes entre 30 y 55 años, decide cuánto puedes apartar cada mes sin que te duela, aunque sean $250. Pide a un agente con licencia que te muestre la ilustración del IUL con tres escenarios: tope, promedio y año malo. Pregunta por el tope de crecimiento actual, los cargos y qué pasa si dejas de pagar. Usa el IUL como una parte de tu plan de retiro, no como todo el plan.",
+ "que_no_decir": [
+  "Que el IUL te da 10% garantizado cada año.",
+  "Que vas a tener $542,830 seguro: es el máximo posible, no una promesa.",
+  "Que no hay cargos ni costos dentro de la póliza.",
+  "Que es mejor que cualquier otra inversión o que sustituye al 401(k).",
+  "Que es dinero fácil o sin riesgo: si dejas de pagar o sacas dinero pronto, puede haber costos y la póliza puede fallar.",
+  "Promesas de retiro libre de impuestos sin explicar los límites y condiciones."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "comenta",
+ "idea": "Un IUL puede crecer hasta un 10% al año cuando al mercado le va bien.",
+ "gancho_pedido": "Un IUL puede crecer hasta un 10% al año cuando al mercado le va bien.",
+ "ganchos_recientes": [
+  "Somos de los que menos seguro de vida tenemos, / y de los que más trabajamos en riesgo. / Hay una cosa que tu familia / necesita encontrar en tu casa si faltas.",
+  "Con seguro médico y todo, / puedes pagar más de $9,000 / de tu bolsa en un solo año. / Hay una frase en tu plan",
+  "Hace poco, la bolsa cayó casi 20%. / Pero hay un retiro que ese año no perdió. / Si el tuyo depende de la bolsa, / al final te digo las siete palabras",
+  "Si trabajas en el techo, / estás entre los trabajos más mortales de Estados Unidos. / Tu riesgo es casi 15 veces el promedio. / Al final te doy una pregunta de cuatro palabras",
+  "Medicare no paga el cuidado de viejos, / y casi todos creen que sí. / Medicare usa una palabra escondida / para no pagarte ese cuidado.",
+  "Dos roofers tenían $100,000 para el retiro. / Tres años malos después, uno quedó con $62,000. / El otro no bajó por la caída. / Al final te digo cuatro palabras",
+  "En la construcción, los hispanos / morimos más que cualquier otro grupo. / Si traes el dinero a casa, / hay un papel que tu familia necesita.",
+  "¿Cuánto cuesta un mes de asilo? / Más de $9,000. / Y solo dos de cada diez lo adivinan. / Al final te digo la pregunta exacta"
+ ]
+}

@@ -1,0 +1,56 @@
+# FF-117 · Finanzas Familiares · EST-01 · Medicare no paga el cuidado diario
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Medicare dice que NO paga el cuidado de largo plazo (cuidado de custodia); tú pagas todos los costos. Tampoco lo paga el Medigap. = 100 % del costo a cargo tuyo · https://www.medicare.gov/coverage/long-term-care
+# Fuente: Costo mediano anual de un cuarto privado en asilo (nursing home), encuesta Genworth/CareScout 2024 = 127750 $ · https://investor.genworth.com/news-events/press-releases/detail/982/genworth-and-carescout-release-cost-of-care-survey-results
+# Fuente: Costo mediano mensual de un cuarto privado en asilo en 2024 = 10646 $ · https://seniorhousingnews.com/2025/03/04/assisted-living-resident-fees-up-10-as-inflation-keeps-costs-high/
+# Fuente: Costo mediano anual de una ayudante de salud en casa (home health aide) en 2024 = 77792 $ · https://investor.genworth.com/news-events/press-releases/detail/982/genworth-and-carescout-release-cost-of-care-survey-results
+# Fuente: Probabilidad aproximada de que quien cumple 65 necesite algún cuidado de largo plazo (cifra de ACL/HHS, citada por ACLI) = 70 % · https://www.acli.com/-/media/public/pdf/about-the-industry/101943_010_acli_longtermcareguide_v8r2.pdf
+# Fuente: Promedio de años de cuidado que necesitará quien lo necesite = 3 años · https://nctr.org/long-term-care-an-update/
+# Fuente: Personas que necesitarán cuidado más de 5 años (1 de cada 5) = 20 % · https://nctr.org/long-term-care-an-update/
+# Fuente: Medicare solo paga rehabilitación en asilo (skilled nursing) hasta 100 días y después de 3 días de hospital; días 1-20 sin copago. Del día 21 al 100 el copago de 2025 es de unos $209.50 por día (fuente secundaria, confirmar en medicare.gov) = 209.5 $ por día · https://www.mysagebeam.com/resources/what-medicare-covers-at-a-skilled-nursing-facility
+# Fuente: Medicaid cubre solo 54% del gasto total en cuidado de largo plazo (más de $475 mil millones al año) = 54 % · https://nctr.org/long-term-care-an-update/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+*Medicare* no paga el cuidado de viejos,
+y casi todos creen que *sí*.
+Medicare usa una *palabra* escondida
+para no pagarte ese cuidado.
+Al final te digo *cuál es*.
+Se llama cuidado de *largo plazo*.
+Es la ayuda para *bañarte*,
+vestirte y *comer* todos los días.
+Medicare paga el *hospital*,
+y unas semanas de *rehabilitación*.
+Pero esa ayuda de *todos los días*,
+la pagas tú. *Todo*.
+Y aquí viene lo que nadie te dice:
+cerca de [7|siete] de cada [10|diez] personas
+la van a necesitar al cumplir [65|sesenta y cinco].
+Y [1|uno] de cada [5|cinco]
+la necesita *más de cinco años*.
+Un cuarto privado en un asilo
+cuesta unos [$10,646|diez mil seiscientos cuarenta y seis] al mes.
+En tres años, que es el promedio,
+son unos [$383,250|trescientos ochenta y tres mil doscientos cincuenta dólares].
+Y esa cuenta le cae a *tu familia*.
+Por eso no dependas de *Medicare*.
+Un [IUL|a yu el], un *seguro de vida indexado*,
+tiene *beneficios en vida*.
+Si te diagnostican una enfermedad *crónica*,
+crítica o *terminal* y no puedes trabajar,
+puedes usar parte del dinero *estando vivo*.
+Ese dinero es *tuyo*,
+crece *hasta un* [10%|diez por ciento] al año,
+y si el mercado cae, tiene *piso cero*.
+Pregunta qué *enfermedades* cubre
+y cuánto puedes *usar*.
+Ahora sí, la palabra que prometí:
+*cuidado de custodia*.
+Donde lo veas, Medicare no paga.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien cree que *Medicare* lo cuida.

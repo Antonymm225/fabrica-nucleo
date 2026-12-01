@@ -1,0 +1,44 @@
+# FF-121 · Finanzas Familiares · EST-01 · El año bueno y el año malo de tu retiro
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Saldo mediano en cuentas de retiro de familias con cuenta, edades 45-54 (Fed, Encuesta de Finanzas del Consumidor 2022) = 115000 $ · https://www.federalreserve.gov/publications/files/scf23.pdf
+# Fuente: Saldo mediano en cuentas de retiro de familias con cuenta, edades 55-64 (Fed, Encuesta de Finanzas del Consumidor 2022) = 185000 $ · https://www.federalreserve.gov/publications/files/scf23.pdf
+# Fuente: Tope de crecimiento anual del IUL según la ficha del producto (no es promesa; el piso es 0%) = 10 % · https://www.federalreserve.gov/publications/files/scf23.pdf
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Tu retiro puede crecer *hasta un* [10%|diez por ciento] al año
+cuando al mercado le va *bien*.
+Pero nadie te cuenta del año *malo*.
+Al final te digo los *tres escenarios*
+que tienes que pedir *ver*.
+Se llama *piso cero*.
+Así funciona el [IUL|a yu el],
+un *seguro de vida indexado*.
+Es *tuyo*, y crece *hasta un* [10%|diez por ciento] al año.
+Ese es el *mejor año*, no el de siempre.
+Si el mercado cae, *no pierdes* por esa caída.
+Tiene *piso cero*.
+Pero aquí viene lo que *nadie te dice*.
+No todos los años son *buenos*.
+Por eso el *promedio* casi siempre queda debajo.
+Si empiezas *a tiempo* y aportas cada mes,
+sin fallar, por muchos *años*,
+podrías llegar *hasta unos* [$540,000|quinientos cuarenta mil dólares]
+para tu *retiro*.
+Y tú habrías puesto solo [$90,000|noventa mil dólares].
+El resto lo hizo el *tiempo*.
+Pero ojo: eso es con *todos* los años buenos.
+Con años *malos*, será menos.
+Por eso la cuenta se hace con *tres escenarios*.
+Ahora sí, los *tres escenarios* que debes pedir:
+el *mejor año*, el *promedio* y el *año malo*.
+Pide verlos *lado a lado*, en una sola hoja.
+Y aparta solo lo que *no te duela*.
+Poco, pero *constante*, cambia la historia.
+Comenta la palabra [IUL|a yu el]
+y te mando el *link*.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien está armando su *retiro*.

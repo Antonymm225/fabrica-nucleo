@@ -1,0 +1,55 @@
+# FF-123 · Finanzas Familiares · EST-01 · El cuidador que gana más que tú
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Costo mediano por hora de una ayudante de salud en casa (home health aide), 2024 = 34 $ · https://assets.carescout.com/cd5022ca64/131168.pdf
+# Fuente: Costo mediano anual de una ayudante de salud en casa, 2024, a 44 horas por semana = 77792 $ · https://www.mcknightshomecare.com/news/homemaker-costs-lead-growth-in-long-term-care-costs-in-2024-genworth-report-finds/
+# Fuente: Horas por semana que usa la encuesta para calcular el año de cuidado en casa = 44 horas · https://assets.carescout.com/55da049c1f/282102.pdf
+# Fuente: Sueldo mediano semanal de trabajadores de tiempo completo, 4º trimestre 2024 = 1192 $ · https://blsmon1.bls.gov/news.release/pdf/wkyeng.pdf
+# Fuente: Pago mediano anual de un roofer, 2024 (BLS) = 50970 $ · https://everhour.com/calculators/hourly-rate-calculator-for-roofers
+# Fuente: Pago mediano por hora de un roofer, 2024 (BLS) = 24.51 $ · https://everhour.com/calculators/hourly-rate-calculator-for-roofers
+# Fuente: Ejemplo de 20 horas por semana de cuidado en casa a $34 por hora: costo mensual aproximado = 2720 $ · https://www.careyaya.org/resources/blog/2025-cost-of-senior-home-care
+# Fuente: Rango por estado del costo por hora de ayudante en casa, 2024-25: mínimo = 22 $ · https://www.careyaya.org/resources/blog/2025-cost-of-senior-home-care
+# Fuente: Rango por estado del costo por hora de ayudante en casa, 2024-25: máximo = 44 $ · https://www.careyaya.org/resources/blog/2025-cost-of-senior-home-care
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Quien te bañe y te vista en casa
+cobra más que un *roofer*.
+Y esa cuenta la paga *tu familia*.
+Al final te digo las *tres preguntas*
+que debes pedir *por escrito*.
+Se llama el *cuidado diario*.
+Supón que una enfermedad *crónica*
+te deja sin poder *bañarte*,
+vestirte o *comer solo*.
+Alguien tiene que ayudarte *todos los días*.
+En Estados Unidos, una ayudante en casa
+cobra en promedio [$34|treinta y cuatro dólares] la *hora*.
+Con [44|cuarenta y cuatro] horas a la *semana*,
+son [$77,792|setenta y siete mil setecientos noventa y dos] al *año*.
+El roofer típico gana [$50,970|cincuenta mil novecientos setenta].
+O sea, el cuidador cuesta [$26,822|veintiséis mil ochocientos veintidós] *más*.
+Pero aquí viene lo que *nadie te dice*:
+tú *no cobras* mientras estás enfermo.
+Tu familia paga al cuidador *y los biles*.
+Solo el cuidador son casi [$6,500|seis mil quinientos] *cada mes*.
+Por eso existe el [IUL|a yu el],
+un *seguro de vida indexado*.
+Si te diagnostican una enfermedad *crónica*,
+*crítica* o terminal,
+puedes usar parte del beneficio *en vida*.
+Es *tuyo*, y te ayuda con el cuidador.
+Depende de tu *póliza* y de la enfermedad.
+Si el mercado cae, *no pierde* por esa caída.
+Tiene *piso cero*.
+Ahora sí, las *tres preguntas*, por escrito:
+Uno: ¿qué enfermedades *cubre*?
+Dos: ¿qué parte del beneficio *puedo usar*?
+Tres: ¿cómo queda lo de *mi familia*?
+Y calcula cuántas *horas de ayuda* necesitarías.
+Compáralas con los [$34|treinta y cuatro dólares] por *hora*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien sostiene *su casa*.

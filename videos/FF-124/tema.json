@@ -1,0 +1,126 @@
+{
+ "titulo": "El colchón que se come 4 de cada 10 dólares",
+ "angulo": "Tu billete sigue diciendo $10,000, pero en 20 años ya compra solo lo de unos $6,000. Con inflación de 3.5% se queda en la mitad.",
+ "explicacion": "El dinero bajo el colchón no baja de número, pero los precios sí suben. Según el índice de precios del BLS, lo que costaba $100 en diciembre de 2005 costaba cerca de $165 en diciembre de 2025. Eso es una subida de 2.52% al año, y deja tus $10,000 con el poder de compra de unos $6,073. La mitad se pierde en unos 20 años solo si la inflación promedia 3.5% al año. Con el ritmo de los últimos 20 años, la mitad se pierde en unos 28 años. Si en vez del colchón pones $3,000 al año en un IUL durante 20 años, ese dinero puede crecer hasta un máximo de 10% al año con piso cero, o sea, sin perder en los años malos.",
+ "datos": [
+  {
+   "dato": "CPI-U (índice de precios al consumidor), diciembre 2005",
+   "valor": 196.8,
+   "unidad": "puntos de índice",
+   "fuente": "https://www.bls.gov/news.release/archives/cpi_01182006.pdf"
+  },
+  {
+   "dato": "CPI-U (índice de precios al consumidor), diciembre 2025",
+   "valor": 324.054,
+   "unidad": "puntos de índice",
+   "fuente": "https://data.bls.gov/timeseries/CUUR0000SA0"
+  },
+  {
+   "dato": "Meta de inflación de largo plazo de la Reserva Federal",
+   "valor": 2,
+   "unidad": "%",
+   "fuente": "https://www.federalreserve.gov/monetarypolicy/review-of-monetary-policy-strategy-tools-and-communications-qas-2025.htm"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Poder de compra de $10,000 en efectivo tras 20 años (dic 2005 a dic 2025, CPI real)",
+   "expresion": "round(10000*196.8/324.054,2)",
+   "resultado": 6073.06
+  },
+  {
+   "descripcion": "Dólares de poder de compra perdidos de esos $10,000",
+   "expresion": "round(10000-10000*196.8/324.054,2)",
+   "resultado": 3926.94
+  },
+  {
+   "descripcion": "Inflación promedio anual en esos 20 años (%)",
+   "expresion": "round(((324.054/196.8)**(1/20)-1)*100,2)",
+   "resultado": 2.52
+  },
+  {
+   "descripcion": "Poder de compra de $10,000 en 20 años si la inflación promedia 3.5% (la mitad)",
+   "expresion": "round(10000/1.035**20,2)",
+   "resultado": 5025.66
+  },
+  {
+   "descripcion": "Años para perder la mitad con inflación de 2.5% anual",
+   "expresion": "round(0.693147/0.024693,1)",
+   "resultado": 28.1
+  },
+  {
+   "descripcion": "Años para perder la mitad con inflación de 3.5% anual",
+   "expresion": "round(0.693147/0.034401,1)",
+   "resultado": 20.1
+  },
+  {
+   "descripcion": "Aportes totales: $3,000 al año por 20 años (de los 40 a los 60)",
+   "expresion": "3000*20",
+   "resultado": 60000
+  },
+  {
+   "descripcion": "Esos $60,000 en el colchón, medidos en poder de compra de hoy al final de 20 años (inflación 2.5%)",
+   "expresion": "round(3000*(1-1.025**-20)/0.025,2)",
+   "resultado": 46767.49
+  },
+  {
+   "descripcion": "Dinero a los 60 con $3,000 al inicio de cada año, 10% anual, 20 años (máximo de un buen año, no garantizado)",
+   "expresion": "round(3000*((1.1**20-1)/0.1)*1.1,2)",
+   "resultado": 189007.5
+  },
+  {
+   "descripcion": "Crecimiento ganado sobre lo aportado",
+   "expresion": "round(3000*((1.1**20-1)/0.1)*1.1-3000*20,2)",
+   "resultado": 129007.5
+  },
+  {
+   "descripcion": "Esos $189,007.50 medidos en poder de compra de hoy (inflación 2.5%, 20 años)",
+   "expresion": "round(3000*((1.1**20-1)/0.1)*1.1/1.025**20,2)",
+   "resultado": 115345.78
+  }
+ ],
+ "consejo": "Pon un número a tu colchón: cuánto tienes en efectivo y cuántos años lleva ahí. Deja en efectivo solo lo de 3 a 6 meses de gastos. Lo que es para el retiro, muévelo a algo que crezca. Una salida es un seguro de vida indexado (IUL): crece hasta 10% al año con piso cero, con aporte al inicio de cada año. Pide que un agente con licencia te enseñe el ejemplo con tu edad y tu aporte, incluidos costos y años malos.",
+ "que_no_decir": [
+  "Que el dinero bajo el colchón pierde la mitad en 20 años como regla fija. Con datos reales de 2005 a 2025 perdió cerca de 39%. La mitad solo pasa con inflación de unos 3.5% al año.",
+  "Que el efectivo pierde dinero en número. El billete sigue valiendo lo mismo, lo que baja es lo que compra.",
+  "Que el IUL te da 10% cada año. El 10% es el máximo de un buen año, no una tasa fija, y un año malo vale 0%.",
+  "Que los $189,007.50 están garantizados o que el 10% se repite 20 años seguidos. Es una proyección.",
+  "Que la inflación de 2.5% va a seguir igual. Es el promedio de 2005 a 2025 y puede subir o bajar.",
+  "Que el IUL es una inversión en la bolsa o que sustituye todo tu ahorro.",
+  "Que el efectivo es mala idea para todo. Sirve para el fondo de emergencia de corto plazo.",
+  "Repetir el ángulo de «más de la mitad en 30 años» (FF-023) ni el ejemplo de ese video."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "El dinero bajo el colchón pierde la mitad de su valor en unos veinte años.",
+ "gancho_pedido": "El dinero bajo el colchón pierde la mitad de su valor en unos veinte años.",
+ "ganchos_recientes": [
+  "Si trabajas en el techo, / estás entre los trabajos más mortales de Estados Unidos. / Tu riesgo es casi 15 veces el promedio. / Al final te doy una pregunta de cuatro palabras",
+  "Medicare no paga el cuidado de viejos, / y casi todos creen que sí. / Medicare usa una palabra escondida / para no pagarte ese cuidado.",
+  "Dos roofers tenían $100,000 para el retiro. / Tres años malos después, uno quedó con $62,000. / El otro no bajó por la caída. / Al final te digo cuatro palabras",
+  "En la construcción, los hispanos / morimos más que cualquier otro grupo. / Si traes el dinero a casa, / hay un papel que tu familia necesita.",
+  "¿Cuánto cuesta un mes de asilo? / Más de $9,000. / Y solo dos de cada diez lo adivinan. / Al final te digo la pregunta exacta",
+  "Tu retiro puede crecer hasta un 10% al año / cuando al mercado le va bien. / Pero nadie te cuenta del año malo. / Al final te digo los tres escenarios",
+  "Tu seguro por accidente solo paga / si mueres en un accidente. / Y casi nadie muere así. / Al final te digo tres palabras",
+  "Quien te bañe y te vista en casa / cobra más que un roofer. / Y esa cuenta la paga tu familia. / Al final te digo las tres preguntas"
+ ]
+}

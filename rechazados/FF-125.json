@@ -1,0 +1,169 @@
+{
+ "ficha": {
+  "titulo": "Seguro de hipoteca vs. seguro de vida",
+  "angulo": "Pagas un seguro 'por tu casa', pero el cheque se lo lleva el banco, y a tu familia le llega $0 en efectivo; el seguro de vida le paga a quien tú escribas, y ellos deciden.",
+  "explicacion": "El seguro de protección de hipoteca es un seguro de vida que baja de valor junto con tu deuda. El beneficiario es el banco, no tu esposa ni tus hijos. Si faltas, el banco cobra lo que se debe y tu familia se queda con la casa, pero sin un dólar en efectivo para comer, la luz, la troca o la escuela. Un seguro de vida normal le paga a quien tú nombres. Tu familia decide: pagar la casa, seguir con el pago mensual o repartir el dinero entre las cuentas del mes.",
+  "datos": [
+   {
+    "dato": "SUPUESTO del ejemplo: préstamo de casa original",
+    "valor": 300000,
+    "unidad": "$",
+    "fuente": "supuesto del ejemplo, no es dato de mercado"
+   },
+   {
+    "dato": "SUPUESTO del ejemplo: tasa anual de la hipoteca",
+    "valor": 6.5,
+    "unidad": "%",
+    "fuente": "supuesto del ejemplo, no es dato de mercado"
+   },
+   {
+    "dato": "SUPUESTO del ejemplo: plazo de la hipoteca",
+    "valor": 360,
+    "unidad": "meses",
+    "fuente": "supuesto del ejemplo, no es dato de mercado"
+   },
+   {
+    "dato": "SUPUESTO del ejemplo: meses pagados cuando el papá falta",
+    "valor": 120,
+    "unidad": "meses",
+    "fuente": "supuesto del ejemplo, no es dato de mercado"
+   },
+   {
+    "dato": "SUPUESTO del ejemplo: seguro de vida con beneficiario la familia",
+    "valor": 300000,
+    "unidad": "$",
+    "fuente": "supuesto del ejemplo, no es dato de mercado"
+   },
+   {
+    "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+    "valor": 10,
+    "unidad": "%",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   },
+   {
+    "dato": "Piso del IUL: no pierde por la caída del mercado",
+    "valor": 0,
+    "unidad": "%",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   }
+  ],
+  "calculos": [
+   {
+    "descripcion": "Pago mensual de la hipoteca de $300,000 a 6.5% por 30 años",
+    "expresion": "round(300000*(0.065/12)/(1-(1+0.065/12)**-360),2)",
+    "resultado": 1896.2
+   },
+   {
+    "descripcion": "Saldo que se debe tras 10 años de pagos (lo que el seguro de hipoteca le paga al banco)",
+    "expresion": "round(300000*(1+0.065/12)**120-1896.2040704788958*((1+0.065/12)**120-1)/(0.065/12),2)",
+    "resultado": 254328.38
+   },
+   {
+    "descripcion": "Efectivo que recibe la familia con el seguro de hipoteca",
+    "expresion": "round(254328.38-254328.38,2)",
+    "resultado": 0.0
+   },
+   {
+    "descripcion": "Efectivo que le queda a la familia con un seguro de vida de $300,000 tras pagar todo el saldo, si decide liquidar la casa",
+    "expresion": "round(300000-254328.38,2)",
+    "resultado": 45671.62
+   },
+   {
+    "descripcion": "Lo que cuestan los pagos de la casa en un año, que siguen llegando si la familia no liquida la hipoteca",
+    "expresion": "round(1896.2040704788958*12,2)",
+    "resultado": 22754.45
+   }
+  ],
+  "consejo": "Revisa tu papel de seguro: mira quién es el beneficiario. Si dice el nombre del banco, ese seguro protege al banco. Pide una cotización de seguro de vida a término o indexado con tu esposa o tus hijos como beneficiarios, por un monto que cubra la casa y además los gastos del mes. Si te ofrecen el seguro de hipoteca al firmar, pide el precio y compáralo antes de aceptar.",
+  "que_no_decir": [
+   "No digas que el seguro de hipoteca es una estafa. Es legal, y para algunas personas sirve.",
+   "No des cifras de precio del seguro de hipoteca ni del seguro de vida sin verificarlas en una fuente.",
+   "No prometas que el IUL crece 10% todos los años. El 10% es el máximo de un buen año, y el piso es cero.",
+   "No digas que el banco se queda con la casa si faltas. Lo que pasa es que el pago sigue.",
+   "No calcules ni muestres cuánto se junta en el IUL, ni proyecciones de retiro.",
+   "No uses cifras de otros videos: $255 del Seguro Social, $6,440 al mes, 20 meses en la corte ni 1 vez tu sueldo."
+  ],
+  "con_iul": true,
+  "beneficio_iul": "protección de la familia si tú faltas",
+  "cta_iul": "biografia",
+  "idea": "El seguro de la hipoteca le paga al banco. El seguro de vida le paga a tu familia.",
+  "gancho_pedido": "El seguro de la hipoteca le paga al banco. El seguro de vida le paga a tu familia.",
+  "ganchos_recientes": [
+   "Medicare no paga el cuidado de viejos, / y casi todos creen que sí. / Medicare usa una palabra escondida / para no pagarte ese cuidado.",
+   "Dos roofers tenían $100,000 para el retiro. / Tres años malos después, uno quedó con $62,000. / El otro no bajó por la caída. / Al final te digo cuatro palabras",
+   "En la construcción, los hispanos / morimos más que cualquier otro grupo. / Si traes el dinero a casa, / hay un papel que tu familia necesita.",
+   "¿Cuánto cuesta un mes de asilo? / Más de $9,000. / Y solo dos de cada diez lo adivinan. / Al final te digo la pregunta exacta",
+   "Tu retiro puede crecer hasta un 10% al año / cuando al mercado le va bien. / Pero nadie te cuenta del año malo. / Al final te digo los tres escenarios",
+   "Tu seguro por accidente solo paga / si mueres en un accidente. / Y casi nadie muere así. / Al final te digo tres palabras",
+   "Quien te bañe y te vista en casa / cobra más que un roofer. / Y esa cuenta la paga tu familia. / Al final te digo las tres preguntas",
+   "Tu dinero bajo el colchón sigue igual, / pero en 20 años puede valer la mitad. / Al final te digo los dos números / que tienes que anotar de tu colchón."
+  ]
+ },
+ "video": {
+  "ganchos": [
+   "Error de hoy: El seguro de tu hipoteca le paga al banco. / El seguro de vida le paga a tu familia. / Y en el papel hay una palabra que decide quién cobra. / Al final te digo cuál es.",
+   "Contradicción: Pagas un seguro 'por tu casa', / pero tu familia no cobra ni un dólar. / Hay una palabra en el papel que lo explica. / Al final te digo cuál es.",
+   "Secreto del otro lado: Cuando firmas tu casa, te ofrecen un seguro / donde el único que cobra es el banco. / Hay una palabra en el papel que lo delata. / Al final te digo cuál es.",
+   "Dos personas: Dos papás faltan con la misma casa. / A una familia le llegan [$300,000|trescientos mil dólares] y a la otra [$0|cero dólares]. / La diferencia es una palabra en el papel. / Al final te digo cuál es.",
+   "Reloj: Antes de que firmes tu casa, / el vendedor te va a ofrecer un seguro. / Revisa una palabra del papel o pagas por proteger al banco. / Al final te digo cuál es.",
+   "Pregunta que pica: ¿Quién cobra el seguro de tu casa si tú faltas? / No es tu esposa. / Una palabra del papel te lo dice. / Al final te digo cuál es.",
+   "Lo que te deben: Hay un seguro que ya pagas por tu casa / y tu familia no ve ni un dólar en efectivo. / Una palabra del papel decide quién cobra. / Al final te digo cuál es.",
+   "Frase prohibida: Nunca aceptes el seguro de la hipoteca / sin buscar esta palabra en el papel. / Decide quién cobra si tú faltas. / Al final te digo cuál es."
+  ],
+  "gancho_elegido": "Error de hoy: 'El seguro de tu hipoteca le paga al banco. El seguro de vida le paga a tu familia.' Frena el scroll porque le dice a un papá que algo que ya paga o va a firmar protege al banco y no a sus hijos, y la palabra escondida del papel lo deja esperando el final.",
+  "titulo": "El seguro que le paga al banco",
+  "lineas": [
+   "El seguro de tu *hipoteca* le paga al *banco*.",
+   "El seguro de vida le paga a *tu familia*.",
+   "Y en el papel hay *una palabra*",
+   "que decide *quién cobra*.",
+   "Al final te digo *cuál es*.",
+   "Se llama *seguro de hipoteca*.",
+   "Te lo ofrecen cuando *firmas* tu casa.",
+   "Parece que protege a *tu familia*.",
+   "Imagina una casa de [$300,000|trescientos mil dólares].",
+   "Pagas durante [10|diez] *años*,",
+   "y un día *faltas*.",
+   "Todavía se deben [$254,000|doscientos cincuenta y cuatro mil].",
+   "El seguro paga esa deuda *al banco*.",
+   "¿Y tu familia? Recibe [$0|cero dólares] en *efectivo*.",
+   "Pero aquí viene lo que *nadie* te dice.",
+   "Sí, la casa queda *pagada*.",
+   "Pero con una casa no pagas *la luz*.",
+   "Ni el *súper* de la semana.",
+   "Ahora mira el *seguro de vida*.",
+   "Con [$300,000|trescientos mil dólares] de seguro de vida,",
+   "el dinero le llega a *quien tú escribas*.",
+   "Tu familia *decide*.",
+   "Pueden liquidar toda la *casa*",
+   "y quedarse con casi [$46,000|cuarenta y seis mil] en *efectivo*.",
+   "O seguir con el *pago mensual*,",
+   "y usar el dinero para *vivir*.",
+   "Ahora sí, la palabra del papel:",
+   "Busca la palabra *beneficiario*.",
+   "Si ahí dice el nombre del *banco*,",
+   "ese seguro protege al *banco*.",
+   "Una opción es el [IUL|a yu el],",
+   "un *seguro de vida indexado*.",
+   "Es tuyo, y *tú* eliges quién cobra.",
+   "Tu dinero puede crecer *hasta un* [10%|diez por ciento] al año,",
+   "y si el mercado cae,",
+   "*no pierde* por esa caída: *piso cero*.",
+   "Si quieres aplicar a un [IUL|a yu el],",
+   "te dejo el *link* en mi biografía.",
+   "Un *asesor certificado* ve tu caso a detalle",
+   "y busca la mejor *opción* para tu familia.",
+   "*Sígueme* para más videos de finanzas,",
+   "y compártelo con quien firmó *su hipoteca*."
+  ],
+  "escenas_json": "[{\"tipo\":\"lienzo\",\"desde\":[0],\"capitulo\":\"tu hipoteca\",\"contador\":\"seguro |hipoteca\",\"elementos\":[{\"id\":\"ca\",\"que\":\"objeto\",\"objeto\":\"casa\",\"x\":24,\"y\":34,\"tam\":30,\"etiqueta\":\"TU CASA\"},{\"id\":\"ba\",\"que\":\"objeto\",\"objeto\":\"banco\",\"x\":76,\"y\":34,\"tam\":30,\"etiqueta\":\"EL BANCO\",\"en\":[0,\"paga\"]},{\"que\":\"dinero\",\"de\":\"ca\",\"a\":\"ba\",\"en\":[0,\"paga\"],\"hasta\":[0,\"banco\"]},{\"que\":\"objeto\",\"objeto\":\"familia\",\"x\":50,\"y\":74,\"tam\":26,\"etiqueta\":\"TU FAMILIA\",\"en\":[1,\"familia\"]}]},{\"tipo\":\"lienzo\",\"desde\":[2],\"capitulo\":\"el papel\",\"contador\":\"el papel |¿quién cobra?\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"recibo\",\"x\":50,\"y\":8,\"tam\":82,\"titulo\":\"Papel del seguro\",\"en\":[2],\"renglones\":[{\"texto\":\"Cobertura\",\"valor\":\"baja\",\"en\":[2,\"papel\"]},{\"texto\":\"Beneficiario\",\"valor\":\"¿?\",\"en\":[3,\"quién\"]}],\"marca\":{\"fila\":1,\"en\":[3,\"cobra\"],\"texto\":\"¡OJO!\"}}]},{\"tipo\":\"tablero\",\"desde\":[5],\"capitulo\":\"la trampa\",\"filas\":[\"SEGURO\",\"BANCO\"],\"en\":[5,\"hipoteca\"],\"entrada\":\"destello\"},{\"tipo\":\"lienzo\",\"desde\":[6],\"capitulo\":\"tu casa\",\"contador\":\"firmas |tu casa\",\"entrada\":\"corte\",\"elementos\":[{\"que\":\"objeto\",\"objeto\":\"casa\",\"x\":28,\"y\":50,\"tam\":38},{\"que\":\"persona\",\"x\":74,\"y\":92,\"tam\":34,\"cara\":\"feliz\",\"gorro\":\"gorra\",\"etiqueta\":\"TÚ\",\"en\":[6,\"firmas\"]},{\"que\":\"globo\",\"texto\":\"¿Esto protege a mi familia?\",\"piensa\":true,\"cola\":1,\"x\":70,\"y\":22,\"en\":[7,\"protege\"]}]},{\"tipo\":\"lienzo\",\"desde\":[8],\"capitulo\":\"el ejemplo\",\"contador\":\"casa |$300,000\",\"entrada\":\"ola\",\"elementos\":[{\"que\":\"objeto\",\"objeto\":\"casa\",\"x\":24,\"y\":28,\"tam\":28,\"etiqueta\":\"$300,000\"},{\"que\":\"objeto\",\"objeto\":\"calendario\",\"x\":76,\"y\":28,\"tam\":24,\"etiqueta\":\"10 AÑOS\",\"en\":[9,\"años\"]},{\"que\":\"persona\",\"x\":50,\"y\":92,\"tam\":34,\"cara\":\"neutro\",\"gorro\":\"casco\",\"etiqueta\":\"TÚ\",\"en\":[9,\"Pagas\"],\"cambia\":{\"en\":[10,\"faltas\"],\"cara\":\"preocupado\"}}]},{\"tipo\":\"lienzo\",\"desde\":[11],\"capitulo\":\"lo que pasa\",\"contador\":\"se deben |$254,000\",\"entrada\":\"destello\",\"elementos\":[{\"id\":\"b\",\"que\":\"objeto\",\"objeto\":\"banco\",\"x\":26,\"y\":28,\"tam\":30,\"etiqueta\":\"EL BANCO\"},{\"que\":\"cifra\",\"texto\":\"$254,000\",\"x\":26,\"y\":64,\"tam\":9,\"color\":\"principal\",\"en\":[11,\"254,000\"]},{\"id\":\"f\",\"que\":\"objeto\",\"objeto\":\"familia\",\"x\":74,\"y\":28,\"tam\":30,\"etiqueta\":\"TU FAMILIA\",\"en\":[13,\"familia\"]},{\"que\":\"cifra\",\"texto\":\"$0\",\"x\":74,\"y\":64,\"tam\":9,\"color\":\"gris\",\"en\":[13,\"0\"]}]},{\"tipo\":\"lienzo\",\"desde\":[14],\"capitulo\":\"y después\",\"contador\":\"efectivo |$0\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"persona\",\"x\":80,\"y\":93,\"tam\":32,\"cara\":\"preocupado\",\"gorro\":\"pelo\",\"ropa\":3,\"piel\":1,\"etiqueta\":\"TU ESPOSA\"},{\"que\":\"objeto\",\"objeto\":\"casa\",\"x\":18,\"y\":68,\"tam\":24,\"en\":[15,\"casa\"]},{\"que\":\"check\",\"x\":16,\"y\":44,\"en\":[15,\"pagada\"]},{\"que\":\"globo\",\"texto\":\"¿Con qué pago la luz?\",\"piensa\":true,\"cola\":1,\"x\":72,\"y\":14,\"en\":[16,\"luz\"]}]},{\"tipo\":\"lienzo\",\"desde\":[18],\"capitulo\":\"seguro de vida\",\"contador\":\"seguro de vida |$300,000\",\"entrada\":\"ola\",\"elementos\":[{\"id\":\"yo\",\"que\":\"persona\",\"x\":22,\"y\":92,\"tam\":34,\"cara\":\"feliz\",\"gorro\":\"casco\",\"etiqueta\":\"TÚ\"},{\"que\":\"cifra\",\"texto\":\"$300,000\",\"x\":50,\"y\":18,\"tam\":10,\"color\":\"verde\",\"en\":[19,\"300,000\"]},{\"id\":\"f\",\"que\":\"objeto\",\"objeto\":\"familia\",\"x\":74,\"y\":64,\"tam\":30,\"etiqueta\":\"TU FAMILIA\",\"en\":[20,\"llega\"]},{\"que\":\"dinero\",\"de\":\"yo\",\"a\":\"f\",\"en\":[20,\"llega\"],\"hasta\":[21,\"decide\"]}]},{\"tipo\":\"lienzo\",\"desde\":[22],\"capitulo\":\"opciones\",\"contador\":\"efectivo |$46,000\",\"entrada\":\"corte\",\"elementos\":[{\"que\":\"objeto\",\"objeto\":\"casa\",\"x\":26,\"y\":28,\"tam\":26,\"etiqueta\":\"PAGAR LA CASA\"},{\"que\":\"cifra\",\"texto\":\"+$46,000\",\"x\":26,\"y\":66,\"tam\":9,\"color\":\"verde\",\"en\":[23,\"46,000\"]},{\"que\":\"objeto\",\"objeto\":\"calendario\",\"x\":74,\"y\":28,\"tam\":22,\"etiqueta\":\"PAGO MENSUAL\",\"en\":[24,\"pago\"]},{\"que\":\"objeto\",\"objeto\":\"billete\",\"x\":74,\"y\":66,\"tam\":22,\"en\":[25,\"dinero\"]}]},{\"tipo\":\"lienzo\",\"desde\":[26],\"capitulo\":\"la palabra\",\"contador\":\"busca |beneficiario\",\"entrada\":\"destello\",\"elementos\":[{\"que\":\"recibo\",\"x\":50,\"y\":6,\"tam\":82,\"titulo\":\"Tu seguro de hipoteca\",\"en\":[26],\"renglones\":[{\"texto\":\"Cobertura\",\"valor\":\"baja\",\"en\":[26,\"palabra\"]},{\"texto\":\"Beneficiario\",\"valor\":\"EL BANCO\",\"en\":[27,\"beneficiario\"]}],\"marca\":{\"fila\":1,\"en\":[28,\"banco\"],\"texto\":\"¡OJO!\"}},{\"que\":\"sello\",\"texto\":\"AL BANCO\",\"color\":\"rojo\",\"x\":70,\"y\":28,\"en\":[29,\"protege\"]}]},{\"tipo\":\"lienzo\",\"desde\":[30],\"capitulo\":\"el IUL\",\"contador\":\"IUL |tu familia\",\"entrada\":\"cuadritos\",\"elementos\":[{\"id\":\"yo\",\"que\":\"persona\",\"x\":20,\"y\":93,\"tam\":32,\"cara\":\"feliz\",\"gorro\":\"gorra\",\"ropa\":2,\"etiqueta\":\"TÚ\"},{\"que\":\"globo\",\"texto\":\"IUL\",\"piensa\":false,\"cola\":-1,\"x\":22,\"y\":14,\"en\":[30,\"IUL\"]},{\"que\":\"objeto\",\"objeto\":\"familia\",\"x\":76,\"y\":72,\"tam\":28,\"etiqueta\":\"TU FAMILIA\",\"en\":[32,\"eliges\"]},{\"que\":\"check\",\"x\":78,\"y\":40,\"en\":[32,\"cobra\"]}]},{\"tipo\":\"oscura\",\"desde\":[33],\"capitulo\":\"el piso\",\"contador\":\"crece |hasta 10%\",\"entrada\":\"corte\",\"cifra\":{\"texto\":\"hasta 10%\",\"etiqueta\":\"al año\",\"en\":[33,\"10%\"]},\"cae\":{\"objeto\":\"familia\",\"letrero\":\"A SALVO\",\"en\":[35,\"piso\"]}},{\"tipo\":\"lienzo\",\"desde\":[36],\"capitulo\":\"aplica\",\"contador\":\"link |en mi biografía\",\"entrada\":\"ola\",\"elementos\":[{\"id\":\"cel\",\"que\":\"celular\",\"modo\":\"mensaje\",\"texto\":\"Aplica aquí al IUL\",\"x\":28,\"y\":44},{\"id\":\"fa\",\"que\":\"objeto\",\"objeto\":\"familia\",\"x\":74,\"y\":50,\"tam\":32,\"etiqueta\":\"TU FAMILIA\",\"en\":[39,\"familia\"]},{\"que\":\"flecha\",\"de\":\"cel\",\"a\":\"fa\",\"en\":[37,\"link\"]}]},{\"tipo\":\"cierre\",\"desde\":[40],\"capitulo\":\"síguenos\",\"contador\":\"finanzas |familiares\",\"entrada\":\"ola\",\"nombre\":\"Finanzas Familiares\",\"sub\":\"dinero claro para tu familia\",\"seguir\":[40,\"Sígueme\"],\"compartir\":[41,\"compártelo\"]}]",
+  "aviso": "Ejemplo con números supuestos: casa de $300,000 a 6.5% por 30 años, con 10 años de pagos cuando el papá falta. Contenido educativo, no es asesoría financiera."
+ },
+ "errores": [
+  "dato sin enlace de fuente: SUPUESTO del ejemplo: préstamo de casa original",
+  "dato sin enlace de fuente: SUPUESTO del ejemplo: tasa anual de la hipoteca",
+  "dato sin enlace de fuente: SUPUESTO del ejemplo: plazo de la hipoteca",
+  "dato sin enlace de fuente: SUPUESTO del ejemplo: meses pagados cuando el papá falta",
+  "dato sin enlace de fuente: SUPUESTO del ejemplo: seguro de vida con beneficiario la familia"
+ ]
+}

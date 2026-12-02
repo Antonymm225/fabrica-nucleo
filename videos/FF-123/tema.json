@@ -1,0 +1,160 @@
+{
+ "titulo": "El cuidador que gana más que tú",
+ "angulo": "Pagar a alguien que te bañe y te vista en casa cuesta más al año que lo que gana un roofer o el trabajador promedio, y esa cuenta no la cubre el seguro médico normal.",
+ "explicacion": "Si una enfermedad crónica o crítica te deja sin poder bañarte, vestirte o comer solo, alguien tiene que ayudarte todos los días. Una ayudante de salud en casa cobra una mediana de $34 por hora. Con 44 horas a la semana son $77,792 al año. Eso es más de lo que gana al año un roofer ($50,970) y más que el sueldo mediano de un trabajador de tiempo completo (unos $61,984). La casa tiene que pagar eso mientras tú no cobras. Por eso conviene un seguro de vida que te deje usar parte del beneficio en vida si te diagnostican una enfermedad crónica, crítica o terminal.",
+ "datos": [
+  {
+   "dato": "Costo mediano por hora de una ayudante de salud en casa (home health aide), 2024",
+   "valor": 34,
+   "unidad": "$",
+   "fuente": "https://assets.carescout.com/cd5022ca64/131168.pdf"
+  },
+  {
+   "dato": "Costo mediano anual de una ayudante de salud en casa, 2024, a 44 horas por semana",
+   "valor": 77792,
+   "unidad": "$",
+   "fuente": "https://www.mcknightshomecare.com/news/homemaker-costs-lead-growth-in-long-term-care-costs-in-2024-genworth-report-finds/"
+  },
+  {
+   "dato": "Horas por semana que usa la encuesta para calcular el año de cuidado en casa",
+   "valor": 44,
+   "unidad": "horas",
+   "fuente": "https://assets.carescout.com/55da049c1f/282102.pdf"
+  },
+  {
+   "dato": "Sueldo mediano semanal de trabajadores de tiempo completo, 4º trimestre 2024",
+   "valor": 1192,
+   "unidad": "$",
+   "fuente": "https://blsmon1.bls.gov/news.release/pdf/wkyeng.pdf"
+  },
+  {
+   "dato": "Pago mediano anual de un roofer, 2024 (BLS)",
+   "valor": 50970,
+   "unidad": "$",
+   "fuente": "https://everhour.com/calculators/hourly-rate-calculator-for-roofers"
+  },
+  {
+   "dato": "Pago mediano por hora de un roofer, 2024 (BLS)",
+   "valor": 24.51,
+   "unidad": "$",
+   "fuente": "https://everhour.com/calculators/hourly-rate-calculator-for-roofers"
+  },
+  {
+   "dato": "Ejemplo de 20 horas por semana de cuidado en casa a $34 por hora: costo mensual aproximado",
+   "valor": 2720,
+   "unidad": "$",
+   "fuente": "https://www.careyaya.org/resources/blog/2025-cost-of-senior-home-care"
+  },
+  {
+   "dato": "Rango por estado del costo por hora de ayudante en casa, 2024-25: mínimo",
+   "valor": 22,
+   "unidad": "$",
+   "fuente": "https://www.careyaya.org/resources/blog/2025-cost-of-senior-home-care"
+  },
+  {
+   "dato": "Rango por estado del costo por hora de ayudante en casa, 2024-25: máximo",
+   "valor": 44,
+   "unidad": "$",
+   "fuente": "https://www.careyaya.org/resources/blog/2025-cost-of-senior-home-care"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Costo anual de la ayudante en casa: $34 por hora, 44 horas por semana, 52 semanas",
+   "expresion": "round(34*44*52, 2)",
+   "resultado": 77792
+  },
+  {
+   "descripcion": "Costo mensual de la ayudante a 44 horas por semana",
+   "expresion": "round(77792/12, 2)",
+   "resultado": 6482.67
+  },
+  {
+   "descripcion": "Costo semanal de la ayudante (34 x 44) contra el sueldo mediano semanal ($1,192)",
+   "expresion": "round(34*44, 2)",
+   "resultado": 1496
+  },
+  {
+   "descripcion": "Diferencia semanal: cuidador menos sueldo mediano",
+   "expresion": "round(34*44-1192, 2)",
+   "resultado": 304
+  },
+  {
+   "descripcion": "Sueldo anual mediano de tiempo completo (1,192 x 52)",
+   "expresion": "round(1192*52, 2)",
+   "resultado": 61984
+  },
+  {
+   "descripcion": "Cuánto más cuesta el cuidador al año que el sueldo mediano anual",
+   "expresion": "round(77792-1192*52, 2)",
+   "resultado": 15808
+  },
+  {
+   "descripcion": "Cuánto más cuesta el cuidador al año que lo que gana un roofer",
+   "expresion": "round(77792-50970, 2)",
+   "resultado": 26822
+  },
+  {
+   "descripcion": "Veces que el cuidador cuesta lo que gana un roofer",
+   "expresion": "round(77792/50970, 2)",
+   "resultado": 1.53
+  },
+  {
+   "descripcion": "Sueldo mensual bruto de un roofer (50,970 / 12)",
+   "expresion": "round(50970/12, 2)",
+   "resultado": 4247.5
+  },
+  {
+   "descripcion": "Diferencia por hora: cuidador ($34) menos roofer ($24.51)",
+   "expresion": "round(34-24.51, 2)",
+   "resultado": 9.49
+  },
+  {
+   "descripcion": "Ejemplo con menos horas: 20 horas por semana a $34, costo mensual aproximado (x52/12)",
+   "expresion": "round(34*20*52/12, 2)",
+   "resultado": 2946.67
+  },
+  {
+   "descripcion": "Ejemplo con menos horas: 20 horas por semana a $34, costo anual",
+   "expresion": "round(34*20*52, 2)",
+   "resultado": 35360
+  }
+ ],
+ "consejo": "Hoy, mientras estás sano, revisa si tu seguro de vida (o uno nuevo) te deja usar parte del beneficio en vida si te diagnostican una enfermedad crónica, crítica o terminal. El IUL con ese beneficio es una salida natural. Pregunta por escrito qué enfermedades cuenta como cubiertas, qué parte del beneficio puedes usar y cómo afecta lo que le queda a tu familia. Calcula también cuántas horas de ayuda necesitaría tu casa, y compara con los $34 por hora.",
+ "que_no_decir": [
+  "No prometas que el IUL paga todo el cuidado en casa ni que cubre un monto fijo.",
+  "No digas que el cuidado en casa siempre cuesta $77,792: es una mediana nacional a 44 horas por semana y cambia por estado y horas.",
+  "No digas que Medicare o el seguro médico pagan el cuidado diario (ya se tocó en FF-117) ni repitas las cifras de asilo de FF-120.",
+  "No des cifras de crecimiento, ahorro ni retiro del IUL; en este video solo van los datos del problema.",
+  "No digas que el beneficio en vida está en todas las pólizas ni que se aprueba sin condiciones: depende de la póliza y de la enfermedad.",
+  "No digas que el IUL no tiene límite de crecimiento: el máximo de un buen año es 10%.",
+  "No uses el sueldo del roofer como si fuera el de todos: es una mediana nacional."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "Una persona que te cuide en casa cuesta más de lo que gana un trabajador.",
+ "gancho_pedido": "Una persona que te cuide en casa cuesta más de lo que gana un trabajador.",
+ "ganchos_recientes": [
+  "Hace poco, la bolsa cayó casi 20%. / Pero hay un retiro que ese año no perdió. / Si el tuyo depende de la bolsa, / al final te digo las siete palabras",
+  "Si trabajas en el techo, / estás entre los trabajos más mortales de Estados Unidos. / Tu riesgo es casi 15 veces el promedio. / Al final te doy una pregunta de cuatro palabras",
+  "Medicare no paga el cuidado de viejos, / y casi todos creen que sí. / Medicare usa una palabra escondida / para no pagarte ese cuidado.",
+  "Dos roofers tenían $100,000 para el retiro. / Tres años malos después, uno quedó con $62,000. / El otro no bajó por la caída. / Al final te digo cuatro palabras",
+  "En la construcción, los hispanos / morimos más que cualquier otro grupo. / Si traes el dinero a casa, / hay un papel que tu familia necesita.",
+  "¿Cuánto cuesta un mes de asilo? / Más de $9,000. / Y solo dos de cada diez lo adivinan. / Al final te digo la pregunta exacta",
+  "Tu retiro puede crecer hasta un 10% al año / cuando al mercado le va bien. / Pero nadie te cuenta del año malo. / Al final te digo los tres escenarios",
+  "Tu seguro por accidente solo paga / si mueres en un accidente. / Y casi nadie muere así. / Al final te digo tres palabras"
+ ]
+}

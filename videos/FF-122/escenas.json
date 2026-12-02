@@ -1,0 +1,678 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: cifras de muertes en Estados Unidos en 2023 (CDC) y un seguro que solo cubre accidentes. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 2,
+  "fondo": "rayas",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu seguro",
+   "contador": "seguro |accidente",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Seguro por accidente",
+     "en": [
+      0
+     ],
+     "renglones": [
+      {
+       "texto": "Muerte por accidente",
+       "valor": "Paga",
+       "en": [
+        1,
+        "accidente"
+       ]
+      },
+      {
+       "texto": "Muerte por enfermedad",
+       "valor": "$0",
+       "en": [
+        2,
+        "nadie"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       2,
+       "así"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "en": [
+      0,
+      "seguro"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "te digo",
+   "contador": "al final |3 palabras",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 94,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "casco",
+     "ropa": 1,
+     "en": [
+      3
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué debe decir mi seguro?",
+     "piensa": true,
+     "cola": -1,
+     "x": 30,
+     "y": 22,
+     "en": [
+      3,
+      "digo"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "tres palabras",
+     "color": "principal",
+     "tam": 6,
+     "x": 72,
+     "y": 55,
+     "en": [
+      3,
+      "palabras"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "SEGURO",
+    "PARCIAL"
+   ],
+   "en": [
+    5,
+    "parcial"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "las cuentas",
+   "contador": "en un año |+3 millones",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "cifra",
+     "contar": true,
+     "valor": 3090582,
+     "prefijo": "",
+     "x": 50,
+     "y": 22,
+     "tam": 9,
+     "etiqueta": "muertes en un año",
+     "color": "tinta",
+     "en": [
+      6,
+      "Estados"
+     ],
+     "hasta": [
+      7,
+      "millones"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "7 de 100",
+     "x": 50,
+     "y": 62,
+     "tam": 9,
+     "etiqueta": "por accidente",
+     "color": "principal",
+     "en": [
+      8,
+      "unas"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "las otras",
+   "contador": "otras causas |93 de 100",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "torre",
+     "x": 28,
+     "y": 95,
+     "tam": 55,
+     "valor": 7,
+     "max": 93,
+     "prefijo": "",
+     "etiqueta": "accidente",
+     "en": [
+      10,
+      "Las"
+     ],
+     "hasta": [
+      10,
+      "otras"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 72,
+     "y": 95,
+     "tam": 55,
+     "valor": 93,
+     "max": 93,
+     "prefijo": "",
+     "color": "gris",
+     "etiqueta": "otras causas",
+     "en": [
+      10,
+      "93"
+     ],
+     "hasta": [
+      10,
+      "causas"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "corazón y cáncer",
+     "color": "principal",
+     "tam": 5,
+     "x": 50,
+     "y": 22,
+     "en": [
+      12,
+      "corazón"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "lo que nadie dice",
+   "contador": "corazón y cáncer |42%",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "cifra",
+     "texto": "42%",
+     "x": 50,
+     "y": 24,
+     "tam": 10,
+     "etiqueta": "corazón y cáncer",
+     "color": "principal",
+     "en": [
+      13,
+      "casi"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "casi 6 veces más",
+     "color": "tinta",
+     "tam": 5,
+     "x": 50,
+     "y": 52,
+     "en": [
+      14,
+      "veces"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 50,
+     "y": 80,
+     "tam": 22,
+     "en": [
+      15,
+      "tu"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "NO PAGA",
+     "color": "rojo",
+     "x": 50,
+     "y": 80,
+     "en": [
+      15,
+      "ninguna"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    16
+   ],
+   "capitulo": "un roofer",
+   "contador": "seguro |por accidente",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 20,
+     "y": 94,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "ROOFER",
+     "cambia": {
+      "en": [
+       18,
+       "falla"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 80,
+     "y": 72,
+     "tam": 28,
+     "en": [
+      16,
+      "familia"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 50,
+     "y": 52,
+     "tam": 20,
+     "en": [
+      17,
+      "mes"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 50,
+     "y": 26,
+     "tam": 20,
+     "en": [
+      18,
+      "corazón"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    19
+   ],
+   "capitulo": "la letra",
+   "contador": "tu seguro |no paga",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 24,
+     "y": 60,
+     "tam": 30,
+     "en": [
+      19
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "NO PAGA",
+     "color": "rojo",
+     "x": 24,
+     "y": 60,
+     "tam": 16,
+     "en": [
+      19,
+      "paga"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "solo accidente",
+     "color": "principal",
+     "tam": 4,
+     "x": 76,
+     "y": 30,
+     "en": [
+      20,
+      "solo"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "sirve de extra",
+     "color": "tinta",
+     "tam": 4,
+     "x": 76,
+     "y": 70,
+     "en": [
+      21,
+      "extra"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    23
+   ],
+   "capitulo": "qué hacer",
+   "contador": "tu póliza |revisa",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Tu póliza",
+     "en": [
+      23
+     ],
+     "renglones": [
+      {
+       "texto": "Tipo de seguro",
+       "valor": "Accidental",
+       "en": [
+        23,
+        "accidental"
+       ]
+      },
+      {
+       "texto": "Paga por enfermedad",
+       "valor": "No",
+       "en": [
+        24,
+        "AD&D"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       24,
+       "completo"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 2,
+     "en": [
+      23,
+      "Revisa"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    25
+   ],
+   "capitulo": "la pregunta",
+   "contador": "tres palabras |clave",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 94,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "etiqueta": "TÚ",
+     "en": [
+      25
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Paga si muero de enfermedad?",
+     "piensa": false,
+     "cola": -1,
+     "x": 28,
+     "y": 22,
+     "en": [
+      25,
+      "paga"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "por cualquier causa",
+     "color": "principal",
+     "tam": 5.5,
+     "x": 72,
+     "y": 52,
+     "en": [
+      27,
+      "cualquier"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 72,
+     "y": 78,
+     "en": [
+      27,
+      "causa"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    28
+   ],
+   "capitulo": "la salida",
+   "contador": "IUL |tu familia",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "IUL",
+    "etiqueta": "seguro de vida indexado",
+    "en": [
+     28,
+     "IUL"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "FAMILIA",
+    "en": [
+     30,
+     "familia"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "tu seguro",
+   "contador": "IUL |hasta 10%",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TUYO",
+     "en": [
+      32
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "hasta 10%",
+     "x": 50,
+     "y": 22,
+     "tam": 8,
+     "etiqueta": "al año",
+     "color": "principal",
+     "en": [
+      33,
+      "hasta"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "0%",
+     "x": 50,
+     "y": 48,
+     "tam": 8,
+     "etiqueta": "piso: no baja",
+     "color": "verde",
+     "en": [
+      34,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    35
+   ],
+   "capitulo": "da el paso",
+   "contador": "tu familia |link",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aplica aquí",
+     "id": "cel",
+     "x": 28,
+     "y": 52,
+     "en": [
+      35
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "tu link",
+     "id": "lk",
+     "color": "principal",
+     "tam": 5,
+     "x": 72,
+     "y": 28,
+     "en": [
+      36,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      36,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 72,
+     "tam": 28,
+     "en": [
+      38,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    39
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    39,
+    "Sígueme"
+   ],
+   "compartir": [
+    40,
+    "compártelo"
+   ]
+  }
+ ]
+}

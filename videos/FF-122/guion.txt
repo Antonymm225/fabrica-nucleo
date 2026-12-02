@@ -1,0 +1,52 @@
+# FF-122 · Finanzas Familiares · EST-01 · El seguro que solo paga si es accidente
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Muertes totales en EE. UU. en 2023 (datos provisionales CDC) = 3090582 muertes · https://cdc.gov/mmwr/volumes/73/wr/pdfs/mm7331a1-H.pdf
+# Fuente: Muertes por lesión no intencional (accidentes, incluye envenenamientos) en 2023 = 222518 muertes · https://cdc.gov/mmwr/volumes/73/wr/pdfs/mm7331a1-H.pdf
+# Fuente: Muertes por enfermedad del corazón en 2023 = 680909 muertes · https://cdc.gov/mmwr/volumes/73/wr/pdfs/mm7331a1-H.pdf
+# Fuente: Muertes por cáncer en 2023 = 613331 muertes · https://cdc.gov/mmwr/volumes/73/wr/pdfs/mm7331a1-H.pdf
+# Fuente: Costo mensual promedio de seguro de vida de término $500,000 a 20 años, hombre sano de 30 años, no fumador (Guardian, 2025) = 28 $ · https://www.guardianlife.com/life-insurance/term-rates
+# Fuente: El AD&D no cubre enfermedad ni causas naturales; el seguro de vida sí paga por enfermedad = 0 $ (pago por muerte por enfermedad con AD&D) · https://www.ethos.com/life-insurance/accidental-death-and-dismemberment-insurance/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Tu seguro por *accidente* solo paga
+si mueres en un *accidente*.
+Y casi nadie muere así.
+Al final te digo *tres palabras*
+que tu seguro tiene que decir.
+Se llama *seguro parcial*.
+En Estados Unidos, en un solo año,
+murieron más de [3|tres] millones de personas.
+Solo unas [7|siete] de cada [100|cien]
+fueron por un *accidente*.
+Las otras [93|noventa y tres]: *enfermedad* u otras causas.
+Pero aquí viene lo que nadie te dice.
+El *corazón* y el cáncer juntos
+son casi [42%|cuarenta y dos por ciento] de las muertes.
+Casi [6|seis] veces más que los accidentes.
+Y tu seguro no paga *ninguna* de esas.
+Piensa en un roofer con familia.
+Paga su seguro por *accidente* cada mes.
+Un día le falla el *corazón*.
+Su familia llama, y le dicen: *no paga*.
+La letra decía *solo accidente*.
+No es malo. Sirve como *extra*,
+pero no como tu *única protección*.
+Revisa tu papel. Si dice «accidental»
+o [AD&D|a de a de], no es seguro *completo*.
+Pregunta si paga por *enfermedad*.
+Ahora sí, las *tres palabras*:
+«por *cualquier causa*».
+Una salida es el [IUL|a yu el],
+un *seguro de vida indexado*.
+Paga a tu familia si faltas,
+sea por *accidente* o *enfermedad*.
+Es *tuyo*: no se pierde si cambias de patrón.
+Su dinero crece *hasta un* [10%|diez por ciento] al año,
+y tiene *piso cero*: no pierde por la caída.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien tiene seguro *solo por accidente*.

@@ -1,0 +1,107 @@
+{
+ "titulo": "El seguro que solo paga si es accidente",
+ "angulo": "Creemos que el seguro por accidente cubre «lo que sea que me pase», pero solo paga si mueres en un accidente, y en Estados Unidos solo unas 7 de cada 100 muertes son por accidente. Las otras 93 son por enfermedad u otras causas.",
+ "explicacion": "El seguro por accidente (AD&D) suena a seguro de vida barato. Pero la letra dice que solo paga si la muerte es por un accidente cubierto, y no paga por enfermedad ni causas naturales. En 2023 murieron 3,090,582 personas en EE. UU. y solo 222,518 fueron por lesiones no intencionales. Esa cifra incluye caídas, choques y envenenamientos. Algunas de esas causas pueden estar excluidas de la póliza, así que el porcentaje real que se cobra puede ser menor. Las dos causas principales, corazón y cáncer, sumaron casi 42% de las muertes y ninguna la paga el seguro por accidente. Un seguro de vida de término paga por enfermedad y por accidente. Para un hombre sano de 30 años, $500,000 a 20 años cuesta cerca de $28 a $38 al mes.",
+ "datos": [
+  {
+   "dato": "Muertes totales en EE. UU. en 2023 (datos provisionales CDC)",
+   "valor": 3090582,
+   "unidad": "muertes",
+   "fuente": "https://cdc.gov/mmwr/volumes/73/wr/pdfs/mm7331a1-H.pdf"
+  },
+  {
+   "dato": "Muertes por lesión no intencional (accidentes, incluye envenenamientos) en 2023",
+   "valor": 222518,
+   "unidad": "muertes",
+   "fuente": "https://cdc.gov/mmwr/volumes/73/wr/pdfs/mm7331a1-H.pdf"
+  },
+  {
+   "dato": "Muertes por enfermedad del corazón en 2023",
+   "valor": 680909,
+   "unidad": "muertes",
+   "fuente": "https://cdc.gov/mmwr/volumes/73/wr/pdfs/mm7331a1-H.pdf"
+  },
+  {
+   "dato": "Muertes por cáncer en 2023",
+   "valor": 613331,
+   "unidad": "muertes",
+   "fuente": "https://cdc.gov/mmwr/volumes/73/wr/pdfs/mm7331a1-H.pdf"
+  },
+  {
+   "dato": "Costo mensual promedio de seguro de vida de término $500,000 a 20 años, hombre sano de 30 años, no fumador (Guardian, 2025)",
+   "valor": 28,
+   "unidad": "$",
+   "fuente": "https://www.guardianlife.com/life-insurance/term-rates"
+  },
+  {
+   "dato": "El AD&D no cubre enfermedad ni causas naturales; el seguro de vida sí paga por enfermedad",
+   "valor": 0,
+   "unidad": "$ (pago por muerte por enfermedad con AD&D)",
+   "fuente": "https://www.ethos.com/life-insurance/accidental-death-and-dismemberment-insurance/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "% de muertes por accidente (lesión no intencional) en 2023",
+   "expresion": "round(222518/3090582*100,2)",
+   "resultado": 7.2
+  },
+  {
+   "descripcion": "% de muertes que NO son por accidente",
+   "expresion": "round(100-222518/3090582*100,2)",
+   "resultado": 92.8
+  },
+  {
+   "descripcion": "Muertes que NO son por accidente (número)",
+   "expresion": "3090582-222518",
+   "resultado": 2868064
+  },
+  {
+   "descripcion": "% de muertes por corazón y cáncer juntas",
+   "expresion": "round((680909+613331)/3090582*100,2)",
+   "resultado": 41.88
+  },
+  {
+   "descripcion": "Veces que corazón y cáncer superan a los accidentes",
+   "expresion": "round((680909+613331)/222518,2)",
+   "resultado": 5.82
+  }
+ ],
+ "consejo": "Revisa qué seguro tienes: si dice «accidental» o «AD&D», no es seguro de vida completo. Pregunta si paga por enfermedad. Si no, pide una cotización de seguro de vida que pague por cualquier causa y nombra a tu beneficiario. Si el del trabajo es solo por accidente o es chico, puedes complementarlo con una póliza tuya que no se pierde al cambiar de patrón. Un IUL (seguro de vida indexado) es una salida natural: paga a tu familia por accidente o enfermedad, y su dinero crece hasta un 10% al año con piso cero.",
+ "que_no_decir": [
+  "No digas que el seguro por accidente es malo o una estafa: sirve como extra, pero no como protección única.",
+  "No digas que el 92.8% muere de enfermedad: la cifra es de muertes que no son por lesión no intencional, que incluye enfermedad, pero también suicidio, homicidio y otras causas.",
+  "No prometas que el 7.2% sea lo que paga el AD&D: la cifra de accidentes incluye envenenamientos y otras causas que muchas pólizas excluyen.",
+  "No digas que el seguro por accidente no sirve de nada ni que se cancele sin revisar el del trabajo.",
+  "No prometas un precio fijo de seguro de vida: depende de edad, salud y compañía.",
+  "No hables de retiro, ahorro ni de cuánto se junta en el IUL.",
+  "No repitas las cifras del seguro del trabajo de FF-018, FF-096 o FF-099, ni los $255 del Seguro Social."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "El seguro por accidente solo paga si mueres en un accidente. La mayoría muere de enfermedad.",
+ "gancho_pedido": "El seguro por accidente solo paga si mueres en un accidente. La mayoría muere de enfermedad.",
+ "ganchos_recientes": [
+  "Con seguro médico y todo, / puedes pagar más de $9,000 / de tu bolsa en un solo año. / Hay una frase en tu plan",
+  "Hace poco, la bolsa cayó casi 20%. / Pero hay un retiro que ese año no perdió. / Si el tuyo depende de la bolsa, / al final te digo las siete palabras",
+  "Si trabajas en el techo, / estás entre los trabajos más mortales de Estados Unidos. / Tu riesgo es casi 15 veces el promedio. / Al final te doy una pregunta de cuatro palabras",
+  "Medicare no paga el cuidado de viejos, / y casi todos creen que sí. / Medicare usa una palabra escondida / para no pagarte ese cuidado.",
+  "Dos roofers tenían $100,000 para el retiro. / Tres años malos después, uno quedó con $62,000. / El otro no bajó por la caída. / Al final te digo cuatro palabras",
+  "En la construcción, los hispanos / morimos más que cualquier otro grupo. / Si traes el dinero a casa, / hay un papel que tu familia necesita.",
+  "¿Cuánto cuesta un mes de asilo? / Más de $9,000. / Y solo dos de cada diez lo adivinan. / Al final te digo la pregunta exacta",
+  "Tu retiro puede crecer hasta un 10% al año / cuando al mercado le va bien. / Pero nadie te cuenta del año malo. / Al final te digo los tres escenarios"
+ ]
+}

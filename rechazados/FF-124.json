@@ -1,0 +1,195 @@
+{
+ "ficha": {
+  "titulo": "El colchón que pierde la mitad",
+  "angulo": "El billete bajo el colchón siempre dice $10,000, pero con inflación de 3.5% al año en unos 20 años solo compra lo que hoy compran $5,026.",
+  "explicacion": "El dinero en efectivo no se achica por fuera: el número es el mismo. Se achica lo que puedes comprar con él. Según el índice de precios del gobierno (BLS), lo que costaba $100 en 2005 hoy cuesta unos $171, así que cada dólar de 2005 compra solo unos 58 centavos. Con inflación de 3.5% al año, tu dinero pierde la mitad en unos 20 años (regla del 72: 72 entre 3.5). Si en vez de guardar el efectivo apartas $300 al mes en un ahorro que crece hasta 10% al año con piso cero (IUL), los 20 años trabajan a tu favor y no en contra.",
+  "datos": [
+   {
+    "dato": "$100 de 2005 equivalen en poder de compra a esta cantidad hoy (CPI-U, BLS)",
+    "valor": 170.98,
+    "unidad": "$",
+    "fuente": "https://www.in2013dollars.com/us/inflation/2005?amount=100"
+   },
+   {
+    "dato": "Inflación promedio anual 2005-2026 con datos del BLS",
+    "valor": 2.59,
+    "unidad": "%",
+    "fuente": "https://www.in2013dollars.com/us/inflation/2005?amount=100"
+   },
+   {
+    "dato": "Tasa de ahorro promedio nacional según la FDIC, aproximada (varía por semana, por debajo de la inflación)",
+    "valor": 0.38,
+    "unidad": "%",
+    "fuente": "https://wealthvieu.com/banking/banking-basics/average-rates-for-deposit-accounts/"
+   },
+   {
+    "dato": "Adultos que cubrirían $400 de emergencia solo con efectivo o su equivalente (Reserva Federal, 2024)",
+    "valor": 63,
+    "unidad": "%",
+    "fuente": "https://www.federalreserve.gov/publications/files/2024-report-economic-well-being-us-households-202505.pdf"
+   },
+   {
+    "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+    "valor": 10,
+    "unidad": "%",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   },
+   {
+    "dato": "Piso del IUL: no pierde por la caída del mercado",
+    "valor": 0,
+    "unidad": "%",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   },
+   {
+    "dato": "Retiro: 'podrías llegar hasta medio millón'",
+    "valor": 500000,
+    "unidad": "$",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   }
+  ],
+  "calculos": [
+   {
+    "descripcion": "Lo que compra hoy un dólar de 2005 (en centavos)",
+    "expresion": "round(100/170.98*100,2)",
+    "resultado": 58.49
+   },
+   {
+    "descripcion": "Porcentaje de poder de compra perdido desde 2005",
+    "expresion": "round(100-100/170.98*100,2)",
+    "resultado": 41.51
+   },
+   {
+    "descripcion": "Años para perder la mitad con inflación de 3.5% (regla del 72)",
+    "expresion": "round(72/3.5,2)",
+    "resultado": 20.57
+   },
+   {
+    "descripcion": "$10,000 en efectivo, qué compran en dinero de hoy después de 20 años con inflación de 3.5%",
+    "expresion": "round(10000/1.035**20,2)",
+    "resultado": 5025.66
+   },
+   {
+    "descripcion": "Lo que necesitarás en 20 años para comprar lo que hoy compran $10,000 (3.5%)",
+    "expresion": "round(10000*1.035**20,2)",
+    "resultado": 19897.89
+   },
+   {
+    "descripcion": "$10,000 en efectivo, qué compran en dinero de hoy después de 20 años con inflación de 2.59%",
+    "expresion": "round(10000/1.0259**20,2)",
+    "resultado": 5996.52
+   },
+   {
+    "descripcion": "Aporte anual: $300 al mes durante 12 meses",
+    "expresion": "300*12",
+    "resultado": 3600
+   },
+   {
+    "descripcion": "Total puesto en efectivo bajo el colchón de los 40 a los 60 años ($3,600 por año, 20 años)",
+    "expresion": "3600*20",
+    "resultado": 72000
+   },
+   {
+    "descripcion": "Esos $72,000 en efectivo, valor real al llegar a los 60 con inflación de 3.5% (cada depósito se encoge los años que estuvo guardado)",
+    "expresion": "round(sum(3600/1.035**(20-i) for i in range(20)),2)",
+    "resultado": 51164.65
+   },
+   {
+    "descripcion": "Proyección al 10% anual: $3,600 al inicio de cada año, de los 40 a los 60 (20 años)",
+    "expresion": "round(3600*((1.1**20-1)/0.1)*1.1,2)",
+    "resultado": 226809.0
+   },
+   {
+    "descripcion": "Ganancia por interés en esa proyección (total menos lo aportado)",
+    "expresion": "round(3600*((1.1**20-1)/0.1)*1.1-3600*20,2)",
+    "resultado": 154809.0
+   },
+   {
+    "descripcion": "Ese resultado de $226,809 en dinero de hoy, con inflación de 3.5%",
+    "expresion": "round(3600*((1.1**20-1)/0.1)*1.1/1.035**20,2)",
+    "resultado": 113986.46
+   }
+  ],
+  "consejo": "Deja en efectivo o en cuenta de cheques solo lo de emergencias y los gastos del mes. Lo que quieres para el retiro, en 20 años o más, no lo guardes en billetes. Ponlo a crecer: por ejemplo $300 al mes desde los 40 en un IUL (crece hasta 10% al año, piso cero). Pide a un agente con licencia que te muestre la proyección con tus números.",
+  "que_no_decir": [
+   "Que el dinero pierde exactamente la mitad en 20 años: eso depende de la inflación. Con el promedio real de 2005-2026 (2.59%) la pérdida es cerca de 40%.",
+   "Que el 10% es lo que vas a ganar cada año: es el máximo de un buen año, y un año malo vale 0%.",
+   "Que $226,809 está garantizado: es una proyección con el 10% todos los años.",
+   "Que el efectivo es un mal ahorro para emergencias: sirve para eso.",
+   "Que la inflación va a ser siempre 3.5%: es un escenario, no una predicción.",
+   "Decir «pierdes la mitad» sin aclarar que el billete sigue diciendo lo mismo: lo que baja es lo que compra."
+  ],
+  "con_iul": true,
+  "beneficio_iul": "ahorro para el retiro",
+  "cta_iul": "biografia",
+  "idea": "El dinero bajo el colchón pierde la mitad de su valor en unos veinte años.",
+  "gancho_pedido": "El dinero bajo el colchón pierde la mitad de su valor en unos veinte años.",
+  "ganchos_recientes": [
+   "Si trabajas en el techo, / estás entre los trabajos más mortales de Estados Unidos. / Tu riesgo es casi 15 veces el promedio. / Al final te doy una pregunta de cuatro palabras",
+   "Medicare no paga el cuidado de viejos, / y casi todos creen que sí. / Medicare usa una palabra escondida / para no pagarte ese cuidado.",
+   "Dos roofers tenían $100,000 para el retiro. / Tres años malos después, uno quedó con $62,000. / El otro no bajó por la caída. / Al final te digo cuatro palabras",
+   "En la construcción, los hispanos / morimos más que cualquier otro grupo. / Si traes el dinero a casa, / hay un papel que tu familia necesita.",
+   "¿Cuánto cuesta un mes de asilo? / Más de $9,000. / Y solo dos de cada diez lo adivinan. / Al final te digo la pregunta exacta",
+   "Tu retiro puede crecer hasta un 10% al año / cuando al mercado le va bien. / Pero nadie te cuenta del año malo. / Al final te digo los tres escenarios",
+   "Tu seguro por accidente solo paga / si mueres en un accidente. / Y casi nadie muere así. / Al final te digo tres palabras",
+   "Quien te bañe y te vista en casa / cobra más que un roofer. / Y esa cuenta la paga tu familia. / Al final te digo las tres preguntas"
+  ]
+ },
+ "video": {
+  "ganchos": [
+   "Si guardas tu dinero bajo el colchón, / se te achica sin que lo notes. / Y el billete sigue igual. / Al final te digo cuántos centavos vale hoy el dólar de hace veinte años.",
+   "Tu dinero bajo el colchón / pierde la mitad en unos veinte años. / Y el billete sigue diciendo lo mismo. / Al final te digo cuántos centavos vale hoy el dólar de hace veinte años.",
+   "Los precios tienen un socio que nunca falla: / suben todos los años y no te avisan. / Se llevan tu colchón poco a poco. / Al final te digo cuántos centavos vale hoy el dólar de hace veinte años.",
+   "Dos papás guardan lo mismo para el retiro. / Uno en billetes, el otro lo pone a crecer. / Veinte años después, no compran lo mismo. / Al final te digo cuántos centavos vale el dólar de hace veinte años.",
+   "Cada año que tu efectivo duerme en el colchón, / compra un poco menos. / En unos veinte años, casi la mitad. / Al final te digo cuántos centavos vale el dólar de hace veinte años.",
+   "¿Cuánto compra hoy el dólar de hace veinte años? / Muchísimo menos que un dólar. / Y el billete se ve igual. / Al final te digo los centavos exactos.",
+   "Hay dinero tuyo que se está yendo sin que nadie te avise. / Está bajo tu colchón y no lo ves salir. / Y no hace ruido. / Al final te digo cuántos centavos vale hoy tu dólar de hace veinte años.",
+   "Nunca guardes tu retiro en billetes, / aunque los veas todos los días. / Se achican sin que lo notes. / Al final te digo cuántos centavos vale hoy el dólar de hace veinte años."
+  ],
+  "gancho_elegido": "Tu dinero bajo el colchón / pierde la mitad en unos veinte años. (la contradicción) — Frena el scroll porque le habla de algo que hace hoy, suena imposible porque el billete se ve igual, y promete un dato concreto (cuántos centavos vale hoy su dólar de hace veinte años) que no se puede adivinar.",
+  "titulo": "El colchón que pierde la mitad",
+  "lineas": [
+   "Tu dinero bajo el *colchón*",
+   "pierde la mitad en [20|veinte] años.",
+   "Y el billete sigue diciendo *lo mismo*.",
+   "Al final te digo cuántos *centavos*",
+   "vale hoy el dólar de hace [20|veinte] años.",
+   "Se llama la *inflación*.",
+   "Aquí en Estados Unidos, los precios suben,",
+   "pero el número del *billete* no cambia.",
+   "Digamos que suben [3.5%|tres punto cinco por ciento] al *año*.",
+   "En [20|veinte] años, lo que hoy cuesta algo",
+   "te va a costar casi el *doble*.",
+   "Guardas [$3,600|tres mil seiscientos dólares] al año en *efectivo*",
+   "de los [40|cuarenta] a los [60|sesenta].",
+   "Son [$72,000|setenta y dos mil dólares] bajo el *colchón*.",
+   "Pero aquí viene lo que nadie te dice:",
+   "a los [60|sesenta], ese dinero compra *mucho menos*.",
+   "Ahora sí, los *centavos* exactos:",
+   "el dólar de hace [20|veinte] años",
+   "hoy compra solo unos [58|cincuenta y ocho] *centavos*.",
+   "Perdió más de [41%|cuarenta y uno por ciento].",
+   "Por eso el retiro no va en *billetes*.",
+   "Ponlo a *crecer*, no a dormir.",
+   "Una opción es el [IUL|a yu el],",
+   "un *seguro de vida indexado*.",
+   "El dinero es *tuyo*, y puede crecer",
+   "*hasta un* [10%|diez por ciento] al año.",
+   "Si el mercado cae, *no pierdes* por esa caída.",
+   "Tiene *piso cero*.",
+   "Si empiezas a los [40|cuarenta] con [$3,600|tres mil seiscientos dólares] al año,",
+   "a los [60|sesenta] podrías llegar a unos [$226,000|doscientos veintiséis mil].",
+   "Así los [20|veinte] años trabajan *a tu favor*.",
+   "Si quieres aplicar a un [IUL|a yu el],",
+   "te dejo el *link* en mi biografía.",
+   "Un *asesor certificado* ve tu caso a detalle",
+   "y busca la mejor *opción* para tu familia.",
+   "*Sígueme* para más videos de finanzas,",
+   "y compártelo con quien guarda *efectivo* en casa."
+  ],
+  "escenas_json": "[{\"tipo\":\"lienzo\",\"desde\":[0],\"capitulo\":\"tu colchón\",\"contador\":\"efectivo |pierde valor\",\"elementos\":[{\"que\":\"persona\",\"x\":24,\"y\":92,\"tam\":36,\"cara\":\"feliz\",\"gorro\":\"gorra\",\"etiqueta\":\"TÚ\",\"cambia\":{\"en\":[1,\"mitad\"],\"cara\":\"sorprendido\"}},{\"que\":\"objeto\",\"objeto\":\"billete\",\"x\":70,\"y\":34,\"tam\":34,\"etiqueta\":\"EFECTIVO\",\"en\":[0,\"dinero\"]},{\"que\":\"texto\",\"texto\":\"compra la mitad\",\"x\":70,\"y\":62,\"color\":\"principal\",\"tam\":5,\"en\":[1,\"mitad\"]}]},{\"tipo\":\"lienzo\",\"desde\":[3],\"capitulo\":\"la pregunta\",\"contador\":\"tu dólar |de hace 20 años\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"objeto\",\"objeto\":\"moneda\",\"x\":28,\"y\":36,\"tam\":26,\"en\":[3]},{\"que\":\"texto\",\"texto\":\"¿Cuántos centavos?\",\"x\":70,\"y\":34,\"color\":\"principal\",\"tam\":5,\"en\":[3,\"centavos\"]},{\"que\":\"persona\",\"x\":28,\"y\":94,\"tam\":30,\"cara\":\"neutro\",\"gorro\":\"casco\",\"ropa\":3,\"etiqueta\":\"TÚ\",\"en\":[4,\"dólar\"]},{\"que\":\"objeto\",\"objeto\":\"calendario\",\"x\":72,\"y\":70,\"tam\":24,\"etiqueta\":\"HACE VEINTE AÑOS\",\"en\":[4,\"hace\"]}]},{\"tipo\":\"tablero\",\"desde\":[5],\"capitulo\":\"la trampa\",\"contador\":\"precios |suben\",\"filas\":[\"PRECIOS\",\"SUBEN\"],\"en\":[5,\"inflación\"],\"entrada\":\"destello\"},{\"tipo\":\"lienzo\",\"desde\":[6],\"capitulo\":\"los precios\",\"contador\":\"el billete |no cambia\",\"entrada\":\"corte\",\"elementos\":[{\"que\":\"objeto\",\"objeto\":\"tienda\",\"x\":26,\"y\":36,\"tam\":30,\"etiqueta\":\"PRECIOS ARRIBA\"},{\"que\":\"objeto\",\"objeto\":\"billete\",\"x\":74,\"y\":36,\"tam\":30,\"etiqueta\":\"NO CAMBIA\",\"en\":[7,\"billete\"]},{\"que\":\"persona\",\"x\":50,\"y\":94,\"tam\":26,\"cara\":\"preocupado\",\"gorro\":\"sombrero\",\"ropa\":1,\"en\":[7,\"pero\"]}]},{\"tipo\":\"lienzo\",\"desde\":[8],\"capitulo\":\"con inflación\",\"contador\":\"precios |+3.5% al año\",\"entrada\":\"ola\",\"elementos\":[{\"que\":\"cifra\",\"texto\":\"3.5%\",\"x\":28,\"y\":28,\"tam\":11,\"color\":\"principal\"},{\"que\":\"objeto\",\"objeto\":\"calendario\",\"x\":74,\"y\":30,\"tam\":24,\"etiqueta\":\"20 AÑOS\",\"en\":[9,\"años\"]},{\"que\":\"texto\",\"texto\":\"cuesta el doble\",\"x\":50,\"y\":56,\"color\":\"principal\",\"tam\":5,\"en\":[10,\"doble\"]},{\"que\":\"persona\",\"x\":50,\"y\":95,\"tam\":24,\"cara\":\"sorprendido\",\"gorro\":\"gorra\",\"ropa\":4,\"en\":[10,\"casi\"]}]},{\"tipo\":\"lienzo\",\"desde\":[11],\"capitulo\":\"tu efectivo\",\"contador\":\"guardas |$3,600 al año\",\"entrada\":\"destello\",\"elementos\":[{\"que\":\"persona\",\"x\":22,\"y\":94,\"tam\":30,\"cara\":\"feliz\",\"gorro\":\"casco\",\"ropa\":2,\"etiqueta\":\"TÚ\"},{\"que\":\"cifra\",\"texto\":\"$3,600\",\"x\":28,\"y\":30,\"tam\":9,\"color\":\"principal\",\"en\":[11,\"3,600\"]},{\"que\":\"torre\",\"x\":74,\"y\":95,\"tam\":50,\"valor\":72000,\"max\":72000,\"prefijo\":\"$\",\"etiqueta\":\"EN EFECTIVO\",\"en\":[12,\"40\"],\"hasta\":[13,\"72,000\"]}]},{\"tipo\":\"lienzo\",\"desde\":[14],\"capitulo\":\"lo que pierdes\",\"contador\":\"a los 60 |compra menos\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"persona\",\"x\":28,\"y\":94,\"tam\":34,\"cara\":\"sorprendido\",\"gorro\":\"gorra\",\"ropa\":3,\"etiqueta\":\"TÚ\"},{\"que\":\"globo\",\"texto\":\"¿Cuánto compra?\",\"piensa\":true,\"cola\":1,\"x\":28,\"y\":18,\"en\":[14,\"nadie\"]},{\"que\":\"texto\",\"texto\":\"compra mucho menos\",\"x\":74,\"y\":46,\"color\":\"principal\",\"tam\":5,\"en\":[15,\"menos\"]},{\"que\":\"objeto\",\"objeto\":\"billete\",\"x\":78,\"y\":74,\"tam\":20,\"giro\":8,\"en\":[15,\"dinero\"]}]},{\"tipo\":\"cifra\",\"desde\":[16],\"capitulo\":\"tu dólar\",\"contador\":\"tu dólar |58 centavos\",\"entrada\":\"ola\",\"objeto\":\"moneda\",\"valor\":58,\"sufijo\":\"¢\",\"etiqueta\":\"centavos\",\"hasta\":[18,\"58\"],\"insignia\":{\"texto\":\"-41%\",\"en\":[19,\"41%\"]}},{\"tipo\":\"lienzo\",\"desde\":[20],\"capitulo\":\"qué hacer\",\"contador\":\"efectivo |no es retiro\",\"entrada\":\"corte\",\"elementos\":[{\"que\":\"objeto\",\"objeto\":\"billete\",\"id\":\"b\",\"x\":28,\"y\":34,\"tam\":30,\"etiqueta\":\"EFECTIVO\"},{\"que\":\"tacha\",\"sobre\":\"b\",\"en\":[20,\"billetes\"]},{\"que\":\"persona\",\"x\":68,\"y\":93,\"tam\":32,\"cara\":\"feliz\",\"gorro\":\"gorra\",\"ropa\":3,\"etiqueta\":\"TÚ\",\"en\":[21,\"Ponlo\"]},{\"que\":\"texto\",\"texto\":\"a crecer\",\"x\":68,\"y\":38,\"color\":\"verde\",\"tam\":6,\"en\":[21,\"crecer\"]}]},{\"tipo\":\"lienzo\",\"desde\":[22],\"capitulo\":\"una opción\",\"contador\":\"retiro |que crece\",\"entrada\":\"destello\",\"elementos\":[{\"que\":\"persona\",\"x\":24,\"y\":93,\"tam\":34,\"cara\":\"feliz\",\"gorro\":\"casco\",\"ropa\":2,\"etiqueta\":\"TÚ\"},{\"que\":\"globo\",\"texto\":\"IUL\",\"piensa\":true,\"cola\":1,\"x\":24,\"y\":30,\"en\":[22,\"IUL\"]},{\"que\":\"objeto\",\"objeto\":\"cartera\",\"x\":72,\"y\":64,\"tam\":26,\"etiqueta\":\"ES TUYO\",\"en\":[24,\"tuyo\"]},{\"que\":\"texto\",\"texto\":\"hasta 10% al año\",\"x\":62,\"y\":20,\"color\":\"verde\",\"tam\":6,\"en\":[25,\"hasta\"]}]},{\"tipo\":\"lienzo\",\"desde\":[26],\"capitulo\":\"piso cero\",\"contador\":\"piso |0%\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"grafica\",\"x\":50,\"y\":86,\"inicio\":3600,\"final\":226000,\"barras\":20,\"desdeTexto\":\"A LOS 40\",\"hastaTexto\":\"A LOS 60\",\"etiqueta\":\"tu ahorro\",\"en\":[26],\"hasta\":[29,\"226,000\"]},{\"que\":\"texto\",\"texto\":\"PISO CERO\",\"x\":50,\"y\":18,\"color\":\"verde\",\"tam\":7,\"en\":[27,\"piso\"]}]},{\"tipo\":\"oscura\",\"desde\":[30],\"capitulo\":\"a tu favor\",\"contador\":\"retiro |a los 60\",\"entrada\":\"corte\",\"cifra\":{\"texto\":\"+$226,000\",\"etiqueta\":\"podrías juntar\",\"en\":[30,\"Así\"]},\"cae\":{\"objeto\":\"casa\",\"letrero\":\"RETIRO\",\"en\":[30,\"favor\"]}},{\"tipo\":\"lienzo\",\"desde\":[31],\"capitulo\":\"da el paso\",\"contador\":\"link |en biografía\",\"entrada\":\"ola\",\"elementos\":[{\"que\":\"celular\",\"id\":\"cel\",\"modo\":\"mensaje\",\"texto\":\"Tu link para aplicar\",\"x\":28,\"y\":42,\"en\":[31]},{\"que\":\"texto\",\"id\":\"lk\",\"texto\":\"EL LINK\",\"x\":74,\"y\":40,\"color\":\"principal\",\"tam\":6,\"en\":[32,\"link\"]},{\"que\":\"flecha\",\"de\":\"cel\",\"a\":\"lk\",\"en\":[32,\"link\"]},{\"que\":\"objeto\",\"objeto\":\"familia\",\"x\":50,\"y\":84,\"tam\":28,\"en\":[34,\"familia\"]}]},{\"tipo\":\"cierre\",\"desde\":[35],\"capitulo\":\"síguenos\",\"contador\":\"finanzas |familiares\",\"entrada\":\"ola\",\"nombre\":\"Finanzas Familiares\",\"sub\":\"dinero claro para tu familia\",\"seguir\":[35,\"Sígueme\"],\"compartir\":[36,\"compártelo\"]}]",
+  "aviso": "Ejemplo: precios que suben 3.5% al año durante 20 años, y $3,600 al año de los 40 a los 60 con un crecimiento de hasta 10% anual. Contenido educativo, no es asesoría financiera."
+ },
+ "errores": [
+  "cálculo inválido (round(sum(3600/1.035**(20-i) for i in range(20)),2)): expresión no permitida"
+ ]
+}

@@ -1,0 +1,44 @@
+# FF-127 · Finanzas Familiares · EST-01 · La regla del 72
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Regla del 72: años para duplicar el dinero = 72 dividido entre la tasa anual (aproximación del interés compuesto, explicada por la SEC en Investor.gov) = 72 número fijo · https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator
+# Fuente: Tasa máxima de crecimiento anual del IUL en la ficha (con piso de 0% en años malos) = 10 % · https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+¿En cuántos años se duplica tu dinero?
+En una cuenta que paga poco, *tardas* [36|treinta y seis] años.
+Es casi toda una vida de *trabajo*.
+Al final te doy el *número* que divides
+y la *pregunta* que le haces a tu cuenta.
+Se llama la regla de *duplicar*.
+Dos roofers ahorran lo *mismo* cada mes.
+Empiezan jóvenes y siguen hasta el *retiro*.
+Cada uno aporta [$72,000|setenta y dos mil dólares].
+El primero lo deja en una cuenta de [2%|dos por ciento].
+Y al *retirarse* junta unos [$99,000|noventa y nueve mil dólares].
+Pero aquí viene lo que *nadie* te dice.
+El segundo aporta lo *mismo*,
+pero su dinero puede crecer *hasta un* [10%|diez por ciento].
+Y al *retirarse* podría llegar a unos [$434,000|cuatrocientos treinta y cuatro mil dólares].
+Esa *diferencia* son más de [$330,000|trescientos treinta mil dólares].
+Mismo ahorro, mismo trabajo, *otra tasa*.
+Una opción así es el [IUL|a yu el],
+un *seguro de vida indexado*.
+Es tuyo y puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde* por esa caída.
+Tiene *piso cero*, para tu *retiro*.
+Ahora sí, el *número*: [72|setenta y dos].
+Divides [72|setenta y dos] entre lo que *gana* tu cuenta.
+Te da los *años*: al [2%|dos por ciento], [36|treinta y seis].
+Y con *hasta un* [10%|diez por ciento], unos [7|siete].
+Es un truco *rápido*, no un número exacto.
+Y la *pregunta* para tu cuenta es esta:
+¿En cuántos años *duplicas* mi dinero?
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien ahorra *a ciegas*.

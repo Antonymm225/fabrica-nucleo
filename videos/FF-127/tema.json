@@ -1,0 +1,118 @@
+{
+ "titulo": "La regla del 72",
+ "angulo": "Tu dinero no se duplica 'poco a poco': con la regla del 72, la misma plata se duplica en 7 años al 10% y tarda 36 años al 2%, y esa diferencia pesa más que lo que aportas.",
+ "explicacion": "La regla del 72 es un truco de papá: divides 72 entre la tasa y te da los años que tarda tu dinero en duplicarse. Al 2% tardas 36 años. Al 6% tardas 12. Al 10% tardas 7.2. La mayoría cree que ahorrar es solo meter dinero, pero lo que de verdad manda es la tasa y los años. Con $200 al mes desde los 30 hasta los 60, a 10% al año, aportas $72,000 y llegas a unos $434,000. Esa misma plata al 2% llega a unos $99,000.",
+ "datos": [
+  {
+   "dato": "Regla del 72: años para duplicar el dinero = 72 dividido entre la tasa anual (aproximación del interés compuesto, explicada por la SEC en Investor.gov)",
+   "valor": 72,
+   "unidad": "número fijo",
+   "fuente": "https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator"
+  },
+  {
+   "dato": "Tasa máxima de crecimiento anual del IUL en la ficha (con piso de 0% en años malos)",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://www.investor.gov/financial-tools-calculators/calculators/compound-interest-calculator"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Años para duplicar al 2% anual",
+   "expresion": "72/2",
+   "resultado": 36.0
+  },
+  {
+   "descripcion": "Años para duplicar al 4% anual",
+   "expresion": "72/4",
+   "resultado": 18.0
+  },
+  {
+   "descripcion": "Años para duplicar al 6% anual",
+   "expresion": "72/6",
+   "resultado": 12.0
+  },
+  {
+   "descripcion": "Años para duplicar al 10% anual",
+   "expresion": "72/10",
+   "resultado": 7.2
+  },
+  {
+   "descripcion": "Total aportado de los 30 a los 60: $2,400 al año por 30 años",
+   "expresion": "2400*30",
+   "resultado": 72000
+  },
+  {
+   "descripcion": "Saldo a los 60 años con $2,400 al año (al inicio de cada año) al 10% anual",
+   "expresion": "round(2400*1.1*((1.1**30-1)/0.1),2)",
+   "resultado": 434264.22
+  },
+  {
+   "descripcion": "Interés ganado a los 60 años al 10% (saldo menos lo aportado)",
+   "expresion": "round(2400*1.1*((1.1**30-1)/0.1)-2400*30,2)",
+   "resultado": 362264.22
+  },
+  {
+   "descripcion": "Saldo a los 37 años (7 años de aportes) al 10%",
+   "expresion": "round(2400*1.1*((1.1**7-1)/0.1),2)",
+   "resultado": 25046.13
+  },
+  {
+   "descripcion": "Total aportado en esos 7 años",
+   "expresion": "2400*7",
+   "resultado": 16800
+  },
+  {
+   "descripcion": "Saldo a los 60 años con los mismos aportes al 2% anual (ejemplo de cuenta de bajo rendimiento)",
+   "expresion": "round(2400*1.02*((1.02**30-1)/0.02),2)",
+   "resultado": 99310.66
+  },
+  {
+   "descripcion": "Diferencia a los 60 años entre 10% y 2% con los mismos $72,000 aportados",
+   "expresion": "round(2400*1.1*((1.1**30-1)/0.1)-2400*1.02*((1.02**30-1)/0.02),2)",
+   "resultado": 334953.56
+  }
+ ],
+ "consejo": "Haz la cuenta tú mismo: divide 72 entre la tasa de tu cuenta de ahorro o de retiro y mira en cuántos años se duplica tu dinero. Si te sale 30 o 40 años, ese dinero no está trabajando para ti. Pregunta por una opción que crezca hasta 10% al año con piso de 0%, como un seguro de vida indexado (IUL), y empieza con lo que puedas cada mes, aunque sea poco.",
+ "que_no_decir": [
+  "No prometas que vas a ganar 10% cada año: el 10% es el máximo de un buen año, y un año malo vale 0%.",
+  "No digas que $434,264 está garantizado: es una proyección con 10% todos los años.",
+  "No digas que la regla del 72 es exacta: es un cálculo rápido. Al 10% el número exacto es cerca de 7.3 años.",
+  "No presentes el 2% como la tasa de un banco concreto: es solo un ejemplo para comparar.",
+  "No uses el 0.39% del banco, el efectivo bajo el colchón ni el costo de empezar tarde, porque ya están en videos hechos.",
+  "No digas que el IUL es una inversión en bolsa ni que no tiene costos."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "La regla del 72: en cuántos años se duplica tu dinero según lo que gana.",
+ "gancho_pedido": "La regla del 72: en cuántos años se duplica tu dinero según lo que gana.",
+ "ganchos_recientes": [
+  "En la construcción, los hispanos / morimos más que cualquier otro grupo. / Si traes el dinero a casa, / hay un papel que tu familia necesita.",
+  "¿Cuánto cuesta un mes de asilo? / Más de $9,000. / Y solo dos de cada diez lo adivinan. / Al final te digo la pregunta exacta",
+  "Tu retiro puede crecer hasta un 10% al año / cuando al mercado le va bien. / Pero nadie te cuenta del año malo. / Al final te digo los tres escenarios",
+  "Tu seguro por accidente solo paga / si mueres en un accidente. / Y casi nadie muere así. / Al final te digo tres palabras",
+  "Quien te bañe y te vista en casa / cobra más que un roofer. / Y esa cuenta la paga tu familia. / Al final te digo las tres preguntas",
+  "Tu dinero bajo el colchón sigue igual, / pero en 20 años puede valer la mitad. / Al final te digo los dos números / que tienes que anotar de tu colchón.",
+  "Si faltas mañana, tu seguro de la hipoteca / le paga al banco, no a tu familia. / En ese papel hay una palabra que lo dice. / Al final te digo cuál es y dónde buscarla.",
+  "Mira a diez personas de más de 65. / Siete van a necesitar que alguien las cuide. / Y casi nadie en tu familia lo planea. / Al final te digo la página de tu seguro"
+ ]
+}

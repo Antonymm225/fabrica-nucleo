@@ -1,0 +1,644 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: gasto promedio anual de un hogar en Estados Unidos y funeral con entierro de mediana nacional; varía por estado y funeraria. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 2,
+  "fondo": "cuadricula",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu plan",
+   "contador": "plan |funerario",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 92,
+     "tam": 36,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       1,
+       "nada"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "Ya pagué mi plan funerario.",
+     "piensa": false,
+     "cola": -1,
+     "x": 28,
+     "y": 24,
+     "en": [
+      0,
+      "plan"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 55,
+     "tam": 34,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      1,
+      "viene"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "la cuenta",
+   "contador": "la |cuenta",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 92,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 62,
+     "tam": 30,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      3,
+      "familia"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "LA RESTA",
+     "color": "principal",
+     "x": 50,
+     "y": 24,
+     "tam": 6,
+     "en": [
+      4,
+      "resta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "la trampa",
+   "contador": "el |hueco",
+   "filas": [
+    "HUECO",
+    "FUNERAL"
+   ],
+   "en": [
+    5,
+    "hueco"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "el funeral",
+   "contador": "funeral |$8,300",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Funeral con entierro",
+     "en": [
+      6
+     ],
+     "renglones": [
+      {
+       "texto": "Velorio y entierro",
+       "valor": "$8,300",
+       "en": [
+        7,
+        "8,300"
+       ]
+      },
+      {
+       "texto": "Plan funerario",
+       "valor": "PAGA",
+       "en": [
+        8,
+        "resuelve"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 93,
+     "tam": 24,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      6,
+      "funeral"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 75,
+     "y": 80,
+     "en": [
+      8,
+      "resuelve"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "lo que falta",
+   "contador": "tu |familia",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 92,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "TU FAMILIA"
+    },
+    {
+     "id": "b",
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 70,
+     "y": 40,
+     "tam": 26,
+     "etiqueta": "EN LA MANO",
+     "en": [
+      10,
+      "dinero"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "b",
+     "en": [
+      10,
+      "mano"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "SOLO UN SERVICIO",
+     "color": "tinta",
+     "x": 70,
+     "y": 70,
+     "tam": 4.5,
+     "en": [
+      9,
+      "servicio"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    11
+   ],
+   "capitulo": "un año",
+   "contador": "gasto |al año",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "torre",
+     "x": 28,
+     "y": 95,
+     "tam": 55,
+     "valor": 78535,
+     "max": 78535,
+     "prefijo": "$",
+     "etiqueta": "GASTO AL AÑO",
+     "en": [
+      11,
+      "casa"
+     ],
+     "hasta": [
+      12,
+      "año"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 72,
+     "y": 95,
+     "tam": 55,
+     "valor": 8300,
+     "max": 78535,
+     "prefijo": "$",
+     "color": "gris",
+     "etiqueta": "EL FUNERAL",
+     "en": [
+      13,
+      "funeral"
+     ],
+     "hasta": [
+      13,
+      "parte"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    14
+   ],
+   "capitulo": "lo que sigue",
+   "contador": "sin |tu sueldo",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "cifra",
+     "texto": "89%",
+     "etiqueta": "sigue llegando",
+     "color": "principal",
+     "x": 50,
+     "y": 32,
+     "tam": 14
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 50,
+     "y": 80,
+     "tam": 28,
+     "etiqueta": "LA RENTA",
+     "en": [
+      16,
+      "renta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    17
+   ],
+   "capitulo": "gastos finales",
+   "contador": "seguro |chico",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Seguro de gastos finales",
+     "en": [
+      17
+     ],
+     "renglones": [
+      {
+       "texto": "Reemplaza tu ingreso",
+       "valor": "NO",
+       "en": [
+        19,
+        "ingreso"
+       ]
+      },
+      {
+       "texto": "Paga una hipoteca",
+       "valor": "NO",
+       "en": [
+        20,
+        "hipoteca"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 0,
+      "en": [
+       19,
+       "ingreso"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 93,
+     "tam": 24,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "ropa": 1,
+     "etiqueta": "TÚ",
+     "en": [
+      17,
+      "nadie"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "qué hacer",
+   "contador": [
+    {
+     "en": [
+      21
+     ],
+     "texto": "paso |1 de 2"
+    },
+    {
+     "en": [
+      23
+     ],
+     "texto": "paso |2 de 2"
+    }
+   ],
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 92,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "ropa": 4,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "globo",
+     "texto": "Lo dejo, no es mi seguro de vida.",
+     "piensa": true,
+     "cola": -1,
+     "x": 28,
+     "y": 16,
+     "en": [
+      21,
+      "déjalo"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 76,
+     "y": 72,
+     "tam": 24,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      23,
+      "falta"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "SEGURO DE VIDA",
+     "color": "principal",
+     "x": 76,
+     "y": 40,
+     "tam": 4,
+     "en": [
+      24,
+      "seguro"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    25
+   ],
+   "capitulo": "tu familia",
+   "contador": "si |faltas",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "89%",
+    "etiqueta": "lo que sigue llegando",
+    "en": [
+     25,
+     "dinero"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "FAMILIA",
+    "en": [
+     25,
+     "familia"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "el seguro",
+   "contador": "piso |cero",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "cifra",
+     "texto": "10%",
+     "etiqueta": "hasta, al año",
+     "color": "verde",
+     "x": 50,
+     "y": 20,
+     "tam": 8
+    },
+    {
+     "que": "grafica",
+     "x": 50,
+     "y": 90,
+     "tam": 50,
+     "barras": 6,
+     "inicio": 1,
+     "final": 3,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "PISO CERO",
+     "en": [
+      27,
+      "crece"
+     ],
+     "hasta": [
+      28,
+      "cero"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    29
+   ],
+   "capitulo": "la resta",
+   "contador": "la |resta",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      29
+     ],
+     "items": [
+      {
+       "texto": "Gasto de tu casa al mes",
+       "en": [
+        30,
+        "mes"
+       ]
+      },
+      {
+       "texto": "Por los años que lo necesitan",
+       "en": [
+        31,
+        "necesitan"
+       ]
+      },
+      {
+       "texto": "Menos lo cubierto = lo que falta",
+       "en": [
+        32,
+        "falta"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 93,
+     "tam": 24,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      29
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    33
+   ],
+   "capitulo": "tu familia",
+   "contador": "tu |familia",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí está el link",
+     "x": 28,
+     "y": 50
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "color": "principal",
+     "x": 72,
+     "y": 30,
+     "tam": 6,
+     "en": [
+      34,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      34,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 70,
+     "tam": 26,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      36,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    37
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    37,
+    "Sígueme"
+   ],
+   "compartir": [
+    38,
+    "compártelo"
+   ]
+  }
+ ]
+}

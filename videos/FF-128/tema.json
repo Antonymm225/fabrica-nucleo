@@ -1,0 +1,100 @@
+{
+ "titulo": "El funeral pagado, la casa no",
+ "angulo": "Un plan funerario sí paga el funeral, pero el funeral es solo cerca del 10% de lo que gasta tu casa en un año, y el otro 89% sigue llegando sin tu sueldo.",
+ "explicacion": "Pagar el plan funerario se siente como proteger a la familia. Y sí: el día más duro ya está resuelto. Pero ese plan paga un servicio con una funeraria, no le deja dinero a tu familia en la mano. Una casa promedio gasta unos $78,535 al año, y el funeral de $8,300 es solo una parte chica. La renta o hipoteca, la troca, la comida y los hijos siguen llegando el mes que sigue. Las propias guías de seguros de gastos finales dicen que esas pólizas chicas no reemplazan tu ingreso ni pagan una hipoteca.",
+ "datos": [
+  {
+   "dato": "Mediana de un funeral con velorio y entierro en EE.UU. (NFDA, estudio 2023)",
+   "valor": 8300,
+   "unidad": "$",
+   "fuente": "https://funeralcostanalyzer.com/average-funeral-cost-2026.html"
+  },
+  {
+   "dato": "Mediana de un funeral con velorio y cremación (NFDA, estudio 2023)",
+   "valor": 6280,
+   "unidad": "$",
+   "fuente": "https://funeralcostanalyzer.com/average-funeral-cost-2026.html"
+  },
+  {
+   "dato": "Gasto anual promedio de un hogar en EE.UU. en 2024 (BLS)",
+   "valor": 78535,
+   "unidad": "$",
+   "fuente": "https://www.bls.gov/news.release/archives/cesan_12192025.htm"
+  },
+  {
+   "dato": "Una póliza de gastos finales suele ser de $5,000 a $50,000 y, según Insure.com, no reemplaza tu ingreso ni paga una hipoteca",
+   "valor": 50000,
+   "unidad": "$",
+   "fuente": "https://www.insure.com/life-insurance/funeral-insurance.html"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Gasto promedio mensual de un hogar (BLS 2024)",
+   "expresion": "round(78535/12,2)",
+   "resultado": 6544.58
+  },
+  {
+   "descripcion": "Qué porcentaje del gasto de un año es el funeral con entierro",
+   "expresion": "round(8300/78535*100,2)",
+   "resultado": 10.57
+  },
+  {
+   "descripcion": "Qué porcentaje del gasto de un año queda sin cubrir con el plan funerario",
+   "expresion": "round(100-8300/78535*100,2)",
+   "resultado": 89.43
+  },
+  {
+   "descripcion": "Dólares del primer año que el plan funerario no toca (funeral con entierro)",
+   "expresion": "round(78535-8300,2)",
+   "resultado": 70235
+  },
+  {
+   "descripcion": "Cuántos meses de gasto del hogar equivale el funeral",
+   "expresion": "round(8300/(78535/12),2)",
+   "resultado": 1.27
+  },
+  {
+   "descripcion": "Porcentaje del gasto anual que es el funeral con cremación",
+   "expresion": "round(6280/78535*100,2)",
+   "resultado": 8.0
+  }
+ ],
+ "consejo": "Si ya tienes plan funerario, déjalo: sirve para lo que sirve. Pero no lo cuentes como tu seguro de vida. Haz una cuenta sencilla: cuánto gasta tu casa al mes, por cuántos años lo necesita tu familia, y cuánto ya tiene cubierto. Lo que falta es lo que debe cubrir un seguro de vida con beneficiario nombrado, y aquí entra el IUL: un seguro de vida indexado que protege a tu familia si tú faltas. Sus beneficios son crecer hasta un 10% al año cuando al mercado le va bien, con piso cero. Pide que un agente con licencia te enseñe la cobertura y el costo para tu caso.",
+ "que_no_decir": [
+  "No digas que el plan funerario es malo o una estafa: sí cubre el funeral.",
+  "No digas que el funeral cuesta exactamente $8,300 para todos: es una mediana nacional y varía por estado y por funeraria.",
+  "No presentes $78,535 como lo que gasta una familia de oficios: es el promedio nacional de todos los hogares.",
+  "No des a entender que los seguros de gastos finales tengan un costo fijo: depende de la edad y de la salud.",
+  "No repitas los $8,300 como gancho de 'cuánto cuesta un funeral', ni el $6,440 al mes ni los $13,000 del entierro: ya están en videos anteriores.",
+  "No prometas rendimientos ni cuánto se junta en el IUL. El 10% es el máximo de un buen año, no una tasa fija.",
+  "No digas que el IUL reemplaza al plan funerario en todo caso. Presenta el seguro de vida como la parte que cubre lo que el plan no cubre."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "Un plan funerario paga el funeral. No paga nada de lo que viene después.",
+ "gancho_pedido": "Un plan funerario paga el funeral. No paga nada de lo que viene después.",
+ "ganchos_recientes": [
+  "¿Cuánto cuesta un mes de asilo? / Más de $9,000. / Y solo dos de cada diez lo adivinan. / Al final te digo la pregunta exacta",
+  "Tu retiro puede crecer hasta un 10% al año / cuando al mercado le va bien. / Pero nadie te cuenta del año malo. / Al final te digo los tres escenarios",
+  "Tu seguro por accidente solo paga / si mueres en un accidente. / Y casi nadie muere así. / Al final te digo tres palabras",
+  "Quien te bañe y te vista en casa / cobra más que un roofer. / Y esa cuenta la paga tu familia. / Al final te digo las tres preguntas",
+  "Tu dinero bajo el colchón sigue igual, / pero en 20 años puede valer la mitad. / Al final te digo los dos números / que tienes que anotar de tu colchón.",
+  "Si faltas mañana, tu seguro de la hipoteca / le paga al banco, no a tu familia. / En ese papel hay una palabra que lo dice. / Al final te digo cuál es y dónde buscarla.",
+  "Mira a diez personas de más de 65. / Siete van a necesitar que alguien las cuide. / Y casi nadie en tu familia lo planea. / Al final te digo la página de tu seguro",
+  "¿En cuántos años se duplica tu dinero? / En una cuenta que paga poco, tardas 36 años. / Es casi toda una vida de trabajo. / Al final te doy el número que divides"
+ ]
+}

@@ -1,0 +1,50 @@
+# FF-129 · Finanzas Familiares · EST-01 · El adelanto que ya viene en tu póliza
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Meses de vida que un médico debe certificar, como máximo, para que el adelanto por enfermedad terminal sea libre de impuesto federal (IRC 101(g)); en muchas pólizas es la ventana común = 24 meses · https://www.moneygeek.com/insurance/life/accelerated-death-benefit-rider/
+# Fuente: Porcentaje típico del beneficio que se adelanta en terminal; varía de 25% a 100% según la compañía = 50 % · https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=1100&context=joap
+# Fuente: Muchos riesgos de adelanto permiten acceder a 75% o más del beneficio, según la póliza = 75 % · https://www.ethos.com/life-insurance/accelerated-death-benefit-rider/
+# Fuente: Meses de espera obligatoria del Seguro Social por incapacidad (SSDI), aun en casos de enfermedad terminal con trámite acelerado = 5 meses · https://benefitsusa.org/en/blog/terminal-illness-benefits
+# Fuente: Mediana de días que pasan los pacientes en hospicio en EE. UU. (la gente suele llegar tarde) = 18 días · https://allianceforcareathome.org/wp-content/uploads/2024/09/Facts-Figures-2024_FINAL.pdf
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Algunos seguros de vida te *adelantan* dinero
+si te diagnostican una enfermedad *terminal*.
+Y casi nadie sabe *pedirlo*.
+Al final te digo las *tres cosas*
+que subrayas en tu *póliza*.
+Se llama *pago en vida*.
+La mayoría cree que el seguro de vida
+solo paga cuando *mueres*.
+Pero en *Estados Unidos* muchas pólizas
+traen un *adelanto*, muchas veces sin *costo extra*.
+Un *médico* tiene que certificar
+que te quedan cerca de [24|veinticuatro] *meses* o menos.
+Ahí puedes usar una parte *mientras vives*.
+Imagina que tu póliza *adelanta*
+el [50%|cincuenta por ciento] del beneficio,
+y recibes [$125,000|ciento veinticinco mil dólares] *en vida*.
+Con eso pagas *renta*, biles y *tratamiento*,
+sin esperar a que tú *faltes*.
+Pero aquí viene lo que *nadie* te dice.
+Lo que adelantan se *resta*
+de lo que le toca a *tu familia*.
+Y a ellos les quedan otros [$125,000|ciento veinticinco mil dólares].
+Con [75%|setenta y cinco por ciento] adelantado,
+solo le quedan [$62,500|sesenta y dos mil quinientos dólares] a tu familia.
+Por eso el *porcentaje* importa tanto.
+Un [IUL|a yu el], un *seguro de vida indexado*,
+puede darte beneficios *en vida*
+si te da una enfermedad *crónica*, *crítica* o terminal.
+Es tuyo, crece *hasta un* [10%|diez por ciento] al año
+y tiene *piso cero* si el mercado cae.
+Ahora sí, las *tres cosas* que subrayas:
+Una, el *porcentaje* que adelantan.
+Dos, cuántos *meses* de vida piden certificar.
+Tres, si tiene *costo* o cargo.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien tiene *seguro de vida*.

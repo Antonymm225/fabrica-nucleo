@@ -1,0 +1,117 @@
+{
+ "titulo": "Tres años de cuidado",
+ "angulo": "Cuidar a alguien de viejo no es la excepción: 7 de cada 10 lo van a necesitar, y no dura unas semanas sino unos 3 años (1 de cada 5 pasa de 5 años), casi siempre en casa y sin pago.",
+ "explicacion": "Casi 7 de cada 10 personas que cumplen 65 van a necesitar algún tipo de cuidado de largo plazo. Lo normal no es una emergencia corta: el promedio es unos 3 años, las mujeres 3.7 y los hombres 2.2. Y 1 de cada 5 necesita cuidado por más de 5 años. La mayor parte empieza en casa y la dan familiares sin que nadie les pague, hasta que ya no alcanza. Si pagas ayuda en casa, la cuenta se mide en años y llega a cientos de miles de dólares. Por eso conviene tener un plan antes: un seguro de vida indexado (IUL) con beneficios en vida te deja usar parte del beneficio si te diagnostican una enfermedad crónica, crítica o terminal y no puedes trabajar.",
+ "datos": [
+  {
+   "dato": "Probabilidad aproximada de que quien cumple 65 necesite cuidado de largo plazo",
+   "valor": 70,
+   "unidad": "%",
+   "fuente": "https://acl.gov/ltc/basic-needs/how-much-care-will-you-need"
+  },
+  {
+   "dato": "Años promedio de cuidado que necesita una persona de 65",
+   "valor": 3,
+   "unidad": "años",
+   "fuente": "https://acl.gov/ltc/basic-needs/how-much-care-will-you-need"
+  },
+  {
+   "dato": "Años promedio de cuidado que necesitan las mujeres",
+   "valor": 3.7,
+   "unidad": "años",
+   "fuente": "https://acl.gov/ltc/basic-needs/how-much-care-will-you-need"
+  },
+  {
+   "dato": "Años promedio de cuidado que necesitan los hombres",
+   "valor": 2.2,
+   "unidad": "años",
+   "fuente": "https://acl.gov/ltc/basic-needs/how-much-care-will-you-need"
+  },
+  {
+   "dato": "Porcentaje que necesitará cuidado por más de 5 años",
+   "valor": 20,
+   "unidad": "%",
+   "fuente": "https://retirementliteracyfoundation.org/the-fine-print/long-term-care/"
+  },
+  {
+   "dato": "Costo mediano anual de un asistente de salud en casa (que ayuda a bañarse, vestirse y comer), 2024",
+   "valor": 77792,
+   "unidad": "$",
+   "fuente": "https://investor.genworth.com/news-events/press-releases/detail/982/genworth-and-carescout-release-cost-of-care-survey-results"
+  },
+  {
+   "dato": "Porcentaje de adultos mayores con necesidades de cuidado que viven en la comunidad y reciben ayuda de cuidadores sin pago",
+   "valor": 95,
+   "unidad": "%",
+   "fuente": "https://aspe.hhs.gov/reports/economic-impacts-programs-support-caregivers-final-report"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Costo de 3 años (el promedio) con asistente en casa, a la mediana de 2024",
+   "expresion": "round(77792*3, 2)",
+   "resultado": 233376.0
+  },
+  {
+   "descripcion": "Costo de 5 años (el caso de 1 de cada 5) con asistente en casa",
+   "expresion": "round(77792*5, 2)",
+   "resultado": 388960.0
+  },
+  {
+   "descripcion": "Costo de 3.7 años (promedio de las mujeres)",
+   "expresion": "round(77792*3.7, 2)",
+   "resultado": 287830.4
+  },
+  {
+   "descripcion": "Costo de 2.2 años (promedio de los hombres)",
+   "expresion": "round(77792*2.2, 2)",
+   "resultado": 171142.4
+  },
+  {
+   "descripcion": "Cuántos de cada 10 NO necesitarán cuidado (para contrastar con el 7 de 10)",
+   "expresion": "10-7",
+   "resultado": 3
+  },
+  {
+   "descripcion": "Cuántos de cada 10 necesitarán cuidado por más de 5 años",
+   "expresion": "10*0.2",
+   "resultado": 2.0
+  }
+ ],
+ "consejo": "No esperes a los 65 para pensar en esto. Hoy, con la familia, haz tres cosas: 1) acepta que lo más probable es que alguien necesite cuidado, no que pueda pasar; 2) pregunta a un agente con licencia si tu seguro de vida tiene beneficios en vida para enfermedad crónica, crítica o terminal, y qué condiciones y costo tiene; 3) compara las opciones antes de que te enfermes, porque después puede que no te aprueben o te salga más caro.",
+ "que_no_decir": [
+  "No decir que 7 de cada 10 van a ir a un asilo (la mayoría recibe cuidado en casa; cerca de 35% entra a un asilo alguna vez).",
+  "No prometer que el IUL paga todo el cuidado ni que cubre cualquier enfermedad.",
+  "No decir que el IUL es una inversión sin riesgo ni mencionar rendimientos garantizados; solo piso cero y hasta 10% en un buen año.",
+  "No usar el costo de un mes de asilo, el cuidador contra el sueldo de un roofer, el Medicare que no paga ni el familiar que deja de cobrar (ya hechos).",
+  "No presentar los $77,792 como lo que pagará el espectador: es una mediana nacional de 2024 y varía por estado.",
+  "No hablar de ahorro, retiro ni cuánto se junta en el IUL."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "comenta",
+ "idea": "Siete de cada diez personas mayores de 65 van a necesitar que alguien las cuide.",
+ "gancho_pedido": "Siete de cada diez personas mayores de 65 van a necesitar que alguien las cuide.",
+ "ganchos_recientes": [
+  "Dos roofers tenían $100,000 para el retiro. / Tres años malos después, uno quedó con $62,000. / El otro no bajó por la caída. / Al final te digo cuatro palabras",
+  "En la construcción, los hispanos / morimos más que cualquier otro grupo. / Si traes el dinero a casa, / hay un papel que tu familia necesita.",
+  "¿Cuánto cuesta un mes de asilo? / Más de $9,000. / Y solo dos de cada diez lo adivinan. / Al final te digo la pregunta exacta",
+  "Tu retiro puede crecer hasta un 10% al año / cuando al mercado le va bien. / Pero nadie te cuenta del año malo. / Al final te digo los tres escenarios",
+  "Tu seguro por accidente solo paga / si mueres en un accidente. / Y casi nadie muere así. / Al final te digo tres palabras",
+  "Quien te bañe y te vista en casa / cobra más que un roofer. / Y esa cuenta la paga tu familia. / Al final te digo las tres preguntas",
+  "Tu dinero bajo el colchón sigue igual, / pero en 20 años puede valer la mitad. / Al final te digo los dos números / que tienes que anotar de tu colchón.",
+  "Si faltas mañana, tu seguro de la hipoteca / le paga al banco, no a tu familia. / En ese papel hay una palabra que lo dice. / Al final te digo cuál es y dónde buscarla."
+ ]
+}

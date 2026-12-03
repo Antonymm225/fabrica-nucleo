@@ -1,0 +1,101 @@
+{
+ "titulo": "El adelanto que ya viene en tu póliza",
+ "angulo": "Mucha gente cree que el seguro de vida solo paga cuando uno muere, pero algunas pólizas te adelantan una parte si un doctor certifica una enfermedad terminal. Muchas veces ya viene incluido, sin costo extra, y casi nadie lo sabe pedir.",
+ "explicacion": "Un seguro de vida con adelanto por enfermedad terminal te deja usar una parte del beneficio mientras estás vivo. Para calificar, un médico tiene que certificar que te quedan cerca de 24 meses de vida o menos (algunas pólizas piden 12 meses o menos). Muchas aseguradoras lo incluyen sin prima extra, y lo que cobras suele ser libre de impuesto federal según la sección 101(g) del IRS. No lo devuelves, pero lo que recibes se resta de lo que le toca a tu familia. Por eso hay que saber que existe, cuánto adelantan, y leer la póliza antes de necesitarla.",
+ "datos": [
+  {
+   "dato": "Meses de vida que un médico debe certificar, como máximo, para que el adelanto por enfermedad terminal sea libre de impuesto federal (IRC 101(g)); en muchas pólizas es la ventana común",
+   "valor": 24,
+   "unidad": "meses",
+   "fuente": "https://www.moneygeek.com/insurance/life/accelerated-death-benefit-rider/"
+  },
+  {
+   "dato": "Porcentaje típico del beneficio que se adelanta en terminal; varía de 25% a 100% según la compañía",
+   "valor": 50,
+   "unidad": "%",
+   "fuente": "https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=1100&context=joap"
+  },
+  {
+   "dato": "Muchos riesgos de adelanto permiten acceder a 75% o más del beneficio, según la póliza",
+   "valor": 75,
+   "unidad": "%",
+   "fuente": "https://www.ethos.com/life-insurance/accelerated-death-benefit-rider/"
+  },
+  {
+   "dato": "Meses de espera obligatoria del Seguro Social por incapacidad (SSDI), aun en casos de enfermedad terminal con trámite acelerado",
+   "valor": 5,
+   "unidad": "meses",
+   "fuente": "https://benefitsusa.org/en/blog/terminal-illness-benefits"
+  },
+  {
+   "dato": "Mediana de días que pasan los pacientes en hospicio en EE. UU. (la gente suele llegar tarde)",
+   "valor": 18,
+   "unidad": "días",
+   "fuente": "https://allianceforcareathome.org/wp-content/uploads/2024/09/Facts-Figures-2024_FINAL.pdf"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Ejemplo: póliza de $250,000 con adelanto del 50%, dinero que recibes en vida",
+   "expresion": "250000*0.5",
+   "resultado": 125000.0
+  },
+  {
+   "descripcion": "Lo que queda para tu familia después de ese adelanto del 50%",
+   "expresion": "250000-250000*0.5",
+   "resultado": 125000.0
+  },
+  {
+   "descripcion": "Si tu póliza permite adelantar 75%: dinero en vida",
+   "expresion": "250000*0.75",
+   "resultado": 187500.0
+  },
+  {
+   "descripcion": "Si adelantas 75%: lo que queda para tu familia",
+   "expresion": "250000-250000*0.75",
+   "resultado": 62500.0
+  },
+  {
+   "descripcion": "Diferencia entre adelantar 75% y 50% (cuánto menos le queda a la familia)",
+   "expresion": "250000*0.75-250000*0.5",
+   "resultado": 62500.0
+  }
+ ],
+ "consejo": "Pide hoy a tu agente o a la compañía una copia de tu póliza y pregunta tres cosas por escrito. Primero, ¿tiene adelanto por enfermedad terminal, crónica o crítica? Segundo, ¿qué porcentaje o tope adelantan, y cuántos meses de vida piden certificar? Tercero, ¿tiene costo, descuento o cargo? Revisa que el beneficiario esté al día. Si ya tienes una enfermedad grave, no esperes: avisa a tu familia dónde está la póliza. Si el IUL que estás viendo incluye esta opción, confirma en el contrato los términos exactos antes de decidir.",
+ "que_no_decir": [
+  "No prometas que todos los seguros de vida traen este adelanto: depende de la póliza y de la compañía.",
+  "No digas que es dinero gratis: lo que adelantan se resta del beneficio de tu familia.",
+  "No garantices que siempre es libre de impuesto: eso aplica al caso terminal con certificación médica; consulta a un contador.",
+  "No prometas aprobación ni montos fijos: dependen del contrato y de la certificación del médico.",
+  "No digas que reemplaza el seguro médico ni el Seguro Social.",
+  "No des cifras de crecimiento o proyecciones del IUL en este video; solo el beneficio en vida.",
+  "No asustes con la enfermedad terminal: habla de estar preparado, no del miedo."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "Algunos seguros de vida te adelantan dinero si te diagnostican una enfermedad terminal.",
+ "gancho_pedido": "Algunos seguros de vida te adelantan dinero si te diagnostican una enfermedad terminal.",
+ "ganchos_recientes": [
+  "Tu retiro puede crecer hasta un 10% al año / cuando al mercado le va bien. / Pero nadie te cuenta del año malo. / Al final te digo los tres escenarios",
+  "Tu seguro por accidente solo paga / si mueres en un accidente. / Y casi nadie muere así. / Al final te digo tres palabras",
+  "Quien te bañe y te vista en casa / cobra más que un roofer. / Y esa cuenta la paga tu familia. / Al final te digo las tres preguntas",
+  "Tu dinero bajo el colchón sigue igual, / pero en 20 años puede valer la mitad. / Al final te digo los dos números / que tienes que anotar de tu colchón.",
+  "Si faltas mañana, tu seguro de la hipoteca / le paga al banco, no a tu familia. / En ese papel hay una palabra que lo dice. / Al final te digo cuál es y dónde buscarla.",
+  "Mira a diez personas de más de 65. / Siete van a necesitar que alguien las cuide. / Y casi nadie en tu familia lo planea. / Al final te digo la página de tu seguro",
+  "¿En cuántos años se duplica tu dinero? / En una cuenta que paga poco, tardas 36 años. / Es casi toda una vida de trabajo. / Al final te doy el número que divides",
+  "Un plan funerario paga el funeral. / No paga nada de lo que viene después. / Hay una cuenta que casi nadie hace / para saber cuánto le falta a tu familia."
+ ]
+}

@@ -1,0 +1,612 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: $72,000 aportados en total, con una cuenta al 2% y otra al 10% anual todos los años. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 1,
+  "fondo": "rayas",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu dinero",
+   "contador": "duplicar |36 años",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "cambia": {
+      "en": [
+       2,
+       "vida"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 30,
+     "tam": 30,
+     "en": [
+      1,
+      "tardas"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "36",
+     "x": 72,
+     "y": 62,
+     "tam": 9,
+     "etiqueta": "años",
+     "en": [
+      1,
+      "36"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "tu cuenta",
+   "contador": "la duda |¿cuántos años?",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "gorra"
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué número divido?",
+     "piensa": true,
+     "cola": -1,
+     "x": 40,
+     "y": 22,
+     "en": [
+      3,
+      "número"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 62,
+     "tam": 26,
+     "etiqueta": "TU CUENTA",
+     "en": [
+      4,
+      "cuenta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "la regla",
+   "contador": "duplicar |tu dinero",
+   "entrada": "destello",
+   "filas": [
+    "DOBLAR",
+    "DINERO"
+   ],
+   "en": [
+    5,
+    "duplicar"
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "dos roofers",
+   "contador": "ahorran |lo mismo",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 16,
+     "y": 95,
+     "tam": 30,
+     "etiqueta": "ROOFER 1",
+     "cara": "neutro",
+     "gorro": "casco",
+     "en": [
+      6,
+      "Dos"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 40,
+     "y": 95,
+     "tam": 55,
+     "valor": 72000,
+     "max": 72000,
+     "prefijo": "$",
+     "en": [
+      8,
+      "aporta"
+     ],
+     "hasta": [
+      8,
+      "72,000"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 63,
+     "y": 95,
+     "tam": 30,
+     "etiqueta": "ROOFER 2",
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "en": [
+      6,
+      "roofers"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 87,
+     "y": 95,
+     "tam": 55,
+     "valor": 72000,
+     "max": 72000,
+     "prefijo": "$",
+     "en": [
+      8,
+      "aporta"
+     ],
+     "hasta": [
+      8,
+      "72,000"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "roofer 1",
+   "contador": "cuenta |2%",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 30,
+     "etiqueta": "ROOFER 1",
+     "cara": "neutro",
+     "gorro": "casco",
+     "cambia": {
+      "en": [
+       10,
+       "junta"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "banco",
+     "x": 72,
+     "y": 38,
+     "tam": 30,
+     "etiqueta": "CUENTA 2%",
+     "en": [
+      9,
+      "cuenta"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "$99,000",
+     "x": 72,
+     "y": 72,
+     "tam": 9,
+     "etiqueta": "al retiro",
+     "en": [
+      10,
+      "99,000"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    11
+   ],
+   "capitulo": "roofer 2",
+   "contador": "aporta |lo mismo",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 93,
+     "tam": 30,
+     "etiqueta": "ROOFER 2",
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "ropa": 2
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué nadie me dijo?",
+     "piensa": true,
+     "cola": -1,
+     "x": 30,
+     "y": 22,
+     "en": [
+      11,
+      "nadie"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "LO MISMO",
+     "color": "principal",
+     "x": 72,
+     "y": 55,
+     "tam": 6,
+     "en": [
+      12,
+      "mismo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "la diferencia",
+   "contador": "al |retiro",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "torre",
+     "x": 28,
+     "y": 95,
+     "tam": 55,
+     "valor": 99000,
+     "max": 434000,
+     "prefijo": "$",
+     "color": "gris",
+     "etiqueta": "AL 2%",
+     "en": [
+      13,
+      "pero"
+     ],
+     "hasta": [
+      14,
+      "retirarse"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 72,
+     "y": 95,
+     "tam": 55,
+     "valor": 434000,
+     "max": 434000,
+     "prefijo": "$",
+     "etiqueta": "HASTA 10%",
+     "en": [
+      13,
+      "crecer"
+     ],
+     "hasta": [
+      14,
+      "434,000"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    15
+   ],
+   "capitulo": "la diferencia",
+   "contador": "diferencia |$330,000",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "+$330,000",
+    "etiqueta": "de diferencia",
+    "en": [
+     15,
+     "330,000"
+    ]
+   },
+   "cae": {
+    "objeto": "casa",
+    "letrero": "RETIRO",
+    "en": [
+     16,
+     "tasa"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    17
+   ],
+   "capitulo": "la opción",
+   "contador": "crece |hasta 10%",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "grafica",
+     "x": 50,
+     "y": 86,
+     "inicio": 2400,
+     "final": 434000,
+     "barras": 14,
+     "desdeTexto": "HOY",
+     "hastaTexto": "AL RETIRO",
+     "etiqueta": "HASTA 10% AL AÑO",
+     "en": [
+      17
+     ],
+     "hasta": [
+      20,
+      "año"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "tu retiro",
+   "contador": "piso |cero",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 30,
+     "etiqueta": "TÚ",
+     "cara": "preocupado",
+     "gorro": "casco",
+     "cambia": {
+      "en": [
+       22,
+       "piso"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "cifra",
+     "texto": "0%",
+     "x": 50,
+     "y": 28,
+     "tam": 11,
+     "color": "verde",
+     "etiqueta": "PISO CERO",
+     "en": [
+      22,
+      "piso"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 76,
+     "y": 68,
+     "tam": 26,
+     "etiqueta": "TU RETIRO",
+     "en": [
+      22,
+      "retiro"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    23
+   ],
+   "capitulo": "la cuenta",
+   "contador": "regla del |72",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Regla del 72",
+     "en": [
+      23
+     ],
+     "renglones": [
+      {
+       "texto": "El número",
+       "valor": "72",
+       "en": [
+        23,
+        "número"
+       ]
+      },
+      {
+       "texto": "Entre tu tasa",
+       "valor": "÷",
+       "en": [
+        24,
+        "entre"
+       ]
+      },
+      {
+       "texto": "72 ÷ 2%",
+       "valor": "36 años",
+       "en": [
+        25,
+        "36"
+       ]
+      },
+      {
+       "texto": "72 ÷ 10%",
+       "valor": "7 años",
+       "en": [
+        26,
+        "7"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "tu pregunta",
+   "contador": "pregunta |¿en cuántos años?",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 74,
+     "y": 93,
+     "tam": 30,
+     "etiqueta": "TÚ",
+     "cara": "neutro",
+     "gorro": "gorra"
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 28,
+     "y": 55,
+     "tam": 26,
+     "etiqueta": "TU CUENTA",
+     "en": [
+      28,
+      "cuenta"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿En cuántos años me duplicas?",
+     "piensa": false,
+     "cola": -1,
+     "x": 70,
+     "y": 22,
+     "en": [
+      29,
+      "cuántos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "qué hacer",
+   "contador": "link |en biografía",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aplica aquí",
+     "x": 28,
+     "y": 48
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "color": "principal",
+     "x": 72,
+     "y": 22,
+     "en": [
+      31,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      31,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 70,
+     "tam": 30,
+     "en": [
+      33,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    34
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    34,
+    "Sígueme"
+   ],
+   "compartir": [
+    35,
+    "compártelo"
+   ]
+  }
+ ]
+}

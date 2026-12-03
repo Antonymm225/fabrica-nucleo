@@ -1,0 +1,115 @@
+{
+ "titulo": "El beneficiario es el banco",
+ "angulo": "Crees que el seguro de la hipoteca protege a tu familia, pero su beneficiario es el banco: la deuda se paga y tu familia no recibe ni un dólar en efectivo.",
+ "explicacion": "El seguro de la hipoteca (MPI) paga el saldo del préstamo directo al banco si tú faltas. El banco queda pagado, pero tu familia no recibe efectivo para comida, escuela, luz o la troca. Además el pago baja conforme bajas tu deuda, y la prima casi nunca baja. El seguro de vida a término paga una suma fija a quien tú nombres, y tu familia decide si paga la casa o lo que más urgente sea. En las comparaciones que encontré, el seguro de la hipoteca suele costar más que el seguro de vida.",
+ "datos": [
+  {
+   "dato": "El seguro de la hipoteca (MPI) paga al prestamista y su beneficio baja con tu saldo; el seguro de vida a término paga un beneficio fijo a quien tú elijas",
+   "valor": 1,
+   "unidad": "beneficiario (1 = banco en MPI)",
+   "fuente": "https://www.progressive.com/answers/mortgage-protection-life-insurance/"
+  },
+  {
+   "dato": "Costo mensual ilustrativo de seguro de vida a término (Policygenius)",
+   "valor": 19,
+   "unidad": "$",
+   "fuente": "https://www.policygenius.com/life-insurance/mortgage-protection-insurance-vs-term-life-insurance/"
+  },
+  {
+   "dato": "Costo mensual ilustrativo de seguro de la hipoteca MPI (Policygenius)",
+   "valor": 99.23,
+   "unidad": "$",
+   "fuente": "https://www.policygenius.com/life-insurance/mortgage-protection-insurance-vs-term-life-insurance/"
+  },
+  {
+   "dato": "Con MPI el beneficio baja con la hipoteca, pero la prima se mantiene igual",
+   "valor": 100,
+   "unidad": "% de la prima se mantiene",
+   "fuente": "https://www.nerdwallet.com/insurance/life/learn/mortgage-life-insurance"
+  },
+  {
+   "dato": "Con MPI tu familia no recibe efectivo: solo se paga el saldo de la hipoteca",
+   "valor": 0,
+   "unidad": "$ en efectivo para la familia",
+   "fuente": "https://mylifeinsurancecalc.com/mortgage-life-insurance"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Pago mensual de una hipoteca de $200,000 a 30 años y 6.5% (supuesto del ejemplo)",
+   "expresion": "round(200000*(0.065/12)/(1-(1+0.065/12)**-360),2)",
+   "resultado": 1264.14
+  },
+  {
+   "descripcion": "Saldo que el MPI le pagaría al banco si faltas a los 10 años (120 pagos)",
+   "expresion": "round(200000*((1+0.065/12)**360-(1+0.065/12)**120)/((1+0.065/12)**360-1),2)",
+   "resultado": 169552.25
+  },
+  {
+   "descripcion": "Saldo que el MPI le pagaría al banco si faltas a los 20 años (240 pagos)",
+   "expresion": "round(200000*((1+0.065/12)**360-(1+0.065/12)**240)/((1+0.065/12)**360-1),2)",
+   "resultado": 111330.57
+  },
+  {
+   "descripcion": "Cuánto se ha reducido el beneficio del MPI a los 20 años frente a $200,000 (un seguro de vida a término de $200,000 no se reduce)",
+   "expresion": "round(200000-200000*((1+0.065/12)**360-(1+0.065/12)**240)/((1+0.065/12)**360-1),2)",
+   "resultado": 88669.43
+  },
+  {
+   "descripcion": "Dinero en efectivo que recibe la familia con MPI",
+   "expresion": "0",
+   "resultado": 0
+  },
+  {
+   "descripcion": "Costo anual ilustrativo del MPI",
+   "expresion": "round(99.23*12,2)",
+   "resultado": 1190.76
+  },
+  {
+   "descripcion": "Costo anual ilustrativo del seguro de vida a término",
+   "expresion": "round(19*12,2)",
+   "resultado": 228
+  },
+  {
+   "descripcion": "Diferencia anual entre MPI y seguro de vida a término (cifras ilustrativas)",
+   "expresion": "round((99.23-19)*12,2)",
+   "resultado": 962.76
+  }
+ ],
+ "consejo": "Antes de firmar el seguro de la hipoteca que te ofrece el banco, lee la línea del beneficiario: si dice el banco, tu familia no recibe efectivo. Pide una cotización de seguro de vida a término con tu familia como beneficiaria, por una cantidad que cubra la casa y además lo que tu familia necesita para vivir. Compara el precio mensual de las dos opciones con la misma edad y la misma cantidad. Dile a tu agente que quieres que el dinero pueda llegar también a la familia que depende de tus envíos. Un IUL es una forma de seguro de vida permanente donde también tú nombras al beneficiario.",
+ "que_no_decir": [
+  "No digas que el seguro de la hipoteca es una estafa o que nunca sirve: sí paga la deuda.",
+  "No prometas que el seguro de vida cuesta exactamente $19 al mes: depende de edad, salud, monto y plazo, y la cifra de Policygenius es ilustrativa.",
+  "No digas que el banco te obliga a comprar el seguro de la hipoteca, salvo que lo hayas verificado con tu contrato.",
+  "No digas que la prima del MPI nunca cambia en todos los productos: hay variaciones.",
+  "No digas que el IUL es lo mismo que el seguro a término ni que sale igual de barato.",
+  "No muestres proyecciones de ahorro ni de retiro, ni lo que se junta en el IUL."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "El seguro de la hipoteca le paga al banco. El seguro de vida le paga a tu familia.",
+ "gancho_pedido": "El seguro de la hipoteca le paga al banco. El seguro de vida le paga a tu familia.",
+ "ganchos_recientes": [
+  "Medicare no paga el cuidado de viejos, / y casi todos creen que sí. / Medicare usa una palabra escondida / para no pagarte ese cuidado.",
+  "Dos roofers tenían $100,000 para el retiro. / Tres años malos después, uno quedó con $62,000. / El otro no bajó por la caída. / Al final te digo cuatro palabras",
+  "En la construcción, los hispanos / morimos más que cualquier otro grupo. / Si traes el dinero a casa, / hay un papel que tu familia necesita.",
+  "¿Cuánto cuesta un mes de asilo? / Más de $9,000. / Y solo dos de cada diez lo adivinan. / Al final te digo la pregunta exacta",
+  "Tu retiro puede crecer hasta un 10% al año / cuando al mercado le va bien. / Pero nadie te cuenta del año malo. / Al final te digo los tres escenarios",
+  "Tu seguro por accidente solo paga / si mueres en un accidente. / Y casi nadie muere así. / Al final te digo tres palabras",
+  "Quien te bañe y te vista en casa / cobra más que un roofer. / Y esa cuenta la paga tu familia. / Al final te digo las tres preguntas",
+  "Tu dinero bajo el colchón sigue igual, / pero en 20 años puede valer la mitad. / Al final te digo los dos números / que tienes que anotar de tu colchón."
+ ]
+}

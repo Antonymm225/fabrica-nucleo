@@ -1,0 +1,743 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: hipoteca de $200,000 a 30 años y 6.5%, con saldo a los 20 años. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 5,
+  "fondo": "cruces",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu seguro",
+   "contador": "te paga |el banco",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       1,
+       "familia"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "id": "s",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 75,
+     "y": 22,
+     "tam": 22,
+     "etiqueta": "TU SEGURO",
+     "en": [
+      0,
+      "seguro"
+     ]
+    },
+    {
+     "id": "b",
+     "que": "objeto",
+     "objeto": "banco",
+     "x": 75,
+     "y": 62,
+     "tam": 28,
+     "en": [
+      1,
+      "banco"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "s",
+     "a": "b",
+     "en": [
+      1,
+      "paga"
+     ],
+     "hasta": [
+      1,
+      "banco"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "Una sola palabra",
+     "x": 24,
+     "y": 42,
+     "tam": 4.5,
+     "color": "principal",
+     "en": [
+      2,
+      "palabra"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    4
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "SEGURO",
+    "BANCO"
+   ],
+   "en": [
+    4,
+    "seguro"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    5
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "pagas |$1,264 al mes",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 26,
+     "y": 26,
+     "tam": 30,
+     "en": [
+      5
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "$1,264",
+     "x": 72,
+     "y": 26,
+     "tam": 9,
+     "color": "tinta",
+     "en": [
+      5,
+      "1,264"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 93,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "en": [
+      6
+     ],
+     "cambia": {
+      "en": [
+       6,
+       "debes"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "cifra",
+     "texto": "$111,000",
+     "x": 72,
+     "y": 62,
+     "tam": 9,
+     "color": "principal",
+     "en": [
+      6,
+      "111,000"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "paga al banco",
+   "contador": "banco |pagado",
+   "elementos": [
+    {
+     "id": "s2",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 28,
+     "y": 30,
+     "tam": 24,
+     "etiqueta": "EL SEGURO",
+     "en": [
+      7,
+      "seguro"
+     ]
+    },
+    {
+     "id": "b2",
+     "que": "objeto",
+     "objeto": "banco",
+     "x": 72,
+     "y": 62,
+     "tam": 32,
+     "en": [
+      7,
+      "deuda"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "s2",
+     "a": "b2",
+     "en": [
+      7,
+      "paga"
+     ],
+     "hasta": [
+      7,
+      "banco"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "PAGADO",
+     "color": "verde",
+     "x": 72,
+     "y": 62,
+     "en": [
+      8,
+      "pagado"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    9
+   ],
+   "capitulo": "el golpe",
+   "contador": "familia |$0",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "$0",
+    "etiqueta": "en efectivo",
+    "en": [
+     9,
+     "recibe"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "SIN NADA",
+    "en": [
+     9,
+     "efectivo"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "la vuelta",
+   "contador": "beneficio |baja",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 169552,
+     "final": 111330,
+     "barras": 10,
+     "desdeTexto": "A LOS 10 AÑOS",
+     "hastaTexto": "A LOS 20 AÑOS",
+     "etiqueta": "LO QUE PAGA",
+     "x": 50,
+     "y": 85,
+     "en": [
+      10
+     ],
+     "hasta": [
+      11,
+      "deuda"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "Tú pagas lo mismo",
+     "x": 50,
+     "y": 13,
+     "tam": 5,
+     "color": "principal",
+     "en": [
+      12,
+      "pagas"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "sin efectivo",
+   "contador": "efectivo |$0",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 20,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 2,
+     "etiqueta": "TU FAMILIA"
+    },
+    {
+     "que": "globo",
+     "texto": "¿Y ahora?",
+     "piensa": true,
+     "cola": -1,
+     "x": 22,
+     "y": 16,
+     "en": [
+      13,
+      "eso"
+     ]
+    },
+    {
+     "id": "v",
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 80,
+     "y": 50,
+     "tam": 18,
+     "etiqueta": "VELORIO, VUELO",
+     "en": [
+      13,
+      "velorio"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "v",
+     "en": [
+      14,
+      "vuelo"
+     ]
+    },
+    {
+     "id": "r",
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 80,
+     "y": 82,
+     "tam": 18,
+     "etiqueta": "LA RENTA",
+     "en": [
+      15,
+      "renta"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "r",
+     "en": [
+      15,
+      "mes"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    16
+   ],
+   "capitulo": "la palabra",
+   "contador": "palabra |beneficiario",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Seguro de la hipoteca",
+     "en": [
+      16
+     ],
+     "renglones": [
+      {
+       "texto": "Cobertura",
+       "valor": "El saldo",
+       "en": [
+        16
+       ]
+      },
+      {
+       "texto": "Beneficiario",
+       "valor": "El banco",
+       "en": [
+        16,
+        "beneficiario"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       17,
+       "contrato"
+      ],
+      "texto": "¡LEE ESTO!"
+     }
+    },
+    {
+     "que": "sello",
+     "texto": "NO COBRA",
+     "color": "rojo",
+     "x": 72,
+     "y": 30,
+     "en": [
+      18,
+      "cobra"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "en": [
+      17,
+      "Búscala"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    19
+   ],
+   "capitulo": "la otra opción",
+   "contador": "paga a |tu familia",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 20,
+     "y": 93,
+     "tam": 32,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      19
+     ]
+    },
+    {
+     "id": "f",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 76,
+     "y": 62,
+     "tam": 30,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      19,
+      "paga"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "yo",
+     "a": "f",
+     "en": [
+      19,
+      "paga"
+     ],
+     "hasta": [
+      20,
+      "familia"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 76,
+     "y": 24,
+     "tam": 22,
+     "en": [
+      20,
+      "casa"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    22
+   ],
+   "capitulo": "el IUL",
+   "contador": "seguro |de vida",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "x": 50,
+     "y": 16,
+     "tam": 10,
+     "color": "principal",
+     "en": [
+      22
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "seguro de vida indexado",
+     "x": 50,
+     "y": 30,
+     "tam": 4.5,
+     "color": "tinta",
+     "en": [
+      23,
+      "indexado"
+     ]
+    },
+    {
+     "id": "tu",
+     "que": "persona",
+     "x": 76,
+     "y": 93,
+     "tam": 32,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      23,
+      "seguro"
+     ]
+    },
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 24,
+     "y": 68,
+     "tam": 28,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      24,
+      "nombras"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "tu",
+     "a": "fam",
+     "en": [
+      24,
+      "beneficiario"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    25
+   ],
+   "capitulo": "el piso",
+   "contador": "hasta |10% al año",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 1,
+     "final": 6,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "HASTA 10% AL AÑO",
+     "x": 50,
+     "y": 86,
+     "en": [
+      25
+     ],
+     "hasta": [
+      25,
+      "año"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "Piso cero: nunca baja",
+     "x": 50,
+     "y": 14,
+     "tam": 5,
+     "color": "verde",
+     "en": [
+      26,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "tus envíos",
+   "contador": "nombra |a quien depende",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Enviaste dinero",
+     "x": 25,
+     "y": 38,
+     "en": [
+      27
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "en": [
+      27,
+      "mandas"
+     ]
+    },
+    {
+     "id": "f2",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 76,
+     "y": 38,
+     "tam": 28,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      28,
+      "depende"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "f2",
+     "en": [
+      28,
+      "nombra"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    29
+   ],
+   "capitulo": "da el paso",
+   "contador": "asesor |certificado",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "cel2",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aplica aquí",
+     "x": 28,
+     "y": 42,
+     "en": [
+      29
+     ]
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "link en biografía",
+     "x": 72,
+     "y": 22,
+     "tam": 4.5,
+     "color": "principal",
+     "en": [
+      30,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel2",
+     "a": "lk",
+     "en": [
+      30,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 68,
+     "tam": 30,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      32,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    33
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    33,
+    "Sígueme"
+   ],
+   "compartir": [
+    34,
+    "compártelo"
+   ]
+  }
+ ]
+}

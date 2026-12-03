@@ -1,0 +1,45 @@
+# FF-125 · Finanzas Familiares · EST-01 · El beneficiario es el banco
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: El seguro de la hipoteca (MPI) paga al prestamista y su beneficio baja con tu saldo; el seguro de vida a término paga un beneficio fijo a quien tú elijas = 1 beneficiario (1 = banco en MPI) · https://www.progressive.com/answers/mortgage-protection-life-insurance/
+# Fuente: Costo mensual ilustrativo de seguro de vida a término (Policygenius) = 19 $ · https://www.policygenius.com/life-insurance/mortgage-protection-insurance-vs-term-life-insurance/
+# Fuente: Costo mensual ilustrativo de seguro de la hipoteca MPI (Policygenius) = 99.23 $ · https://www.policygenius.com/life-insurance/mortgage-protection-insurance-vs-term-life-insurance/
+# Fuente: Con MPI el beneficio baja con la hipoteca, pero la prima se mantiene igual = 100 % de la prima se mantiene · https://www.nerdwallet.com/insurance/life/learn/mortgage-life-insurance
+# Fuente: Con MPI tu familia no recibe efectivo: solo se paga el saldo de la hipoteca = 0 $ en efectivo para la familia · https://mylifeinsurancecalc.com/mortgage-life-insurance
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Si faltas mañana, tu seguro de la *hipoteca*
+le paga al *banco*, no a tu familia.
+En ese papel hay una *palabra* que lo dice.
+Al final te digo cuál es y dónde buscarla.
+Se llama el *seguro de la hipoteca*.
+Digamos que pagas [$1,264|mil doscientos sesenta y cuatro] al mes de casa.
+Faltas tras [20|veinte] años y aún debes [$111,000|ciento once mil].
+El seguro paga esa deuda *completa* al banco.
+El banco queda pagado.
+Y tu familia recibe [$0|cero dólares] en *efectivo*.
+Pero aquí viene lo que nadie te dice.
+Y el beneficio baja con tu deuda,
+pero lo que *pagas* casi no baja.
+Con eso no pagan el *velorio*,
+ni el vuelo de tu mamá para despedirte,
+ni la *renta* del mes que sigue.
+Ahora sí, la palabra: *beneficiario*.
+Búscala en tu *contrato* antes de firmar.
+Si dice *el banco*, tu familia no cobra.
+Un *seguro de vida* paga a quien tú nombres.
+Tu familia decide si paga la casa,
+o lo que esté más urgente.
+Uno es el [IUL|a yu el],
+un *seguro de vida indexado*.
+Tú nombras al *beneficiario*, y es *tuyo*.
+Tu dinero puede crecer *hasta un* [10%|diez por ciento] al año,
+y si el mercado cae, tiene *piso cero*.
+Si mandas dinero a tu país,
+nombra a quien depende de *tus envíos*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien firmó una *hipoteca*.

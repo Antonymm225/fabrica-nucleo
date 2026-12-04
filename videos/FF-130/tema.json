@@ -1,0 +1,122 @@
+{
+ "titulo": "Lo que sacas, ¿cuánto te llega?",
+ "angulo": "Tu 401(k) muestra un saldo grande, pero una parte es del IRS y nadie te dice cuánta hasta que sacas el dinero; lo que sacas bien de un IUL puede llegar sin impuesto sobre la renta.",
+ "explicacion": "Cada dólar que sacas de un 401(k) tradicional se suma a tu ingreso y paga impuesto como si fuera sueldo. Si el saldo dice $651,396, una parte ya tiene dueño. Además, ese retiro puede hacer que parte de tu Seguro Social también pague impuesto, y desde los 73 años el IRS te obliga a sacar dinero aunque no lo necesites. En un IUL, si lo usas bien (retiros hasta lo que pusiste y préstamos de la póliza, sin dejar que la póliza se cancele), el dinero puede llegar sin impuesto sobre la renta. Eso exige que la póliza esté bien armada y siga activa.",
+ "datos": [
+  {
+   "dato": "Los retiros de un 401(k) tradicional en el retiro se gravan como ingreso ordinario",
+   "valor": 100,
+   "unidad": "% del retiro cuenta como ingreso gravable",
+   "fuente": "https://www.experian.com/blogs/ask-experian/how-are-401ks-taxed-in-retirement/"
+  },
+  {
+   "dato": "Tasa de impuesto de ejemplo (tramo federal 22%, pareja con ingreso gravable de $89,451 a $190,750 en 2023)",
+   "valor": 22,
+   "unidad": "%",
+   "fuente": "https://www.experian.com/blogs/ask-experian/how-are-401ks-taxed-in-retirement/"
+  },
+  {
+   "dato": "Parte máxima del Seguro Social que puede pagar impuesto según tu ingreso total (verificar en IRS Pub. 915)",
+   "valor": 85,
+   "unidad": "%",
+   "fuente": "https://www.irs.gov/publications/p915"
+  },
+  {
+   "dato": "Edad desde la cual el IRS obliga a sacar dinero del 401(k) tradicional (RMD); verificar contra la ley vigente",
+   "valor": 73,
+   "unidad": "años",
+   "fuente": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-required-minimum-distributions-rmds"
+  },
+  {
+   "dato": "Los préstamos de una póliza de seguro de vida no cuentan como ingreso mientras la póliza siga activa; si se cancela con préstamo pendiente, la ganancia puede pagar impuesto (verificar con un agente licenciado y un contador)",
+   "valor": 0,
+   "unidad": "% impuesto sobre la renta sobre el préstamo si la póliza sigue activa",
+   "fuente": "https://www.irs.gov/taxtopics/tc411"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Total aportado en 30 años: $300 al mes ($3,600 al año) de los 30 a los 60",
+   "expresion": "3600*30",
+   "resultado": 108000.0
+  },
+  {
+   "descripcion": "Saldo a los 60 con 10% anual hipotético (aporte de $3,600 al inicio de cada año, interés anual, 30 años)",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 651396.33
+  },
+  {
+   "descripcion": "Impuesto si todo el saldo se sacara de golpe a 22% (solo ilustración; sacarlo de golpe empujaría a tasas más altas)",
+   "expresion": "round(651396.33*0.22,2)",
+   "resultado": 143307.19
+  },
+  {
+   "descripcion": "Lo que te quedaría del 401(k) después de ese 22%",
+   "expresion": "round(651396.33*0.78,2)",
+   "resultado": 508089.14
+  },
+  {
+   "descripcion": "Impuesto de cada $10,000 que sacas del 401(k) a 22%",
+   "expresion": "10000*0.22",
+   "resultado": 2200.0
+  },
+  {
+   "descripcion": "Impuesto de sacar $40,000 al año del 401(k) a 22%",
+   "expresion": "40000*0.22",
+   "resultado": 8800.0
+  },
+  {
+   "descripcion": "Impuesto en 20 años de retiros de $40,000 al año a 22%",
+   "expresion": "40000*0.22*20",
+   "resultado": 176000.0
+  },
+  {
+   "descripcion": "Ingreso neto de $40,000 brutos del 401(k) a 22%",
+   "expresion": "40000-40000*0.22",
+   "resultado": 31200.0
+  }
+ ],
+ "consejo": "Pregúntate: de mi retiro, ¿cuánto es mío y cuánto es del IRS? Pide a un agente de seguros licenciado que te muestre una ilustración de IUL con costos, límites de préstamo e interés del préstamo. Si tu patrón da aporte (match) en el 401(k), aprovéchalo primero. El IUL va como complemento para tener dinero con otro trato fiscal, no para reemplazarlo. Revisa con un contador cómo quedarías tú.",
+ "que_no_decir": [
+  "Que el IUL nunca paga impuestos (puede pagar si la póliza se cancela con préstamo, o si queda como MEC por exceso de pago).",
+  "Que el 401(k) es malo o que lo cierres (el aporte del patrón es dinero gratis).",
+  "Que el 10% es lo que vas a ganar cada año (es el máximo de un buen año; un año malo vale 0%).",
+  "Que el IUL es una inversión en la bolsa o que no tiene costos (tiene cargos y el dinero que sacas con préstamo paga interés).",
+  "Que $651,396 o cualquier cifra es garantizada (es una proyección hipotética).",
+  "Que el impuesto del 22% es lo que pagarás tú (depende de tu ingreso y tu estado).",
+  "Dar asesoría fiscal o legal personal (recomendar consultar con un contador y un agente licenciado)."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "Lo que sacas del 401k paga impuestos. Lo que sacas bien de un IUL, no.",
+ "gancho_pedido": "Lo que sacas del 401k paga impuestos. Lo que sacas bien de un IUL, no.",
+ "ganchos_recientes": [
+  "Tu seguro por accidente solo paga / si mueres en un accidente. / Y casi nadie muere así. / Al final te digo tres palabras",
+  "Quien te bañe y te vista en casa / cobra más que un roofer. / Y esa cuenta la paga tu familia. / Al final te digo las tres preguntas",
+  "Tu dinero bajo el colchón sigue igual, / pero en 20 años puede valer la mitad. / Al final te digo los dos números / que tienes que anotar de tu colchón.",
+  "Si faltas mañana, tu seguro de la hipoteca / le paga al banco, no a tu familia. / En ese papel hay una palabra que lo dice. / Al final te digo cuál es y dónde buscarla.",
+  "Mira a diez personas de más de 65. / Siete van a necesitar que alguien las cuide. / Y casi nadie en tu familia lo planea. / Al final te digo la página de tu seguro",
+  "¿En cuántos años se duplica tu dinero? / En una cuenta que paga poco, tardas 36 años. / Es casi toda una vida de trabajo. / Al final te doy el número que divides",
+  "Un plan funerario paga el funeral. / No paga nada de lo que viene después. / Hay una cuenta que casi nadie hace / para saber cuánto le falta a tu familia.",
+  "Algunos seguros de vida te adelantan dinero / si te diagnostican una enfermedad terminal. / Y casi nadie sabe pedirlo. / Al final te digo las tres cosas"
+ ]
+}

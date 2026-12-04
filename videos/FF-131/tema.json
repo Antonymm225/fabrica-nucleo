@@ -1,0 +1,116 @@
+{
+ "titulo": "Los diez años que se achican",
+ "angulo": "La regla de «10 veces tu sueldo» suena a diez años de sueldo para tu familia, pero en cuanto se paga la casa y la troca, esos diez años se vuelven cinco y medio.",
+ "explicacion": "La regla más usada dice que tengas protección por 10 veces lo que ganas en un año. Para un roofer con sueldo típico, eso son unos $509,700. Suena enorme, y como punto de partida sirve. Pero la regla se queda en un número redondo y no mira tus deudas. Si la familia primero paga la casa y la troca, lo que queda alcanza para unos 5 años y medio de sueldo, no para 10. Por eso la regla es el piso de la cuenta, no el final. Hay que sumar lo que debes y restar lo que ya tienes.",
+ "datos": [
+  {
+   "dato": "Sueldo anual mediano de un roofer en EE. UU. (BLS, mayo 2024)",
+   "valor": 50970,
+   "unidad": "$",
+   "fuente": "https://theroofingbrief.com/roofing-workers-compensation-report/"
+  },
+  {
+   "dato": "Regla general: tener 10 veces tu ingreso anual en seguro de vida (el autor de la fuente la critica por ser arbitraria)",
+   "valor": 10,
+   "unidad": "veces el ingreso anual",
+   "fuente": "https://www.military.com/money/personal-finance/2019/08/29/financial-rule-thumb-get-life-insurance-you-need.html"
+  },
+  {
+   "dato": "Adultos que dicen necesitar seguro de vida (o más seguro), unos 102 millones (LIMRA, 2024)",
+   "valor": 42,
+   "unidad": "%",
+   "fuente": "https://www.limra.com/en/research/research-abstracts-public/2024/securing-the-future/"
+  },
+  {
+   "dato": "Adultos que adivinan el costo del seguro de vida por encima de lo real (LIMRA, 2024)",
+   "valor": 75,
+   "unidad": "%",
+   "fuente": "https://www.progressive.com/answers/life-insurance-101/"
+  },
+  {
+   "dato": "Hogares con una brecha de cobertura de unos $200,000 en promedio (LIMRA, estudio de 2016, dato viejo)",
+   "valor": 48,
+   "unidad": "%",
+   "fuente": "https://www.limra.com/en/newsroom/news-releases/2016/limra--nearly-5-million-more-u.s.-households-have-life-insurance-coverage/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Regla de 10 veces para un roofer con sueldo mediano",
+   "expresion": "50970*10",
+   "resultado": 509700
+  },
+  {
+   "descripcion": "Ingreso mensual del roofer mediano",
+   "expresion": "round(50970/12,2)",
+   "resultado": 4247.5
+  },
+  {
+   "descripcion": "Ejemplo supuesto: lo que queda de los $509,700 si la familia paga primero una casa de $200,000",
+   "expresion": "509700-200000",
+   "resultado": 309700
+  },
+  {
+   "descripcion": "Años de sueldo que alcanzan con ese resto (ya pagada la casa)",
+   "expresion": "round(309700/50970,2)",
+   "resultado": 6.08
+  },
+  {
+   "descripcion": "Ejemplo supuesto: lo que queda si además se paga una troca de $30,000",
+   "expresion": "509700-200000-30000",
+   "resultado": 279700
+  },
+  {
+   "descripcion": "Años de sueldo que alcanzan después de pagar casa y troca",
+   "expresion": "round(279700/50970,2)",
+   "resultado": 5.49
+  },
+  {
+   "descripcion": "Años de sueldo que se pierden contra los 10 de la regla",
+   "expresion": "round(10-279700/50970,2)",
+   "resultado": 4.51
+  },
+  {
+   "descripcion": "Regla de 10 veces para quien gana el piso de $37,060 (el 10% que menos gana)",
+   "expresion": "37060*10",
+   "resultado": 370600
+  }
+ ],
+ "consejo": "Usa el 10 veces como punto de partida y ajústalo en tres pasos. Primero, suma lo que debes: casa, troca y tarjetas. Segundo, suma los años que tus hijos todavía te necesitan. Tercero, réstale lo que ya tienes, como el seguro del trabajo, que es del patrón y se puede perder, y los ahorros. Con ese número cotiza un seguro de vida indexado (IUL) que sea tuyo, que no dependa del patrón y que tenga el beneficiario que tú escribas.",
+ "que_no_decir": [
+  "Que la regla de 10 veces es una ley o la cifra exacta para todos. Es un atajo.",
+  "Que el IUL crece 10% garantizado cada año. El 10% es el máximo de un buen año, y un año malo vale 0%.",
+  "Cifras de ahorro, proyecciones de retiro o cuánto se junta en el IUL.",
+  "El monto de la casa ($200,000) y de la troca ($30,000) son ejemplos supuestos, no promedios. No presentarlos como estadística.",
+  "Que esta regla ya se explicó antes como «1 año contra 10». Aquí la sorpresa es que los 10 años se achican con las deudas.",
+  "Prometer que un seguro cuesta cierta cantidad sin cotizar. El precio depende de edad y salud.",
+  "Decir que el LIMRA de $200,000 es un dato actual. Es de 2016."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "comenta",
+ "idea": "La regla más usada: protección por diez veces lo que ganas en un año.",
+ "gancho_pedido": "La regla más usada: protección por diez veces lo que ganas en un año.",
+ "ganchos_recientes": [
+  "Quien te bañe y te vista en casa / cobra más que un roofer. / Y esa cuenta la paga tu familia. / Al final te digo las tres preguntas",
+  "Tu dinero bajo el colchón sigue igual, / pero en 20 años puede valer la mitad. / Al final te digo los dos números / que tienes que anotar de tu colchón.",
+  "Si faltas mañana, tu seguro de la hipoteca / le paga al banco, no a tu familia. / En ese papel hay una palabra que lo dice. / Al final te digo cuál es y dónde buscarla.",
+  "Mira a diez personas de más de 65. / Siete van a necesitar que alguien las cuide. / Y casi nadie en tu familia lo planea. / Al final te digo la página de tu seguro",
+  "¿En cuántos años se duplica tu dinero? / En una cuenta que paga poco, tardas 36 años. / Es casi toda una vida de trabajo. / Al final te doy el número que divides",
+  "Un plan funerario paga el funeral. / No paga nada de lo que viene después. / Hay una cuenta que casi nadie hace / para saber cuánto le falta a tu familia.",
+  "Algunos seguros de vida te adelantan dinero / si te diagnostican una enfermedad terminal. / Y casi nadie sabe pedirlo. / Al final te digo las tres cosas",
+  "Lo que sacas del plan del trabajo paga impuestos. / Lo que sacas bien de un IUL, no. / Hay dos formas de sacarlo bien, / y una condición que casi nadie explica."
+ ]
+}

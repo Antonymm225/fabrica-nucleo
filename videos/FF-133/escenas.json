@@ -1,0 +1,679 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: aportas $75,000 en total (unos $3,000 al año durante 25 años), con crecimiento de hasta 10% al año. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 1,
+  "fondo": "cuadricula",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "la multa",
+   "contador": "multa |del IRS",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 92,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       1,
+       "cuenta"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "id": "c1",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 50,
+     "y": 45,
+     "tam": 24,
+     "etiqueta": "TU DINERO"
+    },
+    {
+     "que": "texto",
+     "texto": "MULTA DEL IRS",
+     "x": 50,
+     "y": 14,
+     "tam": 6,
+     "color": "principal",
+     "en": [
+      0,
+      "multa"
+     ]
+    },
+    {
+     "id": "b1",
+     "que": "objeto",
+     "objeto": "banco",
+     "x": 82,
+     "y": 45,
+     "tam": 24,
+     "etiqueta": "LA CUENTA",
+     "en": [
+      1,
+      "cuenta"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "c1",
+     "a": "b1",
+     "en": [
+      1,
+      "guardas"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "el seguro",
+   "contador": "multa |no aplica",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "moneda",
+     "x": 20,
+     "y": 24,
+     "tam": 22,
+     "etiqueta": "IUL"
+    },
+    {
+     "que": "sello",
+     "texto": "SIN MULTA",
+     "color": "verde",
+     "x": 20,
+     "y": 24,
+     "en": [
+      3,
+      "multa"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 80,
+     "y": 94,
+     "tam": 22,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 2,
+     "en": [
+      4,
+      "Pero"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "¿ _ _ _ ?",
+     "x": 78,
+     "y": 56,
+     "tam": 6,
+     "color": "principal",
+     "en": [
+      4,
+      "sigla"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    6
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "MULTA",
+    "RETIRO"
+   ],
+   "en": [
+    6,
+    "multa"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "el retiro",
+   "contador": "multa |extra",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 74,
+     "y": 30,
+     "tam": 26,
+     "etiqueta": "RETIRO"
+    },
+    {
+     "que": "persona",
+     "x": 46,
+     "y": 92,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "etiqueta": "TÚ",
+     "en": [
+      7,
+      "Si"
+     ],
+     "cambia": {
+      "en": [
+       10,
+       "aparte"
+      ],
+      "cara": "enojado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 24,
+     "y": 30,
+     "tam": 26,
+     "etiqueta": "EDAD RETIRO",
+     "en": [
+      8,
+      "antes"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "MULTA IRS",
+     "color": "rojo",
+     "x": 74,
+     "y": 30,
+     "en": [
+      9,
+      "cobra"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    11
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "multa |$2,000",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 92,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "torre",
+     "x": 72,
+     "y": 95,
+     "tam": 55,
+     "valor": 2000,
+     "max": 2000,
+     "prefijo": "$",
+     "color": "gris",
+     "hasta": [
+      11,
+      "2,000"
+     ],
+     "etiqueta": "MULTA"
+    },
+    {
+     "que": "texto",
+     "texto": "UNA RENTA",
+     "x": 72,
+     "y": 16,
+     "tam": 5,
+     "color": "tinta",
+     "en": [
+      12,
+      "renta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "emergencia",
+   "contador": "multa |puede llegar",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 18,
+     "y": 94,
+     "tam": 28,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 2,
+     "cambia": {
+      "en": [
+       14,
+       "nadie"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "¡Es una emergencia de verdad!",
+     "piensa": false,
+     "cola": -1,
+     "x": 28,
+     "y": 22,
+     "en": [
+      13,
+      "emergencia"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 80,
+     "y": 55,
+     "tam": 24,
+     "en": [
+      13,
+      "emergencia"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "SÍ HAY MULTA",
+     "color": "rojo",
+     "x": 80,
+     "y": 55,
+     "en": [
+      13,
+      "multa"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "la regla",
+   "contador": "multa |solo retiro",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 26,
+     "y": 28,
+     "tam": 28,
+     "etiqueta": "CUENTA RETIRO"
+    },
+    {
+     "que": "sello",
+     "texto": "MULTA",
+     "color": "rojo",
+     "x": 26,
+     "y": 28,
+     "en": [
+      15,
+      "multa"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "moneda",
+     "x": 74,
+     "y": 28,
+     "tam": 26,
+     "etiqueta": "IUL",
+     "en": [
+      16,
+      "IUL"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 40,
+     "y": 92,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 1,
+     "en": [
+      18,
+      "Por"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 80,
+     "y": 68,
+     "en": [
+      18,
+      "cualquier"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    19
+   ],
+   "capitulo": "el crecimiento",
+   "contador": "crece |hasta 10%",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "cifra",
+     "texto": "hasta 10%",
+     "x": 50,
+     "y": 30,
+     "tam": 12,
+     "color": "verde",
+     "etiqueta": "al año"
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO: NO PIERDE",
+     "x": 50,
+     "y": 70,
+     "tam": 5,
+     "color": "tinta",
+     "en": [
+      20,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "si empiezas",
+   "contador": "aportas |$75,000",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "grafica",
+     "x": 50,
+     "y": 85,
+     "inicio": 0,
+     "final": 324545,
+     "barras": 25,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "APORTAS $75,000",
+     "en": [
+      21,
+      "Si"
+     ],
+     "hasta": [
+      22,
+      "75,000"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    23
+   ],
+   "capitulo": "tu retiro",
+   "contador": "retiro |hasta crecer",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "$324,000",
+    "etiqueta": "para tu retiro",
+    "en": [
+     24,
+     "324,000"
+    ]
+   },
+   "cae": {
+    "objeto": "alcancia",
+    "letrero": "RETIRO",
+    "en": [
+     24,
+     "retiro"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    25
+   ],
+   "capitulo": "la sigla",
+   "contador": "sigla |MEC",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "MEC",
+     "x": 50,
+     "y": 18,
+     "tam": 10,
+     "color": "principal"
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 92,
+     "tam": 26,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "ropa": 4,
+     "en": [
+      26,
+      "Si"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 24,
+     "y": 56,
+     "tam": 24,
+     "etiqueta": "MUCHO DINERO",
+     "en": [
+      26,
+      "demasiado"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 76,
+     "y": 56,
+     "tam": 24,
+     "etiqueta": "7 AÑOS",
+     "en": [
+      27,
+      "primeros"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    28
+   ],
+   "capitulo": "las reglas",
+   "contador": "póliza |MEC",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 6,
+     "tam": 82,
+     "titulo": "Reglas de la póliza",
+     "en": [
+      28,
+      "tu"
+     ],
+     "renglones": [
+      {
+       "texto": "Se vuelve MEC",
+       "valor": "SÍ",
+       "en": [
+        28,
+        "MEC"
+       ]
+      },
+      {
+       "texto": "Impuestos y multa",
+       "valor": "SÍ",
+       "en": [
+        29,
+        "impuestos"
+       ]
+      },
+      {
+       "texto": "Préstamos",
+       "valor": "interés",
+       "en": [
+        30,
+        "interés"
+       ]
+      },
+      {
+       "texto": "Primeros años",
+       "valor": "lento",
+       "en": [
+        31,
+        "lento"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       29,
+       "multa"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 16,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "en": [
+      28,
+      "tu"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "tu paso",
+   "contador": "aplica |con el link",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aplica aquí",
+     "x": 26,
+     "y": 52
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "EL LINK",
+     "x": 72,
+     "y": 28,
+     "tam": 7,
+     "color": "principal",
+     "en": [
+      33,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      33,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 72,
+     "tam": 28,
+     "en": [
+      35,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    36
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    36,
+    "Sígueme"
+   ],
+   "compartir": [
+    37,
+    "compártelo"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,707 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: de cada cien adultos en Estados Unidos, unos nueve tienen póliza y dicen que no les alcanza. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 2,
+  "fondo": "liso",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "la cifra",
+   "contador": "adultos |4 de 10",
+   "elementos": [
+    {
+     "que": "cifra",
+     "texto": "4 de 10",
+     "etiqueta": "sin suficiente",
+     "x": 50,
+     "y": 30,
+     "tam": 13,
+     "color": "principal",
+     "en": [
+      0,
+      "Cuatro"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 95,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "SIN PÓLIZA",
+     "en": [
+      1,
+      "dicen"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 76,
+     "y": 95,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 2,
+     "piel": 1,
+     "etiqueta": "CON PÓLIZA",
+     "en": [
+      2,
+      "ninguno"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "el secreto",
+   "contador": "una |pregunta",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "LA PREGUNTA",
+     "x": 50,
+     "y": 14,
+     "tam": 6,
+     "color": "principal"
+    },
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 95,
+     "tam": 36,
+     "cara": "sorprendido",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      3,
+      "digo"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 74,
+     "y": 95,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 5,
+     "piel": 3,
+     "etiqueta": "TU PATRÓN",
+     "en": [
+      4,
+      "patrón"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "el problema",
+   "filas": [
+    "HUECO",
+    "SEGURO"
+   ],
+   "en": [
+    5,
+    "hueco"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "tener póliza",
+   "contador": "de cada |100",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 95,
+     "tam": 32,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "ropa": 3,
+     "cambia": {
+      "en": [
+       9,
+       "póliza"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "Ya tengo póliza, estoy bien",
+     "piensa": true,
+     "cola": -1,
+     "x": 34,
+     "y": 22,
+     "en": [
+      6,
+      "tener"
+     ],
+     "sale": [
+      8,
+      "cada"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "9 de 100",
+     "etiqueta": "con póliza corta",
+     "x": 50,
+     "y": 44,
+     "tam": 11,
+     "color": "principal",
+     "en": [
+      9,
+      "unos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "tu seguro",
+   "contador": "roofer |con póliza",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "SE QUEDÓ CORTA",
+     "x": 50,
+     "y": 18,
+     "tam": 6,
+     "color": "gris",
+     "sale": [
+      11,
+      "roofer"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 30,
+     "y": 95,
+     "tam": 36,
+     "cara": "neutro",
+     "gorro": "casco",
+     "ropa": 4,
+     "piel": 2,
+     "etiqueta": "ROOFER",
+     "en": [
+      11,
+      "roofer"
+     ],
+     "cambia": {
+      "en": [
+       12,
+       "tranquilo"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "Tengo mi seguro, estoy tranquilo",
+     "piensa": true,
+     "cola": -1,
+     "x": 40,
+     "y": 24,
+     "en": [
+      12,
+      "Se"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "lo que nadie dice",
+   "contador": "seguro |del trabajo",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "id": "tu",
+     "x": 18,
+     "y": 95,
+     "tam": 32,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "ropa": 1,
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       16,
+       "faltas"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "id": "seg",
+     "objeto": "cartera",
+     "x": 50,
+     "y": 45,
+     "tam": 24,
+     "etiqueta": "TU SEGURO",
+     "en": [
+      14,
+      "seguro"
+     ]
+    },
+    {
+     "que": "persona",
+     "id": "pat",
+     "x": 84,
+     "y": 95,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 5,
+     "piel": 3,
+     "etiqueta": "EL PATRÓN",
+     "en": [
+      14,
+      "patrón"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "seg",
+     "a": "pat",
+     "en": [
+      14,
+      "depende"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "seg",
+     "en": [
+      15,
+      "perder"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 18,
+     "y": 38,
+     "tam": 22,
+     "etiqueta": "LA RENTA",
+     "en": [
+      16,
+      "renta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    17
+   ],
+   "capitulo": "los hispanos",
+   "contador": "hispanos |más",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 22,
+     "y": 50,
+     "tam": 30,
+     "etiqueta": "UN SOLO SUELDO",
+     "en": [
+      17,
+      "Tu"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "53%",
+     "etiqueta": "NECESITAN",
+     "x": 68,
+     "y": 30,
+     "tam": 10,
+     "color": "principal",
+     "en": [
+      19,
+      "necesita"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "43%",
+     "etiqueta": "LO TIENEN",
+     "x": 68,
+     "y": 66,
+     "tam": 10,
+     "color": "gris",
+     "en": [
+      20,
+      "solo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "tu cuenta",
+   "contador": "cuenta de |5 minutos",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      21,
+      "Haz"
+     ],
+     "items": [
+      {
+       "texto": "Suma lo que debes",
+       "en": [
+        22,
+        "debes"
+       ]
+      },
+      {
+       "texto": "Suma lo que gasta tu casa al año",
+       "en": [
+        23,
+        "gasta"
+       ]
+      },
+      {
+       "texto": "Compáralo con tu seguro del trabajo",
+       "en": [
+        24,
+        "compáralo"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 26,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "en": [
+      21,
+      "cuenta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    25
+   ],
+   "capitulo": "la pregunta",
+   "contador": "pregunta |al patrón",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 95,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "casco",
+     "ropa": 3,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "persona",
+     "x": 78,
+     "y": 95,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 5,
+     "piel": 3,
+     "etiqueta": "TU PATRÓN",
+     "en": [
+      25,
+      "patrón"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué pasa con mi seguro si me voy?",
+     "piensa": false,
+     "cola": 1,
+     "x": 30,
+     "y": 22,
+     "en": [
+      26,
+      "Qué"
+     ],
+     "sale": [
+      27,
+      "busca"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "UNO QUE SEA TUYO",
+     "x": 50,
+     "y": 48,
+     "tam": 5,
+     "color": "verde",
+     "en": [
+      27,
+      "busca"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    29
+   ],
+   "capitulo": "el IUL",
+   "contador": "seguro |tuyo",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 28,
+     "y": 45,
+     "tam": 34,
+     "etiqueta": "TU SEGURO",
+     "en": [
+      29,
+      "seguro"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 28,
+     "y": 82,
+     "en": [
+      29,
+      "vida"
+     ]
+    },
+    {
+     "que": "persona",
+     "id": "pat2",
+     "x": 76,
+     "y": 95,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 5,
+     "piel": 3,
+     "etiqueta": "TU PATRÓN",
+     "en": [
+      30,
+      "No"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "pat2",
+     "en": [
+      30,
+      "patrón"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    31
+   ],
+   "capitulo": "tu familia",
+   "contador": "tu familia |protegida",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "PROTEGIDA",
+    "etiqueta": "si tú faltas",
+    "en": [
+     31,
+     "Si"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "FAMILIA",
+    "en": [
+     31,
+     "familia"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "tu dinero",
+   "contador": "hasta |10% al año",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 10,
+     "final": 30,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "hasta 10% al año",
+     "x": 50,
+     "y": 85,
+     "en": [
+      32,
+      "Puede"
+     ],
+     "hasta": [
+      34,
+      "cero"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "NO PIERDE",
+     "x": 50,
+     "y": 12,
+     "tam": 6,
+     "color": "verde",
+     "en": [
+      33,
+      "pierde"
+     ],
+     "sale": [
+      34,
+      "Tiene"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "x": 50,
+     "y": 12,
+     "tam": 6,
+     "color": "verde",
+     "en": [
+      34,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    35
+   ],
+   "capitulo": "tu link",
+   "contador": "tu familia |primero",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "celular",
+     "id": "cel",
+     "modo": "mensaje",
+     "texto": "Aquí está el link",
+     "x": 28,
+     "y": 46
+    },
+    {
+     "que": "texto",
+     "id": "lk",
+     "texto": "LINK",
+     "x": 68,
+     "y": 30,
+     "tam": 6,
+     "color": "principal",
+     "en": [
+      36,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      36,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 70,
+     "tam": 26,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      38,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    39
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    39,
+    "Sígueme"
+   ],
+   "compartir": [
+    40,
+    "compártelo"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,48 @@
+# FF-130 · Finanzas Familiares · EST-01 · ¿Cuánto te llega de tu retiro?
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Los retiros de un 401(k) tradicional en el retiro se gravan como ingreso ordinario = 100 % del retiro cuenta como ingreso gravable · https://www.experian.com/blogs/ask-experian/how-are-401ks-taxed-in-retirement/
+# Fuente: Tasa de impuesto de ejemplo (tramo federal 22%, pareja con ingreso gravable de $89,451 a $190,750 en 2023) = 22 % · https://www.experian.com/blogs/ask-experian/how-are-401ks-taxed-in-retirement/
+# Fuente: Parte máxima del Seguro Social que puede pagar impuesto según tu ingreso total (verificar en IRS Pub. 915) = 85 % · https://www.irs.gov/publications/p915
+# Fuente: Edad desde la cual el IRS obliga a sacar dinero del 401(k) tradicional (RMD); verificar contra la ley vigente = 73 años · https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-required-minimum-distributions-rmds
+# Fuente: Los préstamos de una póliza de seguro de vida no cuentan como ingreso mientras la póliza siga activa; si se cancela con préstamo pendiente, la ganancia puede pagar impuesto (verificar con un agente licenciado y un contador) = 0 % impuesto sobre la renta sobre el préstamo si la póliza sigue activa · https://www.irs.gov/taxtopics/tc411
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Lo que sacas del plan del *trabajo* paga *impuestos*.
+Lo que sacas *bien* de un [IUL|a yu el], no.
+Hay *dos formas* de sacarlo bien,
+y una *condición* que casi nadie explica.
+Te las digo al final, pero antes, la *cuenta*.
+Se llama *dinero ajeno*.
+Ahorras trescientos dólares al *mes*,
+durante *treinta años* seguidos,
+Y tu saldo dice unos [$651,000|seiscientos cincuenta y un mil].
+Pero cada dólar que sacas cuenta como *ingreso*,
+igual que tu *sueldo*.
+Si todo pagara una tasa de [22%|veintidós por ciento],
+más de [$143,000|ciento cuarenta y tres mil] serían del *IRS*.
+Y lo peor: hasta el [85%|ochenta y cinco por ciento]
+de tu *Seguro Social* también puede pagar impuesto.
+Ahí entra el [IUL|a yu el], un *seguro de vida indexado*.
+Es *tuyo*. Tu dinero puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde* por esa caída.
+Tiene *piso cero*.
+Con lo mismo, durante *treinta años*,
+podrías llegar hasta *medio millón* para tu retiro,
+depende de *cuándo empieces*.
+Ahora sí, las *dos formas* de sacarlo:
+Uno: retiros hasta lo que *pusiste*.
+Dos: préstamos de la *póliza*.
+Y la condición: que siga *activa*.
+Si la cancelas con préstamo, pagas *impuesto*.
+Tiene *costos*, y el préstamo paga interés.
+No dejes tu *plan* si tu patrón aporta.
+El [IUL|a yu el] solo lo *complementa*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien ahorra para su *retiro*.

@@ -1,0 +1,692 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: un roofer que ya no puede bañarse ni vestirse solo, con una incapacidad de al menos 3 meses certificada por un profesional de salud. Cada póliza tiene sus propias condiciones. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 0,
+  "fondo": "rayas",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu seguro",
+   "contador": "seguro |de vida",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 93,
+     "tam": 36,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      0
+     ],
+     "cambia": {
+      "en": [
+       1,
+       "adelantarte"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "¿Y si no puedo bañarme solo?",
+     "piensa": true,
+     "cola": -1,
+     "x": 30,
+     "y": 20,
+     "en": [
+      0,
+      "bañarte"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 74,
+     "y": 45,
+     "tam": 28,
+     "giro": 8,
+     "en": [
+      1,
+      "dinero"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "la regla",
+   "contador": "regla |2 de 6",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "cifra",
+     "texto": "2 de 6",
+     "etiqueta": "la regla",
+     "color": "principal",
+     "x": 50,
+     "y": 38,
+     "tam": 16,
+     "en": [
+      3
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "cuántas tienes que perder",
+     "color": "gris",
+     "x": 50,
+     "y": 75,
+     "tam": 4.5,
+     "en": [
+      5,
+      "perder"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    6
+   ],
+   "capitulo": "el nombre",
+   "filas": [
+    "ENFERMO",
+    "CRONICO"
+   ],
+   "en": [
+    6,
+    "crónica"
+   ],
+   "entrada": "cuadritos"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "lo que crees",
+   "contador": "crees |que solo paga",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TÚ",
+     "en": [
+      7
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 22,
+     "y": 38,
+     "tam": 30,
+     "etiqueta": "SI MUERES",
+     "en": [
+      8,
+      "mueres"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 78,
+     "y": 38,
+     "tam": 28,
+     "etiqueta": "DIAGNÓSTICO",
+     "en": [
+      9,
+      "diagnóstico"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "la ley",
+   "contador": "ley |federal",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 93,
+     "tam": 36,
+     "cara": "neutro",
+     "gorro": "casco",
+     "piel": 2,
+     "etiqueta": "TÚ",
+     "en": [
+      10
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "LEY FEDERAL",
+     "color": "principal",
+     "x": 72,
+     "y": 45,
+     "tam": 6,
+     "en": [
+      10,
+      "ley"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué ya no hago solo?",
+     "piensa": true,
+     "cola": -1,
+     "x": 30,
+     "y": 20,
+     "en": [
+      11,
+      "cuerpo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    12
+   ],
+   "capitulo": "el requisito",
+   "contador": "mínimo |3 meses",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 35,
+     "tam": 32,
+     "etiqueta": "3 MESES",
+     "en": [
+      12
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 93,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "nada",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "DOCTOR",
+     "en": [
+      14,
+      "profesional"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 72,
+     "y": 78,
+     "en": [
+      14,
+      "certifica"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "un roofer",
+   "contador": "actividades |2 de 6",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 93,
+     "tam": 36,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "ropa": 1,
+     "etiqueta": "ROOFER",
+     "en": [
+      15
+     ]
+    },
+    {
+     "id": "t1",
+     "que": "texto",
+     "texto": "BAÑARSE SOLO",
+     "color": "tinta",
+     "x": 70,
+     "y": 20,
+     "tam": 4.5,
+     "en": [
+      16,
+      "bañarse"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "t1",
+     "en": [
+      16,
+      "solo"
+     ]
+    },
+    {
+     "id": "t2",
+     "que": "texto",
+     "texto": "VESTIRSE SOLO",
+     "color": "tinta",
+     "x": 70,
+     "y": 36,
+     "tam": 4.5,
+     "en": [
+      17,
+      "vestirse"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "t2",
+     "en": [
+      17,
+      "solo"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "2 de 6",
+     "etiqueta": "actividades",
+     "color": "principal",
+     "x": 70,
+     "y": 62,
+     "tam": 11,
+     "en": [
+      18,
+      "actividades"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    19
+   ],
+   "capitulo": "aun así",
+   "contador": "todavía hace |4",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 74,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "ropa": 1,
+     "etiqueta": "ROOFER",
+     "en": [
+      19
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "4",
+     "etiqueta": "las que aún hace",
+     "color": "verde",
+     "x": 28,
+     "y": 40,
+     "tam": 14,
+     "en": [
+      19,
+      "4"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 28,
+     "y": 78,
+     "en": [
+      20,
+      "ley"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "las seis",
+   "contador": "vida diaria |6 cosas",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 6,
+     "en": [
+      21
+     ],
+     "items": [
+      {
+       "texto": "Bañarte y vestirte",
+       "en": [
+        22,
+        "bañarte"
+       ]
+      },
+      {
+       "texto": "Comer",
+       "en": [
+        22,
+        "comer"
+       ]
+      },
+      {
+       "texto": "Ir al baño y controlarlo",
+       "en": [
+        23,
+        "controlar"
+       ]
+      },
+      {
+       "texto": "De la cama a la silla",
+       "en": [
+        24,
+        "cama"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "en": [
+      21
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    25
+   ],
+   "capitulo": "se activa",
+   "contador": "regla |2 de 6",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "2 de 6",
+    "etiqueta": "se activa",
+    "en": [
+     25,
+     "2"
+    ]
+   },
+   "cae": {
+    "objeto": "hospital",
+    "letrero": "ADELANTO",
+    "en": [
+     25,
+     "regla"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    26
+   ],
+   "capitulo": "en vida",
+   "contador": "adelanto |en vida",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "h",
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 26,
+     "y": 38,
+     "tam": 32,
+     "en": [
+      26
+     ]
+    },
+    {
+     "id": "p",
+     "que": "persona",
+     "x": 72,
+     "y": 93,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TÚ",
+     "en": [
+      26,
+      "seguro"
+     ],
+     "cambia": {
+      "en": [
+       28,
+       "extra"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "dinero",
+     "de": "h",
+     "a": "p",
+     "en": [
+      27,
+      "adelanto"
+     ],
+     "hasta": [
+      28,
+      "extra"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "EN VIDA",
+     "color": "verde",
+     "x": 26,
+     "y": 38,
+     "en": [
+      27,
+      "vida"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "qué hacer",
+   "contador": [
+    {
+     "en": [
+      30
+     ],
+     "texto": "pregunta |por escrito"
+    },
+    {
+     "en": [
+      31
+     ],
+     "texto": "pregunta |1 de 3"
+    },
+    {
+     "en": [
+      32
+     ],
+     "texto": "pregunta |2 de 3"
+    },
+    {
+     "en": [
+      33
+     ],
+     "texto": "pregunta |3 de 3"
+    }
+   ],
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 6,
+     "en": [
+      30
+     ],
+     "items": [
+      {
+       "texto": "¿Trae adelanto crónico?",
+       "en": [
+        31,
+        "adelanto"
+       ]
+      },
+      {
+       "texto": "¿Cuántas actividades y días?",
+       "en": [
+        32,
+        "días"
+       ]
+      },
+      {
+       "texto": "¿Cuánto usas y cuesta extra?",
+       "en": [
+        33,
+        "extra"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 76,
+     "y": 95,
+     "tam": 26,
+     "cara": "feliz",
+     "gorro": "sombrero",
+     "etiqueta": "TÚ",
+     "en": [
+      30
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    34
+   ],
+   "capitulo": "tu familia",
+   "contador": "link |en biografía",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "c",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aplica aquí",
+     "x": 28,
+     "y": 45,
+     "en": [
+      34
+     ]
+    },
+    {
+     "id": "l",
+     "que": "texto",
+     "texto": "LINK",
+     "color": "principal",
+     "x": 74,
+     "y": 28,
+     "tam": 7,
+     "en": [
+      35,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "c",
+     "a": "l",
+     "en": [
+      35,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 70,
+     "tam": 32,
+     "en": [
+      37,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    38
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    38,
+    "Sígueme"
+   ],
+   "compartir": [
+    39,
+    "compártelo"
+   ]
+  }
+ ]
+}

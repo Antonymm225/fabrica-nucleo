@@ -1,0 +1,124 @@
+{
+ "titulo": "Cuatro de cada diez sin suficiente seguro",
+ "angulo": "Mucha gente cree que 'estar sin suficiente seguro' es cosa de quien no tiene ninguno, pero parte de ese 4 de cada 10 son personas que sí tienen póliza y aun así saben que no les alcanza.",
+ "explicacion": "Cuatro de cada diez adultos en Estados Unidos dicen que necesitan seguro de vida o más seguro del que tienen. No son solo los que no tienen nada: también hay gente con póliza que sabe que se quedó corta. Entre los hispanos el hueco se ve más: la mitad dice que necesita o necesita más, y menos de la mitad tiene seguro. Tener un seguro del trabajo o una póliza chica puede darte una falsa calma. La salida es revisar cuánto necesita tu familia de verdad y cerrar ese hueco con una protección que sea tuya y no se pierda si cambias de patrón.",
+ "datos": [
+  {
+   "dato": "Adultos en EE.UU. con 'need-gap' de seguro de vida (no tienen o no tienen suficiente), LIMRA Insurance Barometer 2026",
+   "valor": 38,
+   "unidad": "%",
+   "fuente": "https://www.limra.com/siteassets/newsroom/liam/2026/2026-barometer-member-pr-toolkit.pdf"
+  },
+  {
+   "dato": "Mismo indicador en 2025",
+   "valor": 40,
+   "unidad": "%",
+   "fuente": "https://www.limra.com/siteassets/newsroom/liam/2026/2026-barometer-member-pr-toolkit.pdf"
+  },
+  {
+   "dato": "Mismo indicador en 2024 (record)",
+   "valor": 42,
+   "unidad": "%",
+   "fuente": "https://www.limra.com/en/research/research-abstracts-public/2024/securing-the-future/"
+  },
+  {
+   "dato": "Adultos que necesitan seguro de vida o más cobertura (2026), en millones",
+   "valor": 92,
+   "unidad": "millones de adultos",
+   "fuente": "https://www.limra.com/siteassets/newsroom/liam/2026/2026-barometer-member-pr-toolkit.pdf"
+  },
+  {
+   "dato": "Adultos con al menos una póliza de seguro de vida (2026)",
+   "valor": 52,
+   "unidad": "%",
+   "fuente": "https://www.limra.com/siteassets/newsroom/liam/2026/2026-barometer-member-pr-toolkit.pdf"
+  },
+  {
+   "dato": "De los que SÍ tienen póliza, los que dicen que no tienen suficiente cobertura (2026)",
+   "valor": 18,
+   "unidad": "%",
+   "fuente": "https://www.limra.com/siteassets/newsroom/liam/2026/2026-barometer-member-pr-toolkit.pdf"
+  },
+  {
+   "dato": "Adultos que no tienen seguro y dicen que lo necesitan (2026)",
+   "valor": 29,
+   "unidad": "%",
+   "fuente": "https://www.limra.com/siteassets/newsroom/liam/2026/2026-barometer-member-pr-toolkit.pdf"
+  },
+  {
+   "dato": "Hispanos que dicen que necesitan seguro de vida o más (2024)",
+   "valor": 53,
+   "unidad": "%",
+   "fuente": "https://limra.com/siteassets/newsroom/liam/2024/securing-hispanics-financial-security-through-life-insurance?amp=&amp=&amp=&amp="
+  },
+  {
+   "dato": "Hispanos que reportan tener cobertura de seguro de vida (2024)",
+   "valor": 43,
+   "unidad": "%",
+   "fuente": "https://www.limra.com/en/newsroom/industry-trends/2024/hispanic-americans-report-greatest-life-insurance-need/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "De cada 100 adultos, cuántos SÍ tienen póliza y aun así dicen que no les alcanza (52% con póliza x 18%)",
+   "expresion": "round(52*0.18, 2)",
+   "resultado": 9.36
+  },
+  {
+   "descripcion": "Suma del hueco: 29 sin póliza que la necesitan + los que tienen póliza pero corta (de cada 100 adultos). Cuadra con el 38% de 2026",
+   "expresion": "round(29+52*0.18, 2)",
+   "resultado": 38.36
+  },
+  {
+   "descripcion": "Qué parte del hueco de 38% son personas que ya tienen póliza (porcentaje del hueco)",
+   "expresion": "round((52*0.18)/(29+52*0.18)*100, 2)",
+   "resultado": 24.4
+  },
+  {
+   "descripcion": "En una cuadrilla de 8 adultos, cuántos dicen que no tienen suficiente (40%, dato 2025)",
+   "expresion": "round(8*0.40, 2)",
+   "resultado": 3.2
+  },
+  {
+   "descripcion": "Diferencia entre hispanos que dicen necesitar seguro (53%) y los que lo tienen (43%), en puntos",
+   "expresion": "53-43",
+   "resultado": 10
+  }
+ ],
+ "consejo": "Haz hoy una cuenta de 5 minutos: suma lo que debes (casa, troca, tarjetas) y lo que gasta tu casa en un año, y compáralo con lo que pagaría el seguro del trabajo, si tienes. Si no alcanza, o se pierde cuando cambias de patrón, cotiza un seguro de vida indexado (IUL) que sea tuyo: protege a tu familia, la de aquí o la que depende de tus envíos, y no depende de tu patrón. Pide que te expliquen el monto, el costo y las reglas por escrito.",
+ "que_no_decir": [
+  "No digas que 'si tienes seguro ya estás protegido': 18% de los que tienen póliza dicen que no les alcanza.",
+  "No prometas un monto de dinero ni cuánto va a crecer el IUL; solo el máximo de 10% en un buen año y piso cero.",
+  "No digas que 4 de cada 10 'no tienen seguro': dicen que no tienen suficiente, y eso incluye a gente con póliza.",
+  "No mezcles los años: 42% es 2024, 40% es 2025 y 38% es 2026.",
+  "No uses cifras de retiro ni de ahorro del IUL en este video.",
+  "No asustes ni presiones; es una cuenta para hacer con calma."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "Cuatro de cada diez adultos dicen que no tienen suficiente seguro de vida.",
+ "gancho_pedido": "Cuatro de cada diez adultos dicen que no tienen suficiente seguro de vida.",
+ "ganchos_recientes": [
+  "Mira a diez personas de más de 65. / Siete van a necesitar que alguien las cuide. / Y casi nadie en tu familia lo planea. / Al final te digo la página de tu seguro",
+  "¿En cuántos años se duplica tu dinero? / En una cuenta que paga poco, tardas 36 años. / Es casi toda una vida de trabajo. / Al final te doy el número que divides",
+  "Un plan funerario paga el funeral. / No paga nada de lo que viene después. / Hay una cuenta que casi nadie hace / para saber cuánto le falta a tu familia.",
+  "Algunos seguros de vida te adelantan dinero / si te diagnostican una enfermedad terminal. / Y casi nadie sabe pedirlo. / Al final te digo las tres cosas",
+  "Lo que sacas del plan del trabajo paga impuestos. / Lo que sacas bien de un IUL, no. / Hay dos formas de sacarlo bien, / y una condición que casi nadie explica.",
+  "10 años de sueldo para tu familia. / Con deudas, son cinco años y medio. / Y hay una resta que casi nadie hace. / Al final te digo qué sumar y qué restar.",
+  "Si un día no puedes bañarte ni vestirte solo, / tu seguro de vida puede adelantarte dinero. / Y no tienes que estar muriéndote. / Hay una regla de dos de seis.",
+  "Esa multa del IRS no es sobre tu dinero. / Es sobre la cuenta donde lo guardas. / Con un IUL, un seguro de vida indexado, / no hay multa por usarlo antes de tiempo."
+ ]
+}

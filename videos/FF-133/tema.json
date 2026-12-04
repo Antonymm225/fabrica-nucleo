@@ -1,0 +1,106 @@
+{
+ "titulo": "Sin multa antes de los 59 y medio",
+ "angulo": "La multa del 10% no es una ley sobre tu dinero: es una regla de las cuentas de retiro, y un seguro de vida con valor en efectivo (IUL) no es una cuenta de retiro, así que esa multa no aplica. Pero sí hay otras reglas.",
+ "explicacion": "En un 401(k) o un IRA, si sacas dinero antes de los 59 y medio, el IRS te cobra 10% extra, y eso va aparte del impuesto normal. Un apuro real, como un hardship del 401(k), tampoco te libra de esa multa, salvo que califiques para una excepción. Un IUL es un seguro de vida, no una cuenta de retiro. Por eso esa multa de las cuentas de retiro no aplica, y el dinero acumulado lo puedes usar a cualquier edad. Eso sí, hay reglas: si metes demasiado dinero muy rápido, la póliza puede volverse un MEC (contrato de seguro modificado) y ahí sí se cobran impuestos y multa. Los préstamos cobran interés, y si la póliza se cancela con préstamos pendientes, puede haber impuestos. Además, en los primeros años el valor en efectivo crece más lento por los costos del seguro.",
+ "datos": [
+  {
+   "dato": "Multa adicional del IRS por sacar de un IRA tradicional o Roth antes de los 59½, además del impuesto normal",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://www.irs.gov/taxtopics/tc557"
+  },
+  {
+   "dato": "Un retiro por hardship del 401(k) también puede llevar la multa de 10%, salvo que califiques para otra excepción",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://www.irs.gov/retirement-plans/401k-plan-hardship-distributions-consider-the-consequences"
+  },
+  {
+   "dato": "Un retiro por hardship tiene impuesto sobre la renta (si no es Roth) y puede tener la multa de 10%",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-hardship-distributions"
+  },
+  {
+   "dato": "Si pones demasiado dinero en la póliza muy rápido, pasa a ser un MEC y pierde el trato fiscal favorable para retiros y préstamos",
+   "valor": 7,
+   "unidad": "años (prueba de 7 pagos)",
+   "fuente": "https://www.westernsouthern.com/life-insurance/what-is-a-modified-endowment-contract"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Multa de 10% si sacas $20,000 de un 401(k) antes de los 59½ (ejemplo, sin contar el impuesto normal)",
+   "expresion": "round(20000*0.10, 2)",
+   "resultado": 2000.0
+  },
+  {
+   "descripcion": "Aportes totales de $3,000 al año (aporte al inicio de cada año) empezando a los 35 y llegando a los 50 (15 años)",
+   "expresion": "3000*15",
+   "resultado": 45000
+  },
+  {
+   "descripcion": "Proyección al 10% anual (máximo de un buen año, ilustrativo) a los 50 años, 15 años de aportes de $3,000",
+   "expresion": "round(3000*((1.1**15-1)/0.1)*1.1, 2)",
+   "resultado": 104849.19
+  },
+  {
+   "descripcion": "Aportes totales de $3,000 al año de los 35 a los 60 (25 años)",
+   "expresion": "3000*25",
+   "resultado": 75000
+  },
+  {
+   "descripcion": "Proyección al 10% anual a los 60 años, 25 años de aportes de $3,000",
+   "expresion": "round(3000*((1.1**25-1)/0.1)*1.1, 2)",
+   "resultado": 324545.3
+  },
+  {
+   "descripcion": "Lo que quedaría a los 50 si usas $20,000 de la proyección",
+   "expresion": "round(3000*((1.1**15-1)/0.1)*1.1 - 20000, 2)",
+   "resultado": 84849.19
+  }
+ ],
+ "consejo": "Antes de pensar en cualquier cuenta de retiro, pregúntate cuánto del dinero podrías necesitar antes de los 59 y medio. Si la respuesta es «quizá algo», pide a un agente con licencia que te explique, por escrito, cómo funciona el IUL: el límite para no volverlo MEC, los costos de los primeros años, el interés de los préstamos y qué pasa si la póliza se cancela. Un IUL no es una cuenta de emergencia. Úsalo como ahorro largo y deja aparte un colchón chico en efectivo.",
+ "que_no_decir": [
+  "«Sacas tu dinero cuando quieras sin ningún impuesto ni costo»: los préstamos cobran interés y la póliza debe seguir vigente.",
+  "«Sin multa» sin explicar que la multa de 10% es de las cuentas de retiro, no de los seguros.",
+  "«Se garantiza 10% al año»: el 10% es el máximo de un buen año, y un año malo vale 0%.",
+  "«Puedes meter todo lo que quieras»: si metes demasiado muy rápido, la póliza se vuelve MEC y se pierden los beneficios fiscales.",
+  "«El IUL es mejor que el 401(k) en todo»: no lo es; si tu patrón te iguala aportes, eso es dinero gratis.",
+  "Prometer que el valor en efectivo será alto en los primeros años: los costos del seguro lo hacen crecer más lento.",
+  "Dar el monto de la proyección como si fuera garantizado: es una ilustración al máximo de 10%."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "Con un IUL no hay multa por usar tu dinero antes de los 59 y medio.",
+ "gancho_pedido": "Con un IUL no hay multa por usar tu dinero antes de los 59 y medio.",
+ "ganchos_recientes": [
+  "Si faltas mañana, tu seguro de la hipoteca / le paga al banco, no a tu familia. / En ese papel hay una palabra que lo dice. / Al final te digo cuál es y dónde buscarla.",
+  "Mira a diez personas de más de 65. / Siete van a necesitar que alguien las cuide. / Y casi nadie en tu familia lo planea. / Al final te digo la página de tu seguro",
+  "¿En cuántos años se duplica tu dinero? / En una cuenta que paga poco, tardas 36 años. / Es casi toda una vida de trabajo. / Al final te doy el número que divides",
+  "Un plan funerario paga el funeral. / No paga nada de lo que viene después. / Hay una cuenta que casi nadie hace / para saber cuánto le falta a tu familia.",
+  "Algunos seguros de vida te adelantan dinero / si te diagnostican una enfermedad terminal. / Y casi nadie sabe pedirlo. / Al final te digo las tres cosas",
+  "Lo que sacas del plan del trabajo paga impuestos. / Lo que sacas bien de un IUL, no. / Hay dos formas de sacarlo bien, / y una condición que casi nadie explica.",
+  "10 años de sueldo para tu familia. / Con deudas, son cinco años y medio. / Y hay una resta que casi nadie hace. / Al final te digo qué sumar y qué restar.",
+  "Si un día no puedes bañarte ni vestirte solo, / tu seguro de vida puede adelantarte dinero. / Y no tienes que estar muriéndote. / Hay una regla de dos de seis."
+ ]
+}

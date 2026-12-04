@@ -1,0 +1,49 @@
+# FF-131 · Finanzas Familiares · EST-01 · Los diez años que se achican
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Sueldo anual mediano de un roofer en EE. UU. (BLS, mayo 2024) = 50970 $ · https://theroofingbrief.com/roofing-workers-compensation-report/
+# Fuente: Regla general: tener 10 veces tu ingreso anual en seguro de vida (el autor de la fuente la critica por ser arbitraria) = 10 veces el ingreso anual · https://www.military.com/money/personal-finance/2019/08/29/financial-rule-thumb-get-life-insurance-you-need.html
+# Fuente: Adultos que dicen necesitar seguro de vida (o más seguro), unos 102 millones (LIMRA, 2024) = 42 % · https://www.limra.com/en/research/research-abstracts-public/2024/securing-the-future/
+# Fuente: Adultos que adivinan el costo del seguro de vida por encima de lo real (LIMRA, 2024) = 75 % · https://www.progressive.com/answers/life-insurance-101/
+# Fuente: Hogares con una brecha de cobertura de unos $200,000 en promedio (LIMRA, estudio de 2016, dato viejo) = 48 % · https://www.limra.com/en/newsroom/news-releases/2016/limra--nearly-5-million-more-u.s.-households-have-life-insurance-coverage/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+[10|diez] *años de sueldo* para tu familia.
+Con deudas, son *cinco años y medio*.
+Y hay una *resta* que casi nadie hace.
+Al final te digo qué *sumar* y qué *restar*.
+Se llama la regla de [10|diez] *veces*.
+Tomas lo que ganas en un *año*,
+y lo multiplicas por [10|diez].
+En Estados Unidos, un roofer gana unos
+[$50,970|cincuenta mil novecientos setenta] al *año*.
+Por [10|diez] son unos [$509,700|quinientos nueve mil setecientos].
+Suena enorme, ¿verdad?
+Pero mira lo que se paga *primero*.
+Imagina que tu familia paga la *casa*
+y la *troca* antes que nada.
+Al pagar las dos, solo le quedan
+unos [$279,700|doscientos setenta y nueve mil setecientos].
+Ya no son [10|diez] años de *sueldo*.
+Son *cinco años y medio*.
+Y la regla tampoco mira
+cuántos años te necesitan tus *hijos*.
+Ahora sí, tu *cuenta real*.
+Primero, *suma* lo que debes: casa, troca, tarjetas.
+Segundo, suma los años que tus *hijos* te necesitan.
+Tercero, *resta* lo que ya tienes: ahorros,
+y el *seguro del trabajo*, que es del patrón.
+Si cambias de patrón, *lo pierdes*.
+Por eso tu protección tiene que ser *tuya*.
+Un [IUL|a yu el], un *seguro de vida indexado*,
+es tuyo y no depende del *patrón*.
+Si faltas, ese dinero llega a *tu familia*,
+y el *beneficiario* lo escribes tú.
+Puede crecer *hasta un* [10%|diez por ciento] al año,
+y si el mercado cae, tiene *piso cero*.
+Comenta la palabra [IUL|a yu el]
+y te mando el *link*.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien solo tiene *seguro del trabajo*.

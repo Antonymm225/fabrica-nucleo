@@ -1,0 +1,643 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: $300 al mes durante 30 años, con 10% anual hipotético e impuesto de ejemplo de 22%; tu caso puede variar. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 4,
+  "fondo": "cruces",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu retiro",
+   "contador": "paga |impuestos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 36,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       1,
+       "IUL"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 70,
+     "y": 42,
+     "tam": 34,
+     "etiqueta": "TU PLAN",
+     "en": [
+      0,
+      "plan"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "PAGA IMPUESTO",
+     "color": "rojo",
+     "x": 70,
+     "y": 42,
+     "en": [
+      0,
+      "impuestos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "dos formas",
+   "contador": "una |condición",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "items": [
+      {
+       "texto": "Dos formas de sacarlo bien",
+       "en": [
+        2,
+        "dos"
+       ]
+      },
+      {
+       "texto": "Una condición que casi nadie dice",
+       "en": [
+        3,
+        "condición"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "ropa": 2,
+     "piel": 1
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "el problema",
+   "filas": [
+    "DINERO",
+    "AJENO"
+   ],
+   "en": [
+    5,
+    "dinero"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "ahorras |$300 al mes",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 27,
+     "y": 22,
+     "tam": 30,
+     "etiqueta": "$300 AL MES",
+     "en": [
+      6,
+      "trescientos"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 73,
+     "y": 22,
+     "tam": 28,
+     "etiqueta": "30 AÑOS",
+     "en": [
+      7,
+      "treinta"
+     ]
+    },
+    {
+     "que": "cifra",
+     "contar": true,
+     "valor": 651396,
+     "prefijo": "$",
+     "x": 50,
+     "y": 62,
+     "tam": 12,
+     "etiqueta": "tu saldo",
+     "color": "principal",
+     "en": [
+      8,
+      "saldo"
+     ],
+     "hasta": [
+      8,
+      "651,000"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "el impuesto",
+   "contador": "cuenta como |sueldo",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "titulo": "Retiro del plan",
+     "en": [
+      9
+     ],
+     "renglones": [
+      {
+       "texto": "Lo que sacas",
+       "valor": "$10,000",
+       "en": [
+        9,
+        "sacas"
+       ]
+      },
+      {
+       "texto": "Cuenta como sueldo",
+       "valor": "100%",
+       "en": [
+        10,
+        "sueldo"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       10,
+       "sueldo"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 80,
+     "y": 95,
+     "tam": 24,
+     "cara": "enojado",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "piel": 2,
+     "en": [
+      9,
+      "cuenta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    11
+   ],
+   "capitulo": "con 22%",
+   "contador": "tasa |22%",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 22,
+     "y": 22,
+     "tam": 28,
+     "etiqueta": "TU SALDO"
+    },
+    {
+     "id": "b",
+     "que": "objeto",
+     "objeto": "banco",
+     "x": 78,
+     "y": 22,
+     "tam": 28,
+     "etiqueta": "EL IRS",
+     "en": [
+      11,
+      "tasa"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "c",
+     "a": "b",
+     "en": [
+      11,
+      "tasa"
+     ],
+     "hasta": [
+      12,
+      "IRS"
+     ]
+    },
+    {
+     "que": "cifra",
+     "contar": true,
+     "valor": 143000,
+     "prefijo": "$",
+     "x": 50,
+     "y": 62,
+     "tam": 12,
+     "etiqueta": "para el IRS",
+     "color": "principal",
+     "en": [
+      12,
+      "más"
+     ],
+     "hasta": [
+      12,
+      "143,000"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "y lo peor",
+   "contador": "seguro social |85%",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 1,
+     "piel": 3
+    },
+    {
+     "que": "cifra",
+     "texto": "85%",
+     "x": 50,
+     "y": 44,
+     "tam": 11,
+     "etiqueta": "puede pagar",
+     "color": "principal",
+     "en": [
+      13,
+      "85%"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿También mi Seguro Social?",
+     "piensa": true,
+     "cola": -1,
+     "x": 30,
+     "y": 16,
+     "en": [
+      14,
+      "Seguro"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "el IUL",
+   "contador": "crece |hasta 10%",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 50,
+     "y": 17,
+     "tam": 24,
+     "etiqueta": "IUL"
+    },
+    {
+     "que": "cifra",
+     "texto": "10%",
+     "x": 50,
+     "y": 58,
+     "tam": 12,
+     "etiqueta": "hasta, al año",
+     "color": "verde",
+     "en": [
+      17,
+      "10%"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    18
+   ],
+   "capitulo": "piso cero",
+   "contador": "piso |0%",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 3600,
+     "final": 500000,
+     "barras": 10,
+     "desdeTexto": "HOY",
+     "hastaTexto": "A LOS 60",
+     "etiqueta": "piso cero",
+     "x": 50,
+     "y": 85,
+     "en": [
+      18,
+      "mercado"
+     ],
+     "hasta": [
+      19,
+      "cero"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    20
+   ],
+   "capitulo": "tu retiro",
+   "contador": "podrías |llegar hasta",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "$500,000",
+    "etiqueta": "hasta, tu retiro",
+    "en": [
+     21,
+     "medio"
+    ]
+   },
+   "cae": {
+    "objeto": "alcancia",
+    "letrero": "RETIRO",
+    "en": [
+     21,
+     "retiro"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    23
+   ],
+   "capitulo": "qué hacer",
+   "contador": [
+    {
+     "en": [
+      23
+     ],
+     "texto": "las dos |formas"
+    },
+    {
+     "en": [
+      24
+     ],
+     "texto": "forma |1 de 2"
+    },
+    {
+     "en": [
+      25
+     ],
+     "texto": "forma |2 de 2"
+    },
+    {
+     "en": [
+      26
+     ],
+     "texto": "condición |activa"
+    }
+   ],
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "items": [
+      {
+       "texto": "Retiros hasta lo que pusiste",
+       "en": [
+        24,
+        "retiros"
+       ]
+      },
+      {
+       "texto": "Préstamos de la póliza",
+       "en": [
+        25,
+        "préstamos"
+       ]
+      },
+      {
+       "texto": "Póliza siempre activa",
+       "en": [
+        26,
+        "activa"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 4,
+     "piel": 2
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "ojo",
+   "contador": "cuidado |con la póliza",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 20,
+     "y": 93,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "sombrero",
+     "ropa": 2,
+     "piel": 1,
+     "cambia": {
+      "en": [
+       30,
+       "complementa"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "Si cancelo, pago impuesto",
+     "piensa": true,
+     "cola": -1,
+     "x": 28,
+     "y": 20,
+     "en": [
+      27,
+      "cancelas"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "TIENE COSTOS",
+     "color": "gris",
+     "x": 74,
+     "y": 46,
+     "tam": 4.5,
+     "en": [
+      28,
+      "costos"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 74,
+     "y": 74,
+     "tam": 22,
+     "etiqueta": "TU PLAN",
+     "en": [
+      29,
+      "plan"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    31
+   ],
+   "capitulo": "tu paso",
+   "contador": "link |en biografía",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Link para aplicar",
+     "x": 27,
+     "y": 42
+    },
+    {
+     "id": "lnk",
+     "que": "texto",
+     "texto": "LINK",
+     "color": "principal",
+     "x": 27,
+     "y": 80,
+     "tam": 5,
+     "en": [
+      32,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lnk",
+     "en": [
+      32,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 50,
+     "tam": 32,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      34,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    35
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    35,
+    "Sígueme"
+   ],
+   "compartir": [
+    36,
+    "compártelo"
+   ]
+  }
+ ]
+}

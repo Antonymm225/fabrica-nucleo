@@ -1,0 +1,73 @@
+{
+ "titulo": "Dos de seis: la regla que activa tu adelanto",
+ "angulo": "Mucha gente cree que el seguro de vida solo paga cuando mueres o con un diagnóstico, pero muchas pólizas adelantan dinero según lo que tu cuerpo ya no puede hacer solo: bañarte, vestirte, comer, ir al baño, controlar esfínteres o moverte de la cama a la silla.",
+ "explicacion": "La ley federal (IRC 101(g)) define a una persona con enfermedad crónica como alguien que no puede hacer por sí sola al menos 2 de 6 actividades de la vida diaria, por al menos 90 días. Un profesional de salud con licencia lo tiene que certificar. Algunas pólizas de vida traen un adelanto por enfermedad crónica, a veces incluido y a veces como un extra que se paga. Si la póliza cumple las reglas federales, ese dinero se trata como beneficio de vida y no como ingreso. Cada póliza pone sus propias condiciones, así que hay que leer cuál tiene la tuya.",
+ "datos": [
+  {
+   "dato": "Actividades de la vida diaria que cuentan (bañarse, vestirse, comer, ir al baño, continencia, moverse de la cama a la silla)",
+   "valor": 6,
+   "unidad": "actividades",
+   "fuente": "https://www.law.cornell.edu/uscode/text/26/101"
+  },
+  {
+   "dato": "Mínimo de actividades que no puedes hacer solo para calificar como enfermo crónico",
+   "valor": 2,
+   "unidad": "actividades",
+   "fuente": "https://www.law.cornell.edu/uscode/text/26/101"
+  },
+  {
+   "dato": "Tiempo mínimo que se espera que dure la incapacidad, certificada por un profesional de salud con licencia",
+   "valor": 3,
+   "unidad": "meses",
+   "fuente": "https://www.allianzlife.com/-/media/files/global/documents/2020/05/12/13/26/m-5556-ca.pdf"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Actividades que todavía puedes hacer solo y aun así calificar (6 menos 2)",
+   "expresion": "6-2",
+   "resultado": 4
+  },
+  {
+   "descripcion": "90 días convertidos a meses",
+   "expresion": "90/30",
+   "resultado": 3
+  }
+ ],
+ "consejo": "Pregúntale a tu agente o a tu compañía de seguros por escrito: 1) si tu póliza trae adelanto por enfermedad crónica, 2) cuántas actividades y cuántos días exige, 3) cuánto del beneficio puedes usar y si tiene costo extra. Si no tienes póliza, compara este punto antes de comprar. En un IUL, pregunta si el adelanto viene incluido o es un rider aparte.",
+ "que_no_decir": [
+  "No digas que todos los seguros de vida adelantan dinero: depende de la póliza.",
+  "No digas que el adelanto no tiene condiciones: hay certificación, plazo de espera y límites.",
+  "No prometas que el dinero siempre llega libre de impuestos: depende de que la póliza cumpla las reglas federales.",
+  "No des cifras de costo del cuidado ni de cuántos años dura: ya están en videos anteriores y no las verifiqué.",
+  "No presentes el IUL como sustituto de un seguro de cuidado a largo plazo.",
+  "No hables de retiro, ahorro ni de cuánto crece el IUL en este video."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "Hay seguros de vida que te adelantan dinero si ya no puedes bañarte o vestirte solo.",
+ "gancho_pedido": "Hay seguros de vida que te adelantan dinero si ya no puedes bañarte o vestirte solo.",
+ "ganchos_recientes": [
+  "Tu dinero bajo el colchón sigue igual, / pero en 20 años puede valer la mitad. / Al final te digo los dos números / que tienes que anotar de tu colchón.",
+  "Si faltas mañana, tu seguro de la hipoteca / le paga al banco, no a tu familia. / En ese papel hay una palabra que lo dice. / Al final te digo cuál es y dónde buscarla.",
+  "Mira a diez personas de más de 65. / Siete van a necesitar que alguien las cuide. / Y casi nadie en tu familia lo planea. / Al final te digo la página de tu seguro",
+  "¿En cuántos años se duplica tu dinero? / En una cuenta que paga poco, tardas 36 años. / Es casi toda una vida de trabajo. / Al final te doy el número que divides",
+  "Un plan funerario paga el funeral. / No paga nada de lo que viene después. / Hay una cuenta que casi nadie hace / para saber cuánto le falta a tu familia.",
+  "Algunos seguros de vida te adelantan dinero / si te diagnostican una enfermedad terminal. / Y casi nadie sabe pedirlo. / Al final te digo las tres cosas",
+  "Lo que sacas del plan del trabajo paga impuestos. / Lo que sacas bien de un IUL, no. / Hay dos formas de sacarlo bien, / y una condición que casi nadie explica.",
+  "10 años de sueldo para tu familia. / Con deudas, son cinco años y medio. / Y hay una resta que casi nadie hace. / Al final te digo qué sumar y qué restar."
+ ]
+}

@@ -1,0 +1,50 @@
+# FF-135 · Finanzas Familiares · EST-01 · El adelanto que activa el diagnóstico
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Infartos al año en Estados Unidos (CDC) = 805000 eventos · https://www.cdc.gov/heart-disease/data-research/facts-stats/index.html
+# Fuente: Derrames cerebrales al año en Estados Unidos (CDC) = 795000 personas · https://www.cdc.gov/stroke/data-research/facts-stats/index.html
+# Fuente: Casos nuevos de cáncer estimados en 2024 (American Cancer Society, sin contar cánceres de piel comunes) = 2001140 casos · https://www.cancer.org/research/cancer-facts-statistics/all-cancer-facts-figures/2024-cancer-facts-figures.html
+# Fuente: EJEMPLO HIPOTÉTICO (no es dato): suma asegurada de la póliza = 250000 $ · https://www.cdc.gov/heart-disease/data-research/facts-stats/index.html
+# Fuente: EJEMPLO HIPOTÉTICO (no es dato): porcentaje que adelanta la póliza por enfermedad crítica. Cada póliza es distinta. = 25 % · https://www.cdc.gov/heart-disease/data-research/facts-stats/index.html
+# Fuente: EJEMPLO HIPOTÉTICO (no es dato): gasto mensual de la casa = 4000 $ · https://www.cdc.gov/heart-disease/data-research/facts-stats/index.html
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Tu seguro de vida no paga *solo* cuando mueres.
+Un *infarto*, un *derrame* o un *cáncer*
+pueden activar un *adelanto* de ese dinero.
+Y casi nadie sabe que *existe*.
+Al final te digo las *cuatro preguntas*
+que le haces a tu agente, por *escrito*.
+Se llama *beneficio en vida*.
+Cada año en Estados Unidos hay
+cerca de [3,600,000|tres millones seiscientos mil]
+de *infartos*, derrames y cánceres nuevos.
+La mayoría sigue con *vida*,
+pero necesita *meses* para recuperarse.
+Y los *biles* no esperan.
+Pero aquí viene lo que *nadie* te dice.
+Ese adelanto *se descuenta*
+de lo que recibiría *tu familia*.
+Digamos que tu póliza es de [$250,000|doscientos cincuenta mil dólares].
+Si adelanta el [25%|veinticinco por ciento],
+son [$62,500|sesenta y dos mil quinientos dólares] para *recuperarte*.
+Con gastos de [$4,000|cuatro mil dólares] al mes,
+eso paga más de [15|quince] *meses* de casa.
+Algunas pólizas lo traen, como el [IUL|a yu el],
+un *seguro de vida indexado*.
+Es *tuyo*, y crece *hasta un* [10%|diez por ciento] al año,
+y si el mercado cae, tiene *piso cero*.
+Pero cada póliza define qué *enfermedades* cuentan.
+Ahora sí, las *cuatro preguntas*:
+Uno: ¿qué *enfermedades* cuentan?
+Dos: ¿qué *porcentaje* adelantan?
+Tres: ¿qué *papeles* pide el doctor?
+Cuatro: ¿cuánto se *descuenta* a tu familia?
+Pídelo *por escrito*, y guarda una copia
+donde tu *esposa* la encuentre.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien nunca *leyó su póliza*.

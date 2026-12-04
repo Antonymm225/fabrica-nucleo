@@ -1,0 +1,773 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: una casa que gasta $3,850 al mes con la cuenta a nombre de uno solo. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 5,
+  "fondo": "rayas",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "la cuenta",
+   "contador": "cuenta |congelada",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 92,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "EL TITULAR"
+    },
+    {
+     "que": "objeto",
+     "objeto": "banco",
+     "x": 74,
+     "y": 32,
+     "tam": 32,
+     "en": [
+      1,
+      "banco"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "CONGELADA",
+     "color": "rojo",
+     "x": 74,
+     "y": 32,
+     "en": [
+      1,
+      "congelar"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 72,
+     "tam": 26,
+     "etiqueta": "SEGURO DE VIDA",
+     "en": [
+      2,
+      "seguro"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "una pregunta",
+   "contador": "pregunta |al banco",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 76,
+     "y": 93,
+     "tam": 36,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué le pregunto al banco?",
+     "piensa": true,
+     "cola": 1,
+     "x": 70,
+     "y": 20,
+     "en": [
+      3,
+      "pregunta"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "banco",
+     "x": 20,
+     "y": 38,
+     "tam": 24,
+     "etiqueta": "TU BANCO",
+     "en": [
+      3,
+      "banco"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "LA PREGUNTA",
+     "color": "principal",
+     "x": 26,
+     "y": 74,
+     "en": [
+      4,
+      "palabra"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "el problema",
+   "filas": [
+    "CUENTA",
+    "CONGELA"
+   ],
+   "en": [
+    5,
+    "congelada"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "tu casa",
+   "contador": "una |sola cuenta",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "h",
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 24,
+     "y": 26,
+     "tam": 30,
+     "etiqueta": "TU CASA"
+    },
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 76,
+     "y": 26,
+     "tam": 28,
+     "etiqueta": "UNA CUENTA",
+     "en": [
+      7,
+      "sola"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "c",
+     "a": "h",
+     "en": [
+      7,
+      "cuenta"
+     ],
+     "hasta": [
+      8,
+      "solo"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 93,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "piel": 2,
+     "etiqueta": "UN TITULAR",
+     "en": [
+      8,
+      "nombre"
+     ],
+     "cambia": {
+      "en": [
+       9,
+       "falta"
+      ],
+      "cara": "preocupado"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "el banco",
+   "contador": "cuenta |congelada",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 6,
+     "tam": 84,
+     "titulo": "Estado de cuenta",
+     "en": [
+      10
+     ],
+     "renglones": [
+      {
+       "texto": "Titular",
+       "valor": "Falta",
+       "en": [
+        10,
+        "banco"
+       ]
+      },
+      {
+       "texto": "Cuenta",
+       "valor": "Congelada",
+       "en": [
+        10,
+        "papeles"
+       ]
+      },
+      {
+       "texto": "Papeles de sucesión",
+       "valor": "Faltan",
+       "en": [
+        11,
+        "antes"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       11,
+       "soltar"
+      ],
+      "texto": "¡OJO!"
+     },
+     "total": {
+      "texto": "Disponible",
+      "valor": "Nada",
+      "en": [
+       11,
+       "dólar"
+      ]
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 88,
+     "tam": 18,
+     "cara": "preocupado",
+     "gorro": "pelo",
+     "ropa": 1,
+     "piel": 2,
+     "etiqueta": "TU ESPOSA",
+     "en": [
+      12,
+      "casa"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "cada mes",
+   "contador": [
+    {
+     "en": [
+      13
+     ],
+     "texto": "siguen |llegando"
+    },
+    {
+     "en": [
+      15
+     ],
+     "texto": "gasto |$3,850"
+    }
+   ],
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 24,
+     "y": 26,
+     "tam": 28,
+     "etiqueta": "LA RENTA"
+    },
+    {
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 76,
+     "y": 26,
+     "tam": 30,
+     "etiqueta": "LA TROCA",
+     "en": [
+      13,
+      "troca"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "tienda",
+     "x": 50,
+     "y": 70,
+     "tam": 28,
+     "etiqueta": "COMIDA Y LUZ",
+     "en": [
+      14,
+      "comida"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    16
+   ],
+   "capitulo": "nadie te dice",
+   "contador": "congelada |tres meses",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 92,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "pelo",
+     "ropa": 1,
+     "piel": 2,
+     "etiqueta": "TU ESPOSA",
+     "cambia": {
+      "en": [
+       17,
+       "tres"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "texto",
+     "texto": "LO QUE NADIE DICE",
+     "color": "principal",
+     "x": 72,
+     "y": 18,
+     "en": [
+      16,
+      "nadie"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 52,
+     "tam": 32,
+     "etiqueta": "TRES MESES",
+     "en": [
+      17,
+      "tres"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    18
+   ],
+   "capitulo": "tres meses",
+   "contador": "gastos |$11,550",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "$11,550",
+    "etiqueta": "en tres meses",
+    "en": [
+     18,
+     "11,550"
+    ]
+   },
+   "cae": {
+    "objeto": "casa",
+    "letrero": "SIN PAGO",
+    "en": [
+     18,
+     "casa"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "seguro de vida",
+   "contador": "contrato |aparte",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "s",
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 26,
+     "y": 62,
+     "tam": 26,
+     "etiqueta": "SEGURO DE VIDA"
+    },
+    {
+     "id": "f",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 62,
+     "tam": 30,
+     "etiqueta": "BENEFICIARIO",
+     "en": [
+      21,
+      "paga"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "s",
+     "a": "f",
+     "en": [
+      21,
+      "directo"
+     ],
+     "hasta": [
+      21,
+      "escribiste"
+     ]
+    },
+    {
+     "id": "b",
+     "que": "objeto",
+     "objeto": "banco",
+     "x": 50,
+     "y": 22,
+     "tam": 26,
+     "etiqueta": "EL BANCO",
+     "en": [
+      22,
+      "depende"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "b",
+     "en": [
+      22,
+      "banco"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    23
+   ],
+   "capitulo": "la salida",
+   "contador": "crece |hasta 10%",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 16,
+     "y": 20,
+     "tam": 18,
+     "etiqueta": "TU FAMILIA"
+    },
+    {
+     "que": "texto",
+     "texto": "ES TUYO",
+     "color": "verde",
+     "x": 72,
+     "y": 18,
+     "en": [
+      24,
+      "tuyo"
+     ],
+     "sale": [
+      25,
+      "hasta"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "HASTA 10% AL AÑO",
+     "color": "verde",
+     "x": 72,
+     "y": 18,
+     "en": [
+      25,
+      "hasta"
+     ],
+     "sale": [
+      26,
+      "piso"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "color": "verde",
+     "x": 72,
+     "y": 18,
+     "en": [
+      26,
+      "piso"
+     ]
+    },
+    {
+     "que": "grafica",
+     "inicio": 100,
+     "final": 150,
+     "barras": 8,
+     "tam": 40,
+     "desdeTexto": "HOY",
+     "hastaTexto": "DESPUÉS",
+     "etiqueta": "NUNCA BAJA",
+     "x": 55,
+     "y": 92,
+     "en": [
+      25,
+      "crecer"
+     ],
+     "hasta": [
+      26,
+      "cero"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "la pregunta",
+   "contador": "pregunta |al banco",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 92,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 4,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "globo",
+     "texto": "¿Esta cuenta tiene beneficiario?",
+     "piensa": false,
+     "cola": -1,
+     "x": 34,
+     "y": 22,
+     "en": [
+      28,
+      "cuenta"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "banco",
+     "x": 76,
+     "y": 44,
+     "tam": 30,
+     "etiqueta": "EL BANCO",
+     "en": [
+      27,
+      "banco"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 84,
+     "y": 16,
+     "en": [
+      28,
+      "beneficiario"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "CUENTA DE LOS DOS",
+     "color": "tinta",
+     "x": 72,
+     "y": 84,
+     "en": [
+      29,
+      "nombre"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "qué hacer",
+   "contador": [
+    {
+     "en": [
+      30
+     ],
+     "texto": "paso |1 de 2"
+    },
+    {
+     "en": [
+      31
+     ],
+     "texto": "paso |2 de 2"
+    }
+   ],
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      30
+     ],
+     "items": [
+      {
+       "texto": "Nombra beneficiario en tu seguro",
+       "en": [
+        30,
+        "nombra"
+       ]
+      },
+      {
+       "texto": "Dile a tu esposa dónde está",
+       "en": [
+        31,
+        "dile"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 34,
+     "y": 88,
+     "tam": 20,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "persona",
+     "x": 66,
+     "y": 88,
+     "tam": 20,
+     "cara": "feliz",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "TU ESPOSA",
+     "en": [
+      31,
+      "esposa"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "da el paso",
+   "contador": "tu familia |protegida",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí está tu link",
+     "x": 28,
+     "y": 46
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "color": "principal",
+     "x": 74,
+     "y": 20,
+     "en": [
+      33,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      33,
+      "biografía"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 64,
+     "tam": 28,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      35,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    36
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    36,
+    "Sígueme"
+   ],
+   "compartir": [
+    37,
+    "compártelo"
+   ]
+  }
+ ]
+}

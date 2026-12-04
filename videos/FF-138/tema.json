@@ -1,0 +1,96 @@
+{
+ "titulo": "El adelanto que pagas con lo que quieras",
+ "angulo": "El seguro médico le paga al hospital, pero el adelanto del seguro de vida te lo pagan a ti, y en la enfermedad terminal la ley no te dice en qué gastarlo.",
+ "explicacion": "Cuando te enfermas, la cuenta del hospital la ve el seguro médico, pero la renta, la troca y la comida las pagas tú. Algunas pólizas de vida tienen un adelanto en vida si un doctor certifica una enfermedad terminal o crónica. Ese dinero te llega a ti, no al hospital, y en algunos productos no hay restricción de uso: renta, comida, lo que sea. Por ley federal, el adelanto por enfermedad terminal generalmente no paga impuesto sobre la renta. En la enfermedad crónica hay un límite diario libre de impuesto de $420 en 2025. Lo que adelantas se resta de lo que recibiría tu familia, y cada póliza tiene sus reglas.",
+ "datos": [
+  {
+   "dato": "Prudential BenefitAccess: el rider adelanta hasta 100% del beneficio por muerte y no restringe el uso del dinero, se puede usar para cualquier fin (ficha de un producto específico)",
+   "valor": 100,
+   "unidad": "%",
+   "fuente": "https://www.prudential.com/content/dam/us/sites/advisors/life-insurance/Product-Solutions/benefit-access/1039744-00008-BAR%20Fast%20Facts.pdf"
+  },
+  {
+   "dato": "Límite diario libre de impuesto federal para adelantos por enfermedad crónica en 2025",
+   "valor": 420,
+   "unidad": "$",
+   "fuente": "https://www.thinkadvisor.com/tax-facts/2024/03/13/54-what-is-the-income-tax-treatment-of-an-accelerated-death-benefit-payment-from-a-life-insurance-contract/"
+  },
+  {
+   "dato": "Límite diario libre de impuesto federal para adelantos por enfermedad crónica en 2026",
+   "valor": 430,
+   "unidad": "$",
+   "fuente": "https://www.thinkadvisor.com/tax-facts/2024/03/13/54-what-is-the-income-tax-treatment-of-an-accelerated-death-benefit-payment-from-a-life-insurance-contract/"
+  },
+  {
+   "dato": "Enfermedad terminal según la ley (sección 101(g)): un médico certifica que se espera la muerte en 24 meses o menos",
+   "valor": 24,
+   "unidad": "meses",
+   "fuente": "https://adviceonly.com/glossary/accelerated-death-benefit"
+  },
+  {
+   "dato": "Beneficio mensual promedio del Seguro Social por incapacidad (diciembre 2025)",
+   "valor": 1633.19,
+   "unidad": "$",
+   "fuente": "https://www.ssa.gov/policy/docs/statcomps/di_asr/"
+  },
+  {
+   "dato": "Renta mediana de oferta en EE. UU. (mayo 2025, Redfin)",
+   "valor": 1633,
+   "unidad": "$",
+   "fuente": "https://www.redfin.com/news/rental-tracker-may-2025/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Límite diario libre de impuesto de 2025 llevado a un mes de 30 días",
+   "expresion": "420*30",
+   "resultado": 12600
+  },
+  {
+   "descripcion": "Límite diario libre de impuesto de 2025 llevado a un año de 365 días",
+   "expresion": "420*365",
+   "resultado": 153300
+  },
+  {
+   "descripcion": "Meses de renta mediana ($1,633) que cubre un adelanto de $30,000 (cifra de ejemplo, no un dato de producto)",
+   "expresion": "round(30000/1633,2)",
+   "resultado": 18.37
+  }
+ ],
+ "consejo": "Pregunta al agente por escrito: 1) si la póliza trae adelanto por enfermedad terminal, crónica o crítica; 2) si tiene costo; 3) cuánto puedes adelantar y cómo se paga; 4) si hay restricciones de uso; 5) cuánto baja lo que recibiría tu familia. Pide la definición exacta de cada enfermedad y guarda copia del papel.",
+ "que_no_decir": [
+  "No digas que todas las pólizas de vida traen este adelanto: depende de la póliza y del rider.",
+  "No digas que el dinero no tiene ningún límite ni impuesto: en enfermedad crónica hay un tope diario libre de impuesto ($420 en 2025) y conviene consultar a un asesor de impuestos.",
+  "No digas que el adelanto es gratis ni que no le quita nada a tu familia: baja el beneficio por muerte.",
+  "No prometas que te aprueban: lo certifica un médico y debes cumplir la definición de la póliza.",
+  "No presentes el ejemplo de $30,000 como un dato de producto.",
+  "No mezcles este tema con proyecciones de ahorro ni con cuánto se junta en el IUL."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "El dinero que te adelanta el seguro por enfermedad lo usas en lo que quieras: renta, comida, lo que sea.",
+ "gancho_pedido": "El dinero que te adelanta el seguro por enfermedad lo usas en lo que quieras: renta, comida, lo que sea.",
+ "ganchos_recientes": [
+  "Lo que sacas del plan del trabajo paga impuestos. / Lo que sacas bien de un IUL, no. / Hay dos formas de sacarlo bien, / y una condición que casi nadie explica.",
+  "10 años de sueldo para tu familia. / Con deudas, son cinco años y medio. / Y hay una resta que casi nadie hace. / Al final te digo qué sumar y qué restar.",
+  "Si un día no puedes bañarte ni vestirte solo, / tu seguro de vida puede adelantarte dinero. / Y no tienes que estar muriéndote. / Hay una regla de dos de seis.",
+  "Esa multa del IRS no es sobre tu dinero. / Es sobre la cuenta donde lo guardas. / Con un IUL, un seguro de vida indexado, / no hay multa por usarlo antes de tiempo.",
+  "Cuatro de cada diez adultos en Estados Unidos / dicen que su seguro de vida no les alcanza. / Y no son solo los que no tienen ninguno. / Al final te digo la pregunta",
+  "Tu seguro de vida no paga solo cuando mueres. / Un infarto, un derrame o un cáncer / pueden activar un adelanto de ese dinero. / Y casi nadie sabe que existe.",
+  "En treinta años pasas por casi ocho patrones. / Y hay un retiro que no depende de ninguno. / Al final te digo las dos preguntas / que le tienes que hacer a tu patrón.",
+  "Cuando muere el titular de la cuenta, / el banco la puede congelar. / El seguro de vida, no. / Hay una pregunta que le haces a tu banco."
+ ]
+}

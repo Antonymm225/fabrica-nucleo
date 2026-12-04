@@ -1,0 +1,614 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: un adelanto que cubra unos 18 meses de la renta mediana de $1,633; cada póliza tiene sus reglas. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 0,
+  "fondo": "cuadricula",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu enfermedad",
+   "contador": "seguro |médico",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 25,
+     "y": 40,
+     "tam": 30,
+     "en": [
+      0,
+      "seguro"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 72,
+     "y": 36,
+     "tam": 22,
+     "en": [
+      1,
+      "dinero"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 72,
+     "y": 94,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "casco",
+     "en": [
+      1,
+      "llega"
+     ],
+     "cambia": {
+      "en": [
+       2,
+       "gastas"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "texto",
+     "texto": "la renta",
+     "x": 25,
+     "y": 75,
+     "tam": 5,
+     "en": [
+      3,
+      "renta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    4
+   ],
+   "capitulo": "la promesa",
+   "contador": "al final |5 preguntas",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 94,
+     "tam": 30,
+     "cara": "sorprendido",
+     "gorro": "sombrero",
+     "ropa": 3
+    },
+    {
+     "que": "cifra",
+     "texto": "5",
+     "etiqueta": "preguntas",
+     "x": 50,
+     "y": 28,
+     "tam": 14,
+     "color": "principal",
+     "en": [
+      4,
+      "cinco"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    6
+   ],
+   "capitulo": "el nombre",
+   "filas": [
+    "DINERO",
+    "VIDA"
+   ],
+   "en": [
+    6,
+    "dinero"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "el problema",
+   "contador": "renta |de octubre",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "cambia": {
+      "en": [
+       9,
+       "pagas"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 72,
+     "y": 25,
+     "tam": 26,
+     "etiqueta": "SEGURO MÉDICO",
+     "en": [
+      8,
+      "hospital"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 66,
+     "tam": 26,
+     "etiqueta": "OCTUBRE",
+     "en": [
+      9,
+      "octubre"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cifra",
+   "desde": [
+    10
+   ],
+   "capitulo": "la renta",
+   "contador": "renta |al mes",
+   "entrada": "cuadritos",
+   "objeto": "casa",
+   "valor": 1633,
+   "prefijo": "$",
+   "etiqueta": "renta al mes",
+   "hasta": [
+    10,
+    "1,633"
+   ],
+   "insignia": {
+    "texto": "EN EE. UU.",
+    "en": [
+     10,
+     "Estados"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    11
+   ],
+   "capitulo": "cómo funciona",
+   "contador": "adelanto |en vida",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 94,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 2,
+     "cambia": {
+      "en": [
+       14,
+       "adelantan"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "x": 72,
+     "y": 18,
+     "tam": 7,
+     "color": "principal",
+     "en": [
+      11,
+      "IUL"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 28,
+     "y": 42,
+     "tam": 20,
+     "en": [
+      12,
+      "adelanto"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 72,
+     "y": 52,
+     "tam": 26,
+     "en": [
+      13,
+      "doctor"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "es para ti",
+   "contador": "uso |libre",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "h",
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 24,
+     "y": 38,
+     "tam": 26,
+     "en": [
+      15,
+      "Ese"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "h",
+     "en": [
+      15,
+      "hospital"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 74,
+     "y": 34,
+     "tam": 22,
+     "en": [
+      15,
+      "dinero"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 74,
+     "y": 94,
+     "tam": 32,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 1,
+     "en": [
+      15,
+      "llega"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "sin restricción",
+     "x": 30,
+     "y": 72,
+     "tam": 5,
+     "en": [
+      16,
+      "restricción"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    17
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "adelanto |18 meses",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "+18 meses",
+    "etiqueta": "de renta",
+    "en": [
+     18,
+     "18"
+    ]
+   },
+   "cae": {
+    "objeto": "casa",
+    "letrero": "RENTA",
+    "en": [
+     18,
+     "renta"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    19
+   ],
+   "capitulo": "lo que nadie dice",
+   "contador": "se resta |de tu familia",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 20,
+     "y": 94,
+     "tam": 32,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "ropa": 4
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 58,
+     "tam": 36,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      19,
+      "viene"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 22,
+     "y": 38,
+     "tam": 20,
+     "en": [
+      20,
+      "adelantas"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "SE RESTA",
+     "color": "rojo",
+     "x": 74,
+     "y": 58,
+     "en": [
+      20,
+      "resta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    22
+   ],
+   "capitulo": "el IUL",
+   "contador": "piso |cero",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 100,
+     "final": 110,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "HASTA +10%",
+     "etiqueta": "piso cero",
+     "x": 50,
+     "y": 85,
+     "en": [
+      22,
+      "IUL"
+     ],
+     "hasta": [
+      24,
+      "cae"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    25
+   ],
+   "capitulo": "las preguntas",
+   "contador": [
+    {
+     "en": [
+      26
+     ],
+     "texto": "pregunta |1 de 3"
+    },
+    {
+     "en": [
+      27
+     ],
+     "texto": "pregunta |2 de 3"
+    },
+    {
+     "en": [
+      28
+     ],
+     "texto": "pregunta |3 de 3"
+    }
+   ],
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 12,
+     "en": [
+      25
+     ],
+     "items": [
+      {
+       "texto": "¿Trae adelanto por enfermedad?",
+       "en": [
+        26,
+        "adelanto"
+       ]
+      },
+      {
+       "texto": "¿Tiene costo?",
+       "en": [
+        27,
+        "costo"
+       ]
+      },
+      {
+       "texto": "¿Cuánto puedes adelantar?",
+       "en": [
+        28,
+        "adelantar"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    29
+   ],
+   "capitulo": "por escrito",
+   "contador": "pregunta |4 y 5",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Papel del agente",
+     "en": [
+      29
+     ],
+     "renglones": [
+      {
+       "texto": "¿Restricciones de uso?",
+       "valor": "sí o no",
+       "en": [
+        29,
+        "restricciones"
+       ]
+      },
+      {
+       "texto": "¿Cuánto baja a tu familia?",
+       "valor": "¿?",
+       "en": [
+        30,
+        "baja"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       30,
+       "familia"
+      ],
+      "texto": "¡OJO!"
+     },
+     "total": {
+      "texto": "Copia del papel",
+      "valor": "sí",
+      "en": [
+       31,
+       "papel"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "qué hacer",
+   "contador": "link |en biografía",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "c",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Link en mi biografía",
+     "x": 27,
+     "y": 48,
+     "en": [
+      32,
+      "Si"
+     ]
+    },
+    {
+     "id": "f",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 58,
+     "tam": 34,
+     "en": [
+      34,
+      "asesor"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "c",
+     "a": "f",
+     "en": [
+      33,
+      "link"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    36
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    36,
+    "Sígueme"
+   ],
+   "compartir": [
+    37,
+    "compártelo"
+   ]
+  }
+ ]
+}

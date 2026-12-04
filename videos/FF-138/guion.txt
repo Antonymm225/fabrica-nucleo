@@ -1,0 +1,49 @@
+# FF-138 · Finanzas Familiares · EST-01 · El seguro que te paga a ti
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Prudential BenefitAccess: el rider adelanta hasta 100% del beneficio por muerte y no restringe el uso del dinero, se puede usar para cualquier fin (ficha de un producto específico) = 100 % · https://www.prudential.com/content/dam/us/sites/advisors/life-insurance/Product-Solutions/benefit-access/1039744-00008-BAR%20Fast%20Facts.pdf
+# Fuente: Límite diario libre de impuesto federal para adelantos por enfermedad crónica en 2025 = 420 $ · https://www.thinkadvisor.com/tax-facts/2024/03/13/54-what-is-the-income-tax-treatment-of-an-accelerated-death-benefit-payment-from-a-life-insurance-contract/
+# Fuente: Límite diario libre de impuesto federal para adelantos por enfermedad crónica en 2026 = 430 $ · https://www.thinkadvisor.com/tax-facts/2024/03/13/54-what-is-the-income-tax-treatment-of-an-accelerated-death-benefit-payment-from-a-life-insurance-contract/
+# Fuente: Enfermedad terminal según la ley (sección 101(g)): un médico certifica que se espera la muerte en 24 meses o menos = 24 meses · https://adviceonly.com/glossary/accelerated-death-benefit
+# Fuente: Beneficio mensual promedio del Seguro Social por incapacidad (diciembre 2025) = 1633.19 $ · https://www.ssa.gov/policy/docs/statcomps/di_asr/
+# Fuente: Renta mediana de oferta en EE. UU. (mayo 2025, Redfin) = 1633 $ · https://www.redfin.com/news/rental-tracker-may-2025/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+El seguro médico le paga al *hospital*.
+Pero hay un dinero que te llega *a ti*.
+Y lo gastas en lo que quieras:
+la *renta*, la comida, lo que sea.
+Al final te digo las *cinco preguntas*
+que le haces al agente, por *escrito*.
+Se llama *dinero en vida*.
+Te enfermas y dejas de *trabajar*.
+El seguro médico paga el *hospital*.
+Pero la *renta* de octubre la pagas tú.
+Aquí en Estados Unidos, la renta ronda [$1,633|mil seiscientos treinta y tres dólares].
+Con un [IUL|a yu el], un *seguro de vida indexado*,
+algunas pólizas traen un *adelanto en vida*.
+Si un doctor certifica una enfermedad *terminal*
+o *crónica*, te adelantan parte del dinero.
+Ese dinero te llega *a ti*, no al hospital.
+Y en algunos productos, no hay *restricción de uso*.
+Un adelanto que te cubra
+más de [18|dieciocho] meses de *renta*.
+Pero aquí viene lo que *nadie* te dice:
+lo que adelantas se *resta*
+de lo que recibiría *tu familia*.
+El [IUL|a yu el] es *tuyo* y puede crecer
+*hasta un* [10%|diez por ciento] al año,
+con *piso cero* si el mercado cae.
+Ahora sí, las *cinco preguntas* por escrito:
+¿Trae adelanto por enfermedad *terminal*, crónica o crítica?
+¿Tiene *costo*?
+¿Cuánto puedes adelantar?
+¿Hay *restricciones* de uso?
+¿Cuánto baja lo que recibe *tu familia*?
+Y guarda copia del *papel*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien no puede *dejar de trabajar*.

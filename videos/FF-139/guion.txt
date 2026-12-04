@@ -1,0 +1,51 @@
+# FF-139 · Finanzas Familiares · EST-01 · El aporte del patrón que no existe
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Aporte promedio prometido del patrón (match) en planes 401(k) de Vanguard, como % del sueldo (2025) = 4.7 % · https://workplace.vanguard.com/content/dam/inst/iig-transformation/has/2026/pdf/HowAmericaSaves2026.pdf
+# Fuente: Mediana del aporte prometido del patrón, como % del sueldo = 4.0 % · https://workplace.vanguard.com/content/dam/inst/iig-transformation/has/2026/pdf/HowAmericaSaves2026.pdf
+# Fuente: Trabajadores del sector privado con acceso a algún plan de retiro en su trabajo (marzo 2025) = 72 % · https://www.planadviser.com/bls-tracks-small-changes-in-retirement-benefits-access/
+# Fuente: Trabajadores con acceso a plan de retiro en empresas de menos de 100 empleados (marzo 2025) = 59 % · https://blsmon1.bls.gov/ebs/home.htm
+# Fuente: Trabajadores con acceso a plan de retiro en empresas de 500 empleados o más (marzo 2025) = 90 % · https://blsmon1.bls.gov/ebs/home.htm
+# Fuente: Tasa de ahorro total promedio (trabajador más patrón) en planes de Vanguard, % del sueldo (2025) = 12.1 % · https://workplace.vanguard.com/content/dam/inst/iig-transformation/has/2026/pdf/HowAmericaSaves2026.pdf
+# Fuente: Límite 2026 de aporte como empleado a un Solo 401(k), para quien trabaja por su cuenta y no tiene empleados = 24500 $ · https://www.nerdwallet.com/retirement/learn/what-is-a-solo-401k
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Si cobras por *contrato*,
+no tienes *plan de retiro* con tu patrón.
+Y tu compañero recibe un *regalo* cada año.
+Al final te digo cuánto apartar de *cada cheque*.
+Se llama el *aporte del patrón*.
+En Estados Unidos, el plan de retiro
+lo ofrece el *patrón*,
+y casi siempre pone dinero *extra*.
+En promedio, [4.7%|cuatro punto siete por ciento] de tu *sueldo*.
+Ese dinero tú no lo *ves*.
+Con un sueldo de ejemplo, ese [4.7%|cuatro punto siete por ciento]
+son [$2,350|dos mil trescientos cincuenta] al *año*.
+Con contrato, nadie te los *pone*.
+Y aquí viene lo que *nadie* te dice:
+tu compañero lo recibe *año tras año*.
+Tú tienes que ponértelo *solo*.
+Y se puede, sin *patrón*.
+Con un [IUL|a yu el], un *seguro de vida indexado*,
+lo abres tú *solo*.
+Es *tuyo*, y tu dinero puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierdes* por esa caída.
+Tiene *piso cero*.
+Si empiezas con [$2,350|dos mil trescientos cincuenta] al año
+y sigues *tres décadas*,
+a los [65|sesenta y cinco] podrías llegar
+a unos [$425,000|cuatrocientos veinticinco mil].
+Depende de *cuándo empieces*.
+Ahora sí, lo que te toca *apartar*:
+tu propio [4.7%|cuatro punto siete por ciento] de cada *cheque*.
+Apártalo el día que *cobras*,
+antes de *gastar*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien cobra por *contrato*.

@@ -1,0 +1,108 @@
+{
+ "titulo": "El retiro que se va contigo",
+ "angulo": "Crees que tu retiro es tuyo, pero el plan del trabajo depende de que el patrón lo ofrezca. En empresas chicas muchas veces ni existe, y el IUL lo abres tú y no depende de ningún patrón.",
+ "explicacion": "El trabajador promedio en Estados Unidos dura unos 3.9 años en cada trabajo. En 30 años pasas por casi 8 patrones. Ahorrar para el retiro depende de si tu patrón ofrece un plan: en empresas con menos de 100 empleados solo 59% tiene acceso. Además, en 22% de los planes con aportación del patrón, el dinero del patrón se te va entregando poco a poco en 5 o 6 años. Un IUL lo abres tú, y si cambias de trabajo, sigue igual. Si empiezas a los 30 con $200 al mes y llegas a los 60, el máximo del 10% anual daría unos $434,264. Eso es un máximo de buen año, no una promesa.",
+ "datos": [
+  {
+   "dato": "Antigüedad mediana de un trabajador asalariado en Estados Unidos en 2024 (años en el mismo patrón). Confirmar en la página del BLS antes de publicar",
+   "valor": 3.9,
+   "unidad": "años",
+   "fuente": "https://www.staffingindustry.com/news/global-daily-news/us-workers-median-tenure-falls-to-20-year-low-gender-and-age-gaps-widen"
+  },
+  {
+   "dato": "Trabajadores del sector privado con acceso a un plan de retiro del trabajo (marzo 2024)",
+   "valor": 70,
+   "unidad": "%",
+   "fuente": "https://www.bls.gov/opub/ted/2025/31-percent-of-workers-in-financial-activities-had-access-to-a-defined-benefit-retirement-plan.htm"
+  },
+  {
+   "dato": "Trabajadores del sector privado que participan en ese plan (marzo 2024)",
+   "valor": 50,
+   "unidad": "%",
+   "fuente": "https://www.bls.gov/opub/ted/2025/31-percent-of-workers-in-financial-activities-had-access-to-a-defined-benefit-retirement-plan.htm"
+  },
+  {
+   "dato": "Trabajadores con acceso a beneficios de retiro en empresas de menos de 100 empleados",
+   "valor": 59,
+   "unidad": "%",
+   "fuente": "https://www.plansponsor.com/bls-access-use-of-benefits-shift-slightly-from-2024/"
+  },
+  {
+   "dato": "Trabajadores con acceso en empresas de 500 empleados o más",
+   "valor": 90,
+   "unidad": "%",
+   "fuente": "https://www.plansponsor.com/bls-access-use-of-benefits-shift-slightly-from-2024/"
+  },
+  {
+   "dato": "Planes con aportación del patrón que usan un calendario de 5 o 6 años para entregarte el dinero del patrón (vesting gradual)",
+   "valor": 22,
+   "unidad": "%",
+   "fuente": "https://workplace.vanguard.com/content/dam/inst/iig-transformation/has/2026/pdf/HowAmericaSaves2026.pdf"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Cuántos patrones cambias en 30 años (de los 30 a los 60) si duras la mediana de 3.9 años en cada uno",
+   "expresion": "round(30/3.9,2)",
+   "resultado": 7.69
+  },
+  {
+   "descripcion": "Aporte total de $200 al mes durante 30 años (de los 30 a los 60)",
+   "expresion": "200*12*30",
+   "resultado": 72000
+  },
+  {
+   "descripcion": "Valor a los 60 con $2,400 al inicio de cada año, 10% anual (máximo de un buen año, no garantizado), 30 años",
+   "expresion": "round(2400*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 434264.22
+  },
+  {
+   "descripcion": "Parte que sería crecimiento (valor final menos lo aportado)",
+   "expresion": "round(2400*((1.1**30-1)/0.1)*1.1-72000,2)",
+   "resultado": 362264.22
+  }
+ ],
+ "consejo": "Pregunta en tu trabajo si hay plan de retiro y si dan aportación del patrón. Si lo hay, pregunta en cuánto tiempo el dinero del patrón pasa a ser tuyo. Si no hay plan, o piensas cambiar de trabajo, abre algo que no dependa del patrón. Un agente con licencia puede mostrarte un IUL con tus números: abre uno a tu nombre, con aportes fijos que pagas tú, y sigue igual aunque cambies de trabajo.",
+ "que_no_decir": [
+  "Que el IUL te da 10% cada año: el 10% es el máximo de un buen año, no una tasa fija ni garantizada.",
+  "Que el IUL es mejor que el 401(k) con aportación del patrón: si el patrón aporta, ese dinero gratis vale la pena tomarlo.",
+  "Que cambiar de trabajo te hace perder tu 401(k): normalmente tu dinero es tuyo y se puede mover.",
+  "Que cobrar o sacar el 401(k) al cambiar de trabajo es mala idea, o que el IRS se queda con un tercio: ese tema ya se hizo en FF-028.",
+  "Prometer que $434,264 es lo que vas a tener: es una proyección ilustrativa.",
+  "Hablar de empezar antes contra empezar tarde, o de aportes de $300 al mes a los 45: ya se vio en FF-006 y FF-079.",
+  "Decir que el IUL no tiene costos ni condiciones: hay primas y reglas que el agente debe explicar."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "comenta",
+ "idea": "Un IUL no depende de tu patrón: si cambias de trabajo, sigue contigo.",
+ "gancho_pedido": "Un IUL no depende de tu patrón: si cambias de trabajo, sigue contigo.",
+ "ganchos_recientes": [
+  "Un plan funerario paga el funeral. / No paga nada de lo que viene después. / Hay una cuenta que casi nadie hace / para saber cuánto le falta a tu familia.",
+  "Algunos seguros de vida te adelantan dinero / si te diagnostican una enfermedad terminal. / Y casi nadie sabe pedirlo. / Al final te digo las tres cosas",
+  "Lo que sacas del plan del trabajo paga impuestos. / Lo que sacas bien de un IUL, no. / Hay dos formas de sacarlo bien, / y una condición que casi nadie explica.",
+  "10 años de sueldo para tu familia. / Con deudas, son cinco años y medio. / Y hay una resta que casi nadie hace. / Al final te digo qué sumar y qué restar.",
+  "Si un día no puedes bañarte ni vestirte solo, / tu seguro de vida puede adelantarte dinero. / Y no tienes que estar muriéndote. / Hay una regla de dos de seis.",
+  "Esa multa del IRS no es sobre tu dinero. / Es sobre la cuenta donde lo guardas. / Con un IUL, un seguro de vida indexado, / no hay multa por usarlo antes de tiempo.",
+  "Cuatro de cada diez adultos en Estados Unidos / dicen que su seguro de vida no les alcanza. / Y no son solo los que no tienen ninguno. / Al final te digo la pregunta",
+  "Tu seguro de vida no paga solo cuando mueres. / Un infarto, un derrame o un cáncer / pueden activar un adelanto de ese dinero. / Y casi nadie sabe que existe."
+ ]
+}

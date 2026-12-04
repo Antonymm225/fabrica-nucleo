@@ -1,0 +1,108 @@
+{
+ "titulo": "El adelanto que se activa con el diagnóstico",
+ "angulo": "Casi todos creen que el seguro de vida solo paga cuando uno muere, pero muchas pólizas pueden adelantar parte del dinero cuando el doctor diagnostica un infarto, un derrame o un cáncer. Depende de la póliza y de cómo defina la enfermedad.",
+ "explicacion": "Cada año en Estados Unidos hay cerca de 3.6 millones de eventos entre infartos, derrames y casos nuevos de cáncer. La mayoría de esas personas sigue con vida, pero necesita meses para recuperarse y la casa sigue gastando igual. Muchas pólizas de vida con beneficio en vida (como el IUL) pueden adelantar una parte del beneficio cuando un doctor certifica una enfermedad crítica, crónica o terminal. Lo que se adelanta se descuenta de lo que recibiría tu familia después. Cada póliza define qué enfermedades cubre, cuánto adelanta y qué papeles pide, así que hay que leerlo antes de necesitarlo.",
+ "datos": [
+  {
+   "dato": "Infartos al año en Estados Unidos (CDC)",
+   "valor": 805000,
+   "unidad": "eventos",
+   "fuente": "https://www.cdc.gov/heart-disease/data-research/facts-stats/index.html"
+  },
+  {
+   "dato": "Derrames cerebrales al año en Estados Unidos (CDC)",
+   "valor": 795000,
+   "unidad": "personas",
+   "fuente": "https://www.cdc.gov/stroke/data-research/facts-stats/index.html"
+  },
+  {
+   "dato": "Casos nuevos de cáncer estimados en 2024 (American Cancer Society, sin contar cánceres de piel comunes)",
+   "valor": 2001140,
+   "unidad": "casos",
+   "fuente": "https://www.cancer.org/research/cancer-facts-statistics/all-cancer-facts-figures/2024-cancer-facts-figures.html"
+  },
+  {
+   "dato": "EJEMPLO HIPOTÉTICO (no es dato): suma asegurada de la póliza",
+   "valor": 250000,
+   "unidad": "$",
+   "fuente": "https://www.cdc.gov/heart-disease/data-research/facts-stats/index.html"
+  },
+  {
+   "dato": "EJEMPLO HIPOTÉTICO (no es dato): porcentaje que adelanta la póliza por enfermedad crítica. Cada póliza es distinta.",
+   "valor": 25,
+   "unidad": "%",
+   "fuente": "https://www.cdc.gov/heart-disease/data-research/facts-stats/index.html"
+  },
+  {
+   "dato": "EJEMPLO HIPOTÉTICO (no es dato): gasto mensual de la casa",
+   "valor": 4000,
+   "unidad": "$",
+   "fuente": "https://www.cdc.gov/heart-disease/data-research/facts-stats/index.html"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Eventos al año entre infarto, derrame y cáncer nuevo",
+   "expresion": "805000+795000+2001140",
+   "resultado": 3601140
+  },
+  {
+   "descripcion": "Eventos por día, en promedio",
+   "expresion": "round((805000+795000+2001140)/365,2)",
+   "resultado": 9866.14
+  },
+  {
+   "descripcion": "Adelanto del ejemplo: 25% de una póliza de $250,000",
+   "expresion": "250000*0.25",
+   "resultado": 62500
+  },
+  {
+   "descripcion": "Lo que queda para la familia después del adelanto (sin contar costos)",
+   "expresion": "250000-250000*0.25",
+   "resultado": 187500
+  },
+  {
+   "descripcion": "Meses de gastos que cubre el adelanto con gasto de $4,000 al mes",
+   "expresion": "round(250000*0.25/4000,2)",
+   "resultado": 15.63
+  }
+ ],
+ "consejo": "Pide a tu agente o a la compañía, por escrito, la sección de beneficios en vida de tu póliza. Pregunta qué enfermedades cuentan (infarto, derrame, cáncer), qué porcentaje adelantan, qué papeles pide el doctor y cuánto se descuenta de lo que recibiría tu familia. Guarda una copia donde tu esposa la encuentre.",
+ "que_no_decir": [
+  "Que todos los seguros de vida adelantan dinero. Depende de la póliza.",
+  "Que el adelanto es gratis. Se descuenta del beneficio de tu familia y puede tener costo o intereses.",
+  "Que cubre cualquier infarto, derrame o cáncer. Cada póliza define lo que cuenta y puede exigir etapa o gravedad.",
+  "Que el dinero adelantado nunca paga impuestos. Depende del caso; que lo confirme un contador.",
+  "Que te pagan al instante o sin papeles. Hace falta certificación médica y trámite.",
+  "Que 3.6 millones son personas distintas. Son eventos y casos, y una persona puede contar más de una vez.",
+  "Cualquier cifra de lo que crece o se junta en el IUL, o proyecciones de retiro.",
+  "Repetir cifras de otros videos: $1,537 o $1,620 del Seguro Social, 5 meses de espera, 4 de cada 10 con cáncer, el tope de $9,200."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "Un infarto, un derrame o un cáncer pueden activar un adelanto de tu seguro de vida.",
+ "gancho_pedido": "Un infarto, un derrame o un cáncer pueden activar un adelanto de tu seguro de vida.",
+ "ganchos_recientes": [
+  "¿En cuántos años se duplica tu dinero? / En una cuenta que paga poco, tardas 36 años. / Es casi toda una vida de trabajo. / Al final te doy el número que divides",
+  "Un plan funerario paga el funeral. / No paga nada de lo que viene después. / Hay una cuenta que casi nadie hace / para saber cuánto le falta a tu familia.",
+  "Algunos seguros de vida te adelantan dinero / si te diagnostican una enfermedad terminal. / Y casi nadie sabe pedirlo. / Al final te digo las tres cosas",
+  "Lo que sacas del plan del trabajo paga impuestos. / Lo que sacas bien de un IUL, no. / Hay dos formas de sacarlo bien, / y una condición que casi nadie explica.",
+  "10 años de sueldo para tu familia. / Con deudas, son cinco años y medio. / Y hay una resta que casi nadie hace. / Al final te digo qué sumar y qué restar.",
+  "Si un día no puedes bañarte ni vestirte solo, / tu seguro de vida puede adelantarte dinero. / Y no tienes que estar muriéndote. / Hay una regla de dos de seis.",
+  "Esa multa del IRS no es sobre tu dinero. / Es sobre la cuenta donde lo guardas. / Con un IUL, un seguro de vida indexado, / no hay multa por usarlo antes de tiempo.",
+  "Cuatro de cada diez adultos en Estados Unidos / dicen que su seguro de vida no les alcanza. / Y no son solo los que no tienen ninguno. / Al final te digo la pregunta"
+ ]
+}

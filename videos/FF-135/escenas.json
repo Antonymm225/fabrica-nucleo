@@ -1,0 +1,652 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: póliza de $250,000 que adelanta el 25% y gastos de $4,000 al mes. Cada póliza es distinta. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 3,
+  "fondo": "cruces",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu seguro",
+   "contador": "tu seguro |de vida",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      0,
+      "Tu"
+     ],
+     "cambia": {
+      "en": [
+       1,
+       "infarto"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 72,
+     "y": 38,
+     "tam": 34,
+     "en": [
+      1,
+      "infarto"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 72,
+     "y": 76,
+     "tam": 22,
+     "etiqueta": "ADELANTO",
+     "en": [
+      2,
+      "adelanto"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "tus preguntas",
+   "contador": "preguntas |cuatro",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 2,
+     "piel": 1,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "globo",
+     "texto": "¿Existe ese adelanto?",
+     "piensa": true,
+     "cola": -1,
+     "x": 28,
+     "y": 20,
+     "en": [
+      3,
+      "existe"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "POR ESCRITO",
+     "color": "principal",
+     "tam": 5,
+     "x": 72,
+     "y": 62,
+     "en": [
+      5,
+      "escrito"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    6
+   ],
+   "capitulo": "el nombre",
+   "contador": "beneficio |en vida",
+   "filas": [
+    "EN",
+    "VIDA"
+   ],
+   "en": [
+    6,
+    "vida"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "cada año",
+   "contador": "casos |al año",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 50,
+     "y": 80,
+     "tam": 22
+    },
+    {
+     "que": "cifra",
+     "contar": true,
+     "valor": 3600000,
+     "prefijo": "",
+     "x": 50,
+     "y": 42,
+     "tam": 13,
+     "en": [
+      8,
+      "3,600,000"
+     ],
+     "hasta": [
+      9,
+      "infartos"
+     ],
+     "etiqueta": "casos al año",
+     "color": "principal"
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "tu recuperación",
+   "contador": "recuperarte |meses",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "ropa": 3,
+     "piel": 2,
+     "etiqueta": "TÚ",
+     "en": [
+      10,
+      "mayoría"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 74,
+     "y": 28,
+     "tam": 28,
+     "en": [
+      11,
+      "meses"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 74,
+     "y": 70,
+     "tam": 26,
+     "etiqueta": "LOS BILES",
+     "en": [
+      12,
+      "biles"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "ojo aquí",
+   "contador": "adelanto |se descuenta",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 34,
+     "cara": "sorprendido",
+     "gorro": "sombrero",
+     "ropa": 1,
+     "piel": 3,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "texto",
+     "texto": "SE DESCUENTA",
+     "color": "principal",
+     "tam": 5,
+     "x": 50,
+     "y": 14,
+     "en": [
+      14,
+      "descuenta"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 58,
+     "tam": 32,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      15,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    16
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "póliza |$250,000",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Tu póliza (ejemplo)",
+     "en": [
+      16,
+      "Digamos"
+     ],
+     "renglones": [
+      {
+       "texto": "Suma asegurada",
+       "valor": "$250,000",
+       "en": [
+        16,
+        "250,000"
+       ]
+      },
+      {
+       "texto": "Adelanto posible",
+       "valor": "25%",
+       "en": [
+        17,
+        "25%"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       17,
+       "25%"
+      ],
+      "texto": "¡ojo!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 24,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "en": [
+      17,
+      "adelanta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    18
+   ],
+   "capitulo": "el adelanto",
+   "contador": "adelanto |$62,500",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "+$62,500",
+    "etiqueta": "el adelanto",
+    "en": [
+     18,
+     "62,500"
+    ]
+   },
+   "cae": {
+    "objeto": "casa",
+    "letrero": "TU CASA",
+    "en": [
+     20,
+     "casa"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "el IUL",
+   "contador": "crece |hasta 10%",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "color": "principal",
+     "tam": 9,
+     "x": 50,
+     "y": 12
+    },
+    {
+     "que": "grafica",
+     "inicio": 1,
+     "final": 3,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "hasta 10% al año",
+     "x": 50,
+     "y": 86,
+     "en": [
+      23,
+      "crece"
+     ],
+     "hasta": [
+      24,
+      "cero"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    25
+   ],
+   "capitulo": "ojo",
+   "contador": "cada póliza |es distinta",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 72,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 4,
+     "piel": 0,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 26,
+     "y": 50,
+     "tam": 30,
+     "etiqueta": "¿CUÁLES?",
+     "en": [
+      25,
+      "enfermedades"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué enfermedades cuentan?",
+     "piensa": true,
+     "cola": 1,
+     "x": 68,
+     "y": 24,
+     "en": [
+      25,
+      "enfermedades"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "las preguntas",
+   "contador": [
+    {
+     "en": [
+      27
+     ],
+     "texto": "pregunta |1 de 4"
+    },
+    {
+     "en": [
+      28
+     ],
+     "texto": "pregunta |2 de 4"
+    },
+    {
+     "en": [
+      29
+     ],
+     "texto": "pregunta |3 de 4"
+    },
+    {
+     "en": [
+      30
+     ],
+     "texto": "pregunta |4 de 4"
+    }
+   ],
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      27,
+      "Uno"
+     ],
+     "items": [
+      {
+       "texto": "¿Qué enfermedades cuentan?",
+       "en": [
+        27,
+        "enfermedades"
+       ]
+      },
+      {
+       "texto": "¿Qué porcentaje adelantan?",
+       "en": [
+        28,
+        "porcentaje"
+       ]
+      },
+      {
+       "texto": "¿Qué papeles pide el doctor?",
+       "en": [
+        29,
+        "papeles"
+       ]
+      },
+      {
+       "texto": "¿Cuánto se descuenta a mi familia?",
+       "en": [
+        30,
+        "descuenta"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    31
+   ],
+   "capitulo": "qué hacer",
+   "contador": "guárdalo |con tu esposa",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 6,
+     "tam": 82,
+     "titulo": "Tu póliza, por escrito",
+     "en": [
+      31,
+      "Pídelo"
+     ],
+     "renglones": [
+      {
+       "texto": "Qué enfermedades cubre",
+       "valor": "Escrito",
+       "en": [
+        31,
+        "Pídelo"
+       ]
+      },
+      {
+       "texto": "Cuánto adelanta",
+       "valor": "Escrito",
+       "en": [
+        31,
+        "escrito"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       31,
+       "escrito"
+      ],
+      "texto": "¡pídelo!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 20,
+     "y": 94,
+     "tam": 24,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      31,
+      "copia"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 80,
+     "y": 94,
+     "tam": 24,
+     "cara": "feliz",
+     "gorro": "pelo",
+     "ropa": 5,
+     "piel": 1,
+     "etiqueta": "TU ESPOSA",
+     "en": [
+      32,
+      "esposa"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 50,
+     "y": 84,
+     "en": [
+      32,
+      "encuentre"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    33
+   ],
+   "capitulo": "da el paso",
+   "contador": "tu familia |protegida",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Link en mi biografía",
+     "x": 28,
+     "y": 45
+    },
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 55,
+     "tam": 30,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      34,
+      "dejo"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "fam",
+     "en": [
+      34,
+      "link"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    37
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    37,
+    "Sígueme"
+   ],
+   "compartir": [
+    38,
+    "compártelo"
+   ]
+  }
+ ]
+}

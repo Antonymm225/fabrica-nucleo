@@ -1,0 +1,76 @@
+{
+ "titulo": "La cuenta congelada",
+ "angulo": "Crees que el dinero de la familia está seguro en el banco, pero si la cuenta está a nombre de quien falta, el banco puede congelarla justo cuando más se necesita, y el seguro de vida con beneficiario nombrado no pasa por ahí.",
+ "explicacion": "Muchas casas pagan todo desde una sola cuenta, a nombre de uno solo. Cuando ese titular muere, el banco puede congelar la cuenta y pedir papeles de la sucesión antes de soltar el dinero. Mientras tanto, la renta, la troca y la comida siguen llegando cada mes. El seguro de vida con beneficiario nombrado es un contrato aparte: le paga directo a la persona que tú escribiste y no depende de lo que haga la cuenta del banco. Las cuentas con beneficiario (POD) o a nombre de los dos ayudan, pero casi nadie las configura.",
+ "datos": [
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Gasto mensual de la casa en el ejemplo hipotético: renta $1,800 + pago de troca $650 + comida, luz y gasolina $1,400",
+   "expresion": "1800+650+1400",
+   "resultado": 3850
+  },
+  {
+   "descripcion": "Cuánto gasta la casa en 3 meses con la cuenta congelada",
+   "expresion": "3850*3",
+   "resultado": 11550
+  },
+  {
+   "descripcion": "Cuántos meses alcanzarían $9,000 de la cuenta si estuviera libre",
+   "expresion": "round(9000/3850,2)",
+   "resultado": 2.34
+  },
+  {
+   "descripcion": "Faltante si la cuenta de $9,000 sigue congelada 3 meses y la casa debe seguir pagando",
+   "expresion": "11550-0",
+   "resultado": 11550
+  },
+  {
+   "descripcion": "Gasto anual de la casa en el ejemplo",
+   "expresion": "3850*12",
+   "resultado": 46200
+  },
+  {
+   "descripcion": "Años de gastos que cubre un seguro de $250,000 (ejemplo hipotético)",
+   "expresion": "round(250000/46200,2)",
+   "resultado": 5.41
+  }
+ ],
+ "consejo": "Revisa a nombre de quién está la cuenta donde pagas todo y pregunta en tu banco por el beneficiario POD o la cuenta conjunta. Después nombra un beneficiario en tu seguro de vida y dile a tu esposa o a tu familia dónde está la póliza. El IUL entra como la salida natural: es un seguro de vida con beneficiario nombrado, que crece hasta 10% al año con piso cero y le paga directo a quien tú escribiste.",
+ "que_no_decir": [
+  "Que el banco siempre congela la cuenta: depende del tipo de cuenta, del banco y del estado.",
+  "Que el seguro paga al instante o en un número fijo de días sin verificar la fuente.",
+  "Que las cuentas conjuntas o POD no sirven: ayudan, y el video no debe atacarlas.",
+  "Cifras de tiempo de sucesión o de pago del seguro sin fuente verificada.",
+  "Que el ejemplo de $3,850 al mes es un dato real: es hipotético.",
+  "Repetir el dato de 20 meses de la corte (FF-104), el funeral de $8,300 o el gasto de $6,440 al mes.",
+  "Cualquier promesa de rendimiento del IUL más allá de 'hasta 10% en un buen año, piso cero'."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "Cuando muere el titular, la cuenta del banco se puede congelar. El seguro de vida no.",
+ "gancho_pedido": "Cuando muere el titular, la cuenta del banco se puede congelar. El seguro de vida no.",
+ "ganchos_recientes": [
+  "Algunos seguros de vida te adelantan dinero / si te diagnostican una enfermedad terminal. / Y casi nadie sabe pedirlo. / Al final te digo las tres cosas",
+  "Lo que sacas del plan del trabajo paga impuestos. / Lo que sacas bien de un IUL, no. / Hay dos formas de sacarlo bien, / y una condición que casi nadie explica.",
+  "10 años de sueldo para tu familia. / Con deudas, son cinco años y medio. / Y hay una resta que casi nadie hace. / Al final te digo qué sumar y qué restar.",
+  "Si un día no puedes bañarte ni vestirte solo, / tu seguro de vida puede adelantarte dinero. / Y no tienes que estar muriéndote. / Hay una regla de dos de seis.",
+  "Esa multa del IRS no es sobre tu dinero. / Es sobre la cuenta donde lo guardas. / Con un IUL, un seguro de vida indexado, / no hay multa por usarlo antes de tiempo.",
+  "Cuatro de cada diez adultos en Estados Unidos / dicen que su seguro de vida no les alcanza. / Y no son solo los que no tienen ninguno. / Al final te digo la pregunta",
+  "Tu seguro de vida no paga solo cuando mueres. / Un infarto, un derrame o un cáncer / pueden activar un adelanto de ese dinero. / Y casi nadie sabe que existe.",
+  "En treinta años pasas por casi ocho patrones. / Y hay un retiro que no depende de ninguno. / Al final te digo las dos preguntas / que le tienes que hacer a tu patrón."
+ ]
+}

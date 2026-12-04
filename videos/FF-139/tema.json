@@ -1,0 +1,114 @@
+{
+ "titulo": "El aporte del patrón que no existe",
+ "angulo": "El 401(k) no es de quien trabaja: es de quien tiene patrón que lo ofrezca. Si cobras por contrato, te quedas sin el plan y también sin el dinero extra que el patrón le pone a quien sí lo tiene.",
+ "explicacion": "Un empleado con 401(k) casi siempre recibe un aporte del patrón además de lo suyo. Ese aporte promedia 4.7% del sueldo, y es dinero que tú no ves. Si cobras por contrato, nadie te lo pone. Tienes que abrir tu propia cuenta y ponerte tú mismo esa cantidad. Un IUL es una forma de hacerlo: lo abres tú solo, sin patrón, y el dinero que juntas crece con interés compuesto, hasta 10% en un buen año y con piso cero en un mal año. Con un sueldo de $50,000, el 4.7% son $2,350 al año. Si empiezas a los 35 y llegas a los 65, con 10% al año eso daría $425,217.05. Ese número es el máximo de un buen escenario, no una promesa.",
+ "datos": [
+  {
+   "dato": "Aporte promedio prometido del patrón (match) en planes 401(k) de Vanguard, como % del sueldo (2025)",
+   "valor": 4.7,
+   "unidad": "%",
+   "fuente": "https://workplace.vanguard.com/content/dam/inst/iig-transformation/has/2026/pdf/HowAmericaSaves2026.pdf"
+  },
+  {
+   "dato": "Mediana del aporte prometido del patrón, como % del sueldo",
+   "valor": 4.0,
+   "unidad": "%",
+   "fuente": "https://workplace.vanguard.com/content/dam/inst/iig-transformation/has/2026/pdf/HowAmericaSaves2026.pdf"
+  },
+  {
+   "dato": "Trabajadores del sector privado con acceso a algún plan de retiro en su trabajo (marzo 2025)",
+   "valor": 72,
+   "unidad": "%",
+   "fuente": "https://www.planadviser.com/bls-tracks-small-changes-in-retirement-benefits-access/"
+  },
+  {
+   "dato": "Trabajadores con acceso a plan de retiro en empresas de menos de 100 empleados (marzo 2025)",
+   "valor": 59,
+   "unidad": "%",
+   "fuente": "https://blsmon1.bls.gov/ebs/home.htm"
+  },
+  {
+   "dato": "Trabajadores con acceso a plan de retiro en empresas de 500 empleados o más (marzo 2025)",
+   "valor": 90,
+   "unidad": "%",
+   "fuente": "https://blsmon1.bls.gov/ebs/home.htm"
+  },
+  {
+   "dato": "Tasa de ahorro total promedio (trabajador más patrón) en planes de Vanguard, % del sueldo (2025)",
+   "valor": 12.1,
+   "unidad": "%",
+   "fuente": "https://workplace.vanguard.com/content/dam/inst/iig-transformation/has/2026/pdf/HowAmericaSaves2026.pdf"
+  },
+  {
+   "dato": "Límite 2026 de aporte como empleado a un Solo 401(k), para quien trabaja por su cuenta y no tiene empleados",
+   "valor": 24500,
+   "unidad": "$",
+   "fuente": "https://www.nerdwallet.com/retirement/learn/what-is-a-solo-401k"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Aporte anual equivalente al 4.7% de un sueldo de $50,000 (lo que un patrón pondría y a ti no te llega)",
+   "expresion": "round(50000*0.047, 2)",
+   "resultado": 2350.0
+  },
+  {
+   "descripcion": "Total que aportas de tu bolsa si empiezas a los 35 y llegas a los 65 (30 años)",
+   "expresion": "round(2350*30, 2)",
+   "resultado": 70500.0
+  },
+  {
+   "descripcion": "Valor a los 65 con 10% al año, aporte de $2,350 al inicio de cada año, 30 años, interés anual",
+   "expresion": "round(2350*(1.10**30-1)/0.10*1.10, 2)",
+   "resultado": 425217.05
+  },
+  {
+   "descripcion": "Crecimiento de interés (valor final menos lo aportado)",
+   "expresion": "round(2350*(1.10**30-1)/0.10*1.10 - 2350*30, 2)",
+   "resultado": 354717.05
+  }
+ ],
+ "consejo": "Si cobras por contrato, nadie va a poner tu retiro por ti. Haz esto: 1) Calcula tu '4.7%': para un ingreso de $50,000 son unos $2,350 al año, o cerca de $196 al mes. 2) Apártalos el mismo día que cobras, antes de gastar. 3) Pon ese dinero en una cuenta que tú abres, sin depender de ningún patrón. Un IUL es una opción; pregunta a un agente con licencia por costos, cargos y el plazo para que funcione bien. 4) Pide también que te expliquen las otras opciones para quien trabaja por su cuenta (Solo 401(k), SEP IRA) y compara. Empieza este mes con lo que puedas.",
+ "que_no_decir": [
+  "No decir que los contratistas no pueden tener 401(k): sí pueden abrir un Solo 401(k) o un SEP IRA si no tienen empleados.",
+  "No decir que el IUL es la única forma ni la mejor para todos.",
+  "No prometer 10% al año ni $425,217: el 10% es el máximo de un buen año, no una tasa fija, y el promedio real casi siempre queda por debajo.",
+  "No decir que el aporte del patrón es de $2,350 para todos: es un ejemplo con el promedio de 4.7% y un sueldo de $50,000, y muchos patrones aportan menos o nada.",
+  "No decir que el IUL es una inversión en la bolsa ni que es 'gratis': es un seguro de vida con costos.",
+  "No repetir la cifra de $60,000, los $8,477.73 de impuestos de contrato, ni la idea de 'nadie ahorra para ti durante 30 años' del video FF-045.",
+  "No decir que no hay riesgo: si dejas de pagar la póliza, puedes perder beneficios."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "Si cobras por contrato, no tienes 401k. Un IUL lo abres tú solo.",
+ "gancho_pedido": "Si cobras por contrato, no tienes 401k. Un IUL lo abres tú solo.",
+ "ganchos_recientes": [
+  "10 años de sueldo para tu familia. / Con deudas, son cinco años y medio. / Y hay una resta que casi nadie hace. / Al final te digo qué sumar y qué restar.",
+  "Si un día no puedes bañarte ni vestirte solo, / tu seguro de vida puede adelantarte dinero. / Y no tienes que estar muriéndote. / Hay una regla de dos de seis.",
+  "Esa multa del IRS no es sobre tu dinero. / Es sobre la cuenta donde lo guardas. / Con un IUL, un seguro de vida indexado, / no hay multa por usarlo antes de tiempo.",
+  "Cuatro de cada diez adultos en Estados Unidos / dicen que su seguro de vida no les alcanza. / Y no son solo los que no tienen ninguno. / Al final te digo la pregunta",
+  "Tu seguro de vida no paga solo cuando mueres. / Un infarto, un derrame o un cáncer / pueden activar un adelanto de ese dinero. / Y casi nadie sabe que existe.",
+  "En treinta años pasas por casi ocho patrones. / Y hay un retiro que no depende de ninguno. / Al final te digo las dos preguntas / que le tienes que hacer a tu patrón.",
+  "Cuando muere el titular de la cuenta, / el banco la puede congelar. / El seguro de vida, no. / Hay una pregunta que le haces a tu banco.",
+  "El seguro médico le paga al hospital. / Pero hay un dinero que te llega a ti. / Y lo gastas en lo que quieras: / la renta, la comida, lo que sea."
+ ]
+}

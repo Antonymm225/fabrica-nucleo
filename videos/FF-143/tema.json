@@ -1,0 +1,72 @@
+{
+ "titulo": "Mamá soltera: quién cría a tus hijos",
+ "angulo": "Para una mamá soltera, el seguro de vida no decide quién cría a sus hijos, y sin testamento lo decide un juez; además, el dinero a nombre de un menor lo maneja el tribunal hasta los 18.",
+ "explicacion": "Si eres mamá soltera y faltas, no hay otro padre que tome la custodia automáticamente. Sin testamento, un juez escoge quién cría a tus hijos, sin preguntarte. Si dejas el seguro de vida a nombre de un menor, la aseguradora no le paga directo: el tribunal puede nombrar a alguien que maneje ese dinero hasta los 18. La salida son dos papeles: un testamento que nombre al tutor, y un seguro de vida con un beneficiario que sea un adulto de confianza o un fideicomiso. Así la persona que cuida a tus hijos tiene el dinero para hacerlo desde el primer mes.",
+ "datos": [
+  {
+   "dato": "Porcentaje de adultos en EE. UU. que no tiene testamento (mínimo; según un bufete de Illinois, verificar con una fuente oficial)",
+   "valor": 50,
+   "unidad": "%",
+   "fuente": "https://estateandprobatelegalgroup.com/what-happens-if-a-single-parent-dies-without-a-will/"
+  },
+  {
+   "dato": "Edad a la que los hijos pueden controlar la herencia (la maneja un tutor del tribunal hasta entonces; según un bufete de Connecticut, varía por estado)",
+   "valor": 18,
+   "unidad": "años",
+   "fuente": "https://www.elizabethroachelaw.com/blog/what-happens-if-you-die-without-a-will-as-a-single-parent"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "EJEMPLO SUPUESTO (no es dato): meses que faltan para que un hijo de 4 años cumpla 18",
+   "expresion": "(18-4)*12",
+   "resultado": 168
+  },
+  {
+   "descripcion": "EJEMPLO SUPUESTO: si el gasto del hogar por hijo y casa fuera $2,800 al mes, lo que se necesita hasta los 18 del hijo de 4 años",
+   "expresion": "2800*168",
+   "resultado": 470400
+  },
+  {
+   "descripcion": "EJEMPLO SUPUESTO: años que faltan para que un hijo de 7 años cumpla 18",
+   "expresion": "18-7",
+   "resultado": 11
+  }
+ ],
+ "consejo": "Haz dos cosas esta semana. Primero, escribe un testamento (o usa un abogado de bajo costo) que nombre a la persona que criaría a tus hijos y a otra de respaldo, y habla con ellas antes. Segundo, ten un seguro de vida cuyo beneficiario sea un adulto de confianza o un fideicomiso, no el nombre de un menor. Tampoco dejes el beneficiario en blanco ni a nombre de un menor sin un plan. El seguro de vida indexado (IUL) crece hasta un 10% al año con piso cero. Se puede escoger una cantidad que cubra los años que le faltan a tu hijo para llegar a 18.",
+ "que_no_decir": [
+  "No prometas que el seguro de vida decide quién cría a los hijos: eso lo decide el juez, guiado por tu testamento.",
+  "No digas que la custodia se pierde siempre ni que el estado se queda con los niños: casi siempre se nombra a un familiar cercano.",
+  "No uses la cifra de $470,400 como dato real: es un ejemplo con un gasto supuesto.",
+  "No afirmes reglas legales como universales: varían por estado (por ejemplo, la edad en que el menor puede opinar).",
+  "No des asesoría legal: recomienda hablar con un abogado de tu estado.",
+  "No hables de proyecciones de ahorro ni de retiro con el IUL."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "Mamá soltera: si tú faltas, ¿quién cría a tus hijos y con qué dinero?",
+ "gancho_pedido": "Mamá soltera: si tú faltas, ¿quién cría a tus hijos y con qué dinero?",
+ "ganchos_recientes": [
+  "Tu seguro de vida no paga solo cuando mueres. / Un infarto, un derrame o un cáncer / pueden activar un adelanto de ese dinero. / Y casi nadie sabe que existe.",
+  "En treinta años pasas por casi ocho patrones. / Y hay un retiro que no depende de ninguno. / Al final te digo las dos preguntas / que le tienes que hacer a tu patrón.",
+  "Cuando muere el titular de la cuenta, / el banco la puede congelar. / El seguro de vida, no. / Hay una pregunta que le haces a tu banco.",
+  "El seguro médico le paga al hospital. / Pero hay un dinero que te llega a ti. / Y lo gastas en lo que quieras: / la renta, la comida, lo que sea.",
+  "Si cobras por contrato, / no tienes plan de retiro con tu patrón. / Y tu compañero recibe un regalo cada año. / Al final te digo cuánto apartar de cada cheque.",
+  "Si te pagan en puro efectivo, / tu viuda con hijos chicos cobra cero. / Al final te digo la página exacta / donde ves si ya juntaste tus créditos.",
+  "El seguro médico le paga al hospital. / Los beneficios en vida te pagan a ti. / Y hay tres palabras en tu seguro de vida / que abren ese dinero.",
+  "El retiro dura veinte o treinta años. / Es un tercio de tu vida adulta. / Al final te digo el sueldo mensual / que te puedes pagar tú mismo."
+ ]
+}

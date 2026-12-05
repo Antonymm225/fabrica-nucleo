@@ -1,0 +1,51 @@
+# FF-144 · Finanzas Familiares · EST-01 · La bancarrota médica es de ingreso
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Porcentaje de bancarrotas ligadas a temas médicos (costos de atención o tiempo sin trabajar), estudio 2019 en American Journal of Public Health = 66.5 % · https://www.cnbc.com/2019/02/11/this-is-the-real-reason-most-americans-file-for-bankruptcy.html
+# Fuente: Familias que van a bancarrota cada año por problemas y cuentas médicas = 530000 familias · https://www.cnbc.com/2019/06/25/medical-debt-not-student-loans-could-force-you-into-bankruptcy.html
+# Fuente: Adultos con deuda por cuentas médicas o dentales (2022) = 41 % · https://www.kff.org/health-costs/kff-health-care-debt-survey/
+# Fuente: De quienes tienen deuda médica, los que recortan comida, ropa y cosas básicas de la casa = 63 % · https://www.techtarget.com/revcyclemanagement/news/366600819/Medical-Debt-Plagues-41-of-Americans-KFF-Survey-Finds
+# Fuente: Caída aproximada de ingresos de adultos menores de 65 años tras una hospitalización, y esa pérdida pesó más que las cuentas médicas = 20 % · https://www.fflw.org/blog/medical-bankruptcy-statistics
+# Fuente: Deuda médica en los reportes de crédito (junio 2021) = 88000000000 $ · https://files.consumerfinance.gov/f/documents/cfpb_medical-debt-burden-in-the-united-states_report_2022-03.pdf
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Las *cuentas médicas* llevan a la bancarrota
+a miles de familias en Estados Unidos.
+Pero el golpe más duro
+no viene en ningún *sobre*.
+Al final te digo el *papel*
+que pides al hospital antes de pagar.
+Se llama la *caída de ingreso*.
+Casi siete de cada *diez* bancarrotas
+tienen un *vínculo médico*.
+Son unas [530,000|quinientas treinta mil] familias al año.
+Pero esa cifra cuenta *dos cosas*:
+lo que cobra el hospital
+y el sueldo que *dejas de cobrar*.
+Y aquí viene lo que *nadie* te dice.
+Si eres menor de [65|sesenta y cinco] y te hospitalizan,
+pierdes cerca del [20%|veinte por ciento] de tus *ingresos*,
+y eso pesa más que las cuentas.
+Digamos que tu sueldo baja *un quinto*.
+En un sueldo de ejemplo, pierdes [$12,000|doce mil dólares] al año.
+Son [$1,000|mil dólares] menos *cada mes*.
+El seguro médico paga al hospital,
+pero no paga tu *renta* ni tu troca.
+Ahora sí, el *papel* que te dije:
+pide la *cuenta detallada* al hospital
+y la solicitud de *ayuda financiera*.
+Y para lo que dejas de cobrar,
+existe el [IUL|a yu el], un *seguro de vida indexado*.
+Si te diagnostican una enfermedad crónica,
+*crítica* o *terminal*, puedes usar parte
+de ese dinero *en vida*
+para cubrir lo que tu sueldo ya no trae.
+Es tuyo, crece *hasta un* [10%|diez por ciento] al año
+y tiene *piso cero*: si el mercado cae,
+no pierde por esa caída.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien no cobra si *no trabaja*.

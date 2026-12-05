@@ -1,0 +1,598 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: aportar $3,000 al año desde joven hasta los 62, con crecimiento de 10% cada año. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 4,
+  "fondo": "rayas",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu retiro",
+   "contador": "retiro |sin sueldo",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 92,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       1,
+       "tercio"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 28,
+     "tam": 28,
+     "en": [
+      0,
+      "retiro"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "1/3",
+     "x": 70,
+     "y": 62,
+     "tam": 12,
+     "color": "principal",
+     "en": [
+      1,
+      "tercio"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "el sueldo",
+   "contador": "te digo |tu sueldo",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 1,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "globo",
+     "texto": "¿Y quién me paga?",
+     "piensa": true,
+     "cola": 1,
+     "x": 28,
+     "y": 24,
+     "en": [
+      2,
+      "sueldo"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 58,
+     "tam": 30,
+     "etiqueta": "TU SUELDO",
+     "en": [
+      3,
+      "pagar"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    4
+   ],
+   "capitulo": "el nombre",
+   "contador": "tu retiro |sin paga",
+   "filas": [
+    "SEGUNDA",
+    "VIDA"
+   ],
+   "en": [
+    4,
+    "segunda"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    5
+   ],
+   "capitulo": "trabajas",
+   "contador": "trabajas |42 años",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "DE LOS 20 A LOS 62",
+     "x": 50,
+     "y": 12,
+     "tam": 5,
+     "color": "tinta"
+    },
+    {
+     "que": "cifra",
+     "texto": "42 AÑOS",
+     "x": 50,
+     "y": 42,
+     "tam": 13,
+     "etiqueta": "con sueldo",
+     "color": "verde",
+     "en": [
+      6,
+      "42"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "feliz",
+     "gorro": "casco",
+     "en": [
+      5,
+      "20"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "sin sueldo",
+   "contador": "retiro |25 años",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 75,
+     "y": 92,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "etiqueta": "A LOS 87",
+     "cambia": {
+      "en": [
+       8,
+       "sin"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 25,
+     "y": 24,
+     "tam": 24,
+     "en": [
+      7,
+      "vives"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "c",
+     "en": [
+      8,
+      "sin"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "25 AÑOS",
+     "x": 28,
+     "y": 58,
+     "tam": 10,
+     "etiqueta": "sin sueldo",
+     "color": "gris",
+     "en": [
+      8,
+      "veinticinco"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "seguro social",
+   "contador": "seguro social |no alcanza",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 28,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 3,
+     "cambia": {
+      "en": [
+       10,
+       "completos"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "id": "b",
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 24,
+     "y": 28,
+     "tam": 26,
+     "etiqueta": "SEGURO SOCIAL",
+     "en": [
+      9,
+      "Seguro"
+     ]
+    },
+    {
+     "id": "h",
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 76,
+     "y": 28,
+     "tam": 26,
+     "etiqueta": "LA RENTA",
+     "en": [
+      10,
+      "paga"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "b",
+     "a": "h",
+     "en": [
+      10,
+      "paga"
+     ],
+     "hasta": [
+      10,
+      "completos"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "NO ALCANZA",
+     "x": 50,
+     "y": 52,
+     "tam": 6,
+     "color": "principal",
+     "en": [
+      10,
+      "completos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    12
+   ],
+   "capitulo": "la salida",
+   "contador": [
+    {
+     "en": [
+      12
+     ],
+     "texto": "paso |1 de 2"
+    },
+    {
+     "en": [
+      14
+     ],
+     "texto": "paso |2 de 2"
+    }
+   ],
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      12
+     ],
+     "items": [
+      {
+       "texto": "Juntar dinero mientras trabajas",
+       "en": [
+        12,
+        "mientras"
+       ]
+      },
+      {
+       "texto": "Un seguro de vida indexado",
+       "en": [
+        14,
+        "seguro"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "en": [
+      13,
+      "Una"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "crece",
+   "contador": "crece |hasta 10%",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "grafica",
+     "x": 50,
+     "y": 88,
+     "inicio": 1000,
+     "final": 20000,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "tu dinero",
+     "en": [
+      15,
+      "tuyo"
+     ],
+     "hasta": [
+      16,
+      "año"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "HASTA 10% AL AÑO",
+     "x": 50,
+     "y": 12,
+     "tam": 5,
+     "color": "verde",
+     "en": [
+      16,
+      "hasta"
+     ],
+     "sale": [
+      17,
+      "pierde"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "x": 50,
+     "y": 12,
+     "tam": 6,
+     "color": "principal",
+     "en": [
+      17,
+      "pierde"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    19
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "aportas |$3,000 al año",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 92,
+     "tam": 32,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 2,
+     "etiqueta": "TÚ JOVEN"
+    },
+    {
+     "que": "cifra",
+     "texto": "$3,000",
+     "x": 68,
+     "y": 48,
+     "tam": 12,
+     "etiqueta": "al año",
+     "color": "principal",
+     "en": [
+      20,
+      "3,000"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "a los 62",
+   "contador": "a los 62 |$660,000",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 76,
+     "y": 92,
+     "tam": 32,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 2,
+     "etiqueta": "TÚ A LOS 62"
+    },
+    {
+     "que": "torre",
+     "x": 28,
+     "y": 95,
+     "tam": 50,
+     "valor": 660000,
+     "max": 660000,
+     "prefijo": "$",
+     "en": [
+      21,
+      "llegar"
+     ],
+     "hasta": [
+      22,
+      "660,000"
+     ],
+     "etiqueta": "para tu retiro"
+    },
+    {
+     "que": "texto",
+     "texto": "DEPENDE DE CUÁNDO EMPIECES",
+     "x": 50,
+     "y": 12,
+     "tam": 4,
+     "color": "gris",
+     "en": [
+      23,
+      "Depende"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    24
+   ],
+   "capitulo": "tu sueldo",
+   "contador": "al mes |$2,200",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "+$2,200",
+    "etiqueta": "al mes",
+    "en": [
+     26,
+     "2,200"
+    ]
+   },
+   "cae": {
+    "objeto": "cartera",
+    "letrero": "SUELDO",
+    "en": [
+     27,
+     "sueldo"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    28
+   ],
+   "capitulo": "tu familia",
+   "contador": "aplica |hoy",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Tu link para aplicar",
+     "x": 27,
+     "y": 45,
+     "en": [
+      28
+     ]
+    },
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 73,
+     "y": 55,
+     "tam": 34,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      28,
+      "aplicar"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "fam",
+     "en": [
+      29,
+      "link"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    32
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    32,
+    "Sígueme"
+   ],
+   "compartir": [
+    33,
+    "compártelo"
+   ]
+  }
+ ]
+}

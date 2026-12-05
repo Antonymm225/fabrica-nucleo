@@ -1,0 +1,726 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: una caída de 20% en tus ingresos por una hospitalización, con un sueldo de $60,000 al año. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 0,
+  "fondo": "liso",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "las cuentas",
+   "contador": "bancarrota |médica",
+   "elementos": [
+    {
+     "que": "persona",
+     "id": "yo",
+     "x": 25,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       2,
+       "golpe"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 80,
+     "y": 48,
+     "tam": 22,
+     "en": [
+      0,
+      "médicas"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 80,
+     "y": 76,
+     "tam": 22,
+     "en": [
+      1,
+      "familias"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Cuál golpe?",
+     "piensa": true,
+     "cola": -1,
+     "x": 30,
+     "y": 16,
+     "en": [
+      2,
+      "golpe"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    4
+   ],
+   "capitulo": "el papel",
+   "contador": "te digo |el papel",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 93,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2
+    },
+    {
+     "que": "texto",
+     "texto": "EL PAPEL",
+     "x": 50,
+     "y": 48,
+     "color": "principal",
+     "tam": 7,
+     "en": [
+      4,
+      "papel"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 75,
+     "y": 22,
+     "tam": 26,
+     "etiqueta": "HOSPITAL",
+     "en": [
+      5,
+      "hospital"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    6
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "CAIDA",
+    "INGRESO"
+   ],
+   "en": [
+    6,
+    "caída"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "las cifras",
+   "contador": "bancarrotas |médicas",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "cifra",
+     "texto": "7 de 10",
+     "x": 50,
+     "y": 20,
+     "tam": 11,
+     "color": "principal",
+     "etiqueta": "bancarrotas",
+     "en": [
+      7,
+      "Casi"
+     ]
+    },
+    {
+     "que": "cifra",
+     "contar": true,
+     "valor": 530000,
+     "prefijo": "",
+     "x": 50,
+     "y": 47,
+     "tam": 11,
+     "color": "tinta",
+     "etiqueta": "familias al año",
+     "en": [
+      9,
+      "530,000"
+     ],
+     "hasta": [
+      9,
+      "familias"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "sorprendido",
+     "gorro": "casco",
+     "ropa": 4,
+     "en": [
+      10,
+      "cifra"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    11
+   ],
+   "capitulo": "dos cosas",
+   "contador": "cuenta |dos cosas",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 28,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 3,
+     "cambia": {
+      "en": [
+       13,
+       "nadie"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 20,
+     "y": 48,
+     "tam": 26,
+     "etiqueta": "LA CUENTA",
+     "en": [
+      11,
+      "hospital"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 80,
+     "y": 48,
+     "tam": 26,
+     "etiqueta": "TU SUELDO",
+     "en": [
+      12,
+      "sueldo"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué más no me dijeron?",
+     "piensa": true,
+     "cola": 1,
+     "x": 50,
+     "y": 18,
+     "en": [
+      13,
+      "nadie"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "lo que pesa",
+   "contador": "ingresos |-20%",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "cifra",
+     "texto": "-20%",
+     "x": 50,
+     "y": 22,
+     "tam": 11,
+     "color": "principal",
+     "etiqueta": "de tus ingresos",
+     "en": [
+      15,
+      "cerca"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 78,
+     "y": 56,
+     "tam": 22,
+     "etiqueta": "TU SUELDO",
+     "en": [
+      16,
+      "pesa"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 22,
+     "y": 56,
+     "tam": 22,
+     "etiqueta": "LAS CUENTAS",
+     "en": [
+      16,
+      "cuentas"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 26,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      17,
+      "Digamos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    18
+   ],
+   "capitulo": "lo que pierdes",
+   "contador": "pierdes |$1,000 al mes",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "-$12,000",
+    "etiqueta": "al año",
+    "en": [
+     18,
+     "12,000"
+    ]
+   },
+   "cae": {
+    "objeto": "casa",
+    "letrero": "LA RENTA",
+    "en": [
+     19,
+     "1,000"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "el seguro",
+   "contador": "seguro |médico",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "objeto",
+     "id": "h",
+     "objeto": "hospital",
+     "x": 22,
+     "y": 30,
+     "tam": 28
+    },
+    {
+     "que": "check",
+     "x": 22,
+     "y": 55,
+     "en": [
+      20,
+      "paga"
+     ]
+    },
+    {
+     "que": "objeto",
+     "id": "c",
+     "objeto": "casa",
+     "x": 78,
+     "y": 28,
+     "tam": 26,
+     "en": [
+      21,
+      "paga"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "c",
+     "en": [
+      21,
+      "renta"
+     ]
+    },
+    {
+     "que": "objeto",
+     "id": "t",
+     "objeto": "troca",
+     "x": 78,
+     "y": 62,
+     "tam": 26,
+     "en": [
+      21,
+      "troca"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "t",
+     "en": [
+      21,
+      "troca"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    22
+   ],
+   "capitulo": "qué hacer",
+   "contador": [
+    {
+     "en": [
+      22
+     ],
+     "texto": "paso |1 de 2"
+    },
+    {
+     "en": [
+      24
+     ],
+     "texto": "paso |2 de 2"
+    }
+   ],
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 12,
+     "en": [
+      22
+     ],
+     "items": [
+      {
+       "texto": "Cuenta detallada del hospital",
+       "en": [
+        23,
+        "detallada"
+       ]
+      },
+      {
+       "texto": "Solicitud de ayuda financiera",
+       "en": [
+        24,
+        "ayuda"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 26,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "en": [
+      22,
+      "Ahora"
+     ],
+     "cambia": {
+      "en": [
+       25,
+       "dejas"
+      ],
+      "cara": "preocupado"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    26
+   ],
+   "capitulo": "tu salida",
+   "contador": "beneficios |en vida",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "x": 50,
+     "y": 12,
+     "color": "principal",
+     "tam": 8,
+     "en": [
+      26,
+      "IUL"
+     ]
+    },
+    {
+     "que": "persona",
+     "id": "p",
+     "x": 22,
+     "y": 94,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      27,
+      "Si"
+     ],
+     "cambia": {
+      "en": [
+       29,
+       "vida"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 76,
+     "y": 40,
+     "tam": 28,
+     "en": [
+      27,
+      "enfermedad"
+     ]
+    },
+    {
+     "que": "objeto",
+     "id": "c",
+     "objeto": "cartera",
+     "x": 76,
+     "y": 72,
+     "tam": 24,
+     "etiqueta": "TU DINERO",
+     "en": [
+      29,
+      "dinero"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "c",
+     "a": "p",
+     "en": [
+      29,
+      "dinero"
+     ],
+     "hasta": [
+      29,
+      "vida"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "tu dinero",
+   "contador": "crece |hasta 10%",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "grafica",
+     "x": 50,
+     "y": 88,
+     "inicio": 20,
+     "final": 100,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON EL TIEMPO",
+     "etiqueta": "hasta 10% al año",
+     "en": [
+      30,
+      "para"
+     ],
+     "hasta": [
+      31,
+      "año"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "el piso",
+   "contador": "piso |cero",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "id": "w",
+     "objeto": "cartera",
+     "x": 24,
+     "y": 30,
+     "tam": 24,
+     "etiqueta": "TU DINERO",
+     "en": [
+      32,
+      "tiene"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "PISO CERO",
+     "color": "verde",
+     "x": 24,
+     "y": 30,
+     "en": [
+      32,
+      "piso"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 84,
+     "y": 55,
+     "tam": 14,
+     "en": [
+      33,
+      "pierde"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "ropa": 1,
+     "en": [
+      33,
+      "caída"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    34
+   ],
+   "capitulo": "aplica",
+   "contador": "link |biografía",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "celular",
+     "id": "cel",
+     "modo": "mensaje",
+     "texto": "Aquí está tu link",
+     "x": 25,
+     "y": 44
+    },
+    {
+     "que": "objeto",
+     "id": "fam",
+     "objeto": "familia",
+     "x": 76,
+     "y": 44,
+     "tam": 28,
+     "en": [
+      35,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "fam",
+     "en": [
+      35,
+      "link"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "ASESOR CERTIFICADO",
+     "x": 50,
+     "y": 82,
+     "color": "tinta",
+     "tam": 4.5,
+     "en": [
+      36,
+      "asesor"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 88,
+     "y": 92,
+     "tam": 10,
+     "en": [
+      37,
+      "opción"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    38
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    38,
+    "Sígueme"
+   ],
+   "compartir": [
+    39,
+    "compártelo"
+   ]
+  }
+ ]
+}

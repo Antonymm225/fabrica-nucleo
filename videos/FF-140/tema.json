@@ -1,0 +1,150 @@
+{
+ "titulo": "Seis créditos para tu viuda",
+ "angulo": "Tu viuda con hijos chicos sí puede cobrar del Seguro Social, pero solo si tu trabajo quedó reportado. Con puro efectivo sin reportar, la cuenta da cero.",
+ "explicacion": "Si faltas, tu esposa o esposo que cuida a tus hijos menores de 16 puede cobrar el 75% de tu beneficio. Tus hijos menores de 18 también cobran el 75% cada uno. Esto no es automático: depende de que tú tengas créditos de trabajo reportado. Si eres joven, a veces bastan 6 créditos en los últimos 3 años. Un crédito en 2025 se gana con $1,810 reportados, y si te pagan en efectivo sin reporte, esos créditos no existen.",
+ "datos": [
+  {
+   "dato": "Porcentaje de tu beneficio que cobra el cónyuge que cuida a un hijo menor de 16",
+   "valor": 75,
+   "unidad": "%",
+   "fuente": "https://www.open.ssa.gov/benefits/survivors/ifyou.html"
+  },
+  {
+   "dato": "Porcentaje de tu beneficio que cobra cada hijo menor de 18 (o 19 si sigue en la escuela)",
+   "valor": 75,
+   "unidad": "%",
+   "fuente": "https://www-origin.ssa.gov/benefits/survivors/ifyou.html"
+  },
+  {
+   "dato": "Créditos de trabajo en los últimos 3 años que pueden bastar para que cobren el cónyuge con hijos y los hijos",
+   "valor": 6,
+   "unidad": "créditos",
+   "fuente": "https://www.open.ssa.gov/benefits/survivors/ifyou.html"
+  },
+  {
+   "dato": "Ingreso reportado para ganar 1 crédito en 2025",
+   "valor": 1810,
+   "unidad": "$",
+   "fuente": "https://www.ssa.gov/policy/docs/chartbooks/fast_facts/2025/fast_facts25.html"
+  },
+  {
+   "dato": "Máximo de créditos que se ganan por año",
+   "valor": 4,
+   "unidad": "créditos",
+   "fuente": "https://www.ssa.gov/policy/docs/chartbooks/fast_facts/2025/fast_facts25.html"
+  },
+  {
+   "dato": "Beneficio familiar mensual promedio de madre o padre viudo con hijos (SSA, estadísticas 2025)",
+   "valor": 3275.47,
+   "unidad": "$",
+   "fuente": "https://www.ssa.gov/policy/docs/statcomps/supplement/2025/5h.html"
+  },
+  {
+   "dato": "Tope de lo que puede cobrar toda la familia sobre tu récord, aproximadamente (mínimo)",
+   "valor": 150,
+   "unidad": "%",
+   "fuente": "https://www.ssa.gov/faqs/en/questions/KA-02107.html"
+  },
+  {
+   "dato": "Tope de lo que puede cobrar toda la familia sobre tu récord, aproximadamente (máximo)",
+   "valor": 180,
+   "unidad": "%",
+   "fuente": "https://www.ssa.gov/faqs/en/questions/KA-02107.html"
+  },
+  {
+   "dato": "Máximo de créditos que se exigen para cualquier beneficio (10 años de trabajo)",
+   "valor": 40,
+   "unidad": "créditos",
+   "fuente": "https://www.open.ssa.gov/benefits/survivors/ifyou.html"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Ingreso reportado total en 3 años para juntar 6 créditos en 2025",
+   "expresion": "6*1810",
+   "resultado": 10860
+  },
+  {
+   "descripcion": "Ingreso reportado por año, en promedio, para juntar esos 6 créditos en 3 años",
+   "expresion": "round(6*1810/3, 2)",
+   "resultado": 3620
+  },
+  {
+   "descripcion": "Ingreso reportado en un año para ganar los 4 créditos",
+   "expresion": "4*1810",
+   "resultado": 7240
+  },
+  {
+   "descripcion": "Beneficio familiar promedio al año de una viuda o viudo con hijos",
+   "expresion": "round(3275.47*12, 2)",
+   "resultado": 39305.64
+  },
+  {
+   "descripcion": "Lo que recibe la familia en 5 años con ese promedio",
+   "expresion": "round(3275.47*12*5, 2)",
+   "resultado": 196528.2
+  },
+  {
+   "descripcion": "Lo que recibe la familia si no hay créditos reportados (efectivo sin reporte)",
+   "expresion": "0*3275.47*12",
+   "resultado": 0
+  },
+  {
+   "descripcion": "Ejemplo: tu beneficio base de $2,000 al mes, lo que cobra tu cónyuge con hijo chico (75%)",
+   "expresion": "2000*0.75",
+   "resultado": 1500
+  },
+  {
+   "descripcion": "Ejemplo: lo que cobra cada hijo menor de 18 con base de $2,000 (75%)",
+   "expresion": "2000*0.75",
+   "resultado": 1500
+  },
+  {
+   "descripcion": "Ejemplo: tope familiar mínimo (150%) con base de $2,000, lo que limita la suma de todos",
+   "expresion": "2000*1.5",
+   "resultado": 3000
+  },
+  {
+   "descripcion": "Ejemplo: tope familiar máximo (180%) con base de $2,000",
+   "expresion": "2000*1.8",
+   "resultado": 3600
+  }
+ ],
+ "consejo": "Entra a ssa.gov/myaccount, abre tu cuenta y revisa tu historial de ganancias y tus créditos. Confirma que tus últimos 3 años estén reportados (6 créditos, unos $10,860 en 2025). Si trabajas por contrato, declara todo tu ingreso: es lo que se reporta al Seguro Social. Si te pagan en efectivo sin reporte, pide que te reporten o declara tú ese ingreso. Luego pregúntate cuánto falta para cubrir los gastos de la casa más allá de lo que paga el Seguro Social, y ahí es donde entra el seguro de vida indexado (IUL), que paga aunque no tengas créditos.",
+ "que_no_decir": [
+  "No prometas que el Seguro Social le pagará a tu familia una cantidad fija: el monto depende de tu historial de ganancias.",
+  "No digas que 6 créditos sirven para todos: depende de la edad a la que falte el trabajador. A mayor edad, hacen falta más créditos (hasta 40).",
+  "No digas que el cónyuge cobra para siempre: con hijos, ese beneficio es hasta que el menor cumple 16, y hay un tope familiar de 150% a 180%.",
+  "No presentes el promedio de $3,275.47 como lo que cobrará tu familia: es un promedio de todos los casos.",
+  "No des a entender que no hay riesgo si hay efectivo: sin reportar no se juntan créditos.",
+  "No digas que el IUL reemplaza al Seguro Social ni prometas cifras de crecimiento o de ahorro en este video.",
+  "No des consejo migratorio ni fiscal personalizado."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "Tu viuda con hijos chicos puede recibir del Seguro Social, pero solo si tú juntaste los créditos.",
+ "gancho_pedido": "Tu viuda con hijos chicos puede recibir del Seguro Social, pero solo si tú juntaste los créditos.",
+ "ganchos_recientes": [
+  "Si un día no puedes bañarte ni vestirte solo, / tu seguro de vida puede adelantarte dinero. / Y no tienes que estar muriéndote. / Hay una regla de dos de seis.",
+  "Esa multa del IRS no es sobre tu dinero. / Es sobre la cuenta donde lo guardas. / Con un IUL, un seguro de vida indexado, / no hay multa por usarlo antes de tiempo.",
+  "Cuatro de cada diez adultos en Estados Unidos / dicen que su seguro de vida no les alcanza. / Y no son solo los que no tienen ninguno. / Al final te digo la pregunta",
+  "Tu seguro de vida no paga solo cuando mueres. / Un infarto, un derrame o un cáncer / pueden activar un adelanto de ese dinero. / Y casi nadie sabe que existe.",
+  "En treinta años pasas por casi ocho patrones. / Y hay un retiro que no depende de ninguno. / Al final te digo las dos preguntas / que le tienes que hacer a tu patrón.",
+  "Cuando muere el titular de la cuenta, / el banco la puede congelar. / El seguro de vida, no. / Hay una pregunta que le haces a tu banco.",
+  "El seguro médico le paga al hospital. / Pero hay un dinero que te llega a ti. / Y lo gastas en lo que quieras: / la renta, la comida, lo que sea.",
+  "Si cobras por contrato, / no tienes plan de retiro con tu patrón. / Y tu compañero recibe un regalo cada año. / Al final te digo cuánto apartar de cada cheque."
+ ]
+}

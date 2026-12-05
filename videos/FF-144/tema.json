@@ -1,0 +1,102 @@
+{
+ "titulo": "La bancarrota médica es de ingreso",
+ "angulo": "Casi todos creen que la bancarrota médica es por la cuenta del hospital, pero en la cifra famosa de 66.5% también cuenta el sueldo que dejas de cobrar mientras no puedes trabajar.",
+ "explicacion": "Un estudio de 2019 ligó 66.5% de las bancarrotas en Estados Unidos a temas médicos, unas 530,000 familias al año. Esa cifra cuenta el costo de la atención y también el tiempo sin trabajar. Otra investigación encontró que los adultos hospitalizados menores de 65 pierden cerca de 20% de sus ingresos en los años siguientes, y que esa pérdida pesa más que las cuentas. Si ganas $60,000, esa caída son unos $12,000 al año, o $1,000 al mes que dejan de llegar. La casa sigue gastando igual, y por eso 63% de quienes tienen deuda médica recorta hasta la comida.",
+ "datos": [
+  {
+   "dato": "Porcentaje de bancarrotas ligadas a temas médicos (costos de atención o tiempo sin trabajar), estudio 2019 en American Journal of Public Health",
+   "valor": 66.5,
+   "unidad": "%",
+   "fuente": "https://www.cnbc.com/2019/02/11/this-is-the-real-reason-most-americans-file-for-bankruptcy.html"
+  },
+  {
+   "dato": "Familias que van a bancarrota cada año por problemas y cuentas médicas",
+   "valor": 530000,
+   "unidad": "familias",
+   "fuente": "https://www.cnbc.com/2019/06/25/medical-debt-not-student-loans-could-force-you-into-bankruptcy.html"
+  },
+  {
+   "dato": "Adultos con deuda por cuentas médicas o dentales (2022)",
+   "valor": 41,
+   "unidad": "%",
+   "fuente": "https://www.kff.org/health-costs/kff-health-care-debt-survey/"
+  },
+  {
+   "dato": "De quienes tienen deuda médica, los que recortan comida, ropa y cosas básicas de la casa",
+   "valor": 63,
+   "unidad": "%",
+   "fuente": "https://www.techtarget.com/revcyclemanagement/news/366600819/Medical-Debt-Plagues-41-of-Americans-KFF-Survey-Finds"
+  },
+  {
+   "dato": "Caída aproximada de ingresos de adultos menores de 65 años tras una hospitalización, y esa pérdida pesó más que las cuentas médicas",
+   "valor": 20,
+   "unidad": "%",
+   "fuente": "https://www.fflw.org/blog/medical-bankruptcy-statistics"
+  },
+  {
+   "dato": "Deuda médica en los reportes de crédito (junio 2021)",
+   "valor": 88000000000,
+   "unidad": "$",
+   "fuente": "https://files.consumerfinance.gov/f/documents/cfpb_medical-debt-burden-in-the-united-states_report_2022-03.pdf"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Ingreso anual que se pierde con una caída de 20% si ganas $60,000 (ejemplo hipotético)",
+   "expresion": "60000*0.20",
+   "resultado": 12000.0
+  },
+  {
+   "descripcion": "Lo que deja de llegar a tu casa cada mes con esa caída",
+   "expresion": "60000*0.20/12",
+   "resultado": 1000.0
+  },
+  {
+   "descripcion": "Lo que dejan de entrar en 6 meses con esa caída",
+   "expresion": "60000*0.20/12*6",
+   "resultado": 6000.0
+  },
+  {
+   "descripcion": "Cuántas de cada 10 bancarrotas tienen un vínculo médico (66.5%)",
+   "expresion": "round(66.5/10, 2)",
+   "resultado": 6.65
+  }
+ ],
+ "consejo": "Antes de que pase algo, pregúntate de dónde saldría el dinero de la casa si dejas de cobrar. El seguro médico paga al hospital, pero no paga tu renta ni tu troca. Un seguro de vida indexado (IUL) con beneficios en vida te deja usar parte del dinero si te diagnostican una enfermedad crónica, crítica o terminal. Pregunta cómo define la póliza cada enfermedad y qué parte puedes adelantar. Si ya te llegó una cuenta del hospital, pide el detalle y la ayuda financiera.",
+ "que_no_decir": [
+  "Que 66.5% de las bancarrotas son solo por la cuenta del hospital: la cifra incluye el sueldo perdido por no trabajar.",
+  "Que el seguro médico no sirve o que no cubre nada.",
+  "Que el IUL paga siempre ante cualquier diagnóstico: depende de la póliza y de cómo defina la enfermedad.",
+  "Que la bancarrota se evita con un IUL o que es una promesa de que no pasará.",
+  "Presentar los $60,000 y la caída de 20% como cifra real de todos: es un ejemplo, y el promedio de ingresos perdidos varía.",
+  "Usar las cifras de ahorro, retiro o cuánto se junta en el IUL.",
+  "Repetir el dato de dejar la comida (63%) como si fuera de todos los hispanos: es de quienes ya tienen deuda médica."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "Las cuentas médicas son de las primeras causas de bancarrota en este país.",
+ "gancho_pedido": "Las cuentas médicas son de las primeras causas de bancarrota en este país.",
+ "ganchos_recientes": [
+  "En treinta años pasas por casi ocho patrones. / Y hay un retiro que no depende de ninguno. / Al final te digo las dos preguntas / que le tienes que hacer a tu patrón.",
+  "Cuando muere el titular de la cuenta, / el banco la puede congelar. / El seguro de vida, no. / Hay una pregunta que le haces a tu banco.",
+  "El seguro médico le paga al hospital. / Pero hay un dinero que te llega a ti. / Y lo gastas en lo que quieras: / la renta, la comida, lo que sea.",
+  "Si cobras por contrato, / no tienes plan de retiro con tu patrón. / Y tu compañero recibe un regalo cada año. / Al final te digo cuánto apartar de cada cheque.",
+  "Si te pagan en puro efectivo, / tu viuda con hijos chicos cobra cero. / Al final te digo la página exacta / donde ves si ya juntaste tus créditos.",
+  "El seguro médico le paga al hospital. / Los beneficios en vida te pagan a ti. / Y hay tres palabras en tu seguro de vida / que abren ese dinero.",
+  "El retiro dura veinte o treinta años. / Es un tercio de tu vida adulta. / Al final te digo el sueldo mensual / que te puedes pagar tú mismo.",
+  "Mamá soltera, si mañana faltas, / ¿quién cría a tus hijos? / No lo decide tu seguro de vida. / Lo decide un juez, sin preguntarte."
+ ]
+}

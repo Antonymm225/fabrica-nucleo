@@ -1,0 +1,52 @@
+# FF-141 · Finanzas Familiares · EST-01 · El cheque que sí llega a tu casa
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Gasto promedio de un hogar en EE.UU. en 2023 (por mes, aprox.) = 6440 $ · https://fraser.stlouisfed.org/files/docs/publications/bls/reports/consumer_expenditures2023.pdf
+# Fuente: Gasto promedio anual de un hogar en EE.UU. en 2023 (BLS) = 77280 $ · https://fraser.stlouisfed.org/files/docs/publications/bls/reports/consumer_expenditures2023.pdf
+# Fuente: Adultos con alguna deuda por cuentas médicas o dentales = 41 % · https://www.kff.org/health-costs/kff-health-care-debt-survey/
+# Fuente: Adultos con deuda médica que recortaron gasto en comida, ropa y básicos (aprox. 6 de cada 10) = 60 % · https://www.kff.org/health-costs/kff-health-care-debt-survey/
+# Fuente: Asegurados con problemas para pagar cuentas médicas que recortaron comida, ropa o artículos del hogar (encuesta KFF/NYT, 2016) = 75 % · https://www.kff.org/health-costs/the-burden-of-medical-debt-results-from-the-kaiser-family-foundationnew-york-times-medical-bills-survey/
+# Fuente: Asegurados con problemas de cuentas médicas que gastaron todos o casi todos sus ahorros (encuesta KFF/NYT, 2016) = 63 % · https://www.kff.org/health-costs/the-burden-of-medical-debt-results-from-the-kaiser-family-foundationnew-york-times-medical-bills-survey/
+# Fuente: Adultos con seguro privado que usarían tarjeta de crédito para un gasto inesperado de $400 = 16 % · https://www.healthsystemtracker.org/brief/the-burden-of-medical-debt-in-the-united-states/
+# Fuente: El IRS excluye del ingreso lo pagado en vida por un seguro de vida si la persona tiene enfermedad terminal o crónica (Pub. 525, con sus límites) = 1 regla (1 = aplica) · https://www.irs.gov/pub/irs-pdf/p525.pdf
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+El seguro médico le paga al *hospital*.
+Los *beneficios en vida* te pagan a ti.
+Y hay *tres palabras* en tu seguro de vida
+que abren ese dinero.
+Al final te las digo.
+Se llama *beneficios en vida*.
+Te enfermas y no puedes *trabajar*.
+El seguro médico paga al doctor.
+Pero a tu *casa* no llega ni un centavo.
+Y la *renta* llega igual el primero.
+En un hogar promedio de Estados Unidos,
+los gastos son unos [$6,440|seis mil cuatrocientos cuarenta] al *mes*.
+En *tres meses* sin cobrar,
+son [$19,320|diecinueve mil trescientos veinte] de *tu bolsillo*.
+Y esto es lo que *nadie te dice*.
+Entre quienes deben cuentas médicas,
+seis de cada diez *recortan la comida*
+de su familia.
+Con un [IUL|a yu el], un *seguro de vida indexado*,
+puedes usar parte del beneficio *en vida*
+si te diagnostican una enfermedad *grave*.
+Ese dinero te llega *a ti*,
+no al hospital, y lo usas en *tu casa*.
+Tu [IUL|a yu el] es *tuyo* y puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde*
+por esa caída. Tiene *piso cero*.
+Ojo: lo que adelantas *reduce*
+lo que recibe tu familia al final.
+Ahora sí, las *tres palabras*:
+*crónica*, *crítica* o *terminal*.
+Búscalas en tu seguro de vida,
+y pide todo *por escrito*.
+Comenta la palabra [IUL|a yu el]
+y te mando el *link*.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien no cobra si *se enferma*.

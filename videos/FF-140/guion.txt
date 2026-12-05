@@ -1,0 +1,55 @@
+# FF-140 · Finanzas Familiares · EST-01 · Seis créditos para tu viuda
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Porcentaje de tu beneficio que cobra el cónyuge que cuida a un hijo menor de 16 = 75 % · https://www.open.ssa.gov/benefits/survivors/ifyou.html
+# Fuente: Porcentaje de tu beneficio que cobra cada hijo menor de 18 (o 19 si sigue en la escuela) = 75 % · https://www-origin.ssa.gov/benefits/survivors/ifyou.html
+# Fuente: Créditos de trabajo en los últimos 3 años que pueden bastar para que cobren el cónyuge con hijos y los hijos = 6 créditos · https://www.open.ssa.gov/benefits/survivors/ifyou.html
+# Fuente: Ingreso reportado para ganar 1 crédito en 2025 = 1810 $ · https://www.ssa.gov/policy/docs/chartbooks/fast_facts/2025/fast_facts25.html
+# Fuente: Máximo de créditos que se ganan por año = 4 créditos · https://www.ssa.gov/policy/docs/chartbooks/fast_facts/2025/fast_facts25.html
+# Fuente: Beneficio familiar mensual promedio de madre o padre viudo con hijos (SSA, estadísticas 2025) = 3275.47 $ · https://www.ssa.gov/policy/docs/statcomps/supplement/2025/5h.html
+# Fuente: Tope de lo que puede cobrar toda la familia sobre tu récord, aproximadamente (mínimo) = 150 % · https://www.ssa.gov/faqs/en/questions/KA-02107.html
+# Fuente: Tope de lo que puede cobrar toda la familia sobre tu récord, aproximadamente (máximo) = 180 % · https://www.ssa.gov/faqs/en/questions/KA-02107.html
+# Fuente: Máximo de créditos que se exigen para cualquier beneficio (10 años de trabajo) = 40 créditos · https://www.open.ssa.gov/benefits/survivors/ifyou.html
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Si te pagan en *puro efectivo*,
+tu viuda con hijos chicos cobra *cero*.
+Al final te digo la *página* exacta
+donde ves si ya juntaste tus *créditos*.
+Se llama *créditos de trabajo*.
+En Estados Unidos, el *Seguro Social*
+paga según el trabajo *reportado*.
+Si faltas, tu esposa o esposo
+con hijos chicos cobra el [75%|setenta y cinco por ciento] de tu *beneficio*.
+Y cada hijo también cobra el [75%|setenta y cinco por ciento].
+Pero aquí viene lo que *nadie* te dice:
+No es *automático*: depende de tus *créditos*.
+Un *crédito* se gana con [$1,810|mil ochocientos diez] reportados.
+Si eres joven, a veces bastan [6|seis]
+créditos en los últimos [3|tres] *años*.
+Son [$10,860|diez mil ochocientos sesenta] reportados en total.
+Si te pagan en efectivo sin reporte,
+esos créditos *no existen*.
+En promedio, una familia viuda con hijos
+recibe unos [$3,275|tres mil doscientos setenta y cinco] al *mes*.
+Sin créditos, la cuenta da *cero*.
+Ahora sí: entra a [ssa.gov/myaccount|ese ese a punto gov diagonal mai acaunt].
+Confirma que tus últimos [3|tres] años
+estén *reportados*.
+Si trabajas por contrato, declara *todo*.
+Si te pagan en efectivo, pide que te *reporten*.
+Pero aun así, falta para la *renta*.
+Para eso existe el [IUL|a yu el],
+un *seguro de vida indexado*.
+Paga a tu familia si tú *faltas*,
+aunque no tengas créditos de trabajo.
+Es tuyo y puede crecer,
+*hasta un* [10%|diez por ciento] al año,
+con *piso cero*: si el mercado cae,
+*no pierde* por esa caída.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien cobra en *efectivo*.

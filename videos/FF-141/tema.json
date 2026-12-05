@@ -1,0 +1,119 @@
+{
+ "titulo": "El cheque que sí llega a tu casa",
+ "angulo": "Tu seguro médico paga la cuenta del hospital, pero ningún centavo llega a tu casa; y aun con seguro, la mayoría de los que tienen problemas con cuentas médicas recorta la comida de su familia.",
+ "explicacion": "El seguro médico le paga al hospital y al doctor. No te paga a ti ni a tu casa. Mientras no trabajas, la renta, la troca y la comida siguen llegando: unos $6,440 al mes en un hogar promedio. Por eso, aun con seguro, muchos recortan comida y ropa o se acaban sus ahorros para pagar las cuentas médicas. Algunos seguros de vida (como el IUL) permiten usar parte del beneficio en vida si te diagnostican una enfermedad crónica, crítica o terminal. Ese dinero te llega a ti, y el IRS dice que lo pagado por enfermedad terminal o crónica puede quedar fuera de tu ingreso gravable, según las reglas.",
+ "datos": [
+  {
+   "dato": "Gasto promedio de un hogar en EE.UU. en 2023 (por mes, aprox.)",
+   "valor": 6440,
+   "unidad": "$",
+   "fuente": "https://fraser.stlouisfed.org/files/docs/publications/bls/reports/consumer_expenditures2023.pdf"
+  },
+  {
+   "dato": "Gasto promedio anual de un hogar en EE.UU. en 2023 (BLS)",
+   "valor": 77280,
+   "unidad": "$",
+   "fuente": "https://fraser.stlouisfed.org/files/docs/publications/bls/reports/consumer_expenditures2023.pdf"
+  },
+  {
+   "dato": "Adultos con alguna deuda por cuentas médicas o dentales",
+   "valor": 41,
+   "unidad": "%",
+   "fuente": "https://www.kff.org/health-costs/kff-health-care-debt-survey/"
+  },
+  {
+   "dato": "Adultos con deuda médica que recortaron gasto en comida, ropa y básicos (aprox. 6 de cada 10)",
+   "valor": 60,
+   "unidad": "%",
+   "fuente": "https://www.kff.org/health-costs/kff-health-care-debt-survey/"
+  },
+  {
+   "dato": "Asegurados con problemas para pagar cuentas médicas que recortaron comida, ropa o artículos del hogar (encuesta KFF/NYT, 2016)",
+   "valor": 75,
+   "unidad": "%",
+   "fuente": "https://www.kff.org/health-costs/the-burden-of-medical-debt-results-from-the-kaiser-family-foundationnew-york-times-medical-bills-survey/"
+  },
+  {
+   "dato": "Asegurados con problemas de cuentas médicas que gastaron todos o casi todos sus ahorros (encuesta KFF/NYT, 2016)",
+   "valor": 63,
+   "unidad": "%",
+   "fuente": "https://www.kff.org/health-costs/the-burden-of-medical-debt-results-from-the-kaiser-family-foundationnew-york-times-medical-bills-survey/"
+  },
+  {
+   "dato": "Adultos con seguro privado que usarían tarjeta de crédito para un gasto inesperado de $400",
+   "valor": 16,
+   "unidad": "%",
+   "fuente": "https://www.healthsystemtracker.org/brief/the-burden-of-medical-debt-in-the-united-states/"
+  },
+  {
+   "dato": "El IRS excluye del ingreso lo pagado en vida por un seguro de vida si la persona tiene enfermedad terminal o crónica (Pub. 525, con sus límites)",
+   "valor": 1,
+   "unidad": "regla (1 = aplica)",
+   "fuente": "https://www.irs.gov/pub/irs-pdf/p525.pdf"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Gasto de la casa en 3 meses sin cobrar (a $6,440 al mes)",
+   "expresion": "6440*3",
+   "resultado": 19320
+  },
+  {
+   "descripcion": "Gasto de la casa en 6 meses sin cobrar",
+   "expresion": "6440*6",
+   "resultado": 38640
+  },
+  {
+   "descripcion": "Gasto de la casa en un año",
+   "expresion": "6440*12",
+   "resultado": 77280
+  },
+  {
+   "descripcion": "Ejemplo hipotético: meses de gastos que cubriría un adelanto de $50,000 (no es cifra de ninguna póliza real)",
+   "expresion": "round(50000/6440,2)",
+   "resultado": 7.76
+  },
+  {
+   "descripcion": "Adultos con deuda médica: aproximadamente cuántos de cada 10",
+   "expresion": "round(41/10,1)",
+   "resultado": 4.1
+  }
+ ],
+ "consejo": "Pregunta a un agente con licencia si tu póliza de vida tiene beneficios en vida (enfermedad crónica, crítica o terminal), qué enfermedades cubre, cuánto puedes adelantar y qué reglas pide. Pide todo por escrito. Primero suma lo que gasta tu casa en un mes (renta, troca, comida, luz) y piensa cuántos meses cubriría ese dinero. Un adelanto reduce lo que recibe tu familia al final.",
+ "que_no_decir": [
+  "No prometas que el IUL paga siempre o que cubre cualquier enfermedad: depende de la póliza y de cómo defina cada condición.",
+  "No digas que el seguro médico no sirve: sí paga al hospital, y es necesario.",
+  "No digas que el dinero está libre de impuestos sin aclarar que aplica a enfermedad terminal o crónica, con límites y reglas del IRS.",
+  "No des cifras de cuánto se junta en el IUL ni de retiro en este video.",
+  "No uses el ejemplo de $50,000 como si fuera un monto garantizado.",
+  "No presentes la cifra de 75% de 2016 como si fuera de hoy, ni como si fuera de hispanos u oficios en particular.",
+  "No digas que el adelanto no cuesta nada: reduce el beneficio que recibe tu familia."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "comenta",
+ "idea": "El seguro médico le paga al hospital. Los beneficios en vida te pagan a ti.",
+ "gancho_pedido": "El seguro médico le paga al hospital. Los beneficios en vida te pagan a ti.",
+ "ganchos_recientes": [
+  "Esa multa del IRS no es sobre tu dinero. / Es sobre la cuenta donde lo guardas. / Con un IUL, un seguro de vida indexado, / no hay multa por usarlo antes de tiempo.",
+  "Cuatro de cada diez adultos en Estados Unidos / dicen que su seguro de vida no les alcanza. / Y no son solo los que no tienen ninguno. / Al final te digo la pregunta",
+  "Tu seguro de vida no paga solo cuando mueres. / Un infarto, un derrame o un cáncer / pueden activar un adelanto de ese dinero. / Y casi nadie sabe que existe.",
+  "En treinta años pasas por casi ocho patrones. / Y hay un retiro que no depende de ninguno. / Al final te digo las dos preguntas / que le tienes que hacer a tu patrón.",
+  "Cuando muere el titular de la cuenta, / el banco la puede congelar. / El seguro de vida, no. / Hay una pregunta que le haces a tu banco.",
+  "El seguro médico le paga al hospital. / Pero hay un dinero que te llega a ti. / Y lo gastas en lo que quieras: / la renta, la comida, lo que sea.",
+  "Si cobras por contrato, / no tienes plan de retiro con tu patrón. / Y tu compañero recibe un regalo cada año. / Al final te digo cuánto apartar de cada cheque.",
+  "Si te pagan en puro efectivo, / tu viuda con hijos chicos cobra cero. / Al final te digo la página exacta / donde ves si ya juntaste tus créditos."
+ ]
+}

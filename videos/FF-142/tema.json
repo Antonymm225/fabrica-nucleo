@@ -1,0 +1,137 @@
+{
+ "titulo": "El retiro es un tercio de tu vida adulta",
+ "angulo": "Todos planean los años de trabajar, pero casi nadie planea los 20 o 25 años siguientes. Es como una segunda vida adulta en la que nadie te paga.",
+ "explicacion": "Los estadounidenses dicen que se retiran en promedio a los 62 años (Gallup). Un hispano que llega a los 65 vive todavía unos 20 años más si es hombre y unos 23 si es mujer. Si trabajas de los 20 a los 62 y vives hasta los 87, el retiro es cerca del 37% de tu vida adulta. Esos años no tienen sueldo, y el Seguro Social no los paga completos. La salida es juntar el dinero mientras trabajas. Un IUL que crece hasta 10% al año (máximo, no garantizado), con piso cero, puede ser una forma de hacerlo. Un ejemplo: $250 al mes desde los 30 hasta los 62.",
+ "datos": [
+  {
+   "dato": "Edad promedio a la que los jubilados estadounidenses dicen que se retiraron (Gallup)",
+   "valor": 62,
+   "unidad": "años",
+   "fuente": "https://news.gallup.com/poll/168707/average-retirement-age-rises.aspx"
+  },
+  {
+   "dato": "Esperanza de vida a los 65 años de hispanos hombres (2018)",
+   "valor": 19.7,
+   "unidad": "años",
+   "fuente": "https://acl.gov/sites/default/files/Profile%20of%20OA/HispanicProfileReport2021.pdf"
+  },
+  {
+   "dato": "Esperanza de vida a los 65 años de hispanas mujeres (2018)",
+   "valor": 22.7,
+   "unidad": "años",
+   "fuente": "https://acl.gov/sites/default/files/Profile%20of%20OA/HispanicProfileReport2021.pdf"
+  },
+  {
+   "dato": "Esperanza de vida de la población hispana al nacer en 2022",
+   "valor": 80.0,
+   "unidad": "años",
+   "fuente": "https://www.cdc.gov/nchs/data/nvsr/nvsr74/nvsr74-02.pdf"
+  },
+  {
+   "dato": "En la tabla del Seguro Social, de los de 65 años, aproximadamente 1 de cada 3 mujeres y 1 de cada 4 hombres llega a los 90",
+   "valor": 90,
+   "unidad": "años",
+   "fuente": "https://www.boldin.com/retirement/longevity-trends-and-life-expectancy-calculators/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Años de retiro si te retiras a los 62 y vives hasta los 87",
+   "expresion": "87-62",
+   "resultado": 25
+  },
+  {
+   "descripcion": "Años de trabajo de los 20 a los 62",
+   "expresion": "62-20",
+   "resultado": 42
+  },
+  {
+   "descripcion": "Porcentaje de la vida adulta (20 a 87 años) que pasas retirado",
+   "expresion": "round(25/(42+25)*100,2)",
+   "resultado": 37.31
+  },
+  {
+   "descripcion": "Esperanza de vida total de un hombre hispano que llega a 65 (65 + 19.7)",
+   "expresion": "round(65+19.7,1)",
+   "resultado": 84.7
+  },
+  {
+   "descripcion": "Esperanza de vida total de una mujer hispana que llega a 65 (65 + 22.7)",
+   "expresion": "round(65+22.7,1)",
+   "resultado": 87.7
+  },
+  {
+   "descripcion": "Aporte anual con $250 al mes",
+   "expresion": "250*12",
+   "resultado": 3000
+  },
+  {
+   "descripcion": "Total aportado de los 30 a los 62 (32 años)",
+   "expresion": "3000*32",
+   "resultado": 96000
+  },
+  {
+   "descripcion": "Dinero acumulado a los 62 con 10% anual (máximo de un buen año), aporte al inicio de cada año, 32 años",
+   "expresion": "round(3000*((1.1**32-1)/0.1)*1.1,2)",
+   "resultado": 663754.63
+  },
+  {
+   "descripcion": "Intereses ganados: acumulado menos lo aportado",
+   "expresion": "round(3000*((1.1**32-1)/0.1)*1.1-96000,2)",
+   "resultado": 567754.63
+  },
+  {
+   "descripcion": "Repartido en 25 años de retiro, sin sumar más crecimiento: por año",
+   "expresion": "round(3000*((1.1**32-1)/0.1)*1.1/25,2)",
+   "resultado": 26550.19
+  },
+  {
+   "descripcion": "Lo mismo por mes",
+   "expresion": "round(3000*((1.1**32-1)/0.1)*1.1/25/12,2)",
+   "resultado": 2212.52
+  }
+ ],
+ "consejo": "Cuenta tus años de retiro igual que cuentas tus años de trabajo: si te retiras a los 62, planea hasta los 87 o más. Calcula cuánto necesitas al mes y divídelo entre los años que te faltan. Empieza ya con una cantidad que no te asfixie, aunque sea $250 al mes. Pregunta por un IUL, que tiene piso cero y crece hasta 10% en un buen año.",
+ "que_no_decir": [
+  "No prometas que el IUL da 10% todos los años. El 10% es el máximo de un buen año. Un año malo vale 0%.",
+  "No digas que $663,754 es garantizado. Es una proyección con el 10% máximo cada año.",
+  "No digas que el retiro dura exactamente 25 años. Es un promedio y depende de la persona.",
+  "No hables de empezar antes contra después. Ya se hizo en FF-006 y FF-079.",
+  "No uses el 40% del Seguro Social, ni la fecha de 2034 ni el $1,537 de incapacidad. Ya salieron en otros videos.",
+  "No digas que el Seguro Social no paga nada. Sí paga, pero no alcanza.",
+  "No digas que 'el hispano vive más' como si fuera seguro. Es un promedio y varía mucho de una persona a otra."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "El retiro dura veinte o treinta años. Es un tercio de tu vida adulta.",
+ "gancho_pedido": "El retiro dura veinte o treinta años. Es un tercio de tu vida adulta.",
+ "ganchos_recientes": [
+  "Cuatro de cada diez adultos en Estados Unidos / dicen que su seguro de vida no les alcanza. / Y no son solo los que no tienen ninguno. / Al final te digo la pregunta",
+  "Tu seguro de vida no paga solo cuando mueres. / Un infarto, un derrame o un cáncer / pueden activar un adelanto de ese dinero. / Y casi nadie sabe que existe.",
+  "En treinta años pasas por casi ocho patrones. / Y hay un retiro que no depende de ninguno. / Al final te digo las dos preguntas / que le tienes que hacer a tu patrón.",
+  "Cuando muere el titular de la cuenta, / el banco la puede congelar. / El seguro de vida, no. / Hay una pregunta que le haces a tu banco.",
+  "El seguro médico le paga al hospital. / Pero hay un dinero que te llega a ti. / Y lo gastas en lo que quieras: / la renta, la comida, lo que sea.",
+  "Si cobras por contrato, / no tienes plan de retiro con tu patrón. / Y tu compañero recibe un regalo cada año. / Al final te digo cuánto apartar de cada cheque.",
+  "Si te pagan en puro efectivo, / tu viuda con hijos chicos cobra cero. / Al final te digo la página exacta / donde ves si ya juntaste tus créditos.",
+  "El seguro médico le paga al hospital. / Los beneficios en vida te pagan a ti. / Y hay tres palabras en tu seguro de vida / que abren ese dinero."
+ ]
+}

@@ -1,0 +1,682 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: un hijo de 4 años al que le faltan 168 meses para cumplir 18 (supuesto). Contenido educativo, no es asesoría financiera ni legal.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 5,
+  "fondo": "cuadricula",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tus hijos",
+   "contador": "mamá |soltera",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "globo",
+     "texto": "¿Quién cría a mis hijos?",
+     "piensa": true,
+     "cola": 1,
+     "x": 30,
+     "y": 20,
+     "en": [
+      0,
+      "mañana"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 62,
+     "tam": 32,
+     "en": [
+      1,
+      "hijos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "tu seguro",
+   "contador": "seguro |no decide",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "seg",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 20,
+     "y": 58,
+     "tam": 26,
+     "etiqueta": "TU SEGURO"
+    },
+    {
+     "que": "tacha",
+     "sobre": "seg",
+     "en": [
+      2,
+      "decide"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 76,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "pelo",
+     "ropa": 1,
+     "piel": 0,
+     "etiqueta": "EL JUEZ",
+     "en": [
+      3,
+      "juez"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "Yo escojo.",
+     "cola": -1,
+     "x": 76,
+     "y": 16,
+     "en": [
+      3,
+      "sin"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    4
+   ],
+   "capitulo": "la salida",
+   "contador": "papeles |2",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 28,
+     "cara": "preocupado",
+     "gorro": "pelo",
+     "piel": 1,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "cifra",
+     "texto": "2",
+     "etiqueta": "papeles",
+     "x": 50,
+     "y": 28,
+     "tam": 13,
+     "color": "principal",
+     "en": [
+      4,
+      "dos"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "¿A quién nombrar?",
+     "x": 50,
+     "y": 50,
+     "color": "tinta",
+     "en": [
+      5,
+      "quién"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    6
+   ],
+   "capitulo": "el problema",
+   "filas": [
+    "JUEZ",
+    "DECIDE"
+   ],
+   "en": [
+    6,
+    "juez"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "los números",
+   "contador": "adultos |sin testamento",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 93,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "ADULTO"
+    },
+    {
+     "que": "persona",
+     "x": 78,
+     "y": 93,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 2,
+     "piel": 2,
+     "etiqueta": "ADULTO",
+     "en": [
+      8,
+      "adultos"
+     ],
+     "cambia": {
+      "en": [
+       9,
+       "testamento"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "cifra",
+     "texto": "50%",
+     "etiqueta": "sin testamento",
+     "x": 50,
+     "y": 42,
+     "tam": 13,
+     "color": "principal",
+     "en": [
+      8,
+      "50"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "el juez",
+   "contador": "decide |el juez",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 50,
+     "y": 45,
+     "tam": 34,
+     "etiqueta": "TUS HIJOS"
+    },
+    {
+     "que": "sello",
+     "texto": "DECIDE EL JUEZ",
+     "color": "rojo",
+     "x": 50,
+     "y": 45,
+     "en": [
+      11,
+      "juez"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 80,
+     "y": 93,
+     "tam": 28,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 4,
+     "etiqueta": "NO LO ELEGISTE",
+     "en": [
+      11,
+      "elegirías"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "Hay algo más",
+     "x": 24,
+     "y": 86,
+     "color": "principal",
+     "en": [
+      12,
+      "nadie"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "el menor",
+   "contador": "hasta los |18 años",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "s",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 22,
+     "y": 28,
+     "tam": 28,
+     "etiqueta": "EL SEGURO"
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 93,
+     "tam": 22,
+     "cara": "neutro",
+     "gorro": "nada",
+     "etiqueta": "MENOR",
+     "en": [
+      13,
+      "menor"
+     ]
+    },
+    {
+     "id": "b",
+     "que": "objeto",
+     "objeto": "banco",
+     "x": 76,
+     "y": 28,
+     "tam": 28,
+     "etiqueta": "EL TRIBUNAL",
+     "en": [
+      15,
+      "tribunal"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "s",
+     "a": "b",
+     "en": [
+      15,
+      "maneje"
+     ],
+     "hasta": [
+      16,
+      "años"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "Hasta los 18",
+     "x": 50,
+     "y": 52,
+     "color": "principal",
+     "en": [
+      16,
+      "18"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    17
+   ],
+   "capitulo": "un ejemplo",
+   "contador": "faltan |168 meses",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 18,
+     "y": 93,
+     "tam": 22,
+     "cara": "neutro",
+     "gorro": "nada",
+     "etiqueta": "4 AÑOS"
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 52,
+     "y": 42,
+     "tam": 26,
+     "etiqueta": "168 MESES",
+     "en": [
+      18,
+      "168"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 82,
+     "y": 93,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "ropa": 2,
+     "piel": 3,
+     "etiqueta": "QUIEN LO CRÍA",
+     "en": [
+      19,
+      "quien"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Y la renta?",
+     "piensa": true,
+     "cola": -1,
+     "x": 78,
+     "y": 20,
+     "en": [
+      20,
+      "renta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "papel uno",
+   "contador": "papel |1 de 2",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "items": [
+      {
+       "texto": "Testamento con el nombre del tutor",
+       "en": [
+        22,
+        "testamento"
+       ]
+      },
+      {
+       "texto": "Una persona de respaldo",
+       "en": [
+        23,
+        "respaldo"
+       ]
+      },
+      {
+       "texto": "Hablar con ellas antes",
+       "en": [
+        24,
+        "antes"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 24,
+     "cara": "feliz",
+     "gorro": "pelo",
+     "piel": 1,
+     "etiqueta": "TÚ",
+     "en": [
+      21,
+      "papeles"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    25
+   ],
+   "capitulo": "papel dos",
+   "contador": "papel |2 de 2",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "Varía por estado",
+     "x": 50,
+     "y": 14,
+     "color": "principal",
+     "en": [
+      25,
+      "reglas"
+     ],
+     "sale": [
+      26,
+      "Segundo"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 20,
+     "y": 93,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "nada",
+     "ropa": 4,
+     "etiqueta": "ABOGADO",
+     "en": [
+      25,
+      "abogado"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 50,
+     "y": 55,
+     "tam": 24,
+     "etiqueta": "TU IUL",
+     "en": [
+      26,
+      "IUL"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 80,
+     "y": 93,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "piel": 1,
+     "etiqueta": "ADULTO CONFIANZA",
+     "en": [
+      27,
+      "adulto"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    29
+   ],
+   "capitulo": "el premio",
+   "contador": "con dinero |mes 1",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "MES 1",
+    "etiqueta": "con el dinero listo",
+    "en": [
+     29,
+     "hijos"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "FAMILIA",
+    "en": [
+     30,
+     "primer"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "tu iul",
+   "contador": "tu IUL |piso cero",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "ES TUYO",
+     "x": 50,
+     "y": 12,
+     "color": "tinta",
+     "sale": [
+      33,
+      "mercado"
+     ]
+    },
+    {
+     "que": "grafica",
+     "inicio": 100,
+     "final": 110,
+     "barras": 6,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CADA AÑO",
+     "etiqueta": "hasta 10% al año",
+     "x": 50,
+     "y": 88,
+     "en": [
+      32,
+      "crece"
+     ],
+     "hasta": [
+      32,
+      "año"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "x": 50,
+     "y": 12,
+     "color": "verde",
+     "en": [
+      33,
+      "mercado"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    35
+   ],
+   "capitulo": "tu familia",
+   "contador": "link |en biografía",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "c",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí está el link",
+     "x": 25,
+     "y": 42
+    },
+    {
+     "que": "persona",
+     "x": 55,
+     "y": 93,
+     "tam": 28,
+     "cara": "feliz",
+     "gorro": "nada",
+     "ropa": 5,
+     "etiqueta": "ASESOR",
+     "en": [
+      37,
+      "asesor"
+     ]
+    },
+    {
+     "id": "f",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 82,
+     "y": 50,
+     "tam": 24,
+     "en": [
+      38,
+      "familia"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "c",
+     "a": "f",
+     "en": [
+      38,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    39
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    39,
+    "Sígueme"
+   ],
+   "compartir": [
+    40,
+    "compártelo"
+   ]
+  }
+ ]
+}

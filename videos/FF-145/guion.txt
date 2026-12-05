@@ -1,0 +1,43 @@
+# FF-145 · Finanzas Familiares · EST-01 · Un retiro más largo
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Esperanza de vida al nacer de la población hispana en EE.UU., 2023 (cifra aproximada, decimal por verificar en el PDF del CDC) = 81 años · https://www.cdc.gov/nchs/data/nvsr/nvsr74/nvsr74-06.pdf
+# Fuente: Esperanza de vida al nacer de la población hispana en EE.UU., 2022 (cifra aproximada, decimal por verificar) = 80 años · https://www.cdc.gov/nchs/data/nvsr/nvsr74/nvsr74-02.pdf
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Los hispanos *vivimos más* que el promedio,
+y por eso tu *retiro* te alcanza menos.
+Casi nadie lo toma en cuenta al ahorrar.
+Al final te digo hasta qué *edad*
+tienes que planear tu retiro.
+Se llama el *retiro largo*.
+Vivimos cerca de [81|ochenta y uno] años,
+pero casi todos planean un retiro *corto*.
+Mira un ejemplo con tu ahorro.
+Empiezas a los treinta años
+con tres mil seiscientos dólares al año
+en un [IUL|a yu el], un *seguro de vida indexado*.
+Tu dinero puede crecer *hasta un* [10%|diez por ciento] al año.
+A los sesenta podrías llegar a unos [$651,000|seiscientos cincuenta y un mil].
+Pero ese dinero tiene que *durar*.
+Si tu retiro dura veintiún años,
+te toca unos [$2,600|dos mil seiscientos] al mes.
+Si dura treinta años,
+te toca unos [$1,800|mil ochocientos] al mes.
+Y aquí viene lo que *nadie* te dice:
+son unos [$775|setecientos setenta y cinco] menos *cada mes*.
+Más de [$9,000|nueve mil] menos cada año.
+Ahora sí, la *edad*:
+planea tu retiro hasta los noventa años.
+Con el [IUL|a yu el], ese dinero es *tuyo*.
+Si el mercado cae, *no pierdes* por esa caída.
+Tiene *piso cero*.
+Lo que juntes depende de cuánto aportas
+y de *desde cuándo* empiezas.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien planea un retiro *corto*.

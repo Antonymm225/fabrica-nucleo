@@ -1,0 +1,190 @@
+{
+ "ficha": {
+  "titulo": "Vivimos más, el retiro también",
+  "angulo": "Los hispanos en EE.UU. vivimos en promedio unos 3 años más que el promedio nacional, así que el retiro que armamos con la cuenta del 'promedio' nos queda corto.",
+  "explicacion": "Según el CDC, un hispano nacido en 2023 puede esperar vivir 81.3 años, contra 78.4 del total del país. Además, el 86.4% de los hispanos llega a los 65 y el 52% llega a los 85. Casi nadie planea el retiro para una vida más larga que el promedio. Cada año extra de vida es un año más de renta, comida y gastos sin sueldo. Si empiezas a los 35 con $300 al mes ($3,600 al año) y el dinero crece al 10% anual, a los 65 tendrías $651,396.33. Con ese dinero, repartido en 25 años en vez de 20, te toca $6,513.96 menos al año. Por eso conviene empezar antes, para que el dinero te alcance.",
+  "datos": [
+   {
+    "dato": "Esperanza de vida al nacer, población hispana de EE.UU., 2023",
+    "valor": 81.3,
+    "unidad": "años",
+    "fuente": "https://www.cdc.gov/nchs/data/nvsr/nvsr74/nvsr74-06.pdf"
+   },
+   {
+    "dato": "Esperanza de vida al nacer, total de EE.UU., 2023",
+    "valor": 78.4,
+    "unidad": "años",
+    "fuente": "https://www.cdc.gov/nchs/data/databriefs/db521.pdf"
+   },
+   {
+    "dato": "Porcentaje de hispanos que llega a los 65 años (2023)",
+    "valor": 86.4,
+    "unidad": "%",
+    "fuente": "https://www.cdc.gov/nchs/data/nvsr/nvsr74/nvsr74-06.pdf"
+   },
+   {
+    "dato": "Porcentaje de hispanos que llega a los 85 años (2023)",
+    "valor": 52.0,
+    "unidad": "%",
+    "fuente": "https://www.cdc.gov/nchs/data/nvsr/nvsr74/nvsr74-06.pdf"
+   },
+   {
+    "dato": "Esperanza de vida a los 65 años, total de EE.UU., 2023",
+    "valor": 19.5,
+    "unidad": "años",
+    "fuente": "https://www.cdc.gov/nchs/data/databriefs/db521.pdf"
+   },
+   {
+    "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+    "valor": 10,
+    "unidad": "%",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   },
+   {
+    "dato": "Piso del IUL: no pierde por la caída del mercado",
+    "valor": 0,
+    "unidad": "%",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   },
+   {
+    "dato": "Retiro: 'podrías llegar hasta medio millón'",
+    "valor": 500000,
+    "unidad": "$",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   }
+  ],
+  "calculos": [
+   {
+    "descripcion": "Años extra de vida de un hispano frente al promedio nacional al nacer (2023)",
+    "expresion": "round(81.3-78.4,1)",
+    "resultado": 2.9
+   },
+   {
+    "descripcion": "Aportes totales: $300 al mes ($3,600 al año) de los 35 a los 65 años (30 años)",
+    "expresion": "3600*30",
+    "resultado": 108000
+   },
+   {
+    "descripcion": "Dinero a los 65 con $3,600 al inicio de cada año al 10% anual, 30 años (empieza a los 35)",
+    "expresion": "round(sum(3600*1.1**(30-i) for i in range(30)),2)",
+    "resultado": 651396.33
+   },
+   {
+    "descripcion": "Ganancia por interés a los 65 (total menos aportes)",
+    "expresion": "round(sum(3600*1.1**(30-i) for i in range(30))-108000,2)",
+    "resultado": 543396.33
+   },
+   {
+    "descripcion": "Si ese dinero se reparte en 20 años de retiro (65 a 85), por año y sin contar más crecimiento",
+    "expresion": "round(651396.33/20,2)",
+    "resultado": 32569.82
+   },
+   {
+    "descripcion": "Si se reparte en 25 años de retiro (65 a 90), por año y sin contar más crecimiento",
+    "expresion": "round(651396.33/25,2)",
+    "resultado": 26055.85
+   },
+   {
+    "descripcion": "Lo que baja cada año el retiro por vivir 5 años más (20 vs 25 años)",
+    "expresion": "round(651396.33/20-651396.33/25,2)",
+    "resultado": 6513.96
+   },
+   {
+    "descripcion": "Ejemplo: costo de 2.9 años extra de vida si tus gastos son $2,000 al mes",
+    "expresion": "round(2.9*12*2000,2)",
+    "resultado": 69600.0
+   }
+  ],
+  "consejo": "Haz tu plan de retiro para vivir hasta los 90, no hasta los 78. Empieza ahora, aunque sea con poco, y automatiza un aporte mensual. Una opción es un seguro de vida indexado (IUL): crece hasta 10% al año, con piso cero, y es dinero que guardas para el retiro. Pide a un agente con licencia que te muestre los números con tu edad y tu presupuesto.",
+  "que_no_decir": [
+   "No prometas que el dinero crece 10% todos los años: el 10% es el máximo de un buen año, y un año malo vale 0%.",
+   "No digas que todos los hispanos viven más: es un promedio y cada persona es distinta.",
+   "No digas que $651,396.33 está garantizado: es una proyección con el 10% cada año.",
+   "No presentes el reparto en 20 o 25 años como un plan de retiro completo: es una cuenta simple sin crecimiento después de los 65.",
+   "No uses los $2,000 al mes como dato real: es un ejemplo.",
+   "No digas que el IUL es la única salida ni que sustituye al Seguro Social.",
+   "No uses la cifra de hispanos a los 65 años como si fuera un dato confirmado, porque no pude verificarla en la fuente."
+  ],
+  "con_iul": true,
+  "beneficio_iul": "ahorro para el retiro",
+  "cta_iul": "biografia",
+  "idea": "Los hispanos vivimos más que el promedio. Nuestro retiro tiene que durar más.",
+  "gancho_pedido": "Los hispanos vivimos más que el promedio. Nuestro retiro tiene que durar más.",
+  "ganchos_recientes": [
+   "Cuando muere el titular de la cuenta, / el banco la puede congelar. / El seguro de vida, no. / Hay una pregunta que le haces a tu banco.",
+   "El seguro médico le paga al hospital. / Pero hay un dinero que te llega a ti. / Y lo gastas en lo que quieras: / la renta, la comida, lo que sea.",
+   "Si cobras por contrato, / no tienes plan de retiro con tu patrón. / Y tu compañero recibe un regalo cada año. / Al final te digo cuánto apartar de cada cheque.",
+   "Si te pagan en puro efectivo, / tu viuda con hijos chicos cobra cero. / Al final te digo la página exacta / donde ves si ya juntaste tus créditos.",
+   "El seguro médico le paga al hospital. / Los beneficios en vida te pagan a ti. / Y hay tres palabras en tu seguro de vida / que abren ese dinero.",
+   "El retiro dura veinte o treinta años. / Es un tercio de tu vida adulta. / Al final te digo el sueldo mensual / que te puedes pagar tú mismo.",
+   "Mamá soltera, si mañana faltas, / ¿quién cría a tus hijos? / No lo decide tu seguro de vida. / Lo decide un juez, sin preguntarte.",
+   "Las cuentas médicas llevan a la bancarrota / a miles de familias en Estados Unidos. / Pero el golpe más duro / no viene en ningún sobre."
+  ]
+ },
+ "video": {
+  "ganchos": [
+   "El error de hoy: Si planeas tu retiro hasta los [78|setenta y ocho], / te vas a quedar sin dinero antes de tiempo. / Al final te digo la edad exacta / hasta la que debes hacer tu cuenta.",
+   "La contradicción: Vivir más años es una bendición. / Y sin plan, también es tu gasto más grande. / Al final te digo la edad exacta / hasta la que debes hacer tu cuenta.",
+   "El secreto del otro lado: La cuenta de retiro que te enseñan / está hecha para otra gente. / Al final te digo la edad exacta / hasta la que debes hacer tu cuenta.",
+   "Dos personas: Dos roofers se retiran el mismo día. / Uno vive casi tres años más y se queda sin dinero. / Al final te digo la edad exacta / hasta la que debes hacer tu cuenta.",
+   "El reloj: Los hispanos vivimos casi tres años más que el promedio, / y nadie ajustó tu retiro para eso. / Al final te digo la edad exacta / hasta la que debes hacer tu cuenta.",
+   "La pregunta que pica: ¿Hasta qué edad te va a durar el retiro? / No es hasta los [78|setenta y ocho]. / Al final te digo la edad exacta que sí debes usar.",
+   "Lo que te deben: Hay años de vida que ya son tuyos / y tu retiro no los cuenta. / Al final te digo hasta qué edad hacer la cuenta.",
+   "La frase prohibida: Nunca hagas tu plan de retiro con el promedio, / porque tú no eres el promedio. / Al final te digo la edad exacta para hacer tu cuenta."
+  ],
+  "gancho_elegido": "El reloj: «Los hispanos vivimos casi tres años más que el promedio, y nadie ajustó tu retiro para eso». Frena el scroll porque le habla de su propia vida (años de más sin sueldo), trae una sorpresa que no sabía y promete una edad exacta que no puede adivinar.",
+  "titulo": "Vivimos más, el retiro también",
+  "lineas": [
+   "Los hispanos vivimos *casi tres años* más",
+   "que el promedio de Estados Unidos.",
+   "Y nadie ajustó tu *retiro* para eso.",
+   "Al final te digo la *edad exacta*",
+   "hasta la que debes hacer tu cuenta.",
+   "Se llama el *retiro corto*.",
+   "Un hispano vive en promedio [81|ochenta y un] años.",
+   "El promedio del país: [78|setenta y ocho].",
+   "Son *casi tres años* más sin sueldo.",
+   "Y aquí viene lo que nadie te dice:",
+   "esos años también traen *renta*,",
+   "comida y *biles*.",
+   "Si gastas [$2,000|dos mil dólares] al mes,",
+   "son casi [$70,000|setenta mil] *extra*.",
+   "Y ese dinero no estaba en tu *plan*.",
+   "Ahora mira la cuenta del *retiro*:",
+   "empiezas a los [35|treinta y cinco] años",
+   "con [$300|trescientos dólares] al mes.",
+   "Aportas [$108,000|ciento ocho mil] en [30|treinta] años.",
+   "Y a los [65|sesenta y cinco] podrías llegar",
+   "hasta *medio millón* para tu retiro.",
+   "Depende de *cuándo empieces*.",
+   "Pero ese dinero tiene que *alcanzar*.",
+   "Ahora sí, la *edad exacta*:",
+   "haz tu cuenta hasta los [90|noventa].",
+   "No hasta los [78|setenta y ocho].",
+   "Empieza *hoy*, aunque sea con poco.",
+   "Una opción es un [IUL|a yu el],",
+   "un *seguro de vida indexado*.",
+   "Tu dinero puede crecer *hasta un* [10%|diez por ciento] al año.",
+   "Si el mercado cae, *no pierde* por esa caída.",
+   "Tiene *piso cero*.",
+   "Si quieres aplicar a un [IUL|a yu el],",
+   "te dejo el *link* en mi biografía.",
+   "Un *asesor certificado* ve tu caso a detalle",
+   "y busca la mejor *opción* para tu familia.",
+   "*Sígueme* para más videos de finanzas,",
+   "y compártelo con quien planea su *retiro*."
+  ],
+  "escenas_json": "[{\"tipo\":\"lienzo\",\"desde\":[0],\"capitulo\":\"vives más\",\"contador\":\"vives |más años\",\"elementos\":[{\"que\":\"persona\",\"x\":25,\"y\":92,\"tam\":32,\"cara\":\"feliz\",\"gorro\":\"casco\",\"etiqueta\":\"TÚ\",\"cambia\":{\"en\":[1,\"Estados\"],\"cara\":\"sorprendido\"}},{\"que\":\"persona\",\"x\":74,\"y\":92,\"tam\":32,\"cara\":\"neutro\",\"gorro\":\"gorra\",\"ropa\":2,\"piel\":1,\"etiqueta\":\"EL PROMEDIO\",\"en\":[1,\"promedio\"]},{\"que\":\"cifra\",\"texto\":\"+3 años\",\"etiqueta\":\"más de vida\",\"color\":\"verde\",\"x\":50,\"y\":30,\"tam\":11,\"en\":[0,\"años\"]}]},{\"tipo\":\"lienzo\",\"desde\":[2],\"capitulo\":\"tu retiro\",\"contador\":\"tu retiro |a medias\",\"entrada\":\"corte\",\"elementos\":[{\"que\":\"persona\",\"x\":25,\"y\":92,\"tam\":32,\"cara\":\"preocupado\",\"gorro\":\"casco\",\"etiqueta\":\"TÚ\"},{\"que\":\"globo\",\"texto\":\"¿Hasta qué edad tengo que ahorrar?\",\"piensa\":true,\"cola\":1,\"x\":30,\"y\":22,\"en\":[3,\"edad\"]},{\"que\":\"objeto\",\"objeto\":\"alcancia\",\"x\":74,\"y\":55,\"tam\":28,\"etiqueta\":\"TU RETIRO\",\"en\":[2,\"retiro\"]}]},{\"tipo\":\"tablero\",\"desde\":[5],\"capitulo\":\"el problema\",\"filas\":[\"RETIRO\",\"CORTO\"],\"en\":[5,\"retiro\"],\"entrada\":\"destello\"},{\"tipo\":\"lienzo\",\"desde\":[6],\"capitulo\":\"la cuenta\",\"contador\":\"vives |81 años\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"cifra\",\"texto\":\"81 años\",\"etiqueta\":\"un hispano\",\"color\":\"verde\",\"x\":50,\"y\":22,\"tam\":11},{\"que\":\"cifra\",\"texto\":\"78 años\",\"etiqueta\":\"el país\",\"color\":\"gris\",\"x\":50,\"y\":58,\"tam\":11,\"en\":[7,\"78\"]}]},{\"tipo\":\"lienzo\",\"desde\":[9],\"capitulo\":\"lo que nadie dice\",\"contador\":\"años |sin sueldo\",\"entrada\":\"ola\",\"elementos\":[{\"que\":\"texto\",\"texto\":\"Lo que nadie te dice\",\"color\":\"principal\",\"x\":50,\"y\":10,\"tam\":4.5},{\"que\":\"objeto\",\"objeto\":\"casa\",\"x\":22,\"y\":60,\"tam\":22,\"etiqueta\":\"RENTA\",\"en\":[10,\"renta\"]},{\"que\":\"objeto\",\"objeto\":\"tienda\",\"x\":50,\"y\":60,\"tam\":22,\"etiqueta\":\"COMIDA\",\"en\":[11,\"comida\"]},{\"que\":\"objeto\",\"objeto\":\"billete\",\"x\":78,\"y\":60,\"tam\":22,\"etiqueta\":\"BILES\",\"en\":[11,\"biles\"]}]},{\"tipo\":\"lienzo\",\"desde\":[12],\"capitulo\":\"años extra\",\"contador\":\"gastas |$2,000 al mes\",\"entrada\":\"corte\",\"elementos\":[{\"que\":\"persona\",\"x\":22,\"y\":93,\"tam\":30,\"cara\":\"neutro\",\"gorro\":\"casco\",\"etiqueta\":\"TÚ\",\"cambia\":{\"en\":[14,\"plan\"],\"cara\":\"preocupado\"}},{\"que\":\"cifra\",\"texto\":\"+$70,000\",\"etiqueta\":\"años extra\",\"color\":\"principal\",\"x\":55,\"y\":34,\"tam\":11,\"en\":[13,\"70,000\"]}]},{\"tipo\":\"lienzo\",\"desde\":[15],\"capitulo\":\"la cuenta\",\"contador\":\"aportas |$300 al mes\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"objeto\",\"objeto\":\"cartera\",\"x\":24,\"y\":30,\"tam\":26,\"etiqueta\":\"$300 AL MES\",\"en\":[15,\"retiro\"]},{\"que\":\"objeto\",\"objeto\":\"calendario\",\"x\":76,\"y\":30,\"tam\":26,\"etiqueta\":\"A LOS 35\",\"en\":[16,\"35\"]},{\"que\":\"cifra\",\"texto\":\"$108,000\",\"etiqueta\":\"aportas\",\"color\":\"tinta\",\"x\":50,\"y\":68,\"tam\":10,\"en\":[18,\"108,000\"]}]},{\"tipo\":\"lienzo\",\"desde\":[19],\"capitulo\":\"tu retiro\",\"contador\":\"podrías llegar |hasta medio millón\",\"entrada\":\"ola\",\"elementos\":[{\"que\":\"persona\",\"x\":24,\"y\":92,\"tam\":34,\"cara\":\"feliz\",\"gorro\":\"casco\",\"etiqueta\":\"TÚ\",\"cambia\":{\"en\":[22,\"alcanzar\"],\"cara\":\"preocupado\"}},{\"que\":\"torre\",\"x\":76,\"y\":95,\"tam\":52,\"valor\":500000,\"max\":500000,\"prefijo\":\"$\",\"etiqueta\":\"PODRÍAS LLEGAR\",\"en\":[19,\"podrías\"],\"hasta\":[20,\"millón\"]}]},{\"tipo\":\"oscura\",\"desde\":[23],\"capitulo\":\"la edad exacta\",\"contador\":\"cuenta hasta |90 años\",\"entrada\":\"corte\",\"cifra\":{\"texto\":\"90 años\",\"etiqueta\":\"haz tu cuenta\",\"en\":[24,\"90\"]},\"cae\":{\"objeto\":\"familia\",\"letrero\":\"FAMILIA\",\"en\":[23,\"exacta\"]}},{\"tipo\":\"lienzo\",\"desde\":[25],\"capitulo\":\"qué hacer\",\"contador\":\"cuenta hasta |90 años\",\"entrada\":\"destello\",\"elementos\":[{\"que\":\"lista\",\"x\":50,\"y\":6,\"items\":[{\"texto\":\"No hasta los 78: hasta los 90\",\"en\":[25,\"No\"]},{\"texto\":\"Empieza hoy, aunque sea poco\",\"en\":[26,\"hoy\"]}]},{\"que\":\"persona\",\"x\":50,\"y\":95,\"tam\":24,\"cara\":\"feliz\",\"gorro\":\"gorra\",\"etiqueta\":\"TÚ\",\"en\":[26,\"Empieza\"]}]},{\"tipo\":\"lienzo\",\"desde\":[27],\"capitulo\":\"una opción\",\"contador\":\"IUL |hasta 10% al año\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"texto\",\"texto\":\"Seguro de vida indexado\",\"color\":\"principal\",\"x\":50,\"y\":10,\"tam\":4.5},{\"que\":\"grafica\",\"inicio\":108000,\"final\":500000,\"barras\":10,\"desdeTexto\":\"TUS APORTES\",\"hastaTexto\":\"TU RETIRO\",\"etiqueta\":\"hasta 10% al año\",\"en\":[28,\"seguro\"],\"hasta\":[29,\"año\"],\"x\":50,\"y\":88}]},{\"tipo\":\"lienzo\",\"desde\":[30],\"capitulo\":\"piso cero\",\"contador\":\"piso |cero\",\"entrada\":\"ola\",\"elementos\":[{\"que\":\"persona\",\"x\":24,\"y\":92,\"tam\":32,\"cara\":\"preocupado\",\"gorro\":\"casco\",\"etiqueta\":\"TÚ\",\"cambia\":{\"en\":[31,\"Tiene\"],\"cara\":\"feliz\"}},{\"que\":\"cifra\",\"texto\":\"0%\",\"etiqueta\":\"piso cero\",\"color\":\"verde\",\"x\":60,\"y\":36,\"tam\":12,\"en\":[31,\"piso\"]},{\"que\":\"check\",\"x\":78,\"y\":78,\"en\":[31,\"cero\"]}]},{\"tipo\":\"lienzo\",\"desde\":[32],\"capitulo\":\"tu paso\",\"contador\":\"link |en mi biografía\",\"entrada\":\"corte\",\"elementos\":[{\"id\":\"cel\",\"que\":\"celular\",\"modo\":\"mensaje\",\"texto\":\"Aplica con el link\",\"x\":28,\"y\":50},{\"id\":\"lk\",\"que\":\"texto\",\"texto\":\"LINK\",\"color\":\"verde\",\"x\":74,\"y\":28,\"tam\":6,\"en\":[33,\"link\"]},{\"que\":\"flecha\",\"de\":\"cel\",\"a\":\"lk\",\"en\":[33,\"biografía\"]},{\"que\":\"objeto\",\"objeto\":\"familia\",\"x\":74,\"y\":72,\"tam\":28,\"etiqueta\":\"TU FAMILIA\",\"en\":[35,\"familia\"]}]},{\"tipo\":\"cierre\",\"desde\":[36],\"capitulo\":\"síguenos\",\"contador\":\"finanzas |familiares\",\"entrada\":\"ola\",\"nombre\":\"Finanzas Familiares\",\"sub\":\"dinero claro para tu familia\",\"seguir\":[36,\"Sígueme\"],\"compartir\":[37,\"compártelo\"]}]",
+  "aviso": "Ejemplo: gastos de $2,000 al mes y $300 al mes de los 35 a los 65, con crecimiento de hasta 10% al año. Contenido educativo, no es asesoría financiera."
+ },
+ "errores": [
+  "cálculo inválido (round(sum(3600*1.1**(30-i) for i in range(30)),2)): expresión no permitida",
+  "cálculo inválido (round(sum(3600*1.1**(30-i) for i in range(30))-108000,2)): expresión no permitida",
+  "línea 12: la cifra $2,000 no sale de la ficha del tema (datos o cálculos)",
+  "línea 16: la cifra 35 no sale de la ficha del tema (datos o cálculos)",
+  "línea 17: la cifra $300 no sale de la ficha del tema (datos o cálculos)",
+  "línea 18: la cifra 30 no sale de la ficha del tema (datos o cálculos)",
+  "línea 19: la cifra 65 no sale de la ficha del tema (datos o cálculos)",
+  "escena 6 (lienzo): la pantalla queda vacía al empezar; al menos un elemento tiene que entrar en las primeras 3 palabras de la línea 15 (o sin 'en')"
+ ]
+}

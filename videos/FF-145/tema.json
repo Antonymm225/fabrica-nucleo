@@ -1,0 +1,109 @@
+{
+ "titulo": "Un retiro más largo",
+ "angulo": "Vivir más es una buena noticia, pero el mismo ahorro tiene que repartirse en más años, y por eso cada año te toca menos.",
+ "explicacion": "Los hispanos en Estados Unidos viven más que el promedio, cerca de 81 años según el CDC. Casi nadie lo toma en cuenta al ahorrar. El retiro se planea como si durara poco, pero la plata tiene que alcanzar para más años. Si empiezas a los 30 con $3,600 al año al 10%, a los 60 tendrías $651,396.33. Repartido en 30 años de retiro en vez de 21, te toca casi $775 menos cada mes.",
+ "datos": [
+  {
+   "dato": "Esperanza de vida al nacer de la población hispana en EE.UU., 2023 (cifra aproximada, decimal por verificar en el PDF del CDC)",
+   "valor": 81,
+   "unidad": "años",
+   "fuente": "https://www.cdc.gov/nchs/data/nvsr/nvsr74/nvsr74-06.pdf"
+  },
+  {
+   "dato": "Esperanza de vida al nacer de la población hispana en EE.UU., 2022 (cifra aproximada, decimal por verificar)",
+   "valor": 80,
+   "unidad": "años",
+   "fuente": "https://www.cdc.gov/nchs/data/nvsr/nvsr74/nvsr74-02.pdf"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Total aportado de los 30 a los 60 años: $3,600 al año por 30 años",
+   "expresion": "round(3600*30,2)",
+   "resultado": 108000.0
+  },
+  {
+   "descripcion": "Valor a los 60 años con $3,600 al año al inicio de cada año, 10% anual, 30 años",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 651396.33
+  },
+  {
+   "descripcion": "Parte del total que viene del interés compuesto",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1-3600*30,2)",
+   "resultado": 543396.33
+  },
+  {
+   "descripcion": "Por año si el retiro dura 21 años (de los 60 a los 81), sin crecimiento extra",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1/21,2)",
+   "resultado": 31018.87
+  },
+  {
+   "descripcion": "Por año si el retiro dura 30 años (de los 60 a los 90), sin crecimiento extra",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1/30,2)",
+   "resultado": 21713.21
+  },
+  {
+   "descripcion": "Por mes en 21 años",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1/21/12,2)",
+   "resultado": 2584.91
+  },
+  {
+   "descripcion": "Por mes en 30 años",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1/30/12,2)",
+   "resultado": 1809.43
+  },
+  {
+   "descripcion": "Diferencia por año entre repartir en 21 y en 30 años",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1/21-3600*((1.1**30-1)/0.1)*1.1/30,2)",
+   "resultado": 9305.66
+  },
+  {
+   "descripcion": "Diferencia por mes entre repartir en 21 y en 30 años",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1/21/12-3600*((1.1**30-1)/0.1)*1.1/30/12,2)",
+   "resultado": 775.48
+  }
+ ],
+ "consejo": "Cuando calcules cuánto ahorrar, planea el retiro para que dure hasta los 90, no hasta los 75. Empieza hoy con una cantidad fija, aunque sea chica, y aumenta cada año. Un IUL (crece hasta 10% al año, piso cero) es una opción para ahorrar a largo plazo. Pregunta por tu caso concreto.",
+ "que_no_decir": [
+  "No prometer que el 10% es seguro cada año. Es el máximo de un buen año, y un año malo vale 0%.",
+  "No decir que todos los hispanos vivirán hasta los 81 o más. Es un promedio.",
+  "No decir que $651,396.33 es una garantía. Es una proyección con 10% todos los años.",
+  "No decir que el IUL es una cuenta de retiro, ni que no tiene reglas ni costos.",
+  "No presentar la división en 21 o 30 años como lo que sacarías de verdad, porque no incluye crecimiento después de los 60.",
+  "No usar la cifra de 81 años sin confirmar el decimal exacto en el PDF del CDC.",
+  "No mezclar con los temas ya hechos: Seguro Social 40%, empezar tarde o inflación."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "Los hispanos vivimos más que el promedio. Nuestro retiro tiene que durar más.",
+ "gancho_pedido": "Los hispanos vivimos más que el promedio. Nuestro retiro tiene que durar más.",
+ "ganchos_recientes": [
+  "Cuando muere el titular de la cuenta, / el banco la puede congelar. / El seguro de vida, no. / Hay una pregunta que le haces a tu banco.",
+  "El seguro médico le paga al hospital. / Pero hay un dinero que te llega a ti. / Y lo gastas en lo que quieras: / la renta, la comida, lo que sea.",
+  "Si cobras por contrato, / no tienes plan de retiro con tu patrón. / Y tu compañero recibe un regalo cada año. / Al final te digo cuánto apartar de cada cheque.",
+  "Si te pagan en puro efectivo, / tu viuda con hijos chicos cobra cero. / Al final te digo la página exacta / donde ves si ya juntaste tus créditos.",
+  "El seguro médico le paga al hospital. / Los beneficios en vida te pagan a ti. / Y hay tres palabras en tu seguro de vida / que abren ese dinero.",
+  "El retiro dura veinte o treinta años. / Es un tercio de tu vida adulta. / Al final te digo el sueldo mensual / que te puedes pagar tú mismo.",
+  "Mamá soltera, si mañana faltas, / ¿quién cría a tus hijos? / No lo decide tu seguro de vida. / Lo decide un juez, sin preguntarte.",
+  "Las cuentas médicas llevan a la bancarrota / a miles de familias en Estados Unidos. / Pero el golpe más duro / no viene en ningún sobre."
+ ]
+}

@@ -1,0 +1,111 @@
+{
+ "titulo": "Planeas hasta los 85, vives hasta los 90",
+ "angulo": "Casi todos planean su retiro hasta la edad promedio, pero cerca de la mitad pasa de ahí y 1 de cada 3 llega a los 90, así que el mismo ahorro tiene que durar más de lo que calculaste.",
+ "explicacion": "El promedio de vida de quien llega a 65 es cerca de 84 años en hombres y 87 en mujeres. Promedio quiere decir que cerca de la mitad vive más que eso. Según la SSA, 1 de cada 3 personas de 65 años pasa de los 90. Si calculas tu ahorro hasta los 85 y vives hasta los 90, te faltan 5 años sin cheque. Empezar a los 35 con $300 al mes, con un ahorro que crece hasta 10% al año, junta más para que te alcance en los años de más.",
+ "datos": [
+  {
+   "dato": "Años que vive en promedio un hombre que llega a 65 (edad promedio, aprox.)",
+   "valor": 84.3,
+   "unidad": "años",
+   "fuente": "https://www.ssa.gov/oact/population/longevity.html"
+  },
+  {
+   "dato": "Años que vive en promedio una mujer que llega a 65 (edad promedio, aprox.)",
+   "valor": 86.7,
+   "unidad": "años",
+   "fuente": "https://www.ssa.gov/oact/population/longevity.html"
+  },
+  {
+   "dato": "Parte de las personas de 65 años que pasa de los 90 (1 de cada 3, aprox.)",
+   "valor": 33,
+   "unidad": "%",
+   "fuente": "https://www.ssa.gov/oact/population/longevity.html"
+  },
+  {
+   "dato": "Parte de las personas de 65 años que pasa de los 95 (1 de cada 7, aprox.)",
+   "valor": 14,
+   "unidad": "%",
+   "fuente": "https://www.ssa.gov/oact/population/longevity.html"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Aportes totales: $300 al mes ($3,600 al año) de los 35 a los 65, 30 años",
+   "expresion": "3600*30",
+   "resultado": 108000.0
+  },
+  {
+   "descripcion": "Ahorro a los 65 con 10% al año, aporte de $3,600 al inicio de cada año, 30 años",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 651396.33
+  },
+  {
+   "descripcion": "Parte que sale del interés (ahorro menos aportes)",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1-108000,2)",
+   "resultado": 543396.33
+  },
+  {
+   "descripcion": "Al mes si el ahorro tiene que durar de los 65 a los 85 (20 años), sin contar más interés",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1/20/12,2)",
+   "resultado": 2714.15
+  },
+  {
+   "descripcion": "Al mes si el mismo ahorro tiene que durar de los 65 a los 90 (25 años), sin contar más interés",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1/25/12,2)",
+   "resultado": 2171.32
+  },
+  {
+   "descripcion": "Al mes si tiene que durar de los 65 a los 95 (30 años), sin contar más interés",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1/30/12,2)",
+   "resultado": 1809.43
+  },
+  {
+   "descripcion": "Cuánto baja el cheque mensual por planear hasta 85 y vivir hasta 95",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1/20/12-3600*((1.1**30-1)/0.1)*1.1/30/12,2)",
+   "resultado": 904.72
+  }
+ ],
+ "consejo": "Cuando calcules cuánto necesitas para el retiro, no uses 85 como fecha final. Usa 90 o 95. Empieza ya con una cantidad fija al mes, aunque sea chica, en un ahorro que crezca con interés compuesto y tenga piso cero, como el IUL (crece hasta 10% al año, sin perder en año malo). Mientras más años tenga para crecer, menos tienes que apartar.",
+ "que_no_decir": [
+  "Que 'lo más probable es que pases de 85' como hecho exacto: es cerca de 50/50",
+  "Que vas a vivir hasta los 90 seguro",
+  "Que el 10% es una tasa fija o garantizada: es el máximo de un buen año y un año malo vale 0%",
+  "Que $651,396 es seguro: es una proyección con 10% todos los años",
+  "Que la cifra por mes incluye interés después de los 65: no lo incluye",
+  "Promesas de retiro cómodo o de que el dinero nunca se acaba",
+  "Cifras de esperanza de vida hispana sin verificar la fuente"
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "Si llegas a los 65, lo más probable es que pases de los 85.",
+ "gancho_pedido": "Si llegas a los 65, lo más probable es que pases de los 85.",
+ "ganchos_recientes": [
+  "Si te pagan en puro efectivo, / tu viuda con hijos chicos cobra cero. / Al final te digo la página exacta / donde ves si ya juntaste tus créditos.",
+  "El seguro médico le paga al hospital. / Los beneficios en vida te pagan a ti. / Y hay tres palabras en tu seguro de vida / que abren ese dinero.",
+  "El retiro dura veinte o treinta años. / Es un tercio de tu vida adulta. / Al final te digo el sueldo mensual / que te puedes pagar tú mismo.",
+  "Mamá soltera, si mañana faltas, / ¿quién cría a tus hijos? / No lo decide tu seguro de vida. / Lo decide un juez, sin preguntarte.",
+  "Las cuentas médicas llevan a la bancarrota / a miles de familias en Estados Unidos. / Pero el golpe más duro / no viene en ningún sobre.",
+  "Los hispanos vivimos más que el promedio, / y por eso tu retiro te alcanza menos. / Casi nadie lo toma en cuenta al ahorrar. / Al final te digo hasta qué edad",
+  "Criar a un hijo cuesta cientos de miles, / y casi la mitad se va en 5 años. / Justo cuando tienes menos ahorrado. / Al final te digo el número",
+  "Cuatro de cada diez no pueden pagar / una llanta de cuatrocientos dólares. / Si una llanta ya los tumba, / ¿qué pasa si te enfermas tres meses?"
+ ]
+}

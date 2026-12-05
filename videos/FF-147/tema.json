@@ -1,0 +1,120 @@
+{
+ "titulo": "La emergencia de $400",
+ "angulo": "Si 4 de cada 10 no pueden con $400, que es una llanta, no pueden con meses sin cobrar por una enfermedad; y ese 63% que sí puede incluye pagar la tarjeta completa al mes siguiente.",
+ "explicacion": "La Reserva Federal pregunta algo muy chico: ¿puedes pagar $400 de golpe con tu dinero? Solo 63% dice que sí, y eso incluye a quien paga la tarjeta completa al mes siguiente. Casi 4 de cada 10 tendrían que pedir prestado, vender algo o no podrían. Una enfermedad crónica, crítica o terminal no es de $400: es de meses sin poder trabajar. Si $400 ya es un problema, el hueco real de una enfermedad es mucho más grande. Por eso conviene tener algo que te pague a ti en vida y no dependa solo de tus ahorros.",
+ "datos": [
+  {
+   "dato": "Adultos que cubrirían un gasto de $400 con efectivo o su equivalente (ahorros o tarjeta pagada al siguiente estado de cuenta)",
+   "valor": 63,
+   "unidad": "%",
+   "fuente": "https://www.federalreserve.gov/publications/files/2024-report-economic-well-being-us-households-202505.pdf"
+  },
+  {
+   "dato": "Pondrían los $400 en tarjeta y pagarían a plazos",
+   "valor": 15,
+   "unidad": "%",
+   "fuente": "https://www.federalreserve.gov/publications/files/2024-report-economic-well-being-us-households-202505.pdf"
+  },
+  {
+   "dato": "Pedirían prestado a un amigo o familiar",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://www.federalreserve.gov/publications/files/2024-report-economic-well-being-us-households-202505.pdf"
+  },
+  {
+   "dato": "Venderían algo",
+   "valor": 7,
+   "unidad": "%",
+   "fuente": "https://www.federalreserve.gov/publications/files/2024-report-economic-well-being-us-households-202505.pdf"
+  },
+  {
+   "dato": "Usarían un préstamo bancario o línea de crédito",
+   "valor": 3,
+   "unidad": "%",
+   "fuente": "https://www.federalreserve.gov/publications/files/2024-report-economic-well-being-us-households-202505.pdf"
+  },
+  {
+   "dato": "No podrían cubrir los $400 de ninguna manera",
+   "valor": 12,
+   "unidad": "%",
+   "fuente": "https://en.wikipedia.org/wiki/Emergency_fund"
+  },
+  {
+   "dato": "Adultos con ahorros para tres meses de gastos",
+   "valor": 55,
+   "unidad": "%",
+   "fuente": "https://www.federalreserve.gov/publications/files/2024-report-economic-well-being-us-households-202505.pdf"
+  },
+  {
+   "dato": "El 63% se mantuvo igual en la encuesta siguiente (2025), por lo que no es un mal año aislado",
+   "valor": 63,
+   "unidad": "%",
+   "fuente": "https://www.federalreserve.gov/publications/files/2025-report-economic-well-being-us-households-202605.pdf"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Porcentaje que NO cubre $400 solo con efectivo o equivalente",
+   "expresion": "100-63",
+   "resultado": 37
+  },
+  {
+   "descripcion": "De cada 10 adultos, cuántos no cubren los $400",
+   "expresion": "round(10*(100-63)/100, 2)",
+   "resultado": 3.7
+  },
+  {
+   "descripcion": "Porcentaje sin ahorros para tres meses de gastos",
+   "expresion": "100-55",
+   "resultado": 45
+  },
+  {
+   "descripcion": "De cada 10 adultos, cuántos no tienen tres meses de colchón",
+   "expresion": "round(10*(100-55)/100, 2)",
+   "resultado": 4.5
+  },
+  {
+   "descripcion": "Uno de cada cuántos adultos no podría cubrir $400 de ninguna manera",
+   "expresion": "round(100/12, 2)",
+   "resultado": 8.33
+  }
+ ],
+ "consejo": "Haz la prueba hoy: ¿tienes $400 en efectivo o ahorro, sin tarjeta? Si no, empieza con un colchón chico. Luego piensa en lo más grande: si una enfermedad te saca del trabajo meses, tus ahorros no alcanzan. Pregunta por un seguro de vida indexado (IUL) con beneficios en vida, que te permite usar parte del dinero si te diagnostican una enfermedad crónica, crítica o terminal. Esa parte depende de la póliza, así que pide que te expliquen cómo define cada enfermedad.",
+ "que_no_decir": [
+  "No decir que 4 de cada 10 'no tienen nada'. La cifra es 37%: no pueden cubrir $400 solo con efectivo o equivalente.",
+  "No decir que el 63% tiene ahorros. Incluye a quien paga la tarjeta completa al siguiente estado de cuenta.",
+  "No mencionar cifras de hispanos ni de oficios: no las verifiqué.",
+  "No decir que el IUL sustituye al colchón de emergencia ni que paga seguro cualquier enfermedad.",
+  "No prometer que el beneficio en vida viene en toda póliza: depende de la póliza y de cómo defina la enfermedad.",
+  "No dar cifras de ahorro, de lo que se junta en el IUL ni de retiro en este video.",
+  "No decir que el dinero del IUL tiene tope: el único tope es el 10% de crecimiento de un año, con piso cero.",
+  "No repetir el gancho del infarto y los $400 del FF-105 ni sus cifras de 4 de cada 10 con $400."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "Cuatro de cada diez no pueden cubrir una emergencia de cuatrocientos dólares.",
+ "gancho_pedido": "Cuatro de cada diez no pueden cubrir una emergencia de cuatrocientos dólares.",
+ "ganchos_recientes": [
+  "Si cobras por contrato, / no tienes plan de retiro con tu patrón. / Y tu compañero recibe un regalo cada año. / Al final te digo cuánto apartar de cada cheque.",
+  "Si te pagan en puro efectivo, / tu viuda con hijos chicos cobra cero. / Al final te digo la página exacta / donde ves si ya juntaste tus créditos.",
+  "El seguro médico le paga al hospital. / Los beneficios en vida te pagan a ti. / Y hay tres palabras en tu seguro de vida / que abren ese dinero.",
+  "El retiro dura veinte o treinta años. / Es un tercio de tu vida adulta. / Al final te digo el sueldo mensual / que te puedes pagar tú mismo.",
+  "Mamá soltera, si mañana faltas, / ¿quién cría a tus hijos? / No lo decide tu seguro de vida. / Lo decide un juez, sin preguntarte.",
+  "Las cuentas médicas llevan a la bancarrota / a miles de familias en Estados Unidos. / Pero el golpe más duro / no viene en ningún sobre.",
+  "Los hispanos vivimos más que el promedio, / y por eso tu retiro te alcanza menos. / Casi nadie lo toma en cuenta al ahorrar. / Al final te digo hasta qué edad",
+  "Criar a un hijo cuesta cientos de miles, / y casi la mitad se va en 5 años. / Justo cuando tienes menos ahorrado. / Al final te digo el número"
+ ]
+}

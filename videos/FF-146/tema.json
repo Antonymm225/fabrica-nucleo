@@ -1,0 +1,123 @@
+{
+ "titulo": "El primer tercio de la cuenta del hijo",
+ "angulo": "Casi la mitad de los más de $300,000 de criar a un hijo se gasta en sus primeros 5 años, justo cuando el papá joven tiene menos ahorrado y más necesita protección.",
+ "explicacion": "Criar a un hijo hasta los 18 cuesta cerca de $303,418 en Estados Unidos, sin contar la universidad. Eso es como $1,405 cada mes durante 18 años. La gente piensa que el gasto se reparte parejo, pero los primeros 5 años (guardería, pañales, comida) pesan casi la mitad de la cuenta. El Seguro Social sí paga algo a los hijos si el papá falta, pero es un promedio, no cubre toda la cuenta y se acaba a los 18 (19 si sigue en la escuela). Si el papá falta con un hijo recién nacido, la familia necesita un dinero que dure años, no un solo cheque. Un seguro de vida es la salida natural.",
+ "datos": [
+  {
+   "dato": "Costo de criar un hijo del nacimiento a los 18 años en EE. UU., sin universidad (LendingTree, reporte 2026)",
+   "valor": 303418,
+   "unidad": "$",
+   "fuente": "https://www.lendingtree.com/debt-consolidation/raising-a-child-study/"
+  },
+  {
+   "dato": "Promedio anual de ese costo durante 18 años (LendingTree)",
+   "valor": 16857,
+   "unidad": "$",
+   "fuente": "https://www.lendingtree.com/debt-consolidation/raising-a-child-study/"
+  },
+  {
+   "dato": "Costo anual promedio de los primeros 5 años de un hijo (LendingTree 2026, citado por Babylist)",
+   "valor": 29325,
+   "unidad": "$",
+   "fuente": "https://www.babylist.com/hello-baby/cost-of-raising-a-baby"
+  },
+  {
+   "dato": "Estimado del USDA para una familia de ingreso medio, casados, de 0 a 17 años (hijo nacido en 2015, sin ajustar por inflación). Es la cifra oficial, más baja y más vieja",
+   "valor": 233610,
+   "unidad": "$",
+   "fuente": "https://www.usda.gov/about-usda/news/blog/cost-raising-child"
+  },
+  {
+   "dato": "Beneficio mensual promedio del Seguro Social para hijos de un trabajador fallecido (enero 2026)",
+   "valor": 1176,
+   "unidad": "$",
+   "fuente": "https://www.findlaw.com/socialsecurity/basics/social-security-survivor-benefits-for-children.html"
+  },
+  {
+   "dato": "Cada hijo recibe hasta 75% del beneficio base del trabajador fallecido. Se paga hasta los 18, o hasta los 19 si sigue en la escuela",
+   "valor": 75,
+   "unidad": "%",
+   "fuente": "https://www.maximizemysocialsecurity.com/blog/social-security-survivor-benefits-explained"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Costo mensual promedio de criar un hijo durante 18 años (216 meses)",
+   "expresion": "round(303418/216,2)",
+   "resultado": 1404.71
+  },
+  {
+   "descripcion": "Costo total de los primeros 5 años",
+   "expresion": "29325*5",
+   "resultado": 146625
+  },
+  {
+   "descripcion": "Porcentaje de la cuenta de 18 años que se gasta en los primeros 5 años",
+   "expresion": "round(29325*5/303418*100,2)",
+   "resultado": 48.33
+  },
+  {
+   "descripcion": "Lo que queda para los 13 años siguientes (años 6 a 18)",
+   "expresion": "303418-29325*5",
+   "resultado": 156793
+  },
+  {
+   "descripcion": "Costo promedio por mes de los 13 años siguientes",
+   "expresion": "round((303418-29325*5)/(13*12),2)",
+   "resultado": 1005.08
+  },
+  {
+   "descripcion": "Costo mensual promedio de los primeros 5 años",
+   "expresion": "round(29325/12,2)",
+   "resultado": 2443.75
+  },
+  {
+   "descripcion": "Diferencia mensual entre el costo promedio del hijo y el cheque promedio del Seguro Social para hijos",
+   "expresion": "round(303418/216-1176,2)",
+   "resultado": 228.71
+  },
+  {
+   "descripcion": "Costo anual promedio según el USDA (18 años)",
+   "expresion": "round(233610/18,2)",
+   "resultado": 12978.33
+  }
+ ],
+ "consejo": "Si tu hijo es chico, haz la cuenta de cuántos años le faltan para los 18 y multiplica por unos $1,400 al mes solo de su parte. Esa es la cifra de protección que tu familia necesita. Revisa cuánto seguro de vida tienes de verdad, porque el del trabajo suele ser corto y se pierde si cambias de patrón. Pide cotizar un seguro de vida indexado (IUL) que cubra esos años y pon a tu esposa o a tu hijo como beneficiarios. Entre más chico el hijo, más años hay que cubrir.",
+ "que_no_decir": [
+  "No digas que $303,418 es el costo exacto de tu hijo: es un promedio nacional y cambia por estado e ingreso.",
+  "No digas que el Seguro Social no paga nada a los hijos: sí paga, en promedio unos $1,176 al mes, pero solo si tu trabajo quedó reportado y solo hasta los 18 (19 si sigue en la escuela).",
+  "No uses el cheque de $1,176 como garantía para tu familia: es un promedio y depende de tu historial de trabajo.",
+  "No mezcles la cifra con la universidad: los $303,418 no la incluyen.",
+  "No prometas que el IUL crece siempre 10%: es el máximo de un buen año, y un año malo vale 0%.",
+  "No des cifras de ahorro, retiro ni cuánto se junta en el IUL en este video.",
+  "No repitas el ángulo de los «12 años que le faltan a tu hijo de 6» (FF-069), ni el cheque de $255 del Seguro Social.",
+  "No asustes ni uses el miedo a la muerte: habla de cuidar a la familia con cuentas claras."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "comenta",
+ "idea": "Criar a un hijo hasta los 18 cuesta cientos de miles de dólares.",
+ "gancho_pedido": "Criar a un hijo hasta los 18 cuesta cientos de miles de dólares.",
+ "ganchos_recientes": [
+  "El seguro médico le paga al hospital. / Pero hay un dinero que te llega a ti. / Y lo gastas en lo que quieras: / la renta, la comida, lo que sea.",
+  "Si cobras por contrato, / no tienes plan de retiro con tu patrón. / Y tu compañero recibe un regalo cada año. / Al final te digo cuánto apartar de cada cheque.",
+  "Si te pagan en puro efectivo, / tu viuda con hijos chicos cobra cero. / Al final te digo la página exacta / donde ves si ya juntaste tus créditos.",
+  "El seguro médico le paga al hospital. / Los beneficios en vida te pagan a ti. / Y hay tres palabras en tu seguro de vida / que abren ese dinero.",
+  "El retiro dura veinte o treinta años. / Es un tercio de tu vida adulta. / Al final te digo el sueldo mensual / que te puedes pagar tú mismo.",
+  "Mamá soltera, si mañana faltas, / ¿quién cría a tus hijos? / No lo decide tu seguro de vida. / Lo decide un juez, sin preguntarte.",
+  "Las cuentas médicas llevan a la bancarrota / a miles de familias en Estados Unidos. / Pero el golpe más duro / no viene en ningún sobre.",
+  "Los hispanos vivimos más que el promedio, / y por eso tu retiro te alcanza menos. / Casi nadie lo toma en cuenta al ahorrar. / Al final te digo hasta qué edad"
+ ]
+}

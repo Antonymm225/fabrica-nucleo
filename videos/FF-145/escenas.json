@@ -1,0 +1,613 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: aportas $3,600 al año de los 30 a los 60 con un 10% anual en todos los años, y el retiro se reparte sin crecimiento extra. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 1,
+  "fondo": "cruces",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "vivimos más",
+   "contador": "vivimos |más",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 93,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       1,
+       "alcanza"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 28,
+     "tam": 26,
+     "etiqueta": "VIVIMOS MÁS",
+     "en": [
+      0,
+      "vivimos"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 62,
+     "tam": 24,
+     "etiqueta": "TU AHORRO",
+     "en": [
+      2,
+      "ahorrar"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "tu retiro",
+   "contador": "tu retiro |¿hasta cuándo?",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 93,
+     "tam": 36,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 2
+    },
+    {
+     "que": "globo",
+     "texto": "¿Hasta qué edad me alcanza?",
+     "piensa": true,
+     "cola": 1,
+     "x": 50,
+     "y": 25,
+     "en": [
+      3,
+      "edad"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "el problema",
+   "filas": [
+    "RETIRO",
+    "LARGO"
+   ],
+   "en": [
+    5,
+    "largo"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "cifra",
+   "desde": [
+    6
+   ],
+   "capitulo": "vivimos más",
+   "contador": "vida |81 años",
+   "entrada": "ola",
+   "objeto": "calendario",
+   "valor": 81,
+   "sufijo": " años",
+   "etiqueta": "de vida, en promedio",
+   "hasta": [
+    6,
+    "años"
+   ],
+   "insignia": {
+    "texto": "PLAN CORTO",
+    "en": [
+     7,
+     "corto"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "empiezas |a los 30",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 20,
+     "y": 93,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ, 30 AÑOS"
+    },
+    {
+     "que": "cifra",
+     "texto": "$3,600",
+     "etiqueta": "al año",
+     "color": "principal",
+     "x": 68,
+     "y": 24,
+     "tam": 11,
+     "en": [
+      10,
+      "seiscientos"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "Seguro indexado",
+     "color": "principal",
+     "x": 68,
+     "y": 58,
+     "tam": 4.5,
+     "en": [
+      11,
+      "seguro"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    12
+   ],
+   "capitulo": "a los 60",
+   "contador": "a los 60 |$651,000",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 3600,
+     "final": 651000,
+     "barras": 12,
+     "desdeTexto": "A LOS 30",
+     "hastaTexto": "A LOS 60",
+     "etiqueta": "unos $651,000",
+     "x": 50,
+     "y": 86,
+     "en": [
+      12,
+      "dinero"
+     ],
+     "hasta": [
+      13,
+      "651,000"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    14
+   ],
+   "capitulo": "retiro de 21",
+   "contador": "retiro |21 años",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 28,
+     "y": 25,
+     "tam": 24,
+     "etiqueta": "TU AHORRO",
+     "en": [
+      14,
+      "dinero"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 25,
+     "tam": 24,
+     "etiqueta": "21 AÑOS",
+     "en": [
+      15,
+      "veintiún"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "$2,600",
+     "etiqueta": "al mes",
+     "color": "verde",
+     "x": 50,
+     "y": 54,
+     "tam": 9,
+     "en": [
+      16,
+      "2,600"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 26,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 3
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    17
+   ],
+   "capitulo": "retiro de 30",
+   "contador": "retiro |30 años",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "torre",
+     "x": 25,
+     "y": 93,
+     "tam": 52,
+     "valor": 2585,
+     "max": 2585,
+     "prefijo": "$",
+     "etiqueta": "21 AÑOS",
+     "en": [
+      17,
+      "Si"
+     ],
+     "hasta": [
+      17,
+      "dura"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 52,
+     "y": 93,
+     "tam": 52,
+     "valor": 1809,
+     "max": 2585,
+     "prefijo": "$",
+     "color": "gris",
+     "etiqueta": "30 AÑOS",
+     "en": [
+      17,
+      "treinta"
+     ],
+     "hasta": [
+      18,
+      "1,800"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 84,
+     "y": 94,
+     "tam": 28,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 1,
+     "en": [
+      18,
+      "toca"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    19
+   ],
+   "capitulo": "lo que pierdes",
+   "contador": "pierdes |$775 al mes",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Tu retiro por mes",
+     "en": [
+      19
+     ],
+     "renglones": [
+      {
+       "texto": "Si dura 21 años",
+       "valor": "$2,600",
+       "en": [
+        19,
+        "nadie"
+       ]
+      },
+      {
+       "texto": "Si dura 30 años",
+       "valor": "$1,800",
+       "en": [
+        19,
+        "dice"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       20,
+       "menos"
+      ],
+      "texto": "¡OJO!"
+     },
+     "total": {
+      "texto": "Te toca menos",
+      "valor": "-$775",
+      "en": [
+       20,
+       "775"
+      ]
+     }
+    },
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 95,
+     "tam": 24,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "ropa": 4
+    },
+    {
+     "que": "sello",
+     "texto": "-$9,000 AL AÑO",
+     "color": "rojo",
+     "x": 70,
+     "y": 50,
+     "en": [
+      21,
+      "9,000"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    22
+   ],
+   "capitulo": "la edad",
+   "contador": "retiro |hasta 90",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "90 años",
+    "etiqueta": "planea hasta aquí",
+    "en": [
+     23,
+     "noventa"
+    ]
+   },
+   "cae": {
+    "objeto": "calendario",
+    "letrero": "HASTA 90",
+    "en": [
+     23,
+     "años"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    24
+   ],
+   "capitulo": "tu dinero",
+   "contador": "tu dinero |piso cero",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 24,
+     "y": 40,
+     "tam": 28,
+     "etiqueta": "TUYO",
+     "en": [
+      24,
+      "Con"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 66,
+     "y": 94,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 2,
+     "en": [
+      25,
+      "Si"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 86,
+     "y": 32,
+     "en": [
+      25,
+      "no"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "PISO CERO",
+     "color": "verde",
+     "x": 24,
+     "y": 42,
+     "en": [
+      26,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "depende de ti",
+   "contador": "depende de |ti",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 20,
+     "y": 94,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 3,
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       28,
+       "empiezas"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "moneda",
+     "x": 62,
+     "y": 30,
+     "tam": 22,
+     "etiqueta": "CUÁNTO",
+     "en": [
+      27,
+      "aportas"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 62,
+     "y": 66,
+     "tam": 22,
+     "etiqueta": "DESDE CUÁNDO",
+     "en": [
+      28,
+      "cuándo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    29
+   ],
+   "capitulo": "qué hacer",
+   "contador": "asesor |certificado",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Tu link para aplicar al IUL",
+     "x": 28,
+     "y": 45,
+     "en": [
+      29,
+      "aplicar"
+     ]
+    },
+    {
+     "id": "lnk",
+     "que": "texto",
+     "texto": "LINK",
+     "color": "principal",
+     "x": 72,
+     "y": 40,
+     "tam": 6,
+     "en": [
+      30,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lnk",
+     "en": [
+      30,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 78,
+     "tam": 26,
+     "en": [
+      32,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    33
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    33,
+    "Sígueme"
+   ],
+   "compartir": [
+    34,
+    "compártelo"
+   ]
+  }
+ ]
+}

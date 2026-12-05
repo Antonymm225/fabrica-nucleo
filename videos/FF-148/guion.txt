@@ -1,0 +1,51 @@
+# FF-148 · Finanzas Familiares · EST-01 · Planeas hasta los 85, vives hasta los 90
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Años que vive en promedio un hombre que llega a 65 (edad promedio, aprox.) = 84.3 años · https://www.ssa.gov/oact/population/longevity.html
+# Fuente: Años que vive en promedio una mujer que llega a 65 (edad promedio, aprox.) = 86.7 años · https://www.ssa.gov/oact/population/longevity.html
+# Fuente: Parte de las personas de 65 años que pasa de los 90 (1 de cada 3, aprox.) = 33 % · https://www.ssa.gov/oact/population/longevity.html
+# Fuente: Parte de las personas de 65 años que pasa de los 95 (1 de cada 7, aprox.) = 14 % · https://www.ssa.gov/oact/population/longevity.html
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Si llegas a los sesenta y cinco,
+casi la mitad *pasa* de los [85|ochenta y cinco].
+Y tu ahorro lo contaste *hasta ahí*.
+Al final te digo cuántos dólares al mes
+te quita ese *error* de cálculo.
+Se llama el *cálculo corto*.
+Un hombre que llega a sesenta y cinco
+vive, en *promedio*, hasta los [84|ochenta y cuatro].
+Una mujer, hasta los [87|ochenta y siete].
+Pero *promedio* quiere decir algo:
+la mitad vive *más* que eso.
+Y uno de cada tres pasa de los [90|noventa].
+Aquí viene lo que *nadie* te dice:
+si calculaste hasta los [85|ochenta y cinco]
+y llegas a los [90|noventa],
+te faltan [5|cinco] años *sin cheque*.
+Digamos que a los sesenta y cinco ahorraste
+unos [$651,000|seiscientos cincuenta y un mil dólares].
+Repartido hasta los [85|ochenta y cinco],
+te tocan unos [$2,700|dos mil setecientos dólares] al *mes*.
+Pero si vives hasta los [95|noventa y cinco],
+te tocan *solo* [$1,800|mil ochocientos dólares].
+Ahora sí: casi [$900|novecientos dólares] *menos*
+cada mes, por contar hasta los [85|ochenta y cinco].
+Calcula tu retiro hasta los [90|noventa] o [95|noventa y cinco].
+Y empieza ya, aunque sea *poquito*.
+Una salida es el [IUL|a yu el],
+un *seguro de vida indexado*.
+Es *tuyo*, y puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde* por esa caída.
+Tiene *piso cero*.
+Ese ahorro podrías juntarlo empezando a los [35|treinta y cinco]
+con trescientos dólares al mes.
+Depende de *cuándo empieces*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien ahorra para su *retiro*.

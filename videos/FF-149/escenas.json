@@ -1,0 +1,705 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: guardería en centro para dos niños (un bebé y uno de cuatro años) contra la renta, a promedios nacionales. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 5,
+  "fondo": "liso",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "si falta mamá",
+   "contador": "guardería |vs renta",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 94,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "PAPÁ",
+     "en": [
+      0
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "escuela",
+     "x": 74,
+     "y": 26,
+     "tam": 26,
+     "etiqueta": "GUARDERÍA",
+     "en": [
+      0,
+      "guardería"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 74,
+     "y": 62,
+     "tam": 26,
+     "etiqueta": "LA RENTA",
+     "en": [
+      1,
+      "renta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "la promesa",
+   "contador": "tres |números",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 95,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "en": [
+      2
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "TRES NÚMEROS",
+     "x": 50,
+     "y": 28,
+     "tam": 6,
+     "color": "principal",
+     "en": [
+      2,
+      "tres"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 75,
+     "y": 95,
+     "tam": 32,
+     "cara": "feliz",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 2,
+     "etiqueta": "TU PAREJA",
+     "en": [
+      3,
+      "pareja"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    4
+   ],
+   "capitulo": "el problema",
+   "filas": [
+    "CUENTA",
+    "OCULTA"
+   ],
+   "en": [
+    4,
+    "oculta"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    5
+   ],
+   "capitulo": "lo que se pierde",
+   "contador": "pierdes |un sueldo",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 24,
+     "y": 26,
+     "tam": 28,
+     "etiqueta": "SU SUELDO",
+     "en": [
+      5
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "c",
+     "en": [
+      5,
+      "pierde"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 76,
+     "y": 28,
+     "tam": 30,
+     "etiqueta": "LOS NIÑOS",
+     "en": [
+      7,
+      "niños"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 28,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "en": [
+      7,
+      "tú"
+     ],
+     "cambia": {
+      "en": [
+       8,
+       "paga"
+      ],
+      "cara": "preocupado"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "el ejemplo",
+   "contador": [
+    {
+     "en": [
+      9
+     ],
+     "texto": "niños |dos"
+    },
+    {
+     "en": [
+      10
+     ],
+     "texto": "guardería |$2,400 al mes"
+    },
+    {
+     "en": [
+      11
+     ],
+     "texto": "renta |$1,400 al mes"
+    },
+    {
+     "en": [
+      12
+     ],
+     "texto": "diferencia |$12,000 al año"
+    }
+   ],
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 84,
+     "titulo": "Dos niños en centro",
+     "en": [
+      9
+     ],
+     "renglones": [
+      {
+       "texto": "Guardería al mes",
+       "valor": "$2,400",
+       "en": [
+        10,
+        "2,400"
+       ]
+      },
+      {
+       "texto": "Renta al mes",
+       "valor": "$1,400",
+       "en": [
+        11,
+        "1,400"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 0,
+      "en": [
+       10,
+       "mes"
+      ],
+      "texto": "¡OJO!"
+     },
+     "total": {
+      "texto": "Más cada año",
+      "valor": "$12,000",
+      "en": [
+       12,
+       "12,000"
+      ]
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 22,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "ropa": 2,
+     "en": [
+      9
+     ],
+     "cambia": {
+      "en": [
+       12,
+       "12,000"
+      ],
+      "cara": "preocupado"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "47 estados",
+   "contador": "un solo |ingreso",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 95,
+     "tam": 28,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "PAPÁ",
+     "en": [
+      13
+     ],
+     "cambia": {
+      "en": [
+       15,
+       "trabajar"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "cifra",
+     "texto": "47",
+     "x": 50,
+     "y": 47,
+     "tam": 13,
+     "color": "principal",
+     "etiqueta": "ESTADOS",
+     "en": [
+      13,
+      "47"
+     ],
+     "sale": [
+      14,
+      "Pero"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "Si dejo de trabajar, no entra nada",
+     "piensa": true,
+     "cola": -1,
+     "x": 34,
+     "y": 22,
+     "en": [
+      15,
+      "trabajar"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    16
+   ],
+   "capitulo": "la cuenta",
+   "contador": [
+    {
+     "en": [
+      16
+     ],
+     "texto": "tres |números"
+    },
+    {
+     "en": [
+      17
+     ],
+     "texto": "número |1 de 3"
+    },
+    {
+     "en": [
+      18
+     ],
+     "texto": "número |2 de 3"
+    },
+    {
+     "en": [
+      19
+     ],
+     "texto": "número |3 de 3"
+    }
+   ],
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      16
+     ],
+     "items": [
+      {
+       "texto": "Uno: cuidar a tus hijos",
+       "en": [
+        17,
+        "Uno"
+       ]
+      },
+      {
+       "texto": "Dos: lo que ella aporta",
+       "en": [
+        18,
+        "Dos"
+       ]
+      },
+      {
+       "texto": "Tres: lo que ya paga la casa",
+       "en": [
+        19,
+        "Tres"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 90,
+     "tam": 20,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "en": [
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "el seguro",
+   "contador": "cubre |a los dos",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 95,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "PAPÁ",
+     "en": [
+      20
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "SEGURO PARA LOS DOS",
+     "x": 50,
+     "y": 24,
+     "tam": 5,
+     "color": "principal",
+     "en": [
+      20,
+      "seguro"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 76,
+     "y": 95,
+     "tam": 32,
+     "cara": "feliz",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 2,
+     "etiqueta": "MAMÁ",
+     "en": [
+      21,
+      "papás"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 50,
+     "y": 62,
+     "en": [
+      21,
+      "cheque"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    22
+   ],
+   "capitulo": "el IUL",
+   "contador": "dinero |a tu familia",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "x": 28,
+     "y": 20,
+     "tam": 8,
+     "color": "principal",
+     "en": [
+      22
+     ]
+    },
+    {
+     "id": "b",
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 26,
+     "y": 56,
+     "tam": 24,
+     "en": [
+      23,
+      "dinero"
+     ]
+    },
+    {
+     "id": "f",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 58,
+     "tam": 36,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      23,
+      "familia"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "b",
+     "a": "f",
+     "en": [
+      23,
+      "dinero"
+     ],
+     "hasta": [
+      24,
+      "nombras"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "BENEFICIARIO",
+     "x": 26,
+     "y": 84,
+     "tam": 4.5,
+     "color": "verde",
+     "en": [
+      24,
+      "beneficiario"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    25
+   ],
+   "capitulo": "el premio",
+   "contador": "cuidado |cubierto",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "+CUIDADO",
+    "etiqueta": "para tus hijos",
+    "en": [
+     25,
+     "cuidado"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "A SALVO",
+    "en": [
+     26,
+     "trabajar"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "protección",
+   "contador": "piso |cero",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "grafica",
+     "x": 50,
+     "y": 88,
+     "inicio": 10,
+     "final": 60,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "HASTA 10% AL AÑO",
+     "en": [
+      27
+     ],
+     "hasta": [
+      27,
+      "año"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "x": 50,
+     "y": 14,
+     "tam": 7,
+     "color": "verde",
+     "en": [
+      29,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "el siguiente paso",
+   "contador": [
+    {
+     "en": [
+      30
+     ],
+     "texto": "link |en mi biografía"
+    }
+   ],
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí está el link",
+     "x": 26,
+     "y": 58,
+     "en": [
+      30
+     ]
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK EN BIOGRAFÍA",
+     "x": 66,
+     "y": 20,
+     "tam": 4.5,
+     "color": "principal",
+     "en": [
+      31,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      31,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 68,
+     "tam": 30,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      33,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    34
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    34,
+    "Sígueme"
+   ],
+   "compartir": [
+    35,
+    "compártelo"
+   ]
+  }
+ ]
+}

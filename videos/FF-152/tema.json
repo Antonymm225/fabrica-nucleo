@@ -1,0 +1,89 @@
+{
+ "titulo": "Sin testamento, decide el estado",
+ "angulo": "Crees que lo tuyo va para quien tú quieres, pero sin papeles la ley decide por ti, y tu pareja sin casarse puede quedar con cero.",
+ "explicacion": "Solo 14% de los hispanos dice tener testamento. Si faltas sin testamento, el estado reparte lo que está a tu nombre según una lista fija de parientes. Por ejemplo, en Texas, si tienes un hijo de una relación anterior, tu esposa se queda con la mitad de lo que tienen juntos y el hijo con la otra mitad. Una pareja sin casarse no aparece en esa lista. El seguro de vida con beneficiario nombrado no entra en ese reparto: va a quien tú escribiste.",
+ "datos": [
+  {
+   "dato": "Hispanos que dicen tener testamento (encuesta Caring.com 2025)",
+   "valor": 14,
+   "unidad": "%",
+   "fuente": "https://www.caring.com/resources/race-and-gender-estate-planning"
+  },
+  {
+   "dato": "Todos los adultos encuestados que dicen tener testamento (2024)",
+   "valor": 24.2,
+   "unidad": "%",
+   "fuente": "https://www.caring.com/resources/race-and-gender-estate-planning"
+  },
+  {
+   "dato": "Texas: si hay un hijo que no es también hijo del cónyuge sobreviviente, el cónyuge retiene esta parte de los bienes comunes y la otra parte pasa a los hijos",
+   "valor": 50,
+   "unidad": "%",
+   "fuente": "https://law.justia.com/codes/texas/2017/estates-code/title-2/subtitle-e/chapter-201/"
+  },
+  {
+   "dato": "El seguro de vida con beneficiario nombrado pasa fuera de la sucesión sin testamento, y la pareja sin casarse no aparece en las listas de herederos",
+   "valor": 0,
+   "unidad": "$",
+   "fuente": "https://www.medicaleconomics.com/view/what-happens-if-you-die-without-a-will-intestacy-laws-by-state"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Ejemplo Texas: bienes comunes de $200,000, la esposa recibe la mitad",
+   "expresion": "200000*0.5",
+   "resultado": 100000.0
+  },
+  {
+   "descripcion": "Ejemplo Texas: el hijo de una relación anterior recibe la otra mitad",
+   "expresion": "200000-200000*0.5",
+   "resultado": 100000.0
+  },
+  {
+   "descripcion": "Ejemplo: pareja sin casarse recibe de los bienes sin testamento",
+   "expresion": "200000*0",
+   "resultado": 0.0
+  },
+  {
+   "descripcion": "Ejemplo: personas de cada 100 hispanos sin testamento",
+   "expresion": "100-14",
+   "resultado": 86.0
+  }
+ ],
+ "consejo": "Haz dos cosas esta semana. Primero, pon por escrito un beneficiario en tu seguro de vida (nombre completo de quien tú quieres que reciba el dinero), y revísalo si te casas, te separas o tienes un hijo. Segundo, pide un testamento sencillo. Si quieres que el dinero llegue directo a tu esposa, tu pareja o tus hijos sin depender de la lista del estado, un seguro de vida indexado (IUL) con beneficiario nombrado es la salida: lo decides tú, no el estado.",
+ "que_no_decir": [
+  "No decir que el seguro de vida reemplaza el testamento: el testamento sigue sirviendo para casa, troca y tutor de los hijos.",
+  "No dar la regla de Texas como si fuera igual en todo el país: cada estado tiene su lista.",
+  "No prometer que el dinero llega 'en un día' ni dar plazos de la corte (ya está en otro video).",
+  "No decir que sin testamento 'el gobierno se queda con todo': normalmente va a parientes, según la lista del estado.",
+  "No hablar de rendimientos, crecimiento ni retiro del IUL en este video.",
+  "No dar consejo legal personal: recomendar hablar con un abogado o agente con licencia."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "Sin testamento, el estado decide quién recibe tus cosas. Con seguro de vida, decides tú.",
+ "gancho_pedido": "Sin testamento, el estado decide quién recibe tus cosas. Con seguro de vida, decides tú.",
+ "ganchos_recientes": [
+  "Las cuentas médicas llevan a la bancarrota / a miles de familias en Estados Unidos. / Pero el golpe más duro / no viene en ningún sobre.",
+  "Los hispanos vivimos más que el promedio, / y por eso tu retiro te alcanza menos. / Casi nadie lo toma en cuenta al ahorrar. / Al final te digo hasta qué edad",
+  "Criar a un hijo cuesta cientos de miles, / y casi la mitad se va en 5 años. / Justo cuando tienes menos ahorrado. / Al final te digo el número",
+  "Cuatro de cada diez no pueden pagar / una llanta de cuatrocientos dólares. / Si una llanta ya los tumba, / ¿qué pasa si te enfermas tres meses?",
+  "Si llegas a los sesenta y cinco, / casi la mitad pasa de los 85. / Y tu ahorro lo contaste hasta ahí. / Al final te digo cuántos dólares al mes",
+  "Si falta mamá, papá tiene que pagar guardería. / Y en muchos estados cuesta más que la renta. / Al final te digo la cuenta de tres números / que tienes que hacer hoy con tu pareja.",
+  "La compensación del trabajo no cubre / lo que te pasa fuera del trabajo. / Y ahí pasa la mayoría. / Al final te digo la pregunta",
+  "Lo que hoy cuesta mil dólares, / en 25 años cuesta el doble. / Y tus mil dólares guardados siguen quietos. / Al final te digo el número"
+ ]
+}

@@ -1,0 +1,576 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: cifras de muertes de trabajadores del Consejo Nacional de Seguridad; el IUL crece hasta un 10% al año, con piso cero. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 0,
+  "fondo": "cruces",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu seguro",
+   "contador": "cubre |solo trabajo",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 28,
+     "y": 93,
+     "tam": 36,
+     "cara": "neutro",
+     "gorro": "casco",
+     "cambia": {
+      "en": [
+       2,
+       "mayoría"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 72,
+     "y": 42,
+     "tam": 34,
+     "etiqueta": "FUERA",
+     "en": [
+      1,
+      "fuera"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "c",
+     "en": [
+      1,
+      "trabajo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "una pregunta",
+   "contador": "la |pregunta",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 93,
+     "tam": 36,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "cambia": {
+      "en": [
+       4,
+       "firmar"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "¿Cuál es la pregunta?",
+     "piensa": true,
+     "cola": 1,
+     "x": 50,
+     "y": 24,
+     "en": [
+      3,
+      "pregunta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "SOLO",
+    "TRABAJO"
+   ],
+   "en": [
+    5,
+    "medias"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "qué cubre",
+   "contador": "paga |solo si",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Compensación del trabajo",
+     "en": [
+      6
+     ],
+     "renglones": [
+      {
+       "texto": "Lesión en el trabajo",
+       "valor": "SÍ",
+       "en": [
+        6,
+        "lesión"
+       ]
+      },
+      {
+       "texto": "Caída en tu casa",
+       "valor": "NO",
+       "en": [
+        7,
+        "caes"
+       ]
+      },
+      {
+       "texto": "Lesión en un partido",
+       "valor": "NO",
+       "en": [
+        8,
+        "partido"
+       ]
+      },
+      {
+       "texto": "Diabetes o cáncer",
+       "valor": "NO",
+       "en": [
+        9,
+        "diabetes"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 3,
+      "en": [
+       9,
+       "cáncer"
+      ],
+      "texto": "¡OJO!"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "sin pago",
+   "contador": "te pagan |nada",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "w",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 27,
+     "y": 42,
+     "tam": 32,
+     "etiqueta": "TU CARTERA",
+     "en": [
+      10
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "w",
+     "en": [
+      10,
+      "paga"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "Consejo de Seguridad",
+     "x": 72,
+     "y": 42,
+     "tam": 4.5,
+     "color": "tinta",
+     "en": [
+      11,
+      "Consejo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    12
+   ],
+   "capitulo": "24 a 1",
+   "contador": "muertes |24 a 1",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "torre",
+     "x": 28,
+     "y": 95,
+     "tam": 55,
+     "valor": 1,
+     "max": 24,
+     "prefijo": "",
+     "en": [
+      12,
+      "muerte"
+     ],
+     "hasta": [
+      12,
+      "trabajo"
+     ],
+     "etiqueta": "EN EL TRABAJO"
+    },
+    {
+     "que": "torre",
+     "x": 72,
+     "y": 95,
+     "tam": 55,
+     "valor": 24,
+     "max": 24,
+     "prefijo": "",
+     "color": "gris",
+     "en": [
+      13,
+      "hubo"
+     ],
+     "hasta": [
+      13,
+      "fuera"
+     ],
+     "etiqueta": "FUERA"
+    },
+    {
+     "que": "texto",
+     "texto": "Solo 4% fue en el trabajo",
+     "x": 50,
+     "y": 16,
+     "tam": 4.5,
+     "color": "principal",
+     "en": [
+      14,
+      "Solo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "dónde pasa",
+   "contador": "en casa |56%",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "cifra",
+     "texto": "56%",
+     "x": 50,
+     "y": 28,
+     "tam": 14,
+     "etiqueta": "en su casa",
+     "color": "principal",
+     "en": [
+      15,
+      "peor"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 50,
+     "y": 72,
+     "tam": 30,
+     "en": [
+      16,
+      "casa"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    17
+   ],
+   "capitulo": "si te enfermas",
+   "contador": "seguro |del trabajo",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "p",
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "casco"
+    },
+    {
+     "id": "h",
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 74,
+     "y": 48,
+     "tam": 32,
+     "en": [
+      18,
+      "enfermedad"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Quién paga la renta?",
+     "piensa": true,
+     "cola": 1,
+     "x": 30,
+     "y": 24,
+     "en": [
+      19,
+      "quién"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "h",
+     "en": [
+      20,
+      "entera"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "la salida",
+   "contador": "protección |sin importar dónde",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 50,
+     "y": 74,
+     "tam": 30
+    },
+    {
+     "que": "cifra",
+     "texto": "IUL",
+     "x": 50,
+     "y": 32,
+     "tam": 13,
+     "etiqueta": "seguro indexado",
+     "color": "principal",
+     "en": [
+      23,
+      "IUL"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    25
+   ],
+   "capitulo": "en vida",
+   "contador": "beneficio |en vida",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "w2",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 27,
+     "y": 42,
+     "tam": 32,
+     "etiqueta": "TU IUL",
+     "en": [
+      25
+     ]
+    },
+    {
+     "id": "p2",
+     "que": "persona",
+     "x": 72,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 3,
+     "etiqueta": "TÚ",
+     "en": [
+      25,
+      "usas"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "w2",
+     "a": "p2",
+     "en": [
+      25,
+      "usas"
+     ],
+     "hasta": [
+      26,
+      "terminal"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    28
+   ],
+   "capitulo": "crece",
+   "contador": "crece |hasta 10% al año",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "cifra",
+     "texto": "hasta 10%",
+     "x": 50,
+     "y": 20,
+     "tam": 10,
+     "color": "verde",
+     "en": [
+      28
+     ]
+    },
+    {
+     "que": "grafica",
+     "inicio": 20,
+     "final": 100,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "nunca baja",
+     "tam": 55,
+     "x": 50,
+     "y": 92,
+     "en": [
+      29,
+      "hasta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    32
+   ],
+   "capitulo": "la pregunta",
+   "contador": "pídelo |por escrito",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "1 pregunta",
+    "etiqueta": "antes de firmar",
+    "en": [
+     32,
+     "pregunta"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "FAMILIA",
+    "en": [
+     34,
+     "escrito"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    35
+   ],
+   "capitulo": "tu familia",
+   "contador": "link |en biografía",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí está tu link",
+     "x": 28,
+     "y": 42,
+     "en": [
+      35
+     ]
+    },
+    {
+     "id": "f",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 55,
+     "tam": 30,
+     "en": [
+      38,
+      "familia"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "f",
+     "en": [
+      36,
+      "link"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    39
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    39,
+    "Sígueme"
+   ],
+   "compartir": [
+    40,
+    "compártelo"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,50 @@
+# FF-151 · Finanzas Familiares · EST-01 · Los mil dólares que se duplican
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Meta de inflación a largo plazo de la Reserva Federal (la inflación 'normal') = 2 % · https://www.federalreserve.gov/faqs/economy_14400.htm
+# Fuente: CPI-U promedio anual 2000 (BLS, base 1982-84=100) = 172.2 índice · https://www.bls.gov/cpi/tables/supplemental-files/
+# Fuente: CPI-U promedio anual 2024 (BLS, base 1982-84=100) = 313.689 índice · https://www.bls.gov/cpi/tables/supplemental-files/
+# Fuente: Inflación supuesta para el ejemplo (cercana al promedio histórico de EE. UU., cifra de ilustración) = 3 % · https://www.bls.gov/cpi/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Lo que hoy cuesta mil dólares,
+en [25|veinticinco] años cuesta *el doble*.
+Y tus mil dólares guardados siguen *quietos*.
+Al final te digo el *número*
+que divides para saber cuándo se *duplica* todo.
+Se llama la *inflación*.
+Cada año, las mismas cosas cuestan un poco *más*.
+Y lo peor: tu cuenta nunca *baja*,
+y por eso no lo *notas*.
+Con una *inflación* de [3%|tres por ciento] al año,
+lo que hoy cuesta mil dólares
+en [25|veinticinco] años cuesta [$2,094|dos mil noventa y cuatro].
+Y tus mil dólares *guardados*
+compran como [$478|cuatrocientos setenta y ocho] de *hoy*.
+Y no es teoría: en *Estados Unidos*,
+lo que costaba mil dólares en el [2000|año dos mil]
+hoy cuesta más de [$1,800|mil ochocientos dólares].
+Ahora sí, el *número*: divide setenta y dos
+entre la *inflación* del año.
+Con [3%|tres por ciento], son [24|veinticuatro] años
+y todo cuesta *el doble*.
+Por eso tu ahorro del *retiro* tiene que crecer
+más rápido que los *precios*.
+Una opción es el [IUL|a yu el],
+un *seguro de vida indexado*.
+Es tuyo, y tu dinero puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde* por esa caída.
+Tiene *piso cero*.
+Si empiezas a los treinta y cinco
+con [$300|trescientos dólares] al mes,
+a los sesenta podrías llegar a unos
+[$389,000|trescientos ochenta y nueve mil] para tu *retiro*.
+Depende de *cuándo empieces*.
+Comenta la palabra [IUL|a yu el]
+y te mando el *link*.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien ahorra *sin que crezca*.

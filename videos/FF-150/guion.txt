@@ -1,0 +1,55 @@
+# FF-150 · Finanzas Familiares · EST-01 · El seguro del trabajo no te cubre afuera
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Muertes de trabajadores por lesiones prevenibles fuera del trabajo en 2022 (NSC) = 114795 muertes · https://congress.nsc.org/NSC2024/Custom/Handout/Speaker0_Session4886_1.pdf
+# Fuente: Muertes fuera del trabajo por cada 1 muerte en el trabajo, 2022 (NSC) = 24 muertes · https://congress.nsc.org/NSC2024/Custom/Handout/Speaker0_Session4886_1.pdf
+# Fuente: Porcentaje de esas muertes de trabajadores que ocurrió en el trabajo, 2022 (NSC) = 4 % · https://congress.nsc.org/NSC2024/Custom/Handout/Speaker0_Session4886_1.pdf
+# Fuente: Porcentaje que ocurrió en la casa (56%), en la calle fuera del trabajo (22%) y en lugares públicos (19%), 2022. Aquí va la parte de la casa. = 56 % · https://congress.nsc.org/NSC2024/Custom/Handout/Speaker0_Session4886_1.pdf
+# Fuente: Casos de lesiones y enfermedades en el trabajo reportados por patrones del sector privado en 2023 (BLS) = 2600000 casos · https://www.bls.gov/news.release/archives/osh_11082024.pdf
+# Fuente: Personas con una lesión que requirió consultar a un médico en casa y comunidad en 2024 (NSC). Son 1 de cada 11 personas en EE. UU. = 30200000 personas · https://injuryfacts.nsc.org/home-and-community/deaths-in-the-home/introduction/
+# Fuente: Parte de las muertes en casa y comunidad que fue de trabajadores fuera del trabajo en 2024 (NSC) = 44 % · https://injuryfacts.nsc.org/home-and-community/home-and-community-overview/introduction/
+# Fuente: Regla de la compensación del trabajo: solo cubre lesiones o enfermedades relacionadas con el trabajo. Si no pasó en el trabajo o por el trabajo, no cubre. (New York Life, explicación general) = 0 $ · https://www.newyorklife.com/articles/disability-vs-workers-compensation
+# Fuente: Afirmación de la industria (CDIA, una asociación de seguros): menos del 5% de las incapacidades son del trabajo. Úsala con cuidado y atribúyela, porque no es una fuente del gobierno. = 5 % · https://thecdia.org/workers-compensation-benefits-cover-disability/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+La *compensación del trabajo* no cubre
+lo que te pasa *fuera* del trabajo.
+Y ahí pasa la *mayoría*.
+Al final te digo la *pregunta*
+que casi nadie hace *antes de firmar*.
+Se llama la *cobertura a medias*.
+Solo paga si la lesión viene *del trabajo*.
+Si te caes en tu *casa*,
+si te lesionas en un *partido*,
+o te da *diabetes* o cáncer,
+normalmente *no te paga*.
+Según el Consejo Nacional de Seguridad,
+por cada muerte *en el trabajo*,
+hubo [24|veinticuatro] *fuera* del trabajo.
+Solo [4%|cuatro por ciento] pasó *trabajando*.
+Y lo peor: [56%|cincuenta y seis por ciento]
+pasó dentro de su *casa*.
+Son muertes, no incapacidades, pero marcan el *riesgo*.
+Si una *enfermedad* te saca del trabajo,
+¿quién paga la *renta* de octubre?
+Tu seguro del trabajo *ni se entera*.
+La salida es una protección
+que no dependa de *dónde* pasó.
+Es un [IUL|a yu el], un *seguro de vida indexado*.
+Con sus *beneficios en vida*,
+usas parte si una enfermedad
+*crónica*, *crítica* o *terminal*
+te deja sin poder *trabajar*.
+Es tuyo, y puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde*.
+Tiene *piso cero*.
+Ahora sí, la *pregunta*:
+«¿Cómo defines cada *enfermedad* que cubres?»
+«¿Y me lo das *por escrito*?»
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien confía en la *compensación*.

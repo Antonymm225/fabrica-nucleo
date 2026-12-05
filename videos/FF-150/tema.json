@@ -1,0 +1,121 @@
+{
+ "titulo": "Compensación del trabajo: cubre el trabajo, no tu vida",
+ "angulo": "Casi todos creen que la compensación del trabajo cubre si te lesionas o te enfermas, pero solo cubre lo que pasa en el trabajo, y ahí pasa una parte muy chica.",
+ "explicacion": "La compensación del trabajo (workers' comp) paga solo si la lesión o la enfermedad viene del trabajo. Si te caes en tu casa, te lesionas en un partido, tienes un accidente manejando de tu casa al trabajo o te da una enfermedad como diabetes o cáncer, normalmente no te paga. Según el Consejo Nacional de Seguridad, en 2022 murieron 24 trabajadores fuera del trabajo por cada 1 que murió en el trabajo, y solo 4% de esas muertes fue en el trabajo. Ese dato mide muertes, no incapacidades. Aun así, muestra dónde ocurre la mayoría de los riesgos. La salida es una protección que no dependa de dónde pasó: un seguro de vida indexado (IUL) con beneficios en vida, que te permite usar parte del beneficio si una enfermedad crónica, crítica o terminal te deja sin poder trabajar. Crece hasta un 10% al año, con piso cero.",
+ "datos": [
+  {
+   "dato": "Muertes de trabajadores por lesiones prevenibles fuera del trabajo en 2022 (NSC)",
+   "valor": 114795,
+   "unidad": "muertes",
+   "fuente": "https://congress.nsc.org/NSC2024/Custom/Handout/Speaker0_Session4886_1.pdf"
+  },
+  {
+   "dato": "Muertes fuera del trabajo por cada 1 muerte en el trabajo, 2022 (NSC)",
+   "valor": 24,
+   "unidad": "muertes",
+   "fuente": "https://congress.nsc.org/NSC2024/Custom/Handout/Speaker0_Session4886_1.pdf"
+  },
+  {
+   "dato": "Porcentaje de esas muertes de trabajadores que ocurrió en el trabajo, 2022 (NSC)",
+   "valor": 4,
+   "unidad": "%",
+   "fuente": "https://congress.nsc.org/NSC2024/Custom/Handout/Speaker0_Session4886_1.pdf"
+  },
+  {
+   "dato": "Porcentaje que ocurrió en la casa (56%), en la calle fuera del trabajo (22%) y en lugares públicos (19%), 2022. Aquí va la parte de la casa.",
+   "valor": 56,
+   "unidad": "%",
+   "fuente": "https://congress.nsc.org/NSC2024/Custom/Handout/Speaker0_Session4886_1.pdf"
+  },
+  {
+   "dato": "Casos de lesiones y enfermedades en el trabajo reportados por patrones del sector privado en 2023 (BLS)",
+   "valor": 2600000,
+   "unidad": "casos",
+   "fuente": "https://www.bls.gov/news.release/archives/osh_11082024.pdf"
+  },
+  {
+   "dato": "Personas con una lesión que requirió consultar a un médico en casa y comunidad en 2024 (NSC). Son 1 de cada 11 personas en EE. UU.",
+   "valor": 30200000,
+   "unidad": "personas",
+   "fuente": "https://injuryfacts.nsc.org/home-and-community/deaths-in-the-home/introduction/"
+  },
+  {
+   "dato": "Parte de las muertes en casa y comunidad que fue de trabajadores fuera del trabajo en 2024 (NSC)",
+   "valor": 44,
+   "unidad": "%",
+   "fuente": "https://injuryfacts.nsc.org/home-and-community/home-and-community-overview/introduction/"
+  },
+  {
+   "dato": "Regla de la compensación del trabajo: solo cubre lesiones o enfermedades relacionadas con el trabajo. Si no pasó en el trabajo o por el trabajo, no cubre. (New York Life, explicación general)",
+   "valor": 0,
+   "unidad": "$",
+   "fuente": "https://www.newyorklife.com/articles/disability-vs-workers-compensation"
+  },
+  {
+   "dato": "Afirmación de la industria (CDIA, una asociación de seguros): menos del 5% de las incapacidades son del trabajo. Úsala con cuidado y atribúyela, porque no es una fuente del gobierno.",
+   "valor": 5,
+   "unidad": "%",
+   "fuente": "https://thecdia.org/workers-compensation-benefits-cover-disability/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Muertes de trabajadores en el trabajo en 2022 (aprox.): 114,795 muertes fuera del trabajo entre 24",
+   "expresion": "round(114795/24, 2)",
+   "resultado": 4783.13
+  },
+  {
+   "descripcion": "Porcentaje en el trabajo si hay 1 muerte en el trabajo por cada 24 fuera: 1 entre 25",
+   "expresion": "round(1/25*100, 2)",
+   "resultado": 4.0
+  },
+  {
+   "descripcion": "Porcentaje fuera del trabajo (el resto)",
+   "expresion": "round(100-4, 2)",
+   "resultado": 96.0
+  },
+  {
+   "descripcion": "De cada 100 muertes de trabajadores por lesión prevenible, cuántas ocurrieron en casa (56%) o en la calle y lugares públicos fuera del trabajo (22%+19%)",
+   "expresion": "56+22+19",
+   "resultado": 97
+  }
+ ],
+ "consejo": "Pregúntate: «Si mañana me enfermo o me lesiono fuera del trabajo, ¿quién me paga?». Revisa si tu seguro del trabajo (compensación) solo cubre lo laboral. Si es así, no cubre la mayoría de lo que te puede pasar. Pide cotizar un seguro de vida indexado (IUL) con beneficios en vida. Con él puedes usar parte del beneficio si una enfermedad crónica, crítica o terminal te deja sin poder trabajar, sin importar dónde pasó. Pide por escrito qué enfermedades cubre y cómo las define.",
+ "que_no_decir": [
+  "No digas que la compensación del trabajo «no sirve». Sí sirve para lo que pasa en el trabajo.",
+  "No presentes las muertes del NSC como si fueran incapacidades. Son un indicador de dónde pasa el riesgo.",
+  "No uses la cifra de 24 a 1 ni el 4% como si fueran lo mismo que 2.6 millones de casos del BLS contra 30.2 millones del NSC. Miden cosas distintas (casos laborales reportados contra lesiones con consulta médica).",
+  "No afirmes que «menos del 5% de las incapacidades son del trabajo» como dato oficial. Es una afirmación de una asociación de la industria.",
+  "No prometas que el IUL paga siempre ni que cubre cualquier enfermedad. Depende de la póliza y de cómo defina cada enfermedad.",
+  "No des cifras de ahorro, de retiro ni de cuánto crece el dinero en el IUL. Tampoco digas que el beneficio en vida es gratis o garantizado.",
+  "No digas que el seguro de vida «no tiene límite» de crecimiento. El único tope es el 10% de crecimiento de un año.",
+  "No prometas que ningún estado niega la compensación. Las reglas varían por estado y algunos reclamos se niegan."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "La compensación del trabajo no cubre lo que te pasa fuera del trabajo. Y ahí pasa la mayoría.",
+ "gancho_pedido": "La compensación del trabajo no cubre lo que te pasa fuera del trabajo. Y ahí pasa la mayoría.",
+ "ganchos_recientes": [
+  "El retiro dura veinte o treinta años. / Es un tercio de tu vida adulta. / Al final te digo el sueldo mensual / que te puedes pagar tú mismo.",
+  "Mamá soltera, si mañana faltas, / ¿quién cría a tus hijos? / No lo decide tu seguro de vida. / Lo decide un juez, sin preguntarte.",
+  "Las cuentas médicas llevan a la bancarrota / a miles de familias en Estados Unidos. / Pero el golpe más duro / no viene en ningún sobre.",
+  "Los hispanos vivimos más que el promedio, / y por eso tu retiro te alcanza menos. / Casi nadie lo toma en cuenta al ahorrar. / Al final te digo hasta qué edad",
+  "Criar a un hijo cuesta cientos de miles, / y casi la mitad se va en 5 años. / Justo cuando tienes menos ahorrado. / Al final te digo el número",
+  "Cuatro de cada diez no pueden pagar / una llanta de cuatrocientos dólares. / Si una llanta ya los tumba, / ¿qué pasa si te enfermas tres meses?",
+  "Si llegas a los sesenta y cinco, / casi la mitad pasa de los 85. / Y tu ahorro lo contaste hasta ahí. / Al final te digo cuántos dólares al mes",
+  "Si falta mamá, papá tiene que pagar guardería. / Y en muchos estados cuesta más que la renta. / Al final te digo la cuenta de tres números / que tienes que hacer hoy con tu pareja."
+ ]
+}

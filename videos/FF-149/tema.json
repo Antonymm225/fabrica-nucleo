@@ -1,0 +1,179 @@
+{
+ "titulo": "Guardería: la cuenta que llega cuando falta mamá",
+ "angulo": "Casi todos creen que la guardería es un gasto de mamá que se paga con su sueldo, pero si ella falta, papá tiene que pagarla con un solo ingreso. En los 47 estados con datos, la guardería de dos niños cuesta más que la renta.",
+ "explicacion": "Cuando falta mamá, la casa pierde su sueldo y también el trabajo que ella hacía: cuidar a los niños. Ese cuidado ahora hay que pagarlo. Child Care Aware of America encontró que la guardería en centro para dos niños (un bebé y uno de 4 años) cuesta más que la renta mediana en los 47 estados con datos. En su análisis anterior, el promedio nacional era de unos $29,000 al año, contra unos $17,000 de renta. Papá no puede dejar de trabajar para cuidarlos, así que esa cuenta le llega justo cuando la casa ya tiene un ingreso menos.",
+ "datos": [
+  {
+   "dato": "Precio promedio nacional anual de guardería en 2025 (por niño)",
+   "valor": 13184,
+   "unidad": "$",
+   "fuente": "https://info.childcareaware.org/price-and-supply-2025"
+  },
+  {
+   "dato": "Estados con datos donde la guardería de dos niños en centro cuesta más que la renta mediana (los 47 que reportaron)",
+   "valor": 47,
+   "unidad": "estados",
+   "fuente": "https://info.childcareaware.org/blog/limited-supply-high-prices"
+  },
+  {
+   "dato": "Estados (de esos 47) donde la guardería de dos niños cuesta más que el pago típico de hipoteca",
+   "valor": 39,
+   "unidad": "estados",
+   "fuente": "https://info.childcareaware.org/blog/limited-supply-high-prices"
+  },
+  {
+   "dato": "Porcentaje del ingreso mediano de un hogar de un solo padre con hijos que se lleva el precio promedio de guardería",
+   "valor": 33,
+   "unidad": "%",
+   "fuente": "https://info.childcareaware.org/media/child-care-prices-rival-major-household-expenses"
+  },
+  {
+   "dato": "Porcentaje del ingreso mediano de una pareja con hijos que se lleva el precio promedio de guardería",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://info.childcareaware.org/media/child-care-prices-rival-major-household-expenses"
+  },
+  {
+   "dato": "Guardería promedio anual para dos niños (bebé y de 4 años) en centro, encuesta de enero 2025",
+   "valor": 29000,
+   "unidad": "$",
+   "fuente": "https://www.newsweek.com/map-reveals-states-expensive-childcare-11009727"
+  },
+  {
+   "dato": "Renta promedio anual nacional (misma comparación)",
+   "valor": 17000,
+   "unidad": "$",
+   "fuente": "https://www.newsweek.com/map-reveals-states-expensive-childcare-11009727"
+  },
+  {
+   "dato": "Mississippi: guardería anual de dos niños",
+   "valor": 14560,
+   "unidad": "$",
+   "fuente": "https://www.newsweek.com/map-reveals-states-expensive-childcare-11009727"
+  },
+  {
+   "dato": "Mississippi: renta promedio anual",
+   "valor": 10056,
+   "unidad": "$",
+   "fuente": "https://www.newsweek.com/map-reveals-states-expensive-childcare-11009727"
+  },
+  {
+   "dato": "Alabama: guardería anual de dos niños",
+   "valor": 16640,
+   "unidad": "$",
+   "fuente": "https://www.newsweek.com/map-reveals-states-expensive-childcare-11009727"
+  },
+  {
+   "dato": "Alabama: renta promedio anual",
+   "valor": 11556,
+   "unidad": "$",
+   "fuente": "https://www.newsweek.com/map-reveals-states-expensive-childcare-11009727"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Mississippi: guardería de dos niños por mes",
+   "expresion": "round(14560/12,2)",
+   "resultado": 1213.33
+  },
+  {
+   "descripcion": "Mississippi: renta por mes",
+   "expresion": "round(10056/12,2)",
+   "resultado": 838.0
+  },
+  {
+   "descripcion": "Mississippi: cuánto más cuesta la guardería que la renta al año",
+   "expresion": "14560-10056",
+   "resultado": 4504
+  },
+  {
+   "descripcion": "Mississippi: diferencia por mes",
+   "expresion": "round((14560-10056)/12,2)",
+   "resultado": 375.33
+  },
+  {
+   "descripcion": "Alabama: guardería de dos niños por mes",
+   "expresion": "round(16640/12,2)",
+   "resultado": 1386.67
+  },
+  {
+   "descripcion": "Alabama: renta por mes",
+   "expresion": "round(11556/12,2)",
+   "resultado": 963.0
+  },
+  {
+   "descripcion": "Alabama: cuánto más cuesta la guardería que la renta al año",
+   "expresion": "16640-11556",
+   "resultado": 5084
+  },
+  {
+   "descripcion": "Promedio nacional: guardería de dos niños por mes",
+   "expresion": "round(29000/12,2)",
+   "resultado": 2416.67
+  },
+  {
+   "descripcion": "Promedio nacional: renta por mes",
+   "expresion": "round(17000/12,2)",
+   "resultado": 1416.67
+  },
+  {
+   "descripcion": "Promedio nacional: diferencia al año entre guardería y renta",
+   "expresion": "29000-17000",
+   "resultado": 12000
+  },
+  {
+   "descripcion": "Promedio nacional: veces que la guardería de dos niños es la renta",
+   "expresion": "round(29000/17000,2)",
+   "resultado": 1.71
+  },
+  {
+   "descripcion": "Guardería de un niño promedio por mes (2025)",
+   "expresion": "round(13184/12,2)",
+   "resultado": 1098.67
+  },
+  {
+   "descripcion": "Guardería de dos niños al promedio nacional durante 5 años",
+   "expresion": "29000*5",
+   "resultado": 145000
+  }
+ ],
+ "consejo": "Haz esta cuenta hoy: anota cuánto cuesta la guardería o el cuidado de tus hijos donde vives y súmale a eso lo que mamá aporta con su sueldo y con su tiempo. Pregunta también quién los cuidaría si falta ella. Esa cifra, junto con lo que ya paga la casa, es lo que debe cubrir un seguro de vida para ambos papás, no solo para quien trae el cheque más grande. Un IUL (seguro de vida indexado) entrega a la familia un dinero con beneficiario nombrado, que sirve para pagar el cuidado de los niños sin que papá tenga que dejar de trabajar. Habla con un agente con licencia para calcular la cantidad. Si en tu estado hay guarderías con apoyo del gobierno, pregunta también por esa opción.",
+ "que_no_decir": [
+  "No digas que la guardería cuesta más que la renta en todo el país, ni en todos los tipos de cuidado: el dato es para centros con dos niños (bebé y de 4 años), en los 47 estados que reportaron.",
+  "No digas que 'en muchos estados' es 'en todos' sin aclarar que es el precio de dos niños en centro. Con un solo niño o con cuidado en casa de familia, el precio es menor.",
+  "No mezcles las cifras de $29,000 y $13,184: la primera es para dos niños (encuesta de enero 2025) y la segunda es el promedio por niño en 2025.",
+  "No uses los ejemplos de Mississippi y Alabama como si fueran del reporte de 2025: salen del análisis anterior reportado por Newsweek.",
+  "No prometas que el seguro cubre todo ni que alcanza para cualquier familia: depende de la edad, la salud, la cantidad de la póliza y la aprobación.",
+  "No digas que mamá 'no genera ingreso'. Su trabajo en casa tiene un costo real si falta.",
+  "No des el IUL como la única salida ni como inversión. En este video entra solo como protección de la familia.",
+  "No menciones proyecciones de ahorro, retiro ni cuánto se junta en el IUL.",
+  "No uses un tono de miedo ni de culpa. Es una cuenta que se puede planear."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "Si falta mamá, papá tiene que pagar guardería. En muchos estados cuesta más que la renta.",
+ "gancho_pedido": "Si falta mamá, papá tiene que pagar guardería. En muchos estados cuesta más que la renta.",
+ "ganchos_recientes": [
+  "El seguro médico le paga al hospital. / Los beneficios en vida te pagan a ti. / Y hay tres palabras en tu seguro de vida / que abren ese dinero.",
+  "El retiro dura veinte o treinta años. / Es un tercio de tu vida adulta. / Al final te digo el sueldo mensual / que te puedes pagar tú mismo.",
+  "Mamá soltera, si mañana faltas, / ¿quién cría a tus hijos? / No lo decide tu seguro de vida. / Lo decide un juez, sin preguntarte.",
+  "Las cuentas médicas llevan a la bancarrota / a miles de familias en Estados Unidos. / Pero el golpe más duro / no viene en ningún sobre.",
+  "Los hispanos vivimos más que el promedio, / y por eso tu retiro te alcanza menos. / Casi nadie lo toma en cuenta al ahorrar. / Al final te digo hasta qué edad",
+  "Criar a un hijo cuesta cientos de miles, / y casi la mitad se va en 5 años. / Justo cuando tienes menos ahorrado. / Al final te digo el número",
+  "Cuatro de cada diez no pueden pagar / una llanta de cuatrocientos dólares. / Si una llanta ya los tumba, / ¿qué pasa si te enfermas tres meses?",
+  "Si llegas a los sesenta y cinco, / casi la mitad pasa de los 85. / Y tu ahorro lo contaste hasta ahí. / Al final te digo cuántos dólares al mes"
+ ]
+}

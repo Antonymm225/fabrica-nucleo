@@ -1,0 +1,131 @@
+{
+ "titulo": "Los mil dólares que se duplican",
+ "angulo": "El precio de las cosas sube aunque tu dinero no se mueva: tus $1,000 guardados siguen diciendo $1,000, pero en 25 años compran como $478 de hoy.",
+ "explicacion": "La inflación no se siente de un día para otro, pero se acumula. La Reserva Federal busca una inflación de 2% al año, y eso es lo que considera 'normal'. A 3% al año, lo que cuesta $1,000 hoy cuesta casi $2,094 en 25 años. De 2000 a 2024 el índice de precios al consumidor (CPI) subió de 172.2 a 313.7, o sea que lo que costaba $1,000 en 2000 hoy cuesta cerca de $1,822. Si tu ahorro no crece al menos al ritmo de los precios, pierdes poder de compra aunque el número no baje. Un ahorro de $300 al mes que crece hasta 10% al año, con piso cero, es una forma de salirle adelante a ese aumento.",
+ "datos": [
+  {
+   "dato": "Meta de inflación a largo plazo de la Reserva Federal (la inflación 'normal')",
+   "valor": 2,
+   "unidad": "%",
+   "fuente": "https://www.federalreserve.gov/faqs/economy_14400.htm"
+  },
+  {
+   "dato": "CPI-U promedio anual 2000 (BLS, base 1982-84=100)",
+   "valor": 172.2,
+   "unidad": "índice",
+   "fuente": "https://www.bls.gov/cpi/tables/supplemental-files/"
+  },
+  {
+   "dato": "CPI-U promedio anual 2024 (BLS, base 1982-84=100)",
+   "valor": 313.689,
+   "unidad": "índice",
+   "fuente": "https://www.bls.gov/cpi/tables/supplemental-files/"
+  },
+  {
+   "dato": "Inflación supuesta para el ejemplo (cercana al promedio histórico de EE. UU., cifra de ilustración)",
+   "valor": 3,
+   "unidad": "%",
+   "fuente": "https://www.bls.gov/cpi/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Lo que cuesta en 25 años lo que hoy cuesta $1,000, con inflación de 3% al año",
+   "expresion": "round(1000*1.03**25, 2)",
+   "resultado": 2093.78
+  },
+  {
+   "descripcion": "Lo mismo con inflación de 2% al año",
+   "expresion": "round(1000*1.02**25, 2)",
+   "resultado": 1640.61
+  },
+  {
+   "descripcion": "Lo mismo con inflación de 3.5% al año",
+   "expresion": "round(1000*1.035**25, 2)",
+   "resultado": 2363.24
+  },
+  {
+   "descripcion": "Lo que costaba $1,000 en 2000, en dólares de 2024 (CPI 313.689 / 172.2)",
+   "expresion": "round(313.689/172.2*1000, 2)",
+   "resultado": 1821.66
+  },
+  {
+   "descripcion": "Años para que los precios se dupliquen a 3% (regla del 72)",
+   "expresion": "round(72/3, 2)",
+   "resultado": 24.0
+  },
+  {
+   "descripcion": "Cuánto compran en 25 años tus $1,000 guardados, en dólares de hoy, con inflación de 3%",
+   "expresion": "round(1000/1.03**25, 2)",
+   "resultado": 477.61
+  },
+  {
+   "descripcion": "Cuánto compran en 25 años $10,000 guardados, en dólares de hoy, con inflación de 3%",
+   "expresion": "round(10000/1.03**25, 2)",
+   "resultado": 4776.06
+  },
+  {
+   "descripcion": "Ahorro de $300 al mes ($3,600 al año al inicio de cada año), de los 35 a los 60 años, al 10% anual: total acumulado",
+   "expresion": "round(3600*((1.1**25-1)/0.1)*1.1, 2)",
+   "resultado": 389454.36
+  },
+  {
+   "descripcion": "Total aportado en esos 25 años",
+   "expresion": "3600*25",
+   "resultado": 90000
+  },
+  {
+   "descripcion": "Interés ganado en el escenario máximo del 10% (total menos aportes)",
+   "expresion": "round(3600*((1.1**25-1)/0.1)*1.1 - 90000, 2)",
+   "resultado": 299454.36
+  },
+  {
+   "descripcion": "Ese total acumulado expresado en poder de compra de hoy, con inflación de 3%",
+   "expresion": "round(3600*((1.1**25-1)/0.1)*1.1/1.03**25, 2)",
+   "resultado": 186005.57
+  }
+ ],
+ "consejo": "Haz esta cuenta con tus propios números: tu ahorro tiene que crecer más rápido que los precios. Si hoy solo lo guardas en efectivo o en una cuenta que paga casi nada, pierdes poder de compra cada año. Empieza con una cantidad que puedas sostener, por ejemplo $300 al mes, y pregunta por un seguro de vida indexado (IUL), que crece hasta 10% al año en un buen año y con piso cero en un mal año. Pide por escrito la proyección con el escenario bajo y el alto.",
+ "que_no_decir": [
+  "Que el 10% es una tasa fija o garantizada: es el máximo de un buen año, y un mal año vale 0%.",
+  "Que $389,454 es lo que seguro vas a tener: es la proyección máxima si todos los años rinden 10%.",
+  "Que la inflación va a ser exactamente 3%: es un ejemplo, y cambia cada año.",
+  "Que los precios de todo se duplican en 25 años: es un promedio; unas cosas suben más y otras menos.",
+  "Que el dinero 'se pierde' o 'baja de número': el número no baja, lo que baja es lo que compra.",
+  "Que el IUL es una inversión en la bolsa o un sustituto de ahorrar para emergencias.",
+  "Repetir el gancho de 'el colchón pierde la mitad' de FF-023 o FF-124 con las mismas cifras ($10,000 a $6,000 o $6,000 a 20 años)."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "comenta",
+ "idea": "Lo que hoy cuesta mil dólares, en veinticinco años va a costar el doble.",
+ "gancho_pedido": "Lo que hoy cuesta mil dólares, en veinticinco años va a costar el doble.",
+ "ganchos_recientes": [
+  "Mamá soltera, si mañana faltas, / ¿quién cría a tus hijos? / No lo decide tu seguro de vida. / Lo decide un juez, sin preguntarte.",
+  "Las cuentas médicas llevan a la bancarrota / a miles de familias en Estados Unidos. / Pero el golpe más duro / no viene en ningún sobre.",
+  "Los hispanos vivimos más que el promedio, / y por eso tu retiro te alcanza menos. / Casi nadie lo toma en cuenta al ahorrar. / Al final te digo hasta qué edad",
+  "Criar a un hijo cuesta cientos de miles, / y casi la mitad se va en 5 años. / Justo cuando tienes menos ahorrado. / Al final te digo el número",
+  "Cuatro de cada diez no pueden pagar / una llanta de cuatrocientos dólares. / Si una llanta ya los tumba, / ¿qué pasa si te enfermas tres meses?",
+  "Si llegas a los sesenta y cinco, / casi la mitad pasa de los 85. / Y tu ahorro lo contaste hasta ahí. / Al final te digo cuántos dólares al mes",
+  "Si falta mamá, papá tiene que pagar guardería. / Y en muchos estados cuesta más que la renta. / Al final te digo la cuenta de tres números / que tienes que hacer hoy con tu pareja.",
+  "La compensación del trabajo no cubre / lo que te pasa fuera del trabajo. / Y ahí pasa la mayoría. / Al final te digo la pregunta"
+ ]
+}

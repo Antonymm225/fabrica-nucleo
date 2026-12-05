@@ -1,0 +1,694 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: en Texas, con esposa y un hijo de otra relación, cada uno recibe $100,000; cada estado tiene su lista. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 2,
+  "fondo": "rayas",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "sin papeles",
+   "contador": "sin |testamento",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 94,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       1,
+       "decide"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "texto",
+     "texto": "EL ESTADO DECIDE",
+     "x": 50,
+     "y": 14,
+     "color": "principal",
+     "en": [
+      1,
+      "estado"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 75,
+     "y": 94,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 2,
+     "etiqueta": "TU PAREJA",
+     "en": [
+      2,
+      "pareja"
+     ],
+     "cambia": {
+      "en": [
+       3,
+       "cero"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "cifra",
+     "texto": "$0",
+     "x": 50,
+     "y": 45,
+     "tam": 10,
+     "color": "principal",
+     "en": [
+      3,
+      "cero"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    4
+   ],
+   "capitulo": "el papel",
+   "contador": "al final |te lo digo",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "EL ÚNICO PAPEL",
+     "x": 50,
+     "y": 16,
+     "color": "principal"
+    },
+    {
+     "id": "est",
+     "que": "objeto",
+     "objeto": "banco",
+     "x": 50,
+     "y": 58,
+     "tam": 34,
+     "etiqueta": "EL ESTADO",
+     "en": [
+      5,
+      "estado"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "est",
+     "en": [
+      5,
+      "tocar"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    6
+   ],
+   "capitulo": "el problema",
+   "filas": [
+    "SIN",
+    "PAPELES"
+   ],
+   "en": [
+    6,
+    "testamento"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "los números",
+   "contador": "hispanos |con testamento",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "cifra",
+     "texto": "14%",
+     "x": 50,
+     "y": 38,
+     "tam": 14,
+     "color": "principal",
+     "etiqueta": "con testamento",
+     "en": [
+      7,
+      "14%"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 26,
+     "cara": "sorprendido",
+     "gorro": "sombrero",
+     "etiqueta": "TÚ EN TEXAS",
+     "en": [
+      8,
+      "Texas"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "bienes |comunes",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 94,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "pelo",
+     "ropa": 1,
+     "etiqueta": "TU ESPOSA"
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 50,
+     "y": 28,
+     "tam": 28,
+     "etiqueta": "BIENES COMUNES",
+     "en": [
+      9,
+      "bienes"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 78,
+     "y": 94,
+     "tam": 22,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TU HIJO",
+     "en": [
+      10,
+      "hijo"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "A LA MITAD",
+     "x": 50,
+     "y": 64,
+     "color": "principal",
+     "en": [
+      11,
+      "mitad"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    12
+   ],
+   "capitulo": "el reparto",
+   "contador": "cada uno |$100,000",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "torre",
+     "x": 30,
+     "y": 95,
+     "tam": 60,
+     "valor": 100000,
+     "max": 100000,
+     "prefijo": "$",
+     "etiqueta": "TU ESPOSA",
+     "en": [
+      12,
+      "recibe"
+     ],
+     "hasta": [
+      12,
+      "100,000"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 70,
+     "y": 95,
+     "tam": 60,
+     "valor": 100000,
+     "max": 100000,
+     "prefijo": "$",
+     "etiqueta": "TU HIJO",
+     "en": [
+      13,
+      "otros"
+     ],
+     "hasta": [
+      13,
+      "100,000"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    14
+   ],
+   "capitulo": "la lista",
+   "contador": "decide |el estado",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Lista del estado",
+     "en": [
+      14
+     ],
+     "renglones": [
+      {
+       "texto": "Tu esposa",
+       "valor": "sí",
+       "en": [
+        14,
+        "nadie"
+       ]
+      },
+      {
+       "texto": "Tus hijos",
+       "valor": "sí",
+       "en": [
+        14,
+        "dice"
+       ]
+      },
+      {
+       "texto": "Otros parientes",
+       "valor": "sí",
+       "en": [
+        15,
+        "solo"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 2,
+      "en": [
+       15,
+       "lista"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "enojado",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "en": [
+      15,
+      "deseos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    16
+   ],
+   "capitulo": "tu pareja",
+   "contador": "pareja |sin casarse",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 94,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 2,
+     "etiqueta": "TU PAREJA"
+    },
+    {
+     "que": "cifra",
+     "texto": "$0",
+     "x": 62,
+     "y": 50,
+     "tam": 10,
+     "color": "principal",
+     "en": [
+      17,
+      "$0"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "REGLA DE TEXAS",
+     "x": 50,
+     "y": 16,
+     "color": "tinta",
+     "en": [
+      18,
+      "Texas"
+     ],
+     "sale": [
+      19,
+      "Estados"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "CADA ESTADO CAMBIA",
+     "x": 50,
+     "y": 16,
+     "color": "principal",
+     "en": [
+      19,
+      "cada"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "el papel",
+   "contador": "tú |escribes",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 10,
+     "en": [
+      20
+     ],
+     "items": [
+      {
+       "texto": "El beneficiario de tu seguro de vida",
+       "en": [
+        21,
+        "beneficiario"
+       ]
+      },
+      {
+       "texto": "Nombre completo de quien eliges",
+       "en": [
+        22,
+        "nombre"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      23,
+      "quieres"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    24
+   ],
+   "capitulo": "tú decides",
+   "contador": "estado |$0",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "$0",
+    "etiqueta": "para el estado",
+    "en": [
+     24,
+     "dinero"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "FAMILIA",
+    "en": [
+     25,
+     "directo"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    26
+   ],
+   "capitulo": "seguro de vida",
+   "contador": "decides |tú",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 18,
+     "y": 94,
+     "tam": 28,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "texto",
+     "texto": "SEGURO DE VIDA",
+     "x": 50,
+     "y": 12,
+     "color": "principal",
+     "en": [
+      26,
+      "seguro"
+     ]
+    },
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 34,
+     "y": 42,
+     "tam": 26,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      27,
+      "beneficiario"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "yo",
+     "a": "fam",
+     "en": [
+      27,
+      "decides"
+     ],
+     "hasta": [
+      27,
+      "tú"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 76,
+     "y": 38,
+     "tam": 22,
+     "en": [
+      28,
+      "casa"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 76,
+     "y": 68,
+     "tam": 22,
+     "en": [
+      29,
+      "troca"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "qué hacer",
+   "contador": [
+    {
+     "en": [
+      30
+     ],
+     "texto": "haz |dos cosas"
+    },
+    {
+     "en": [
+      33
+     ],
+     "texto": "pide |ayuda"
+    }
+   ],
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      30
+     ],
+     "items": [
+      {
+       "texto": "Pon tu beneficiario por escrito",
+       "en": [
+        31,
+        "beneficiario"
+       ]
+      },
+      {
+       "texto": "Pide un testamento sencillo",
+       "en": [
+        32,
+        "testamento"
+       ]
+      },
+      {
+       "texto": "Habla con un abogado con licencia",
+       "en": [
+        33,
+        "abogado"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       33,
+       "abogado"
+      ],
+      "cara": "feliz"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    34
+   ],
+   "capitulo": "tu familia",
+   "contador": "link |en mi biografía",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Link en biografía",
+     "x": 28,
+     "y": 55
+    },
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 55,
+     "tam": 32,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      35,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "fam",
+     "en": [
+      35,
+      "biografía"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    38
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    38,
+    "Sígueme"
+   ],
+   "compartir": [
+    39,
+    "compártelo"
+   ]
+  }
+ ]
+}

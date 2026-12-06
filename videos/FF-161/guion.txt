@@ -1,0 +1,50 @@
+# FF-161 · Finanzas Familiares · EST-01 · El seguro que casi nunca paga
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Porcentaje de seguros temporales que no terminan en un reclamo por muerte (Milliman 2004, citado en Gottlieb y Smetters) = 85 % · https://gflec.org/wp-content/uploads/2015/03/a738b9_cf1ea57a41b54fbd980a9ee43dfe6305.pdf
+# Fuente: Porcentaje de seguros temporales que se abandonan (lapse) cada año (LIMRA, citado en el mismo estudio) = 6.4 % · https://gflec.org/wp-content/uploads/2015/03/a738b9_cf1ea57a41b54fbd980a9ee43dfe6305.pdf
+# Fuente: Porcentaje de todas las pólizas de vida que se abandonan cada año = 4.2 % · https://gflec.org/wp-content/uploads/2015/03/a738b9_cf1ea57a41b54fbd980a9ee43dfe6305.pdf
+# Fuente: Probabilidad de que un hombre de 35 años muera antes de cumplir 36 (tabla de vida del Seguro Social 2023) = 0.2577 % · https://www.ssa.gov/oact/STATS/table4c6.html
+# Fuente: El seguro temporal con cláusula de conversión permite pasar a seguro permanente sin examen médico, si el contrato lo incluye = 0 exámenes médicos · https://totalcsr.com/insurance-glossary/convertible/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+La *mayoría* de los seguros temporales
+se acaban sin haber pagado *nada*.
+Y puede que tú pagues uno hoy.
+Al final te doy las *tres preguntas*
+que debes pedir *por escrito*.
+Se llama el *seguro que se vence*.
+Un seguro temporal cubre *unos años*.
+Si sigues vivo cuando termina,
+no recibes *nada*.
+Y tampoco te devuelven lo *pagado*.
+Digamos que pagas *cada mes*
+durante *muchos años*.
+Son [$7,200|siete mil doscientos dólares] en *total*.
+Pagaste por *cobertura*, no por ahorro.
+Pero aquí viene lo que *nadie* te dice.
+Casi [85%|ochenta y cinco por ciento] no termina en *pago por muerte*.
+Y no es solo porque se *vencen*.
+Mucha gente lo *suelta* antes.
+Cada año, [6.4%|seis punto cuatro por ciento] de estos seguros se *abandonan*.
+Con los años, casi *tres de cada cuatro*
+ya se soltaron *antes de tiempo*.
+Y ahí tu familia se queda *sin protección*.
+Ahora sí, las *tres preguntas* por escrito:
+Uno: ¿cuándo se *vence*?
+Dos: ¿puedo *convertirlo* a permanente,
+sin examen médico, y hasta *cuándo*?
+Tres: ¿qué pasa si dejo de pagar *un mes*?
+Si ya tienes uno, revisa *hoy*
+la fecha de *conversión*.
+Y si quieres protección que *no se venza*,
+existe el [IUL|a yu el], un *seguro de vida indexado*.
+Es *tuyo*, crece *hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, tiene *piso cero*.
+Y si tú faltas, tu familia queda *protegida*.
+Comenta la palabra [IUL|a yu el]
+y te mando el *link*.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien paga un *seguro temporal*.

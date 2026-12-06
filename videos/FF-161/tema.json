@@ -1,0 +1,106 @@
+{
+ "titulo": "El seguro que casi nunca paga",
+ "angulo": "Casi 9 de cada 10 seguros temporales terminan sin pagar un reclamo de muerte: no solo porque se vencen, sino porque la gente los suelta antes, y quien sigue pagando 20 años paga por algo que casi nunca se cobra, a menos que lo convierta a tiempo.",
+ "explicacion": "Un seguro temporal está hecho para vencerse. Si sigues vivo cuando termina el plazo, no recibes nada y no te devuelven lo que pagaste. Un estudio de Gottlieb y Smetters, con datos de Milliman, calcula que casi 85% de los seguros temporales no terminan en un pago por muerte. Además, cerca de 6.4% de estos seguros se abandonan cada año, y muchos se sueltan antes de que acabe el plazo. El problema no es tener seguro temporal: es creer que es la protección de toda la vida, cuando solo cubre unos años.",
+ "datos": [
+  {
+   "dato": "Porcentaje de seguros temporales que no terminan en un reclamo por muerte (Milliman 2004, citado en Gottlieb y Smetters)",
+   "valor": 85,
+   "unidad": "%",
+   "fuente": "https://gflec.org/wp-content/uploads/2015/03/a738b9_cf1ea57a41b54fbd980a9ee43dfe6305.pdf"
+  },
+  {
+   "dato": "Porcentaje de seguros temporales que se abandonan (lapse) cada año (LIMRA, citado en el mismo estudio)",
+   "valor": 6.4,
+   "unidad": "%",
+   "fuente": "https://gflec.org/wp-content/uploads/2015/03/a738b9_cf1ea57a41b54fbd980a9ee43dfe6305.pdf"
+  },
+  {
+   "dato": "Porcentaje de todas las pólizas de vida que se abandonan cada año",
+   "valor": 4.2,
+   "unidad": "%",
+   "fuente": "https://gflec.org/wp-content/uploads/2015/03/a738b9_cf1ea57a41b54fbd980a9ee43dfe6305.pdf"
+  },
+  {
+   "dato": "Probabilidad de que un hombre de 35 años muera antes de cumplir 36 (tabla de vida del Seguro Social 2023)",
+   "valor": 0.2577,
+   "unidad": "%",
+   "fuente": "https://www.ssa.gov/oact/STATS/table4c6.html"
+  },
+  {
+   "dato": "El seguro temporal con cláusula de conversión permite pasar a seguro permanente sin examen médico, si el contrato lo incluye",
+   "valor": 0,
+   "unidad": "exámenes médicos",
+   "fuente": "https://totalcsr.com/insurance-glossary/convertible/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "De 100 seguros temporales, cuántos NO terminan en pago por muerte",
+   "expresion": "100*0.85",
+   "resultado": 85.0
+  },
+  {
+   "descripcion": "De 100 seguros temporales, cuántos sí terminan en pago",
+   "expresion": "100*(1-0.85)",
+   "resultado": 15.0
+  },
+  {
+   "descripcion": "De 100 seguros, cuántos siguen vigentes a los 10 años si se abandona 6.4% cada año (aproximación)",
+   "expresion": "round(100*(1-0.064)**10, 2)",
+   "resultado": 51.61
+  },
+  {
+   "descripcion": "De 100 seguros, cuántos siguen vigentes a los 20 años con esa tasa (aproximación)",
+   "expresion": "round(100*(1-0.064)**20, 2)",
+   "resultado": 26.64
+  },
+  {
+   "descripcion": "De 100 seguros, cuántos se abandonan antes de los 20 años (aproximación)",
+   "expresion": "round(100-100*(1-0.064)**20, 2)",
+   "resultado": 73.36
+  },
+  {
+   "descripcion": "Ejemplo hipotético: $30 al mes durante 20 años, total pagado sin recibir nada si sigues vivo",
+   "expresion": "30*12*20",
+   "resultado": 7200
+  }
+ ],
+ "consejo": "Antes de comprar o renovar un seguro, pregunta tres cosas y pídelas por escrito: ¿cuándo se vence?, ¿puedo convertirlo a seguro permanente sin examen médico y hasta qué fecha?, ¿qué pasa si dejo de pagar un mes? Si quieres protección que no se venza, como el IUL, ábrelo mientras estás joven y sano. Y si ya tienes uno temporal, revisa la fecha de conversión hoy, no el año que se vence.",
+ "que_no_decir": [
+  "No digas que el seguro temporal es una estafa o que no sirve: protege mientras dura y es barato.",
+  "No digas que el 85% 'se vence' sin aclarar que parte se abandona antes del plazo.",
+  "No uses el 98% de la NAIC: no se pudo verificar.",
+  "No presentes los $30 al mes como precio real ni como cotización.",
+  "No prometas cuánto se junta en el IUL ni rendimientos garantizados; solo di que crece hasta 10% en un buen año y el piso es cero.",
+  "No digas que el temporal 'te quita' el dinero: pagas por cobertura, y que no se use es el resultado normal.",
+  "No inventes la probabilidad de morir en 20 años; esa cifra no se verificó."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "comenta",
+ "idea": "La mayoría de los seguros temporales se vencen sin haber pagado nada.",
+ "gancho_pedido": "La mayoría de los seguros temporales se vencen sin haber pagado nada.",
+ "ganchos_recientes": [
+  "Le tienes miedo a caerte del techo. / Pero de cada 10 incapacidades largas, / solo una viene de un accidente. / Y lo que sí te tumba",
+  "Aunque tengas Medicare, tu salud en el retiro / puede costar cientos de miles. / Al final te digo cuánto separar al mes / desde los treinta para cubrir esa cuenta.",
+  "Un seguro de vida suele pagar en semanas. / Una herencia puede tardar más de un año. / Al final te digo los dos papeles / que tu familia tiene que pedir primero.",
+  "¿Qué crees que saca más gente del trabajo? / No es el infarto. Es la espalda. / Y no trae ninguna alarma. / Al final te enseño un renglón",
+  "Te dijeron que Medicare es gratis. / Pero se lleva uno de cada diez dólares / de tu cheque del Seguro Social. / Al final te digo los tres renglones",
+  "Si faltas, los cobradores llegan primero. / Pero en muchos estados, hay un dinero / que no pueden tocar. / Al final te digo la casilla de un papel",
+  "Si cobras por contrato, / no tienes días de enfermedad. Ni uno. / Y si te enfermas largo, nadie te paga. / Al final te digo la pregunta",
+  "El cheque del Seguro Social / también puede pagar impuestos. / Y depende de lo que sacas / de tus otras cuentas de retiro."
+ ]
+}

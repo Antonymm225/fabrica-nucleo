@@ -1,0 +1,584 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: pagos mensuales de un seguro temporal durante muchos años, solo como supuesto, no es un precio real. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 5,
+  "fondo": "puntos",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu seguro",
+   "contador": "seguro |temporal",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 93,
+     "tam": 36,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       2,
+       "pagues"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 38,
+     "tam": 34,
+     "en": [
+      0,
+      "seguros"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "VENCIDO",
+     "color": "rojo",
+     "x": 72,
+     "y": 42,
+     "en": [
+      1,
+      "pagado"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "tres preguntas",
+   "contador": "pide |por escrito",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Tu contrato",
+     "en": [
+      3
+     ],
+     "renglones": [
+      {
+       "texto": "Pregunta uno",
+       "valor": "?",
+       "en": [
+        3,
+        "tres"
+       ]
+      },
+      {
+       "texto": "Pregunta dos",
+       "valor": "?",
+       "en": [
+        3,
+        "preguntas"
+       ]
+      },
+      {
+       "texto": "Pregunta tres",
+       "valor": "?",
+       "en": [
+        4,
+        "pedir"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 2,
+      "en": [
+       4,
+       "escrito"
+      ],
+      "texto": "¡POR ESCRITO!"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "SEGURO",
+    "VENCE"
+   ],
+   "en": [
+    5,
+    "seguro"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "cómo funciona",
+   "contador": "si sigues |vivo",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       8,
+       "nada"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "texto",
+     "texto": "NADA",
+     "color": "principal",
+     "x": 72,
+     "y": 18,
+     "en": [
+      8,
+      "nada"
+     ]
+    },
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 55,
+     "tam": 28,
+     "etiqueta": "LO PAGADO",
+     "en": [
+      9,
+      "devuelven"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "c",
+     "en": [
+      9,
+      "pagado"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "pagas |$7,200",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 93,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       13,
+       "cobertura"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "Pago cada mes, por muchos años",
+     "piensa": false,
+     "cola": 1,
+     "x": 26,
+     "y": 20,
+     "en": [
+      10,
+      "pagas"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 74,
+     "y": 95,
+     "tam": 52,
+     "valor": 7200,
+     "max": 7200,
+     "prefijo": "$",
+     "en": [
+      10,
+      "pagas"
+     ],
+     "hasta": [
+      12,
+      "7,200"
+     ],
+     "etiqueta": "TOTAL PAGADO"
+    }
+   ]
+  },
+  {
+   "tipo": "cifra",
+   "desde": [
+    14
+   ],
+   "capitulo": "el dato",
+   "contador": "sin pago |85%",
+   "entrada": "destello",
+   "objeto": "familia",
+   "valor": 85,
+   "prefijo": "",
+   "sufijo": "%",
+   "etiqueta": "sin pago",
+   "hasta": [
+    15,
+    "85"
+   ],
+   "insignia": {
+    "texto": "¡OJO!",
+    "en": [
+     14,
+     "nadie"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    17
+   ],
+   "capitulo": "se sueltan",
+   "contador": "cada año |6.4%",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 100,
+     "final": 27,
+     "barras": 20,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "siguen pagando",
+     "x": 50,
+     "y": 88,
+     "en": [
+      17
+     ],
+     "hasta": [
+      19,
+      "cuatro"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "tu familia",
+   "contador": "sin |protección",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       21,
+       "familia"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 45,
+     "tam": 36,
+     "en": [
+      21,
+      "familia"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "SIN SEGURO",
+     "color": "rojo",
+     "x": 72,
+     "y": 50,
+     "en": [
+      21,
+      "sin"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    22
+   ],
+   "capitulo": "qué hacer",
+   "contador": "preguntas |por escrito",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      22
+     ],
+     "items": [
+      {
+       "texto": "¿Cuándo se vence?",
+       "en": [
+        23,
+        "vence"
+       ]
+      },
+      {
+       "texto": "¿Puedo convertirlo a permanente?",
+       "en": [
+        24,
+        "convertirlo"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "neutro",
+     "gorro": "casco",
+     "cambia": {
+      "en": [
+       25,
+       "examen"
+      ],
+      "cara": "feliz"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    26
+   ],
+   "capitulo": "pregunta tres",
+   "contador": "si dejas |de pagar",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 1,
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       27,
+       "hoy"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "¿Y si dejo de pagar un mes?",
+     "piensa": true,
+     "cola": 1,
+     "x": 28,
+     "y": 22,
+     "en": [
+      26,
+      "pagar"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 74,
+     "y": 55,
+     "tam": 30,
+     "etiqueta": "FECHA",
+     "en": [
+      27,
+      "revisa"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    29
+   ],
+   "capitulo": "la salida",
+   "contador": "IUL |tuyo",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 20,
+     "final": 100,
+     "barras": 10,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "nunca baja de cero",
+     "x": 50,
+     "y": 88,
+     "en": [
+      29
+     ],
+     "hasta": [
+      31,
+      "año"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "SEGURO DE VIDA INDEXADO",
+     "color": "principal",
+     "x": 50,
+     "y": 12,
+     "en": [
+      30,
+      "indexado"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    32
+   ],
+   "capitulo": "tu familia",
+   "contador": "piso |cero",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "0%",
+    "etiqueta": "piso cero",
+    "en": [
+     32,
+     "cero"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "A SALVO",
+    "en": [
+     33,
+     "protegida"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    34
+   ],
+   "capitulo": "tu paso",
+   "contador": "comenta |IUL",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Quiero el link",
+     "x": 26,
+     "y": 58,
+     "en": [
+      34
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "IUL",
+     "piensa": false,
+     "cola": -1,
+     "x": 28,
+     "y": 16,
+     "en": [
+      34,
+      "IUL"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 55,
+     "tam": 36,
+     "en": [
+      37,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    38
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    38,
+    "Sígueme"
+   ],
+   "compartir": [
+    39,
+    "compártelo"
+   ]
+  }
+ ]
+}

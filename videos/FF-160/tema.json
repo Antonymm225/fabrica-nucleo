@@ -1,0 +1,155 @@
+{
+ "titulo": "El Seguro Social también paga impuestos",
+ "angulo": "Crees que el cheque del Seguro Social llega libre de impuestos, pero según lo que saques de otras cuentas de retiro, hasta el 85% de ese cheque puede contar como ingreso gravable. Además, cada dólar extra que sacas puede contar casi doble.",
+ "explicacion": "El IRS suma tu ingreso, los intereses libres de impuestos y la mitad de tu Seguro Social. A ese total se le llama ingreso provisional. Si pasa de $25,000 (soltero) o $32,000 (casado), parte del cheque paga impuestos. Si pasa de $34,000 (soltero) o $44,000 (casado), hasta el 85% del cheque puede ser gravable. Eso no significa que pagues el 85% en impuestos, sino que esa parte se suma a tu ingreso gravable. Esos topes no se ajustan con la inflación, y cada año más jubilados los pasan. Por eso importa de dónde sacas tu dinero en el retiro.",
+ "datos": [
+  {
+   "dato": "Ingreso provisional soltero: abajo de este monto el Seguro Social no paga impuestos",
+   "valor": 25000,
+   "unidad": "$",
+   "fuente": "https://www.congress.gov/crs-product/IF11397"
+  },
+  {
+   "dato": "Ingreso provisional casado (declaración conjunta): abajo de este monto no paga impuestos",
+   "valor": 32000,
+   "unidad": "$",
+   "fuente": "https://www.congress.gov/crs-product/IF11397"
+  },
+  {
+   "dato": "Soltero: arriba de este monto hasta 85% del Seguro Social es gravable",
+   "valor": 34000,
+   "unidad": "$",
+   "fuente": "https://www.congress.gov/crs-product/IF11397"
+  },
+  {
+   "dato": "Casado: arriba de este monto hasta 85% del Seguro Social es gravable",
+   "valor": 44000,
+   "unidad": "$",
+   "fuente": "https://www.congress.gov/crs-product/IF11397"
+  },
+  {
+   "dato": "Porcentaje máximo del beneficio que puede ser gravable (desde 1993)",
+   "valor": 85,
+   "unidad": "%",
+   "fuente": "https://www.congress.gov/crs-product/IF11397"
+  },
+  {
+   "dato": "Porcentaje de todos los beneficios del Seguro Social que se pagó en impuestos federales en 1994",
+   "valor": 2.2,
+   "unidad": "%",
+   "fuente": "https://www.congress.gov/crs-product/IF11397"
+  },
+  {
+   "dato": "Porcentaje de todos los beneficios del Seguro Social que se pagó en impuestos federales en 2025",
+   "valor": 6.2,
+   "unidad": "%",
+   "fuente": "https://www.congress.gov/crs-product/IF11397"
+  },
+  {
+   "dato": "Porcentaje de beneficiarios que, según el CBO, pagarán impuestos sobre su Seguro Social en 2026",
+   "valor": 48,
+   "unidad": "%",
+   "fuente": "https://www.congress.gov/crs_external_products/IF/HTML/IF11397.web.html"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Ejemplo soltero con Seguro Social de $24,000 al año y $20,000 sacados de su 401(k): ingreso provisional = 20000 + la mitad del Seguro Social",
+   "expresion": "20000+0.5*24000",
+   "resultado": 32000
+  },
+  {
+   "descripcion": "Parte del Seguro Social gravable en ese caso (50% de lo que pasa de $25,000)",
+   "expresion": "0.5*(32000-25000)",
+   "resultado": 3500.0
+  },
+  {
+   "descripcion": "Mismo soltero, pero saca $30,000 del 401(k): ingreso provisional",
+   "expresion": "30000+0.5*24000",
+   "resultado": 42000
+  },
+  {
+   "descripcion": "Parte gravable del Seguro Social con ingreso provisional de $42,000 (85% de lo que pasa de $34,000, más $4,500 del tramo anterior)",
+   "expresion": "0.85*(42000-34000)+0.5*(34000-25000)",
+   "resultado": 11300.0
+  },
+  {
+   "descripcion": "Porcentaje del cheque anual de $24,000 que se vuelve gravable",
+   "expresion": "round(11300/24000*100,2)",
+   "resultado": 47.08
+  },
+  {
+   "descripcion": "Impuesto aproximado sobre esos $11,300 si caen en el tramo de 12% (ilustrativo)",
+   "expresion": "11300*0.12",
+   "resultado": 1356.0
+  },
+  {
+   "descripcion": "Efecto de sacar $1 extra en la zona del 85%: ese dólar más el 85% del Seguro Social que se vuelve gravable",
+   "expresion": "1+0.85",
+   "resultado": 1.85
+  },
+  {
+   "descripcion": "Impuesto por cada $1 extra sacado en esa zona, si estás en el tramo de 12%",
+   "expresion": "round(1.85*0.12,3)",
+   "resultado": 0.222
+  },
+  {
+   "descripcion": "Proyección IUL: $300 al mes ($3,600 al año), aporte al inicio de cada año, 10% anual, de los 35 a los 65 (30 años)",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 651396.33
+  },
+  {
+   "descripcion": "Total aportado en esos 30 años",
+   "expresion": "3600*30",
+   "resultado": 108000
+  },
+  {
+   "descripcion": "Ganancia por interés en la proyección (si cada año rinde el 10%, el máximo)",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1-3600*30,2)",
+   "resultado": 543396.33
+  }
+ ],
+ "consejo": "Antes de retirarte, suma tus ingresos y calcula tu ingreso provisional con un preparador de impuestos (CPA o EA). Pregúntale de qué cuentas conviene sacar el dinero y en qué orden, para no pasar los $25,000/$32,000 ni los $34,000/$44,000 sin darte cuenta. Pregunta también cómo se tratan los retiros de un seguro de vida con valor en efectivo (IUL) bien estructurado, porque muchas veces no se cuentan como ingreso. Esa regla depende de la póliza y de cómo se saque el dinero, y el preparador debe confirmarla. Si empiezas a los 35 con $300 al mes, la proyección máxima al 10% anual llega a $651,396.33 a los 65. Eso es el máximo de un año bueno, no una promesa.",
+ "que_no_decir": [
+  "Que el Seguro Social paga 85% de impuestos. Lo correcto es que hasta 85% del beneficio puede ser gravable, y eso se suma a tu ingreso.",
+  "Que todos pagan impuestos sobre su Seguro Social. Depende de tu ingreso provisional y de tu estado civil, y quien está bajo $25,000 (soltero) o $32,000 (casado) no paga.",
+  "Que el IUL siempre libra de impuestos o que el 10% está garantizado. Es el máximo de un año bueno y el piso es 0%.",
+  "Que los $651,396.33 son seguros. Es una proyección con el 10% todos los años.",
+  "Dar el ejemplo de $24,000 de Seguro Social como el cheque típico de todos. Es un ejemplo ilustrativo.",
+  "Mencionar impuestos estatales sin verificar: algunos estados también gravan el Seguro Social, otros no.",
+  "Dar consejo fiscal personal. Recomienda hablar con un preparador de impuestos o un agente con licencia."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "Hasta el Seguro Social puede pagar impuestos, según lo que ganes en el retiro.",
+ "gancho_pedido": "Hasta el Seguro Social puede pagar impuestos, según lo que ganes en el retiro.",
+ "ganchos_recientes": [
+  "Si faltas sin testamento, / el estado decide quién recibe tus cosas. / Y tu pareja, si no se casaron, / puede quedarse con cero.",
+  "Le tienes miedo a caerte del techo. / Pero de cada 10 incapacidades largas, / solo una viene de un accidente. / Y lo que sí te tumba",
+  "Aunque tengas Medicare, tu salud en el retiro / puede costar cientos de miles. / Al final te digo cuánto separar al mes / desde los treinta para cubrir esa cuenta.",
+  "Un seguro de vida suele pagar en semanas. / Una herencia puede tardar más de un año. / Al final te digo los dos papeles / que tu familia tiene que pedir primero.",
+  "¿Qué crees que saca más gente del trabajo? / No es el infarto. Es la espalda. / Y no trae ninguna alarma. / Al final te enseño un renglón",
+  "Te dijeron que Medicare es gratis. / Pero se lleva uno de cada diez dólares / de tu cheque del Seguro Social. / Al final te digo los tres renglones",
+  "Si faltas, los cobradores llegan primero. / Pero en muchos estados, hay un dinero / que no pueden tocar. / Al final te digo la casilla de un papel",
+  "Si cobras por contrato, / no tienes días de enfermedad. Ni uno. / Y si te enfermas largo, nadie te paga. / Al final te digo la pregunta"
+ ]
+}

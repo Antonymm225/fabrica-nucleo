@@ -1,0 +1,116 @@
+{
+ "titulo": "Cero días de enfermedad por contrato",
+ "angulo": "Ocho de cada diez empleados privados tienen días de enfermedad pagados, pero si cobras por contrato la ley te trata como negocio y no te da ni uno: cada día enfermo es un día de sueldo que no regresa.",
+ "explicacion": "Casi 8 de cada 10 trabajadores de empresas privadas tienen días de enfermedad pagados. El que cobra por contrato no cuenta como empleado, y por eso no tiene derecho a ninguno. Un roofer con sueldo típico gana cerca de $196 al día, así que una semana enferma son unos $980 que no llegan. Entre los hispanos el acceso es aún menor. Lo que pasa con una gripe pasa igual, pero más grande, con una enfermedad larga: el contratista paga cada día sin cobrar de su bolsa.",
+ "datos": [
+  {
+   "dato": "Porcentaje de trabajadores de empresas privadas con acceso a días de enfermedad pagados (marzo 2025)",
+   "valor": 80,
+   "unidad": "%",
+   "fuente": "https://www.congress.gov/crs-product/R48921"
+  },
+  {
+   "dato": "Los contratistas independientes generalmente no son empleados bajo la ley FLSA y no tienen derecho a licencia por enfermedad pagada de quien los contrata (CRS)",
+   "valor": 0,
+   "unidad": "días",
+   "fuente": "https://www.congress.gov/crs_external_products/IF/HTML/IF11487.html"
+  },
+  {
+   "dato": "La ley federal generalmente no obliga a dar días de enfermedad pagados; solo 18 estados (incluido DC) lo exigen a empleadores privados",
+   "valor": 18,
+   "unidad": "estados",
+   "fuente": "https://www.congress.gov/crs-product/R48921"
+  },
+  {
+   "dato": "Porcentaje de trabajadores hispanos con acceso a días de enfermedad pagados (IWPR, cifra antigua)",
+   "valor": 47,
+   "unidad": "%",
+   "fuente": "https://iwpr.org/wp-content/uploads/2020/11/B328-FINAL-1.pdf"
+  },
+  {
+   "dato": "Salario anual mediano de un roofer, mayo 2024 (BLS)",
+   "valor": 50970,
+   "unidad": "$",
+   "fuente": "https://www.bls.gov/ooh/construction-and-extraction/roofers.htm"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Porcentaje de empleados privados SIN días de enfermedad pagados",
+   "expresion": "100-80",
+   "resultado": 20
+  },
+  {
+   "descripcion": "Porcentaje de trabajadores hispanos sin acceso a días de enfermedad pagados",
+   "expresion": "100-47",
+   "resultado": 53
+  },
+  {
+   "descripcion": "Sueldo semanal de un roofer mediano (52 semanas)",
+   "expresion": "round(50970/52,2)",
+   "resultado": 980.19
+  },
+  {
+   "descripcion": "Sueldo por día de trabajo (5 días por semana, 260 días)",
+   "expresion": "round(50970/260,2)",
+   "resultado": 196.04
+  },
+  {
+   "descripcion": "Dinero que no cobra el contratista en 3 días enfermo",
+   "expresion": "round(50970/260*3,2)",
+   "resultado": 588.12
+  },
+  {
+   "descripcion": "Dinero que no cobra en una semana enfermo (5 días)",
+   "expresion": "round(50970/260*5,2)",
+   "resultado": 980.19
+  },
+  {
+   "descripcion": "Dinero que no cobra en dos semanas enfermo (10 días)",
+   "expresion": "round(50970/260*10,2)",
+   "resultado": 1960.38
+  },
+  {
+   "descripcion": "Dinero que no cobra en un mes enfermo (4 semanas)",
+   "expresion": "round(50970/52*4,2)",
+   "resultado": 3920.77
+  }
+ ],
+ "consejo": "Si cobras por contrato, tú eres tu propio departamento de recursos humanos: calcula cuánto vale tu día (sueldo anual entre 260) y aparta esa cantidad multiplicada por al menos 5 días en una cuenta separada. Pero ese colchón cubre una gripe, no una enfermedad de meses. Para eso pregunta por un seguro de vida con beneficios en vida (IUL): si te diagnostican una enfermedad crónica, crítica o terminal y no puedes trabajar, puedes usar parte del beneficio mientras estás vivo. Eso funciona como tu propio 'día de enfermedad' que no depende de ningún patrón. Antes de contratar, pide por escrito qué enfermedades cuentan y cómo se activa el adelanto.",
+ "que_no_decir": [
+  "No decir que el contratista 'pierde sus derechos': simplemente no es empleado y esos derechos no le aplican.",
+  "No prometer que el IUL paga cualquier enfermedad ni que el adelanto es automático: depende de la póliza y de cómo defina la enfermedad.",
+  "No decir que el IUL sustituye todo el sueldo ni que paga desde el primer día.",
+  "No decir que ningún estado da días de enfermedad a contratistas sin aclarar que las reglas varían por estado y por tipo de contrato; el punto es que el pago por enfermedad no lo da quien te contrata.",
+  "No usar el 47% de hispanos como cifra actual de 2025: es de un estudio anterior (IWPR).",
+  "No decir que el roofer típico gana exactamente $196 al día: es una mediana nacional de empleados, y el contratista además paga sus propios impuestos y gastos.",
+  "No hablar de retiro, de proyecciones de ahorro ni de cuánto crece el IUL en este video."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "Si cobras por contrato, no tienes días de enfermedad. Ni uno.",
+ "gancho_pedido": "Si cobras por contrato, no tienes días de enfermedad. Ni uno.",
+ "ganchos_recientes": [
+  "Lo que hoy cuesta mil dólares, / en 25 años cuesta el doble. / Y tus mil dólares guardados siguen quietos. / Al final te digo el número",
+  "Si faltas sin testamento, / el estado decide quién recibe tus cosas. / Y tu pareja, si no se casaron, / puede quedarse con cero.",
+  "Le tienes miedo a caerte del techo. / Pero de cada 10 incapacidades largas, / solo una viene de un accidente. / Y lo que sí te tumba",
+  "Aunque tengas Medicare, tu salud en el retiro / puede costar cientos de miles. / Al final te digo cuánto separar al mes / desde los treinta para cubrir esa cuenta.",
+  "Un seguro de vida suele pagar en semanas. / Una herencia puede tardar más de un año. / Al final te digo los dos papeles / que tu familia tiene que pedir primero.",
+  "¿Qué crees que saca más gente del trabajo? / No es el infarto. Es la espalda. / Y no trae ninguna alarma. / Al final te enseño un renglón",
+  "Te dijeron que Medicare es gratis. / Pero se lleva uno de cada diez dólares / de tu cheque del Seguro Social. / Al final te digo los tres renglones",
+  "Si faltas, los cobradores llegan primero. / Pero en muchos estados, hay un dinero / que no pueden tocar. / Al final te digo la casilla de un papel"
+ ]
+}

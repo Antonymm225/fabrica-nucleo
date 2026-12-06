@@ -1,0 +1,60 @@
+{
+ "titulo": "El seguro que el cobrador no toca",
+ "angulo": "Cuando falta el que trae el dinero, muchos estados protegen lo que cobra el beneficiario de un seguro de vida frente a los cobradores. El dinero que queda en una cuenta del banco no tiene esa protección.",
+ "explicacion": "Cuando alguien falta, a veces llegan cobradores por sus deudas. Lo que queda en la cuenta del banco a nombre de quien falta puede ir al pago de esas deudas. En muchos estados, el dinero de un seguro de vida con beneficiario nombrado tiene protección especial contra los acreedores de quien falta. La regla cambia según el estado, y algunos protegen todo y otros ponen límites. Por eso hay que nombrar al beneficiario y confirmar qué protege tu estado.",
+ "datos": [
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "EJEMPLO inventado, no es dato de fuente: deudas que reclaman los acreedores de quien falta (tarjetas $18,000 + préstamo personal $12,000 + cuentas médicas $20,000)",
+   "expresion": "18000+12000+20000",
+   "resultado": 50000
+  },
+  {
+   "descripcion": "EJEMPLO inventado: si todo el dinero estuviera en cuenta de banco a nombre de quien falta ($60,000), lo que quedaría tras pagar esas deudas",
+   "expresion": "60000-50000",
+   "resultado": 10000
+  },
+  {
+   "descripcion": "EJEMPLO inventado: si en vez de eso hay un seguro de $500,000 con beneficiario nombrado en un estado que lo protege, y los acreedores no lo tocan, lo que recibe la familia",
+   "expresion": "500000-0",
+   "resultado": 500000
+  }
+ ],
+ "consejo": "1) Revisa que tu seguro tenga beneficiario nombrado, de preferencia tu esposa o tus hijos, y no 'mi estado' ni nadie en blanco. 2) Pregunta al agente o a un abogado qué protege la ley de tu estado contra acreedores. 3) Mantén los datos del beneficiario al día. 4) Dile a tu familia dónde está la póliza.",
+ "que_no_decir": [
+  "No digas que en todo Estados Unidos el seguro de vida es intocable. Depende del estado.",
+  "No prometas que los cobradores nunca podrán tocar el dinero. Hay excepciones, por ejemplo si nombras al propio patrimonio como beneficiario, o si la póliza se dio como garantía de un préstamo.",
+  "No digas que el valor en efectivo del IUL en vida tiene la misma protección que el pago a la familia. Es una regla distinta y varía por estado.",
+  "No des asesoría legal. Remite a un abogado o a la ley de su estado.",
+  "No uses los números del ejemplo como datos reales ni como promesa.",
+  "No afirmes que los hijos nunca heredan deudas sin verificar la fuente. Hay excepciones, como cosignatarios, la casa y la troca."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "En muchos estados, los cobradores no pueden tocar el dinero del seguro de vida.",
+ "gancho_pedido": "En muchos estados, los cobradores no pueden tocar el dinero del seguro de vida.",
+ "ganchos_recientes": [
+  "La compensación del trabajo no cubre / lo que te pasa fuera del trabajo. / Y ahí pasa la mayoría. / Al final te digo la pregunta",
+  "Lo que hoy cuesta mil dólares, / en 25 años cuesta el doble. / Y tus mil dólares guardados siguen quietos. / Al final te digo el número",
+  "Si faltas sin testamento, / el estado decide quién recibe tus cosas. / Y tu pareja, si no se casaron, / puede quedarse con cero.",
+  "Le tienes miedo a caerte del techo. / Pero de cada 10 incapacidades largas, / solo una viene de un accidente. / Y lo que sí te tumba",
+  "Aunque tengas Medicare, tu salud en el retiro / puede costar cientos de miles. / Al final te digo cuánto separar al mes / desde los treinta para cubrir esa cuenta.",
+  "Un seguro de vida suele pagar en semanas. / Una herencia puede tardar más de un año. / Al final te digo los dos papeles / que tu familia tiene que pedir primero.",
+  "¿Qué crees que saca más gente del trabajo? / No es el infarto. Es la espalda. / Y no trae ninguna alarma. / Al final te enseño un renglón",
+  "Te dijeron que Medicare es gratis. / Pero se lleva uno de cada diez dólares / de tu cheque del Seguro Social. / Al final te digo los tres renglones"
+ ]
+}

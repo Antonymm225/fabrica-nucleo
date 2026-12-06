@@ -1,0 +1,640 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: renta mediana, pago promedio de una troca nueva y comida de una familia de cuatro. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 0,
+  "fondo": "rayas",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu mes",
+   "contador": "semanas |cuatro",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 93,
+     "tam": 36,
+     "cara": "neutro",
+     "gorro": "casco",
+     "cambia": {
+      "en": [
+       2,
+       "cheque"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 36,
+     "tam": 34,
+     "etiqueta": "CUATRO SEMANAS",
+     "en": [
+      1,
+      "semanas"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "SIN CHEQUE",
+     "color": "rojo",
+     "x": 72,
+     "y": 40,
+     "en": [
+      2,
+      "cheque"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "al final",
+   "contador": "preguntas |dos",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué le pregunto?",
+     "piensa": true,
+     "cola": -1,
+     "x": 26,
+     "y": 24,
+     "en": [
+      4
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "DOS PREGUNTAS",
+     "color": "principal",
+     "x": 72,
+     "y": 50,
+     "tam": 5,
+     "en": [
+      3,
+      "preguntas"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    6
+   ],
+   "capitulo": "el problema",
+   "filas": [
+    "SIN",
+    "CHEQUE"
+   ],
+   "en": [
+    6,
+    "sin"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "lo que llega",
+   "contador": [
+    {
+     "en": [
+      7
+     ],
+     "texto": "renta |$1,487"
+    },
+    {
+     "en": [
+      9
+     ],
+     "texto": "troca |$772"
+    }
+   ],
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 25,
+     "y": 32,
+     "tam": 30,
+     "etiqueta": "RENTA $1,487"
+    },
+    {
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 72,
+     "y": 62,
+     "tam": 32,
+     "etiqueta": "TROCA $772",
+     "en": [
+      9,
+      "troca"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    11
+   ],
+   "capitulo": "la suma",
+   "contador": "mes |$3,509",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Un mes sin cheque",
+     "en": [
+      11
+     ],
+     "renglones": [
+      {
+       "texto": "Renta",
+       "valor": "$1,487",
+       "en": [
+        11
+       ]
+      },
+      {
+       "texto": "Troca",
+       "valor": "$772",
+       "en": [
+        11
+       ]
+      },
+      {
+       "texto": "Comida",
+       "valor": "$1,250",
+       "en": [
+        12,
+        "1,250"
+       ]
+      }
+     ],
+     "total": {
+      "texto": "Total del mes",
+      "valor": "$3,509",
+      "en": [
+       13,
+       "3,509"
+      ]
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 22,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "en": [
+      11
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    14
+   ],
+   "capitulo": "por semana",
+   "contador": "semana |$877",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "$877",
+    "etiqueta": "cada semana sin cheque",
+    "en": [
+     14,
+     "877"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "SEMANA",
+    "en": [
+     14,
+     "semana"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "lo que falta",
+   "contador": "todavía |más",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 84,
+     "y": 94,
+     "tam": 32,
+     "cara": "sorprendido",
+     "gorro": "sombrero",
+     "ropa": 3
+    },
+    {
+     "que": "texto",
+     "texto": "LA LUZ",
+     "color": "tinta",
+     "x": 40,
+     "y": 12,
+     "tam": 6,
+     "en": [
+      16,
+      "luz"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "LA GASOLINA",
+     "color": "tinta",
+     "x": 40,
+     "y": 26,
+     "tam": 6,
+     "en": [
+      16,
+      "gasolina"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "EL SEGURO",
+     "color": "tinta",
+     "x": 40,
+     "y": 40,
+     "tam": 6,
+     "en": [
+      17,
+      "seguro"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "EL TELÉFONO",
+     "color": "principal",
+     "x": 40,
+     "y": 54,
+     "tam": 6,
+     "en": [
+      17,
+      "teléfono"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    18
+   ],
+   "capitulo": "las deudas",
+   "contador": "deudas |siguen",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "banco",
+     "x": 25,
+     "y": 36,
+     "tam": 30,
+     "etiqueta": "TU DEUDA"
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 75,
+     "y": 38,
+     "tam": 30,
+     "en": [
+      19,
+      "enfermes"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 28,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 1,
+     "en": [
+      18
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "una salida",
+   "contador": "beneficio |en vida",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 4
+    },
+    {
+     "que": "globo",
+     "texto": "¿Y si me enfermo?",
+     "piensa": true,
+     "cola": -1,
+     "x": 24,
+     "y": 18,
+     "en": [
+      20
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "color": "principal",
+     "x": 74,
+     "y": 50,
+     "tam": 8,
+     "en": [
+      20,
+      "IUL"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "SEGURO INDEXADO",
+     "color": "tinta",
+     "x": 74,
+     "y": 70,
+     "tam": 4,
+     "en": [
+      21,
+      "indexado"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    23
+   ],
+   "capitulo": "en vida",
+   "contador": "beneficio |en vida",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "h",
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 25,
+     "y": 38,
+     "tam": 32,
+     "etiqueta": "DIAGNÓSTICO"
+    },
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 75,
+     "y": 38,
+     "tam": 28,
+     "etiqueta": "TU SEGURO",
+     "en": [
+      25,
+      "dinero"
+     ]
+    },
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 28,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "ropa": 2,
+     "en": [
+      23
+     ],
+     "cambia": {
+      "en": [
+       26,
+       "cheque"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "dinero",
+     "de": "c",
+     "a": "yo",
+     "en": [
+      25,
+      "parte"
+     ],
+     "hasta": [
+      26,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "tu dinero",
+   "contador": "piso |cero",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "HASTA 10%",
+     "color": "verde",
+     "x": 50,
+     "y": 10,
+     "tam": 6,
+     "en": [
+      28,
+      "hasta"
+     ]
+    },
+    {
+     "que": "grafica",
+     "inicio": 10,
+     "final": 40,
+     "barras": 12,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CRECE",
+     "etiqueta": "PISO CERO",
+     "x": 50,
+     "y": 88,
+     "en": [
+      27
+     ],
+     "hasta": [
+      30,
+      "cero"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    31
+   ],
+   "capitulo": "qué preguntar",
+   "contador": "preguntas |dos",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      31
+     ],
+     "items": [
+      {
+       "texto": "¿Qué enfermedades cubre?",
+       "en": [
+        32,
+        "enfermedades"
+       ]
+      },
+      {
+       "texto": "¿Cómo se activa el beneficio?",
+       "en": [
+        33,
+        "activa"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 26,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "en": [
+      31
+     ],
+     "cambia": {
+      "en": [
+       33,
+       "beneficio"
+      ],
+      "cara": "feliz"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    34
+   ],
+   "capitulo": "tu familia",
+   "contador": "asesor |certificado",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "Finanzas Familiares",
+     "que": "celular",
+     "modo": "mensaje",
+     "de": "Finanzas Familiares",
+     "texto": "Toca el link",
+     "x": 28,
+     "y": 45
+    },
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 52,
+     "tam": 32,
+     "en": [
+      35,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "Finanzas Familiares",
+     "a": "fam",
+     "en": [
+      35,
+      "link"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    38
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    38,
+    "Sígueme"
+   ],
+   "compartir": [
+    39,
+    "compártelo"
+   ]
+  }
+ ]
+}

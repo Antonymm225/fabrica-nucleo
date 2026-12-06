@@ -1,0 +1,49 @@
+# FF-160 · Finanzas Familiares · EST-01 · El Seguro Social también paga impuestos
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Ingreso provisional soltero: abajo de este monto el Seguro Social no paga impuestos = 25000 $ · https://www.congress.gov/crs-product/IF11397
+# Fuente: Ingreso provisional casado (declaración conjunta): abajo de este monto no paga impuestos = 32000 $ · https://www.congress.gov/crs-product/IF11397
+# Fuente: Soltero: arriba de este monto hasta 85% del Seguro Social es gravable = 34000 $ · https://www.congress.gov/crs-product/IF11397
+# Fuente: Casado: arriba de este monto hasta 85% del Seguro Social es gravable = 44000 $ · https://www.congress.gov/crs-product/IF11397
+# Fuente: Porcentaje máximo del beneficio que puede ser gravable (desde 1993) = 85 % · https://www.congress.gov/crs-product/IF11397
+# Fuente: Porcentaje de todos los beneficios del Seguro Social que se pagó en impuestos federales en 1994 = 2.2 % · https://www.congress.gov/crs-product/IF11397
+# Fuente: Porcentaje de todos los beneficios del Seguro Social que se pagó en impuestos federales en 2025 = 6.2 % · https://www.congress.gov/crs-product/IF11397
+# Fuente: Porcentaje de beneficiarios que, según el CBO, pagarán impuestos sobre su Seguro Social en 2026 = 48 % · https://www.congress.gov/crs_external_products/IF/HTML/IF11397.web.html
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+El cheque del *Seguro Social*
+también puede pagar *impuestos*.
+Y depende de lo que sacas
+de tus *otras cuentas* de retiro.
+Al final te digo la *pregunta exacta*
+que le haces a tu *preparador de impuestos*.
+Se llama el *cheque gravable*.
+En Estados Unidos, el IRS suma
+lo que sacas, más la *mitad* del cheque.
+Piensa en un *soltero* con [$24,000|veinticuatro mil dólares]
+de Seguro Social al año.
+Saca dinero de su *cuenta de retiro*.
+El IRS cuenta [$32,000|treinta y dos mil dólares] en total.
+Pasó de [$25,000|veinticinco mil dólares], y el *cheque* ya paga.
+[$3,500|tres mil quinientos dólares] del cheque se vuelven *gravables*.
+Pero aquí viene lo que nadie te dice.
+Si sacas más de tu *cuenta de retiro*,
+ya son [$11,300|once mil trescientos dólares] *gravables*,
+casi la *mitad* de tu cheque.
+Y cada dólar extra cuenta casi *doble*.
+Por eso importa *de dónde* sacas tu dinero.
+Una salida: [IUL|a yu el], un *seguro de vida indexado*.
+Es tuyo y crece *hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde*: tiene *piso cero*.
+Si empiezas joven y aportas cada mes,
+podrías llegar hasta *medio millón*, depende de cuándo empieces.
+Ahora sí, la *pregunta* para tu preparador:
+¿De qué cuenta saco *primero* mi dinero?
+¿Y cómo cuentan los retiros de mi [IUL|a yu el]?
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien cuenta con su *Seguro Social*.

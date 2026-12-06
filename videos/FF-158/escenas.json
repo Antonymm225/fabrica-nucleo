@@ -1,0 +1,715 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo inventado: $50,000 de deudas contra $10,000 que quedan en el banco, y un seguro de $500,000 con beneficiario nombrado. La protección cambia según el estado. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 2,
+  "fondo": "cuadricula",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "si faltas",
+   "contador": "llegan |cobradores",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 18,
+     "y": 93,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "persona",
+     "x": 82,
+     "y": 93,
+     "tam": 32,
+     "cara": "enojado",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "COBRADOR",
+     "en": [
+      0,
+      "cobradores"
+     ]
+    },
+    {
+     "id": "b",
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 50,
+     "y": 45,
+     "tam": 24,
+     "en": [
+      1,
+      "dinero"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "b",
+     "en": [
+      2,
+      "tocar"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "la casilla",
+   "contador": "un |papel",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "f",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 26,
+     "y": 58,
+     "tam": 32,
+     "etiqueta": "TU FAMILIA"
+    },
+    {
+     "id": "t",
+     "que": "texto",
+     "texto": "LA CASILLA",
+     "x": 72,
+     "y": 52,
+     "color": "principal",
+     "tam": 6,
+     "en": [
+      3,
+      "casilla"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "t",
+     "a": "f",
+     "en": [
+      4,
+      "recibe"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "el nombre",
+   "filas": [
+    "ESCUDO",
+    "FAMILIA"
+   ],
+   "en": [
+    5,
+    "escudo"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "su dinero |en el banco",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 20,
+     "y": 93,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 1,
+     "etiqueta": "ROOFER"
+    },
+    {
+     "id": "b",
+     "que": "objeto",
+     "objeto": "banco",
+     "x": 74,
+     "y": 50,
+     "tam": 32,
+     "etiqueta": "TU CUENTA",
+     "en": [
+      7,
+      "cuenta"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "yo",
+     "a": "b",
+     "en": [
+      7,
+      "cuenta"
+     ],
+     "hasta": [
+      7,
+      "banco"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    8
+   ],
+   "capitulo": "las deudas",
+   "contador": "deudas |$50,000",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 6,
+     "tam": 82,
+     "titulo": "Deudas que cobran",
+     "en": [
+      8
+     ],
+     "renglones": [
+      {
+       "texto": "Tarjetas",
+       "valor": "$18,000",
+       "en": [
+        9,
+        "tarjetas"
+       ]
+      },
+      {
+       "texto": "Préstamo personal",
+       "valor": "$12,000",
+       "en": [
+        9,
+        "préstamo"
+       ]
+      },
+      {
+       "texto": "Cuentas médicas",
+       "valor": "$20,000",
+       "en": [
+        9,
+        "médicas"
+       ]
+      }
+     ],
+     "total": {
+      "texto": "Total",
+      "valor": "$50,000",
+      "en": [
+       10,
+       "50,000"
+      ]
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 90,
+     "tam": 22,
+     "cara": "enojado",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "COBRADOR",
+     "en": [
+      8,
+      "llegan"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    11
+   ],
+   "capitulo": "quién cobra",
+   "contador": "cobra |primero",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "co",
+     "que": "persona",
+     "x": 78,
+     "y": 93,
+     "tam": 34,
+     "cara": "enojado",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "COBRADOR"
+    },
+    {
+     "id": "b",
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 40,
+     "y": 38,
+     "tam": 22,
+     "en": [
+      11,
+      "legal"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "b",
+     "a": "co",
+     "en": [
+      12,
+      "cobrar"
+     ],
+     "hasta": [
+      12,
+      "antes"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 20,
+     "y": 72,
+     "tam": 24,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      12,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "lo que queda",
+   "contador": "quedan |$10,000",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "torre",
+     "x": 22,
+     "y": 95,
+     "tam": 50,
+     "valor": 50000,
+     "max": 50000,
+     "prefijo": "$",
+     "color": "gris",
+     "etiqueta": "DEUDAS",
+     "en": [
+      13,
+      "familia"
+     ],
+     "hasta": [
+      13,
+      "quedan"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 52,
+     "y": 95,
+     "tam": 50,
+     "valor": 10000,
+     "max": 50000,
+     "prefijo": "$",
+     "etiqueta": "QUEDA",
+     "en": [
+      13,
+      "quedan"
+     ],
+     "hasta": [
+      13,
+      "10,000"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 84,
+     "y": 95,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "pelo",
+     "ropa": 2,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      14,
+      "techos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    16
+   ],
+   "capitulo": "con seguro",
+   "contador": "seguro |$500,000",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 20,
+     "y": 93,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 1,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "cifra",
+     "texto": "$500,000",
+     "x": 50,
+     "y": 24,
+     "tam": 9,
+     "color": "verde",
+     "etiqueta": "seguro",
+     "en": [
+      18,
+      "500,000"
+     ]
+    },
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 76,
+     "y": 66,
+     "tam": 30,
+     "etiqueta": "TU ESPOSA",
+     "en": [
+      18,
+      "esposa"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "yo",
+     "a": "fam",
+     "en": [
+      19,
+      "beneficiaria"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    20
+   ],
+   "capitulo": "protegido",
+   "contador": "sin |tocar",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "+$500,000",
+    "etiqueta": "sin tocar",
+    "en": [
+     21,
+     "dinero"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "FAMILIA",
+    "en": [
+     22,
+     "familia"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    23
+   ],
+   "capitulo": "el IUL",
+   "contador": "crece |hasta 10%",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "ES TUYO",
+     "x": 50,
+     "y": 16,
+     "color": "principal",
+     "tam": 6,
+     "sale": [
+      25,
+      "piso"
+     ]
+    },
+    {
+     "que": "grafica",
+     "inicio": 10,
+     "final": 30,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "hasta 10% al año",
+     "x": 50,
+     "y": 88,
+     "en": [
+      24,
+      "crece"
+     ],
+     "hasta": [
+      25,
+      "pierdes"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "x": 50,
+     "y": 16,
+     "color": "verde",
+     "tam": 6,
+     "en": [
+      25,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "ojo",
+   "contador": "beneficiario |en blanco",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 6,
+     "tam": 82,
+     "titulo": "Mi seguro de vida",
+     "en": [
+      27
+     ],
+     "renglones": [
+      {
+       "texto": "Seguro",
+       "valor": "Sí",
+       "en": [
+        27,
+        "Pero"
+       ]
+      },
+      {
+       "texto": "Beneficiario",
+       "valor": "en blanco",
+       "en": [
+        27,
+        "beneficiario"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       27,
+       "blanco"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 90,
+     "tam": 22,
+     "cara": "enojado",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "COBRADOR",
+     "en": [
+      28,
+      "deudas"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 76,
+     "y": 84,
+     "en": [
+      29,
+      "casilla"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "qué hacer",
+   "contador": [
+    {
+     "en": [
+      30
+     ],
+     "texto": "paso |1 de 2"
+    },
+    {
+     "en": [
+      31
+     ],
+     "texto": "paso |2 de 2"
+    }
+   ],
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      30
+     ],
+     "items": [
+      {
+       "texto": "Nombra a tu esposa o tus hijos",
+       "en": [
+        30,
+        "nombre"
+       ]
+      },
+      {
+       "texto": "Pregunta a un abogado de tu estado",
+       "en": [
+        31,
+        "abogado"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 90,
+     "tam": 22,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "en": [
+      30,
+      "Pon"
+     ],
+     "cambia": {
+      "en": [
+       32,
+       "estado"
+      ],
+      "cara": "feliz"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    33
+   ],
+   "capitulo": "tu familia",
+   "contador": "link |en biografía",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí está el link",
+     "x": 26,
+     "y": 50
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "x": 62,
+     "y": 30,
+     "color": "principal",
+     "tam": 6,
+     "en": [
+      34,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      34,
+      "link"
+     ]
+    },
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 72,
+     "tam": 28,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      36,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    37
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    37,
+    "Sígueme"
+   ],
+   "compartir": [
+    38,
+    "compártelo"
+   ]
+  }
+ ]
+}

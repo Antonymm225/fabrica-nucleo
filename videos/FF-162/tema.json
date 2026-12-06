@@ -1,0 +1,94 @@
+{
+ "titulo": "Las cuatro semanas sin cheque",
+ "angulo": "Un mes sin trabajar no es 'un mes más apretado': la renta, la troca y la comida, sin contar nada más, suman unos $3,500 que llegan igual aunque tu cheque sea $0.",
+ "explicacion": "Cuando piensas en dejar de trabajar un mes, piensas en 'un mes difícil'. Pero la cuenta es exacta: la renta, el pago de la troca y la comida de la familia llegan completos, sin descuento. Solo con esas tres cosas, la renta mediana de EE. UU. ($1,487), el pago promedio de una troca o carro nuevo ($772) y la comida de una familia de cuatro (cerca de $1,250) suman unos $3,509 al mes. Eso son casi $877 por cada semana sin cheque, y todavía no cuentan el seguro, la gasolina, la luz ni el teléfono. Las deudas no se pausan porque tú te enfermes.",
+ "datos": [
+  {
+   "dato": "Renta bruta mediana en EE. UU. (Censo, 2024)",
+   "valor": 1487,
+   "unidad": "$",
+   "fuente": "https://www.discover.com/credit-cards/card-smarts/average-rent-in-us/"
+  },
+  {
+   "dato": "Pago mensual promedio de un vehículo nuevo financiado (Edmunds, Q4 2025)",
+   "valor": 772,
+   "unidad": "$",
+   "fuente": "https://www.edmunds.com/press/more-than-1-in-5-new-car-shoppers-committed-to-1000-monthly-payments-in-q4-2025-according-to-edmunds.html"
+  },
+  {
+   "dato": "Pago mensual promedio de un vehículo usado financiado (Edmunds, 2025)",
+   "valor": 582,
+   "unidad": "$",
+   "fuente": "https://www.click2houston.com/news/local/2026/10/19/new-car-payments-hit-record-787-a-month-as-buyers-take-on-longer-loans-report-finds/"
+  },
+  {
+   "dato": "Comida al mes, familia de 4, plan moderado del USDA (extremo bajo del rango $1,250-$1,400; fuente secundaria, VERIFICAR en usda.gov)",
+   "valor": 1250,
+   "unidad": "$",
+   "fuente": "https://mealthinker.com/tools/grocery-budget-calculator"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Renta + pago de troca nueva + comida en un mes sin cheque",
+   "expresion": "1487+772+1250",
+   "resultado": 3509
+  },
+  {
+   "descripcion": "Lo mismo por cada semana sin cheque (mes de 4 semanas)",
+   "expresion": "round((1487+772+1250)/4, 2)",
+   "resultado": 877.25
+  },
+  {
+   "descripcion": "Lo mismo por cada día sin cheque (mes de 30 días)",
+   "expresion": "round((1487+772+1250)/30, 2)",
+   "resultado": 116.97
+  },
+  {
+   "descripcion": "Si la troca fuera usada: renta + pago usado + comida al mes",
+   "expresion": "1487+582+1250",
+   "resultado": 3319
+  },
+  {
+   "descripcion": "Tres meses sin cheque con solo estas tres cuentas (troca nueva)",
+   "expresion": "(1487+772+1250)*3",
+   "resultado": 10527
+  }
+ ],
+ "consejo": "Haz la cuenta de tu mes sin cheque: suma renta, pago de la troca y comida, y agrega seguro, gasolina y luz. Ese número es lo que tu familia necesita cada mes si no puedes trabajar. Luego pregunta qué tienes para cubrirlo: ahorros, seguro del trabajo o un seguro de vida con beneficios en vida (IUL) que te permita usar parte del dinero si te diagnostican una enfermedad crónica, crítica o terminal y no puedes trabajar. Con el IUL, el dinero que se junta no tiene tope y crece hasta un 10% al año con piso cero. Revisa con un agente con licencia qué enfermedades cubre y cómo se activa el beneficio.",
+ "que_no_decir": [
+  "No digas que $3,509 es el gasto total de todas las familias: es solo renta + troca + comida con promedios nacionales, y no incluye seguro, gasolina, luz ni teléfono.",
+  "No prometas que el IUL paga X dólares al mes ni que cubre cualquier enfermedad: depende de la póliza y de cómo defina la enfermedad.",
+  "No digas que el IUL crece 10% garantizado: 10% es el máximo de un buen año y el piso es 0%.",
+  "No uses la cifra de comida como dato oficial del USDA hasta verificarla en usda.gov.",
+  "No inventes cuánto dura una incapacidad ni cuánto paga el Seguro Social: esas cifras ya están en otros videos.",
+  "No digas que el pago de la troca o de la renta se pausa o se perdona si te enfermas."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "Un mes sin trabajar son cuatro semanas de renta, comida y troca sin cheque.",
+ "gancho_pedido": "Un mes sin trabajar son cuatro semanas de renta, comida y troca sin cheque.",
+ "ganchos_recientes": [
+  "Aunque tengas Medicare, tu salud en el retiro / puede costar cientos de miles. / Al final te digo cuánto separar al mes / desde los treinta para cubrir esa cuenta.",
+  "Un seguro de vida suele pagar en semanas. / Una herencia puede tardar más de un año. / Al final te digo los dos papeles / que tu familia tiene que pedir primero.",
+  "¿Qué crees que saca más gente del trabajo? / No es el infarto. Es la espalda. / Y no trae ninguna alarma. / Al final te enseño un renglón",
+  "Te dijeron que Medicare es gratis. / Pero se lleva uno de cada diez dólares / de tu cheque del Seguro Social. / Al final te digo los tres renglones",
+  "Si faltas, los cobradores llegan primero. / Pero en muchos estados, hay un dinero / que no pueden tocar. / Al final te digo la casilla de un papel",
+  "Si cobras por contrato, / no tienes días de enfermedad. Ni uno. / Y si te enfermas largo, nadie te paga. / Al final te digo la pregunta",
+  "El cheque del Seguro Social / también puede pagar impuestos. / Y depende de lo que sacas / de tus otras cuentas de retiro.",
+  "La mayoría de los seguros temporales / se acaban sin haber pagado nada. / Y puede que tú pagues uno hoy. / Al final te doy las tres preguntas"
+ ]
+}

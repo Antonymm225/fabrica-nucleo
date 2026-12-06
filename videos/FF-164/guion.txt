@@ -1,0 +1,51 @@
+# FF-164 · Finanzas Familiares · EST-01 · Renovar tu seguro a los 55
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Precio promedio al año de un seguro temporal de 20 años y $500,000 para un hombre de 35 años (clase preferida) = 343 $ · https://www.insure.com/life-insurance/average-term-life-insurance-rates-by-age-and-gender/
+# Fuente: Precio promedio al año de la misma póliza para un hombre de 55 años = 1768 $ · https://www.insure.com/life-insurance/average-term-life-insurance-rates-by-age-and-gender/
+# Fuente: Precio promedio al año de la misma póliza para un hombre de 50 años = 1111 $ · https://www.insure.com/life-insurance/average-term-life-insurance-rates-by-age-and-gender/
+# Fuente: Pago mensual de ejemplo de una póliza de $500,000 mientras dura el plazo fijo = 32 $ · https://www.straightlifeinsurance.com/newsletter/why-term-life-premiums-are-rising-in-2026
+# Fuente: Pago mensual posible al terminar el plazo fijo y pasar a tarifa anual renovable (rango bajo, según aseguradora y salud) = 380 $ · https://www.straightlifeinsurance.com/newsletter/why-term-life-premiums-are-rising-in-2026
+# Fuente: Pago mensual posible al terminar el plazo fijo y pasar a tarifa anual renovable (rango alto) = 520 $ · https://www.straightlifeinsurance.com/newsletter/why-term-life-premiums-are-rising-in-2026
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Cuando se acaba tu seguro *temporal*,
+*renovar* no es seguir con lo mismo.
+Es pagar [5|cinco] veces *más*.
+Hay una *palabra* en tu póliza
+que casi nadie busca. Al final te la digo.
+Se llama el *salto de edad*.
+Compras un *temporal* de veinte años
+a los treinta y cinco, por quinientos mil dólares.
+Pagas unos [$343|trescientos cuarenta y tres] al *año*.
+Llegas a los *cincuenta y cinco* años.
+Quieres *seguir cubierto*, pero ahora
+el precio lo marca tu *edad*.
+La misma póliza cuesta [$1,768|mil setecientos sesenta y ocho] al año.
+Son casi [$119|ciento diecinueve] más cada *mes*.
+Y llega justo cuando tu familia
+más *depende* de ti.
+Y lo peor: si solo *sigues* después del plazo,
+en muchas pólizas el cobro *sube cada año*.
+Un pago de [$32|treinta y dos] al mes
+puede brincar a [$380|trescientos ochenta].
+Por eso conviene mirar otra salida:
+el [IUL|a yu el], un *seguro de vida indexado*.
+Si tú faltas, protege a *tu familia*,
+sin depender de que a los
+cincuenta y cinco sigas *sano* y puedas pagar.
+Es tuyo, y tu dinero puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde*.
+Tiene *piso cero*.
+Ahora sí, abre tu póliza y busca
+la palabra *conversión*.
+Pregunta si puedes *convertirla*, y hasta qué fecha,
+a una permanente, sin examen médico.
+Y anota hoy el año en que *vence*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien tiene un *seguro temporal*.

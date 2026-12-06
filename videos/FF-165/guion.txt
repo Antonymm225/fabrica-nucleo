@@ -1,0 +1,54 @@
+# FF-165 · Finanzas Familiares · EST-01 · El hueco del cheque
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Porcentaje mínimo de pacientes de cáncer que deja de trabajar durante el tratamiento (el rango va de 40% a 85%) = 40 % · https://www.fightcancer.org/releases/medicaid-work-requirements-likely-impact-cancer-patients
+# Fuente: Porcentaje máximo de pacientes de cáncer que deja de trabajar durante el tratamiento = 85 % · https://www.fightcancer.org/releases/medicaid-work-requirements-likely-impact-cancer-patients
+# Fuente: Ausencia mínima del trabajo por tratamiento de cáncer, según ACS CAN (el rango va de 45 días a 6 meses) = 45 días · https://www.fightcancer.org/releases/medicaid-work-requirements-likely-impact-cancer-patients
+# Fuente: Ausencia máxima del trabajo por tratamiento de cáncer, según ACS CAN = 6 meses · https://www.fightcancer.org/releases/medicaid-work-requirements-likely-impact-cancer-patients
+# Fuente: Mediana de días sin trabajar en mujeres tratadas con cirugía y quimioterapia por cáncer de mama (estudio de pacientes empleadas) = 40 días · https://pubmed.ncbi.nlm.nih.gov/16374893/
+# Fuente: Pacientes y sobrevivientes de cáncer que han tenido que faltar al trabajo (la mayoría faltó más de un mes) = 74 % · https://www.fightcancer.org/policy-resources/survivor-views-missed-work-and-paid-leave
+# Fuente: Empleados cubiertos por FMLA (permiso de hasta 12 semanas, sin sueldo) = 56 % · https://www.dol.gov/sites/dolgov/files/OASP/evaluation/pdf/WHD_FMLA2018SurveyResults_FinalReport_Aug2020.pdf
+# Fuente: Semanas de permiso que garantiza FMLA, sin sueldo, solo en empresas de 50 o más empleados = 12 semanas · https://www.dol.gov/general/topic/benefits-leave/fmla
+# Fuente: Sobrevivientes de cáncer colorrectal que perdieron más de $10,000 de ingreso por el cáncer = 11 % · https://ascopubs.org/doi/abs/10.1200/jco.2020.38.29_suppl.145
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Aunque el tratamiento de cáncer salga *bien*,
+tu cuerpo no vuelve al *trabajo* en semanas.
+Y hay una *pregunta* para tu patrón
+que decide si la ley te protege.
+Al final te digo la *pregunta exacta*.
+Se llama el *hueco del cheque*.
+En Estados Unidos, la ausencia típica
+va de [45|cuarenta y cinco] *días*
+hasta [6|seis] *meses* sin trabajar.
+Pongamos el sueldo de un *roofer*.
+En [6|seis] meses, dejas de ganar
+unos [$31,200|treinta y un mil doscientos dólares] que *no entran*.
+Eso es medio año de *renta* y biles.
+Pero aquí viene lo que *nadie* te dice.
+La ley te da [12|doce] *semanas* de permiso,
+pero *sin sueldo*. Solo guarda tu puesto.
+Y no cubre al [44%|cuarenta y cuatro por ciento]
+de los *empleados*.
+Si eres de cuadrilla chica o *contrato*,
+puede que ni eso *tengas*.
+Ahora sí, la *pregunta exacta*:
+¿cuántos *empleados* tiene la empresa?
+Si es *chica*, la ley *no te cubre*.
+Y para ese hueco, existe el [IUL|a yu el],
+un *seguro de vida indexado*.
+Es tuyo, crece *hasta un* [10%|diez por ciento] al año
+y tiene *piso cero*.
+Lo que importa: sus *beneficios en vida*.
+Si un doctor certifica una enfermedad *crónica*,
+*crítica* o terminal, puedes usar parte
+del beneficio *mientras estás vivo*.
+No solo cuando *faltas*.
+Pide por escrito qué enfermedades *cubre*
+y cuánto puedes *adelantar*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien vive de su *cheque*.

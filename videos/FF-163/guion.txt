@@ -1,0 +1,52 @@
+# FF-163 · Finanzas Familiares · EST-01 · El retiro con fecha de salida
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Edad en que empiezan los retiros obligatorios (RMD) si naciste de 1951 a 1959 = 73 años · https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-required-minimum-distributions-rmds
+# Fuente: Edad en que empiezan los retiros obligatorios si naciste en 1960 o después = 75 años · https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-required-minimum-distributions-rmds
+# Fuente: Número de la tabla del IRS (Uniform Lifetime Table) a los 75 años: tu saldo se divide entre este número = 24.6 años · https://www.financewonk.com/references/rmd-tables
+# Fuente: Número de la tabla del IRS a los 73 años = 26.5 años · https://nationaltaxtools.com/guides/required-minimum-distributions/
+# Fuente: Multa por no sacar el monto obligado (se baja a 10% si lo corriges a tiempo) = 25 % · https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-required-minimum-distributions-rmds
+# Fuente: Tasa de impuesto supuesta para el ejemplo (ilustrativa, depende de tu ingreso) = 22 % · https://www.irs.gov/filing/federal-income-tax-rates-and-brackets
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Aunque no lo *necesites*,
+el IRS te obliga a sacar tu *retiro*.
+Y a pagar *impuestos* por cada dólar.
+Al final te digo tu *edad exacta*,
+porque cambia según el año en que *naciste*.
+Se llama el *retiro forzado*.
+En Estados Unidos, hoy no pagas
+*impuestos* por lo que metes.
+Parece un *regalo*, pero el IRS
+solo te lo *aplazó*.
+Digamos que juntaste [$500,000|quinientos mil dólares].
+A los [75|setenta y cinco], te toca sacar
+unos [$20,000|veinte mil dólares] en *un año*.
+Eso cuenta como *ingreso*,
+y con el [22%|veintidós por ciento] pagas unos [$4,400|cuatro mil cuatrocientos dólares].
+Y aquí viene lo que *nadie* dice:
+si no lo sacas, te cobran
+una *multa* del [25%|veinticinco por ciento],
+más de [$5,000|cinco mil dólares] por no sacarlo.
+Ahora sí, tu *edad exacta*:
+si naciste de [1951|mil novecientos cincuenta y uno] a [1959|mil novecientos cincuenta y nueve],
+te toca a los [73|setenta y tres].
+Si naciste en [1960|mil novecientos sesenta] o después, a los [75|setenta y cinco].
+Si tu patrón pone *aporte*, aprovéchalo.
+Y para tu retiro, hay quien suma un [IUL|a yu el],
+un *seguro de vida indexado*.
+Es tuyo, y puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde* por esa caída.
+Tiene *piso cero*.
+Si empiezas joven y aportas en total
+[$90,000|noventa mil dólares], podrías llegar a unos
+[$542,000|quinientos cuarenta y dos mil dólares] para tu *retiro*.
+Depende de cuándo *empieces*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien ahorra para su *retiro*.

@@ -1,0 +1,127 @@
+{
+ "titulo": "El mismo seguro, cinco veces más caro",
+ "angulo": "Crees que renovar tu seguro temporal es seguir con lo mismo, pero la misma póliza de $500,000 cuesta cerca de 5 veces más a los 55 que a los 35, y el cambio llega justo cuando tu familia más depende de ti.",
+ "explicacion": "Un seguro temporal de 20 años baja de precio solo mientras dura el plazo. Si lo compras a los 35, a los 55 se acaba. Para seguir asegurado tienes dos caminos: renovar o comprar uno nuevo. En ambos el precio ya lo marca tu edad de 55, no la de 35. Un hombre de 35 años paga en promedio $343 al año por $500,000. A los 55 la misma cobertura promedia $1,768 al año. En muchas pólizas, si solo 'sigues' después del plazo, el cobro pasa a una tarifa que sube cada año y puede ser mucho peor.",
+ "datos": [
+  {
+   "dato": "Precio promedio al año de un seguro temporal de 20 años y $500,000 para un hombre de 35 años (clase preferida)",
+   "valor": 343,
+   "unidad": "$",
+   "fuente": "https://www.insure.com/life-insurance/average-term-life-insurance-rates-by-age-and-gender/"
+  },
+  {
+   "dato": "Precio promedio al año de la misma póliza para un hombre de 55 años",
+   "valor": 1768,
+   "unidad": "$",
+   "fuente": "https://www.insure.com/life-insurance/average-term-life-insurance-rates-by-age-and-gender/"
+  },
+  {
+   "dato": "Precio promedio al año de la misma póliza para un hombre de 50 años",
+   "valor": 1111,
+   "unidad": "$",
+   "fuente": "https://www.insure.com/life-insurance/average-term-life-insurance-rates-by-age-and-gender/"
+  },
+  {
+   "dato": "Pago mensual de ejemplo de una póliza de $500,000 mientras dura el plazo fijo",
+   "valor": 32,
+   "unidad": "$",
+   "fuente": "https://www.straightlifeinsurance.com/newsletter/why-term-life-premiums-are-rising-in-2026"
+  },
+  {
+   "dato": "Pago mensual posible al terminar el plazo fijo y pasar a tarifa anual renovable (rango bajo, según aseguradora y salud)",
+   "valor": 380,
+   "unidad": "$",
+   "fuente": "https://www.straightlifeinsurance.com/newsletter/why-term-life-premiums-are-rising-in-2026"
+  },
+  {
+   "dato": "Pago mensual posible al terminar el plazo fijo y pasar a tarifa anual renovable (rango alto)",
+   "valor": 520,
+   "unidad": "$",
+   "fuente": "https://www.straightlifeinsurance.com/newsletter/why-term-life-premiums-are-rising-in-2026"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Cuántas veces más cuesta a los 55 que a los 35 (hombre, $500,000, 20 años)",
+   "expresion": "round(1768/343, 2)",
+   "resultado": 5.15
+  },
+  {
+   "descripcion": "Diferencia en dólares al año entre los 55 y los 35",
+   "expresion": "1768-343",
+   "resultado": 1425
+  },
+  {
+   "descripcion": "Precio mensual a los 35 años (343 al año entre 12)",
+   "expresion": "round(343/12, 2)",
+   "resultado": 28.58
+  },
+  {
+   "descripcion": "Precio mensual a los 55 años (1,768 al año entre 12)",
+   "expresion": "round(1768/12, 2)",
+   "resultado": 147.33
+  },
+  {
+   "descripcion": "Diferencia al mes entre los 55 y los 35",
+   "expresion": "round(1768/12-343/12, 2)",
+   "resultado": 118.75
+  },
+  {
+   "descripcion": "Diferencia total en 10 años pagando la tarifa de 55 en vez de la de 35",
+   "expresion": "(1768-343)*10",
+   "resultado": 14250
+  },
+  {
+   "descripcion": "Cuántas veces más que a los 35 cuesta a los 50",
+   "expresion": "round(1111/343, 2)",
+   "resultado": 3.24
+  },
+  {
+   "descripcion": "Cuántas veces sube el pago mensual si al terminar el plazo pasa de $32 a $380",
+   "expresion": "round(380/32, 2)",
+   "resultado": 11.88
+  },
+  {
+   "descripcion": "Cuántas veces sube el pago mensual si al terminar el plazo pasa de $32 a $520",
+   "expresion": "round(520/32, 2)",
+   "resultado": 16.25
+  }
+ ],
+ "consejo": "Si ya tienes un seguro temporal, anota hoy el año en que se acaba el plazo y pregunta a tu agente tres cosas: cuánto costaría renovar, si puedes convertirlo a un seguro permanente sin examen médico y hasta qué fecha puedes hacerlo. Si todavía eres joven, no esperes: compara una cobertura permanente (como un IUL) que no se vence ni te sube el precio por tu edad. Así tu familia no depende de que a los 55 sigas sano y puedas pagar cinco veces más.",
+ "que_no_decir": [
+  "No prometas que el precio a los 55 será exactamente $1,768: son promedios para hombres sanos de clase preferida y cada persona cambia según salud, tabaco y aseguradora.",
+  "No digas que 'te lo suben cinco veces' como regla fija: es la diferencia promedio de comprar a los 55 contra comprar a los 35, no un aumento de tu póliza.",
+  "No digas que el seguro temporal es malo o una estafa: es barato mientras dura el plazo, y para mucha gente es la mejor opción.",
+  "No prometas que al IUL 'no te lo suben nunca' ni que 'te aprueban seguro': el precio depende de tu edad al comprar, y la aprobación depende de tu salud.",
+  "No repitas el ángulo de FF-077 («se acaba a los 55», «no recibes nada si sigues vivo»): aquí el punto es el precio por edad, comparado a los 35 contra los 55.",
+  "No des cifras de ahorro, retiro ni de cuánto se junta en el IUL en este video.",
+  "No des a entender que todas las pólizas pasan a tarifa anual renovable: depende de cada contrato, y hay que revisar el tuyo."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "Renovar un seguro temporal a los 55 puede costar varias veces más que a los 35.",
+ "gancho_pedido": "Renovar un seguro temporal a los 55 puede costar varias veces más que a los 35.",
+ "ganchos_recientes": [
+  "¿Qué crees que saca más gente del trabajo? / No es el infarto. Es la espalda. / Y no trae ninguna alarma. / Al final te enseño un renglón",
+  "Te dijeron que Medicare es gratis. / Pero se lleva uno de cada diez dólares / de tu cheque del Seguro Social. / Al final te digo los tres renglones",
+  "Si faltas, los cobradores llegan primero. / Pero en muchos estados, hay un dinero / que no pueden tocar. / Al final te digo la casilla de un papel",
+  "Si cobras por contrato, / no tienes días de enfermedad. Ni uno. / Y si te enfermas largo, nadie te paga. / Al final te digo la pregunta",
+  "El cheque del Seguro Social / también puede pagar impuestos. / Y depende de lo que sacas / de tus otras cuentas de retiro.",
+  "La mayoría de los seguros temporales / se acaban sin haber pagado nada. / Y puede que tú pagues uno hoy. / Al final te doy las tres preguntas",
+  "Un mes sin trabajar no es un mes apretado. / Son cuatro semanas de renta, troca y comida / sin un solo cheque. / Al final te digo las dos preguntas",
+  "Aunque no lo necesites, / el IRS te obliga a sacar tu retiro. / Y a pagar impuestos por cada dólar. / Al final te digo tu edad exacta,"
+ ]
+}

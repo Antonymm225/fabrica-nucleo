@@ -1,0 +1,142 @@
+{
+ "titulo": "Joven y sano: el mejor precio",
+ "angulo": "Casi todos creen que el seguro se compra cuando hay plata o cuando hay miedo, pero el precio más bajo de tu vida es hoy, mientras estás joven y sano. Cada año que esperas sube, y un diagnóstico puede subirlo mucho más o cerrarte la puerta.",
+ "explicacion": "El seguro de vida se cobra según tu edad y tu salud. Hoy tienes las dos a tu favor, y eso no dura. Un hombre sano de 30 años paga entre $11 y $17 al mes por $250,000 de seguro a 20 años. A los 50 la misma protección cuesta entre $39 y $58 al mes. Y si para entonces tienes un problema de salud serio, te pueden cobrar más o negarte el seguro.",
+ "datos": [
+  {
+   "dato": "Costo mensual mínimo, hombre sano de 30 años, $250,000 a 20 años",
+   "valor": 11,
+   "unidad": "$",
+   "fuente": "https://accuquote.com/250000-life-insurance/"
+  },
+  {
+   "dato": "Costo mensual máximo, hombre sano de 30 años, $250,000 a 20 años",
+   "valor": 17,
+   "unidad": "$",
+   "fuente": "https://accuquote.com/250000-life-insurance/"
+  },
+  {
+   "dato": "Costo mensual mínimo, la misma cobertura a los 50 años",
+   "valor": 39,
+   "unidad": "$",
+   "fuente": "https://accuquote.com/250000-life-insurance/"
+  },
+  {
+   "dato": "Costo mensual máximo, la misma cobertura a los 50 años",
+   "valor": 58,
+   "unidad": "$",
+   "fuente": "https://accuquote.com/250000-life-insurance/"
+  },
+  {
+   "dato": "Aumento aproximado en la prima por esperar 5 años (estimado de un corredor, no de una aseguradora)",
+   "valor": 30,
+   "unidad": "% (hasta 50%)",
+   "fuente": "https://evolvelegacygroup.com/blog/term-life-insurance-rates-by-age"
+  },
+  {
+   "dato": "Con problemas médicos serios te pueden negar la póliza o cobrarte más",
+   "valor": 1,
+   "unidad": "regla cualitativa (sin cifra)",
+   "fuente": "https://meetfabric.com/blog/how-life-insurance-costs-increase-with-age"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Diferencia mensual entre los 30 y los 50 años, extremo bajo",
+   "expresion": "39-11",
+   "resultado": 28
+  },
+  {
+   "descripcion": "Diferencia mensual entre los 30 y los 50 años, extremo alto",
+   "expresion": "58-17",
+   "resultado": 41
+  },
+  {
+   "descripcion": "Veces más caro a los 50, extremo bajo",
+   "expresion": "round(39/11,2)",
+   "resultado": 3.55
+  },
+  {
+   "descripcion": "Veces más caro a los 50, extremo alto",
+   "expresion": "round(58/17,2)",
+   "resultado": 3.41
+  },
+  {
+   "descripcion": "Total en 20 años pagando desde los 30, extremo bajo",
+   "expresion": "11*12*20",
+   "resultado": 2640
+  },
+  {
+   "descripcion": "Total en 20 años pagando desde los 30, extremo alto",
+   "expresion": "17*12*20",
+   "resultado": 4080
+  },
+  {
+   "descripcion": "Total en 20 años si empiezas a los 50, extremo bajo",
+   "expresion": "39*12*20",
+   "resultado": 9360
+  },
+  {
+   "descripcion": "Total en 20 años si empiezas a los 50, extremo alto",
+   "expresion": "58*12*20",
+   "resultado": 13920
+  },
+  {
+   "descripcion": "Costo extra por año de esperar a los 50, extremo bajo",
+   "expresion": "28*12",
+   "resultado": 336
+  },
+  {
+   "descripcion": "Costo extra por año de esperar a los 50, extremo alto",
+   "expresion": "41*12",
+   "resultado": 492
+  },
+  {
+   "descripcion": "Diferencia total en 20 años, extremo bajo",
+   "expresion": "9360-2640",
+   "resultado": 6720
+  },
+  {
+   "descripcion": "Diferencia total en 20 años, extremo alto",
+   "expresion": "13920-4080",
+   "resultado": 9840
+  }
+ ],
+ "consejo": "No esperes a sentirte enfermo para pensar en el seguro. Cotiza ahora, mientras estás sano. Compara el precio a tu edad con el de dentro de 10 años. Pide la cotización con un agente independiente y asegura la protección de tu familia al precio de hoy. Pregunta cómo el IUL (crece hasta 10% al año, piso cero) puede ser la salida para proteger a tu familia, y cuánto cuesta a tu edad.",
+ "que_no_decir": [
+  "No prometas que el precio nunca sube ni que todos califican a la tarifa más baja.",
+  "No digas que el IUL es lo mismo que el seguro temporal ni que cuesta $11 al mes.",
+  "No uses las cifras como cotización exacta: son rangos de hombres sanos no fumadores y dependen del estado y de la aseguradora.",
+  "No digas que el 10% es una tasa fija ni garantizada. Es el máximo de un buen año.",
+  "No asustes con enfermedades ni digas que 'te van a negar el seguro'. Di que puede costar más o ser negado según tu salud.",
+  "No repitas las cifras de FF-164 ($500,000, 5 veces más de 35 a 55) ni la de $1 al día de FF-110.",
+  "No hables de ahorro, retiro ni cuánto se junta en el IUL."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "\"Estoy joven y sano\" es justo cuando el seguro sale más barato.",
+ "gancho_pedido": "\"Estoy joven y sano\" es justo cuando el seguro sale más barato.",
+ "ganchos_recientes": [
+  "Si cobras por contrato, / no tienes días de enfermedad. Ni uno. / Y si te enfermas largo, nadie te paga. / Al final te digo la pregunta",
+  "El cheque del Seguro Social / también puede pagar impuestos. / Y depende de lo que sacas / de tus otras cuentas de retiro.",
+  "La mayoría de los seguros temporales / se acaban sin haber pagado nada. / Y puede que tú pagues uno hoy. / Al final te doy las tres preguntas",
+  "Un mes sin trabajar no es un mes apretado. / Son cuatro semanas de renta, troca y comida / sin un solo cheque. / Al final te digo las dos preguntas",
+  "Aunque no lo necesites, / el IRS te obliga a sacar tu retiro. / Y a pagar impuestos por cada dólar. / Al final te digo tu edad exacta,",
+  "Cuando se acaba tu seguro temporal, / renovar no es seguir con lo mismo. / Es pagar 5 veces más. / Hay una palabra en tu póliza",
+  "Aunque el tratamiento de cáncer salga bien, / tu cuerpo no vuelve al trabajo en semanas. / Y hay una pregunta para tu patrón / que decide si la ley te protege.",
+  "Trabajaste 30 años de verdad, / y el Seguro Social te anota ceros. / Al final te digo el sitio exacto / donde ves tus ceros, año por año."
+ ]
+}

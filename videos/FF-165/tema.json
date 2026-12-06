@@ -1,0 +1,130 @@
+{
+ "titulo": "Cáncer: salir bien no es volver rápido",
+ "angulo": "Aunque el tratamiento de cáncer salga bien, el cuerpo no vuelve al techo en semanas: la ausencia típica va de 45 días a 6 meses, y la ley de permiso (FMLA) cubre 12 semanas sin sueldo y no a todos.",
+ "explicacion": "Mucha gente cree que 'si sale bien' el cáncer es cosa de unas semanas. Los estudios en Estados Unidos dicen otra cosa: entre 40% y 85% de los pacientes deja de trabajar durante el tratamiento, y las ausencias van de 45 días a 6 meses según el tratamiento. En mujeres con cirugía y quimioterapia, la mediana fue de 40 días sin trabajar. El permiso FMLA es de 12 semanas, es sin sueldo, y solo cubre al 56% de los empleados. Si trabajas en una cuadrilla chica o por contrato, puede que ni eso tengas.",
+ "datos": [
+  {
+   "dato": "Porcentaje mínimo de pacientes de cáncer que deja de trabajar durante el tratamiento (el rango va de 40% a 85%)",
+   "valor": 40,
+   "unidad": "%",
+   "fuente": "https://www.fightcancer.org/releases/medicaid-work-requirements-likely-impact-cancer-patients"
+  },
+  {
+   "dato": "Porcentaje máximo de pacientes de cáncer que deja de trabajar durante el tratamiento",
+   "valor": 85,
+   "unidad": "%",
+   "fuente": "https://www.fightcancer.org/releases/medicaid-work-requirements-likely-impact-cancer-patients"
+  },
+  {
+   "dato": "Ausencia mínima del trabajo por tratamiento de cáncer, según ACS CAN (el rango va de 45 días a 6 meses)",
+   "valor": 45,
+   "unidad": "días",
+   "fuente": "https://www.fightcancer.org/releases/medicaid-work-requirements-likely-impact-cancer-patients"
+  },
+  {
+   "dato": "Ausencia máxima del trabajo por tratamiento de cáncer, según ACS CAN",
+   "valor": 6,
+   "unidad": "meses",
+   "fuente": "https://www.fightcancer.org/releases/medicaid-work-requirements-likely-impact-cancer-patients"
+  },
+  {
+   "dato": "Mediana de días sin trabajar en mujeres tratadas con cirugía y quimioterapia por cáncer de mama (estudio de pacientes empleadas)",
+   "valor": 40,
+   "unidad": "días",
+   "fuente": "https://pubmed.ncbi.nlm.nih.gov/16374893/"
+  },
+  {
+   "dato": "Pacientes y sobrevivientes de cáncer que han tenido que faltar al trabajo (la mayoría faltó más de un mes)",
+   "valor": 74,
+   "unidad": "%",
+   "fuente": "https://www.fightcancer.org/policy-resources/survivor-views-missed-work-and-paid-leave"
+  },
+  {
+   "dato": "Empleados cubiertos por FMLA (permiso de hasta 12 semanas, sin sueldo)",
+   "valor": 56,
+   "unidad": "%",
+   "fuente": "https://www.dol.gov/sites/dolgov/files/OASP/evaluation/pdf/WHD_FMLA2018SurveyResults_FinalReport_Aug2020.pdf"
+  },
+  {
+   "dato": "Semanas de permiso que garantiza FMLA, sin sueldo, solo en empresas de 50 o más empleados",
+   "valor": 12,
+   "unidad": "semanas",
+   "fuente": "https://www.dol.gov/general/topic/benefits-leave/fmla"
+  },
+  {
+   "dato": "Sobrevivientes de cáncer colorrectal que perdieron más de $10,000 de ingreso por el cáncer",
+   "valor": 11,
+   "unidad": "%",
+   "fuente": "https://ascopubs.org/doi/abs/10.1200/jco.2020.38.29_suppl.145"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "45 días convertidos a semanas",
+   "expresion": "round(45/7,2)",
+   "resultado": 6.43
+  },
+  {
+   "descripcion": "Sueldo perdido en 45 días con un ejemplo hipotético de $1,200 a la semana",
+   "expresion": "round(45/7*1200,2)",
+   "resultado": 7714.29
+  },
+  {
+   "descripcion": "Sueldo perdido en 6 meses (26 semanas) con el mismo ejemplo hipotético de $1,200 a la semana",
+   "expresion": "round(26*1200,2)",
+   "resultado": 31200.0
+  },
+  {
+   "descripcion": "Semanas de ausencia de 6 meses que pasan de las 12 semanas de FMLA",
+   "expresion": "26-12",
+   "resultado": 14
+  },
+  {
+   "descripcion": "Sueldo de esas 14 semanas que ni FMLA protege, con $1,200 a la semana",
+   "expresion": "round(14*1200,2)",
+   "resultado": 16800.0
+  },
+  {
+   "descripcion": "Porcentaje de empleados que FMLA no cubre",
+   "expresion": "100-56",
+   "resultado": 44
+  }
+ ],
+ "consejo": "Haz la cuenta antes de enfermarte: ¿cuántos meses aguanta tu casa sin tu cheque? Pregunta si tu patrón tiene 50 o más empleados, porque si no, FMLA no te cubre. Revisa si tienes incapacidad por tu trabajo. Cotiza un seguro de vida indexado (IUL) con beneficios en vida: si un doctor certifica una enfermedad crónica, crítica o terminal, puedes usar parte del beneficio mientras estás vivo y no solo cuando faltas. Pide los detalles por escrito: qué enfermedades cubre, cómo las define y cuánto puedes adelantar.",
+ "que_no_decir": [
+  "Que todos los pacientes de cáncer dejan de trabajar o que todos tardan 6 meses. El rango es de 40% a 85%, y de 45 días a 6 meses.",
+  "Que el cáncer siempre se cura o siempre es terminal. El mensaje es que, aunque salga bien, te saca de trabajar.",
+  "Que el IUL paga automáticamente por cualquier cáncer. Depende de la póliza y de cómo defina la enfermedad.",
+  "Que el sueldo de $1,200 a la semana es un dato oficial. Es un ejemplo hipotético.",
+  "Que FMLA te paga. Solo protege tu puesto, sin sueldo, y no a todos.",
+  "Prometer rendimientos del IUL, ahorros o proyecciones. Este video es solo del problema.",
+  "Repetir cifras de otros videos: el cheque del Seguro Social por incapacidad, la espera de 5 meses, los $3,500 al mes o el 4 de cada 10 con cáncer."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "Un tratamiento de cáncer te saca de trabajar meses, aunque salga bien.",
+ "gancho_pedido": "Un tratamiento de cáncer te saca de trabajar meses, aunque salga bien.",
+ "ganchos_recientes": [
+  "Te dijeron que Medicare es gratis. / Pero se lleva uno de cada diez dólares / de tu cheque del Seguro Social. / Al final te digo los tres renglones",
+  "Si faltas, los cobradores llegan primero. / Pero en muchos estados, hay un dinero / que no pueden tocar. / Al final te digo la casilla de un papel",
+  "Si cobras por contrato, / no tienes días de enfermedad. Ni uno. / Y si te enfermas largo, nadie te paga. / Al final te digo la pregunta",
+  "El cheque del Seguro Social / también puede pagar impuestos. / Y depende de lo que sacas / de tus otras cuentas de retiro.",
+  "La mayoría de los seguros temporales / se acaban sin haber pagado nada. / Y puede que tú pagues uno hoy. / Al final te doy las tres preguntas",
+  "Un mes sin trabajar no es un mes apretado. / Son cuatro semanas de renta, troca y comida / sin un solo cheque. / Al final te digo las dos preguntas",
+  "Aunque no lo necesites, / el IRS te obliga a sacar tu retiro. / Y a pagar impuestos por cada dólar. / Al final te digo tu edad exacta,",
+  "Cuando se acaba tu seguro temporal, / renovar no es seguir con lo mismo. / Es pagar 5 veces más. / Hay una palabra en tu póliza"
+ ]
+}

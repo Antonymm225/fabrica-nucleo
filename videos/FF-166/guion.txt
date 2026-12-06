@@ -1,0 +1,51 @@
+# FF-166 · Finanzas Familiares · EST-01 · Los 35 años y los ceros
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Años de ingresos que SSA usa para calcular el beneficio de retiro = 35 años · https://qz.com/how-social-security-benefits-calculated
+# Fuente: Porcentaje de los primeros $1,226 mensuales (punto de quiebre 2025) que paga la fórmula = 90 % · https://bipartisanpolicy.org/explainer/social-security-benefit-formula/
+# Fuente: Porcentaje que paga la fórmula entre $1,226 y $7,391 mensuales (2025) = 32 % · https://bipartisanpolicy.org/explainer/social-security-benefit-formula/
+# Fuente: Beneficio mensual máximo a la edad plena de retiro en 2025 = 4018 $ · https://www.ssa.gov/policy/docs/chartbooks/fast_facts/2025/fast_facts25.pdf
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Trabajaste [30|treinta] años de *verdad*,
+y el Seguro Social te anota *ceros*.
+Al final te digo el *sitio* exacto
+donde ves tus *ceros*, año por año.
+Se llama la regla de los *ceros*.
+El Seguro Social toma tus mejores [35|treinta y cinco] *años*,
+y divide todo entre esos *años*.
+Si trabajaste menos, lo que falta entra como *cero*.
+Un roofer empieza tarde, a los [30|treinta].
+Trabaja [30|treinta] años seguidos.
+Tiene [30|treinta] años y [5|cinco] *ceros*.
+Con un sueldo promedio ajustado,
+su cheque queda en unos [$1,808|mil ochocientos ocho] al mes.
+Con [35|treinta y cinco] años completos, serían [$1,991|mil novecientos noventa y uno].
+Son [$183|ciento ochenta y tres] menos, *de por vida*.
+Es casi un *día de trabajo* cada mes.
+Y lo *peor*:
+si te faltan muchos más años,
+pierdes unos [$549|quinientos cuarenta y nueve] cada *mes*.
+Y aquí en Estados Unidos, casi nadie lo *revisa*.
+Ahora sí, el sitio: [ssa.gov|ese ese a punto gov].
+Abre *tu cuenta*, año por año.
+Busca los años en *cero*.
+Si falta un año que sí trabajaste,
+corrígelo con tus *declaraciones*.
+Llena ese hueco con un [IUL|a yu el],
+un *seguro de vida indexado*.
+Tu dinero puede crecer *hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde* por esa caída.
+Tiene *piso cero*, y es *tuyo*.
+Si empiezas a los [30|treinta] y aportas
+[$108,000|ciento ocho mil dólares] en total,
+podrías llegar a unos
+[$651,000|seiscientos cincuenta y un mil] para tu *retiro*.
+Depende de cuándo *empieces*.
+Comenta la palabra [IUL|a yu el]
+y te mando el *link*.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien empezó a trabajar *tarde*.

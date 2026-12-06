@@ -1,0 +1,681 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: $500,000 en un plan de retiro a los 75 con impuesto del 22% (ilustrativo), y un IUL con aportes que suman $90,000 empezando joven, con crecimiento de hasta 10% al año. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 1,
+  "fondo": "cuadricula",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu retiro",
+   "contador": "retiro |obligado",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 92,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "cambia": {
+      "en": [
+       1,
+       "obliga"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "No necesito ese dinero",
+     "piensa": true,
+     "cola": -1,
+     "x": 28,
+     "y": 22,
+     "en": [
+      0,
+      "necesites"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "banco",
+     "x": 74,
+     "y": 52,
+     "tam": 28,
+     "etiqueta": "EL IRS",
+     "en": [
+      1,
+      "IRS"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "tu edad",
+   "contador": "naciste |¿cuándo?",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 76,
+     "y": 92,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "cambia": {
+      "en": [
+       4,
+       "naciste"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 28,
+     "y": 52,
+     "tam": 28,
+     "etiqueta": "¿A QUÉ EDAD?",
+     "en": [
+      3,
+      "edad"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "El año en que naciste",
+     "color": "principal",
+     "x": 50,
+     "y": 14,
+     "en": [
+      4,
+      "naciste"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "la trampa",
+   "contador": "retiro |forzado",
+   "filas": [
+    "RETIRO",
+    "FORZADO"
+   ],
+   "en": [
+    5,
+    "forzado"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "el aplazo",
+   "contador": "impuestos |aplazados",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 20,
+     "y": 92,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "casco",
+     "cambia": {
+      "en": [
+       8,
+       "pero"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "id": "k",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 50,
+     "tam": 30,
+     "etiqueta": "TU RETIRO",
+     "en": [
+      6,
+      "pagas"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "yo",
+     "a": "k",
+     "en": [
+      7,
+      "metes"
+     ],
+     "hasta": [
+      8,
+      "regalo"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "APLAZADO",
+     "color": "rojo",
+     "x": 72,
+     "y": 50,
+     "en": [
+      9,
+      "aplazó"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "juntaste |$500,000",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "titulo": "Tu retiro a los 75",
+     "en": [
+      10
+     ],
+     "renglones": [
+      {
+       "texto": "Lo que juntaste",
+       "valor": "$500,000",
+       "en": [
+        10,
+        "500,000"
+       ]
+      },
+      {
+       "texto": "Retiro obligado",
+       "valor": "$20,000",
+       "en": [
+        12,
+        "20,000"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       12,
+       "año"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 82,
+     "y": 95,
+     "tam": 24,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "etiqueta": "A LOS 75",
+     "en": [
+      11,
+      "75"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "el impuesto",
+   "contador": "impuesto |$4,400",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "b",
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 25,
+     "y": 30,
+     "tam": 26,
+     "etiqueta": "INGRESO",
+     "en": [
+      13
+     ]
+    },
+    {
+     "id": "i",
+     "que": "objeto",
+     "objeto": "banco",
+     "x": 75,
+     "y": 30,
+     "tam": 26,
+     "etiqueta": "EL IRS",
+     "en": [
+      14,
+      "22"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "b",
+     "a": "i",
+     "en": [
+      14,
+      "pagas"
+     ],
+     "hasta": [
+      14,
+      "4,400"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "-$4,400",
+     "etiqueta": "de impuesto",
+     "color": "principal",
+     "x": 50,
+     "y": 62,
+     "tam": 11,
+     "en": [
+      14,
+      "4,400"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "la multa",
+   "contador": "multa |25%",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 92,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "cambia": {
+      "en": [
+       17,
+       "multa"
+      ],
+      "cara": "enojado"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "¿Y si no lo saco?",
+     "piensa": true,
+     "cola": -1,
+     "x": 24,
+     "y": 16,
+     "en": [
+      15,
+      "aquí"
+     ]
+    },
+    {
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Multa por no sacarlo",
+     "tam": 22,
+     "x": 76,
+     "y": 58,
+     "en": [
+      16,
+      "cobran"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "MULTA 25%",
+     "color": "rojo",
+     "x": 76,
+     "y": 58,
+     "en": [
+      17,
+      "multa"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    19
+   ],
+   "capitulo": "tu edad",
+   "contador": "edad |73 o 75",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 20,
+     "y": 92,
+     "tam": 28,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "1951 A 1959",
+     "cambia": {
+      "en": [
+       21,
+       "73"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 20,
+     "y": 40,
+     "tam": 24,
+     "etiqueta": "A LOS 73",
+     "en": [
+      21,
+      "73"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 68,
+     "y": 92,
+     "tam": 28,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "1960 O DESPUÉS",
+     "en": [
+      22,
+      "1960"
+     ],
+     "cambia": {
+      "en": [
+       22,
+       "75"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 68,
+     "y": 40,
+     "tam": 24,
+     "etiqueta": "A LOS 75",
+     "en": [
+      22,
+      "75"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    23
+   ],
+   "capitulo": "qué hacer",
+   "contador": "aporte |del patrón",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 92,
+     "tam": 32,
+     "cara": "feliz",
+     "gorro": "casco"
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 74,
+     "y": 42,
+     "tam": 26,
+     "etiqueta": "TU RETIRO",
+     "en": [
+      23,
+      "aporte"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 74,
+     "y": 72,
+     "en": [
+      23,
+      "aprovéchalo"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "IUL: seguro de vida indexado",
+     "color": "tinta",
+     "x": 50,
+     "y": 12,
+     "en": [
+      24,
+      "suma"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    26
+   ],
+   "capitulo": "el IUL",
+   "contador": "crece |hasta 10%",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 1000,
+     "final": 8000,
+     "barras": 10,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "IUL",
+     "x": 50,
+     "y": 88,
+     "hasta": [
+      29,
+      "cero"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "hasta +10% al año",
+     "color": "principal",
+     "x": 50,
+     "y": 12,
+     "en": [
+      27,
+      "hasta"
+     ],
+     "sale": [
+      29,
+      "Tiene"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO: NO BAJA",
+     "color": "verde",
+     "x": 50,
+     "y": 12,
+     "en": [
+      29,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "si empiezas",
+   "contador": "aportas |$90,000 en total",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 92,
+     "tam": 32,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "HOY"
+    },
+    {
+     "que": "texto",
+     "texto": "$90,000 EN TOTAL",
+     "color": "principal",
+     "x": 28,
+     "y": 35,
+     "en": [
+      31,
+      "90,000"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 74,
+     "y": 50,
+     "tam": 26,
+     "etiqueta": "CON LOS AÑOS",
+     "en": [
+      31,
+      "llegar"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    32
+   ],
+   "capitulo": "tu retiro",
+   "contador": "al final |$542,000",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "+$542,000",
+    "etiqueta": "para tu retiro",
+    "en": [
+     32,
+     "542,000"
+    ]
+   },
+   "cae": {
+    "objeto": "alcancia",
+    "letrero": "RETIRO",
+    "en": [
+     32,
+     "retiro"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    34
+   ],
+   "capitulo": "el link",
+   "contador": "aplica |en el link",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí está el link",
+     "x": 28,
+     "y": 42,
+     "en": [
+      34
+     ]
+    },
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 72,
+     "tam": 34,
+     "en": [
+      37,
+      "familia"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "fam",
+     "en": [
+      35,
+      "link"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    38
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    38,
+    "Sígueme"
+   ],
+   "compartir": [
+    39,
+    "compártelo"
+   ]
+  }
+ ]
+}

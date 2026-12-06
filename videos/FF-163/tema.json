@@ -1,0 +1,133 @@
+{
+ "titulo": "El retiro con fecha obligada de salida",
+ "angulo": "Tu 401(k) no es tuyo para dejarlo crecer: a cierta edad el IRS te obliga a sacar una parte cada año y a pagar impuestos por ella, aunque no la necesites.",
+ "explicacion": "Pones dinero en el 401(k) tradicional sin pagar impuestos, y eso parece un regalo. Pero el IRS solo te lo está aplazando. Si naciste en 1960 o después, a los 75 te obligan a sacar una parte cada año. Si naciste entre 1951 y 1959, es a los 73. Esa parte cuenta como ingreso y paga impuestos, la necesites o no. Si no la sacas, la multa es del 25% de lo que debías sacar (10% si lo corriges a tiempo). Un ejemplo: con $500,000 a los 75, el retiro obligado es de unos $20,325 en un año.",
+ "datos": [
+  {
+   "dato": "Edad en que empiezan los retiros obligatorios (RMD) si naciste de 1951 a 1959",
+   "valor": 73,
+   "unidad": "años",
+   "fuente": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-required-minimum-distributions-rmds"
+  },
+  {
+   "dato": "Edad en que empiezan los retiros obligatorios si naciste en 1960 o después",
+   "valor": 75,
+   "unidad": "años",
+   "fuente": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-required-minimum-distributions-rmds"
+  },
+  {
+   "dato": "Número de la tabla del IRS (Uniform Lifetime Table) a los 75 años: tu saldo se divide entre este número",
+   "valor": 24.6,
+   "unidad": "años",
+   "fuente": "https://www.financewonk.com/references/rmd-tables"
+  },
+  {
+   "dato": "Número de la tabla del IRS a los 73 años",
+   "valor": 26.5,
+   "unidad": "años",
+   "fuente": "https://nationaltaxtools.com/guides/required-minimum-distributions/"
+  },
+  {
+   "dato": "Multa por no sacar el monto obligado (se baja a 10% si lo corriges a tiempo)",
+   "valor": 25,
+   "unidad": "%",
+   "fuente": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-required-minimum-distributions-rmds"
+  },
+  {
+   "dato": "Tasa de impuesto supuesta para el ejemplo (ilustrativa, depende de tu ingreso)",
+   "valor": 22,
+   "unidad": "%",
+   "fuente": "https://www.irs.gov/filing/federal-income-tax-rates-and-brackets"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Retiro obligado a los 75 con $500,000 en el 401(k) (saldo / 24.6)",
+   "expresion": "round(500000/24.6,2)",
+   "resultado": 20325.2
+  },
+  {
+   "descripcion": "Impuesto aproximado de ese retiro si estás en la tasa de 22%",
+   "expresion": "round(500000/24.6*0.22,2)",
+   "resultado": 4471.54
+  },
+  {
+   "descripcion": "Multa del 25% si no sacas ese monto",
+   "expresion": "round(500000/24.6*0.25,2)",
+   "resultado": 5081.3
+  },
+  {
+   "descripcion": "Multa reducida del 10% si lo corriges a tiempo",
+   "expresion": "round(500000/24.6*0.10,2)",
+   "resultado": 2032.52
+  },
+  {
+   "descripcion": "Retiro obligado a los 73 con $500,000 (saldo / 26.5)",
+   "expresion": "round(500000/26.5,2)",
+   "resultado": 18867.92
+  },
+  {
+   "descripcion": "Impuesto aproximado a los 73 con tasa de 22%",
+   "expresion": "round(500000/26.5*0.22,2)",
+   "resultado": 4150.94
+  },
+  {
+   "descripcion": "Proyección de ahorro con IUL: empiezas a los 30, aportas $3,000 al inicio de cada año ($250 al mes) hasta los 60, a 10% anual de crecimiento máximo, valor a los 60",
+   "expresion": "round(3000*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 542830.27
+  },
+  {
+   "descripcion": "Total que aportaste en esos 30 años",
+   "expresion": "3000*30",
+   "resultado": 90000
+  },
+  {
+   "descripcion": "Crecimiento ganado sobre lo aportado",
+   "expresion": "round(3000*((1.1**30-1)/0.1)*1.1-90000,2)",
+   "resultado": 452830.27
+  }
+ ],
+ "consejo": "Abre tu cuenta de retiro sabiendo que el 401(k) tradicional tiene fecha de salida obligada y que lo que saques paga impuestos. Pide en tu plan la opción Roth 401(k), que desde 2024 ya no tiene retiros obligatorios, y habla con un agente licenciado para ver si un IUL (seguro de vida indexado, que no es una cuenta de retiro del IRS) te sirve como parte de tu plan. Pregunta cómo funcionan los retiros y los préstamos de la póliza. Si ya tienes 401(k), apunta tu edad de inicio y programa el retiro obligado antes del 31 de diciembre de cada año.",
+ "que_no_decir": [
+  "No digas que el IUL es gratis de impuestos ni que nunca paga impuestos. Di que lo bien sacado puede llegar sin impuesto sobre la renta, según las reglas de la póliza.",
+  "No prometas que el 10% es lo que va a ganar cada año. Es el máximo de un buen año, y un año malo vale 0%.",
+  "No digas que el 401(k) es malo ni que lo dejen. Si tu patrón pone aporte, aprovéchalo.",
+  "No digas que el IRS te quita tu dinero. Di que te cobra el impuesto que dejó pendiente.",
+  "No des la edad como única: es 73 si naciste de 1951 a 1959 y 75 si naciste en 1960 o después.",
+  "No digas que el Roth 401(k) tiene retiros obligatorios. Desde 2024 ya no los tiene, y los Roth IRA nunca los tuvieron.",
+  "No afirmes que el IUL no tiene retiros obligatorios sin que lo valide un agente licenciado. La cifra de $542,830.27 es una proyección con el máximo de 10%, no una garantía. Cuidado: no menciones $300 al mes desde los 45, porque ese ejemplo ya está en FF-079."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "El gobierno te obliga a sacar del 401k a cierta edad, y a pagar los impuestos.",
+ "gancho_pedido": "El gobierno te obliga a sacar del 401k a cierta edad, y a pagar los impuestos.",
+ "ganchos_recientes": [
+  "Un seguro de vida suele pagar en semanas. / Una herencia puede tardar más de un año. / Al final te digo los dos papeles / que tu familia tiene que pedir primero.",
+  "¿Qué crees que saca más gente del trabajo? / No es el infarto. Es la espalda. / Y no trae ninguna alarma. / Al final te enseño un renglón",
+  "Te dijeron que Medicare es gratis. / Pero se lleva uno de cada diez dólares / de tu cheque del Seguro Social. / Al final te digo los tres renglones",
+  "Si faltas, los cobradores llegan primero. / Pero en muchos estados, hay un dinero / que no pueden tocar. / Al final te digo la casilla de un papel",
+  "Si cobras por contrato, / no tienes días de enfermedad. Ni uno. / Y si te enfermas largo, nadie te paga. / Al final te digo la pregunta",
+  "El cheque del Seguro Social / también puede pagar impuestos. / Y depende de lo que sacas / de tus otras cuentas de retiro.",
+  "La mayoría de los seguros temporales / se acaban sin haber pagado nada. / Y puede que tú pagues uno hoy. / Al final te doy las tres preguntas",
+  "Un mes sin trabajar no es un mes apretado. / Son cuatro semanas de renta, troca y comida / sin un solo cheque. / Al final te digo las dos preguntas"
+ ]
+}

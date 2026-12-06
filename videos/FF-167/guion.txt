@@ -1,0 +1,48 @@
+# FF-167 · Finanzas Familiares · EST-01 · Joven y sano: el mejor precio
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Costo mensual mínimo, hombre sano de 30 años, $250,000 a 20 años = 11 $ · https://accuquote.com/250000-life-insurance/
+# Fuente: Costo mensual máximo, hombre sano de 30 años, $250,000 a 20 años = 17 $ · https://accuquote.com/250000-life-insurance/
+# Fuente: Costo mensual mínimo, la misma cobertura a los 50 años = 39 $ · https://accuquote.com/250000-life-insurance/
+# Fuente: Costo mensual máximo, la misma cobertura a los 50 años = 58 $ · https://accuquote.com/250000-life-insurance/
+# Fuente: Aumento aproximado en la prima por esperar 5 años (estimado de un corredor, no de una aseguradora) = 30 % (hasta 50%) · https://evolvelegacygroup.com/blog/term-life-insurance-rates-by-age
+# Fuente: Con problemas médicos serios te pueden negar la póliza o cobrarte más = 1 regla cualitativa (sin cifra) · https://meetfabric.com/blog/how-life-insurance-costs-increase-with-age
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Dices «estoy *joven y sano*»,
+y crees que el seguro puede *esperar*.
+Pues hoy es cuando sale *más barato*.
+Al final te digo la *frase exacta*
+que le dices al *agente* de seguros
+para ver cuánto sube *cada año*.
+Se llama el *precio por edad*.
+Un hombre sano de [30|treinta] años
+paga entre [$11|once dólares] y [$17|diecisiete] al *mes*
+por un seguro de vida *temporal*.
+A los *cincuenta*, la misma *protección*
+cuesta entre [$39|treinta y nueve] y [$58|cincuenta y ocho].
+Eso es más de *tres veces* más caro.
+Pero aquí viene lo que *nadie* te dice.
+Si para entonces tienes un problema de *salud*,
+puede costar *más*, o hasta ser *negado*.
+Mientras *esperas*, piensa en tu familia.
+Si faltas mañana, ¿quién paga la *renta*?
+¿Quién paga los *biles* de octubre?
+Para eso sirve el [IUL|a yu el],
+un *seguro de vida indexado*.
+Si tú faltas, protege a tu *familia*.
+Es tuyo, y tu dinero puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde* por esa caída.
+Tiene *piso cero*.
+Ahora sí, la *frase exacta* para el agente:
+«Dame mi precio de *hoy*
+y el de dentro de [10|diez] años.»
+Así ves cuánto sube *cada año* que esperas.
+Y pregunta cuánto cuesta el [IUL|a yu el] a tu *edad*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien dice «estoy *joven y sano*».

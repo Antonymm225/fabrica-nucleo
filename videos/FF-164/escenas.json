@@ -1,0 +1,672 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: hombre de 35 años con un seguro temporal de $500,000 a 20 años, comparado con comprar lo mismo a los 55 (promedios, cada caso cambia). Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 2,
+  "fondo": "liso",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu seguro",
+   "contador": "seguro |temporal",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 36,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       2,
+       "5"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 74,
+     "y": 24,
+     "tam": 28,
+     "en": [
+      0,
+      "acaba"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "×5",
+     "x": 72,
+     "y": 62,
+     "tam": 14,
+     "color": "principal",
+     "en": [
+      2,
+      "5"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "una palabra",
+   "contador": "tu |póliza",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Tu póliza",
+     "en": [
+      3
+     ],
+     "renglones": [
+      {
+       "texto": "Plazo",
+       "valor": "20 años",
+       "en": [
+        3
+       ]
+      },
+      {
+       "texto": "La palabra",
+       "valor": "¿?",
+       "en": [
+        3,
+        "palabra"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       4,
+       "busca"
+      ],
+      "texto": "¿cuál?"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 22,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "ropa": 2,
+     "en": [
+      4,
+      "nadie"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "SALTO",
+    "EDAD"
+   ],
+   "en": [
+    5,
+    "salto"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "a los 35",
+   "contador": "plazo |20 años",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 78,
+     "y": 93,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "ropa": 3,
+     "etiqueta": "A LOS 35"
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 26,
+     "y": 27,
+     "tam": 28,
+     "etiqueta": "$500,000",
+     "en": [
+      7,
+      "quinientos"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "$343",
+     "x": 28,
+     "y": 64,
+     "tam": 12,
+     "color": "verde",
+     "en": [
+      8,
+      "343"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "a los 55",
+   "contador": "misma póliza |$1,768",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 16,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       12,
+       "1,768"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "torre",
+     "x": 48,
+     "y": 95,
+     "tam": 50,
+     "valor": 343,
+     "max": 1768,
+     "prefijo": "$",
+     "color": "gris",
+     "etiqueta": "35 AÑOS",
+     "en": [
+      10,
+      "Quieres"
+     ],
+     "hasta": [
+      10,
+      "ahora"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 82,
+     "y": 95,
+     "tam": 50,
+     "valor": 1768,
+     "max": 1768,
+     "prefijo": "$",
+     "etiqueta": "55 AÑOS",
+     "en": [
+      11,
+      "precio"
+     ],
+     "hasta": [
+      12,
+      "1,768"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    13
+   ],
+   "capitulo": "el golpe",
+   "contador": "cada mes |+$119",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "+$119",
+    "etiqueta": "más cada mes",
+    "en": [
+     13,
+     "119"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "FAMILIA",
+    "en": [
+     14,
+     "familia"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    16
+   ],
+   "capitulo": "peor aún",
+   "contador": "pago al mes |$32",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 6,
+     "tam": 82,
+     "titulo": "Si solo sigues",
+     "en": [
+      16
+     ],
+     "renglones": [
+      {
+       "texto": "Pago mensual",
+       "valor": "$32",
+       "en": [
+        18,
+        "32"
+       ]
+      },
+      {
+       "texto": "Tarifa anual",
+       "valor": "$380",
+       "en": [
+        19,
+        "380"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       19,
+       "brincar"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 22,
+     "cara": "enojado",
+     "gorro": "casco",
+     "ropa": 1,
+     "en": [
+      17,
+      "sube"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "otra salida",
+   "contador": "salida |IUL",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "x": 28,
+     "y": 24,
+     "tam": 7,
+     "color": "principal",
+     "en": [
+      21,
+      "IUL"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 48,
+     "tam": 38,
+     "en": [
+      22,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    23
+   ],
+   "capitulo": "a los 55",
+   "contador": "seguro |sin depender",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 26,
+     "y": 62,
+     "tam": 30
+    },
+    {
+     "que": "persona",
+     "x": 72,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "sombrero",
+     "ropa": 2,
+     "etiqueta": "A LOS 55",
+     "en": [
+      23,
+      "depender"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Y si ya no estoy sano?",
+     "piensa": true,
+     "cola": 1,
+     "x": 68,
+     "y": 24,
+     "en": [
+      24,
+      "sano"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    25
+   ],
+   "capitulo": "piso cero",
+   "contador": "crece |hasta 10%",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 100,
+     "final": 150,
+     "barras": 6,
+     "desdeTexto": "HOY",
+     "hastaTexto": "AÑOS",
+     "x": 50,
+     "y": 88,
+     "en": [
+      25
+     ],
+     "hasta": [
+      26,
+      "año"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "hasta 10%",
+     "x": 50,
+     "y": 22,
+     "tam": 10,
+     "color": "verde",
+     "en": [
+      26,
+      "10%"
+     ],
+     "sale": [
+      27,
+      "mercado"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "x": 50,
+     "y": 22,
+     "tam": 7,
+     "color": "verde",
+     "en": [
+      28,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    29
+   ],
+   "capitulo": "la palabra",
+   "contador": "busca |conversión",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 93,
+     "tam": 36,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 4,
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       30,
+       "conversión"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "¿Cuál es esa palabra?",
+     "piensa": true,
+     "cola": -1,
+     "x": 28,
+     "y": 22,
+     "en": [
+      29,
+      "abre"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "CONVERSIÓN",
+     "x": 70,
+     "y": 55,
+     "tam": 5.5,
+     "color": "principal",
+     "en": [
+      30,
+      "conversión"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    31
+   ],
+   "capitulo": "qué hacer",
+   "contador": [
+    {
+     "en": [
+      31
+     ],
+     "texto": "paso |1 de 3"
+    },
+    {
+     "en": [
+      32
+     ],
+     "texto": "paso |2 de 3"
+    },
+    {
+     "en": [
+      33
+     ],
+     "texto": "paso |3 de 3"
+    }
+   ],
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      31
+     ],
+     "items": [
+      {
+       "texto": "¿Puedo convertirla?",
+       "en": [
+        31,
+        "convertirla"
+       ]
+      },
+      {
+       "texto": "¿Hasta cuándo? ¿Sin examen médico?",
+       "en": [
+        31,
+        "fecha"
+       ]
+      },
+      {
+       "texto": "Anota el año en que vence",
+       "en": [
+        33,
+        "vence"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 80,
+     "y": 96,
+     "tam": 24,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 1,
+     "en": [
+      32,
+      "permanente"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    34
+   ],
+   "capitulo": "tu familia",
+   "contador": "link |en biografía",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Link para aplicar al IUL",
+     "x": 28,
+     "y": 55
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "x": 72,
+     "y": 28,
+     "tam": 7,
+     "color": "principal",
+     "en": [
+      35,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      35,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 75,
+     "y": 72,
+     "tam": 28,
+     "en": [
+      37,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    38
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    38,
+    "Sígueme"
+   ],
+   "compartir": [
+    39,
+    "compártelo"
+   ]
+  }
+ ]
+}

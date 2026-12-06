@@ -1,0 +1,136 @@
+{
+ "titulo": "Los 35 años y los ceros",
+ "angulo": "El Seguro Social no promedia los años que trabajaste: divide entre 35, y cada año que te falta cuenta como un cero que baja tu cheque de por vida.",
+ "explicacion": "El Seguro Social toma tus 35 mejores años de ingresos y los divide entre 420 meses. Si trabajaste menos de 35 años, los que faltan entran como ceros. Ejemplo: alguien que empieza a los 30 y trabaja hasta los 60 tiene 30 años y 5 ceros. Con $48,000 ajustados al año, su cheque queda en unos $1,808 al mes, contra $1,991 con 35 años. Son $183 menos al mes, de por vida. Ese hueco lo puedes llenar tú con un ahorro propio que crezca con interés compuesto.",
+ "datos": [
+  {
+   "dato": "Años de ingresos que SSA usa para calcular el beneficio de retiro",
+   "valor": 35,
+   "unidad": "años",
+   "fuente": "https://qz.com/how-social-security-benefits-calculated"
+  },
+  {
+   "dato": "Porcentaje de los primeros $1,226 mensuales (punto de quiebre 2025) que paga la fórmula",
+   "valor": 90,
+   "unidad": "%",
+   "fuente": "https://bipartisanpolicy.org/explainer/social-security-benefit-formula/"
+  },
+  {
+   "dato": "Porcentaje que paga la fórmula entre $1,226 y $7,391 mensuales (2025)",
+   "valor": 32,
+   "unidad": "%",
+   "fuente": "https://bipartisanpolicy.org/explainer/social-security-benefit-formula/"
+  },
+  {
+   "dato": "Beneficio mensual máximo a la edad plena de retiro en 2025",
+   "valor": 4018,
+   "unidad": "$",
+   "fuente": "https://www.ssa.gov/policy/docs/chartbooks/fast_facts/2025/fast_facts25.pdf"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Promedio mensual con 35 años de $48,000 ajustados (entre 420 meses)",
+   "expresion": "round(48000*35/420,2)",
+   "resultado": 4000.0
+  },
+  {
+   "descripcion": "Promedio mensual con 30 años trabajados y 5 ceros (SSA redondea hacia abajo a 3,428)",
+   "expresion": "round(48000*30/420,2)",
+   "resultado": 3428.57
+  },
+  {
+   "descripcion": "Cheque mensual con 35 años (AIME 4,000)",
+   "expresion": "round(0.9*1226+0.32*(4000-1226),2)",
+   "resultado": 1991.08
+  },
+  {
+   "descripcion": "Cheque mensual con 30 años y 5 ceros (AIME 3,428)",
+   "expresion": "round(0.9*1226+0.32*(3428-1226),2)",
+   "resultado": 1808.04
+  },
+  {
+   "descripcion": "Cheque mensual con solo 20 años (AIME 2,285)",
+   "expresion": "round(0.9*1226+0.32*(2285-1226),2)",
+   "resultado": 1442.28
+  },
+  {
+   "descripcion": "Lo que pierdes al mes por 5 años en cero",
+   "expresion": "round(1991.08-1808.04,2)",
+   "resultado": 183.04
+  },
+  {
+   "descripcion": "Lo que pierdes al año por 5 años en cero",
+   "expresion": "round((1991.08-1808.04)*12,2)",
+   "resultado": 2196.48
+  },
+  {
+   "descripcion": "Lo que pierdes al mes con solo 20 años trabajados",
+   "expresion": "round(1991.08-1442.28,2)",
+   "resultado": 548.8
+  },
+  {
+   "descripcion": "Lo que pierdes al año con solo 20 años trabajados",
+   "expresion": "round((1991.08-1442.28)*12,2)",
+   "resultado": 6585.6
+  },
+  {
+   "descripcion": "Total aportado: $300 al mes ($3,600 al año) de los 30 a los 60 años",
+   "expresion": "round(3600*30,2)",
+   "resultado": 108000.0
+  },
+  {
+   "descripcion": "Proyección al 10% anual máximo, aporte de $3,600 al inicio de cada año, de los 30 a los 60 años",
+   "expresion": "round(3600*1.1*(1.1**30-1)/0.1,2)",
+   "resultado": 651396.33
+  },
+  {
+   "descripcion": "Interés ganado en la proyección (si cada año rinde el máximo de 10%)",
+   "expresion": "round(3600*1.1*(1.1**30-1)/0.1-3600*30,2)",
+   "resultado": 543396.33
+  }
+ ],
+ "consejo": "Entra a ssa.gov/myaccount y revisa tu historial de ingresos año por año. Busca los años en cero o con poco registrado. Si faltan ingresos, corrígelo con tus W-2 o tus declaraciones. Si todavía te faltan años para llegar a 35, planea un ahorro propio, como un IUL, que cubra la diferencia. Empieza con una cantidad que puedas sostener cada mes.",
+ "que_no_decir": [
+  "Que el 10% es una tasa fija o garantizada: es el máximo de un buen año, y un año malo vale 0%",
+  "Que el IUL reemplaza al Seguro Social o que con él ya no necesitas nada más",
+  "Que $183 menos al mes es lo que le pasa a todos: es un ejemplo con $48,000 ajustados al año",
+  "Que trabajar más de 35 años no sirve de nada: un año nuevo con ingresos altos puede reemplazar uno bajo",
+  "Prometer que $651,396 es lo que vas a tener: es una proyección al 10% cada año",
+  "Decir que los ceros se pueden borrar: solo se corrigen años mal reportados, no años sin trabajo",
+  "Repetir los temas de créditos y de efectivo sin reportar de FF-087, FF-095 y FF-100"
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "comenta",
+ "idea": "Tu cheque del Seguro Social se calcula con tus mejores 35 años. Los años en cero lo bajan.",
+ "gancho_pedido": "Tu cheque del Seguro Social se calcula con tus mejores 35 años. Los años en cero lo bajan.",
+ "ganchos_recientes": [
+  "Si faltas, los cobradores llegan primero. / Pero en muchos estados, hay un dinero / que no pueden tocar. / Al final te digo la casilla de un papel",
+  "Si cobras por contrato, / no tienes días de enfermedad. Ni uno. / Y si te enfermas largo, nadie te paga. / Al final te digo la pregunta",
+  "El cheque del Seguro Social / también puede pagar impuestos. / Y depende de lo que sacas / de tus otras cuentas de retiro.",
+  "La mayoría de los seguros temporales / se acaban sin haber pagado nada. / Y puede que tú pagues uno hoy. / Al final te doy las tres preguntas",
+  "Un mes sin trabajar no es un mes apretado. / Son cuatro semanas de renta, troca y comida / sin un solo cheque. / Al final te digo las dos preguntas",
+  "Aunque no lo necesites, / el IRS te obliga a sacar tu retiro. / Y a pagar impuestos por cada dólar. / Al final te digo tu edad exacta,",
+  "Cuando se acaba tu seguro temporal, / renovar no es seguir con lo mismo. / Es pagar 5 veces más. / Hay una palabra en tu póliza",
+  "Aunque el tratamiento de cáncer salga bien, / tu cuerpo no vuelve al trabajo en semanas. / Y hay una pregunta para tu patrón / que decide si la ley te protege."
+ ]
+}

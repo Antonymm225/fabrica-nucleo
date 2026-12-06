@@ -1,0 +1,694 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: una casa con gastos fijos cada mes y 14 meses de trámite de herencia, contra un seguro que paga en semanas. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 5,
+  "fondo": "cruces",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu familia",
+   "contador": "paga |en semanas",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 25,
+     "y": 30,
+     "tam": 30,
+     "etiqueta": "SEMANAS",
+     "en": [
+      0,
+      "seguro"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 73,
+     "y": 30,
+     "tam": 30,
+     "etiqueta": "MÁS DE UN AÑO",
+     "en": [
+      1,
+      "herencia"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 93,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "en": [
+      1,
+      "puede"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "al final",
+   "contador": "te digo |dos papeles",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 93,
+     "tam": 34,
+     "cara": "sorprendido",
+     "gorro": "casco",
+     "ropa": 2
+    },
+    {
+     "que": "globo",
+     "texto": "¿Cuáles son los dos papeles?",
+     "piensa": true,
+     "cola": 1,
+     "x": 30,
+     "y": 24,
+     "en": [
+      2,
+      "dos"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 62,
+     "tam": 32,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      3,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    4
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "PROBATE",
+    "CORTE"
+   ],
+   "en": [
+    4,
+    "probate"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    5
+   ],
+   "capitulo": "la herencia",
+   "contador": "pasa por |la corte",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "h",
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 20,
+     "y": 28,
+     "tam": 28,
+     "etiqueta": "TU HERENCIA"
+    },
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "banco",
+     "x": 80,
+     "y": 28,
+     "tam": 28,
+     "etiqueta": "LA CORTE",
+     "en": [
+      6,
+      "ahí"
+     ]
+    },
+    {
+     "id": "f",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 50,
+     "y": 72,
+     "tam": 28,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      6,
+      "antes"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "h",
+     "a": "c",
+     "en": [
+      6,
+      "ahí"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "c",
+     "a": "f",
+     "en": [
+      6,
+      "llegar"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "gastos |cada mes",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "LOS GASTOS NO PARAN",
+     "color": "principal",
+     "x": 50,
+     "y": 28,
+     "tam": 4.5,
+     "en": [
+      7,
+      "Imagina"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 20,
+     "y": 68,
+     "tam": 22,
+     "etiqueta": "RENTA",
+     "en": [
+      8,
+      "renta"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "tienda",
+     "x": 80,
+     "y": 68,
+     "tam": 22,
+     "etiqueta": "EL SÚPER",
+     "en": [
+      8,
+      "súper"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 50,
+     "y": 68,
+     "tam": 22,
+     "etiqueta": "14 MESES",
+     "en": [
+      10,
+      "14"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    11
+   ],
+   "capitulo": "lo que pierden",
+   "contador": "de su bolsa |$56,000",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "$56,000",
+    "etiqueta": "de su bolsa",
+    "en": [
+     12,
+     "56,000"
+    ]
+   },
+   "cae": {
+    "objeto": "cartera",
+    "letrero": "SU BOLSA",
+    "en": [
+     13,
+     "bolsa"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    14
+   ],
+   "capitulo": "el secreto",
+   "contador": "dinero |bloqueado",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "etiqueta": "TU FAMILIA",
+     "cambia": {
+      "en": [
+       16,
+       "beneficiario"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "Hay dinero, pero no lo puedo usar",
+     "piensa": false,
+     "cola": 1,
+     "x": 26,
+     "y": 24,
+     "en": [
+      15,
+      "existe"
+     ],
+     "sale": [
+      16,
+      "seguro"
+     ]
+    },
+    {
+     "id": "b",
+     "que": "objeto",
+     "objeto": "banco",
+     "x": 74,
+     "y": 40,
+     "tam": 28,
+     "etiqueta": "LA CORTE",
+     "en": [
+      14,
+      "Pero"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "BLOQUEADO",
+     "color": "rojo",
+     "x": 74,
+     "y": 40,
+     "en": [
+      15,
+      "usar"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 74,
+     "y": 78,
+     "en": [
+      17,
+      "corte"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    18
+   ],
+   "capitulo": "el seguro",
+   "contador": "paga |14 a 60 días",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 3,
+     "etiqueta": "TU FAMILIA"
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 32,
+     "tam": 32,
+     "etiqueta": "14 A 60 DÍAS",
+     "en": [
+      19,
+      "14"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 72,
+     "y": 74,
+     "en": [
+      20,
+      "completo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "el iul",
+   "contador": "crece |hasta 10%",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "SEGURO DE VIDA INDEXADO",
+     "color": "principal",
+     "x": 50,
+     "y": 14,
+     "tam": 4.5,
+     "en": [
+      21,
+      "Para"
+     ]
+    },
+    {
+     "que": "grafica",
+     "inicio": 20,
+     "final": 60,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "HASTA 10% AL AÑO",
+     "x": 50,
+     "y": 88,
+     "en": [
+      23,
+      "crece"
+     ],
+     "hasta": [
+      23,
+      "año"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    24
+   ],
+   "capitulo": "piso cero",
+   "contador": "piso |0%",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "p",
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 28,
+     "cara": "preocupado",
+     "gorro": "sombrero",
+     "cambia": {
+      "en": [
+       25,
+       "piso"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "texto",
+     "texto": "EL MERCADO CAE",
+     "color": "gris",
+     "x": 50,
+     "y": 14,
+     "tam": 4.5,
+     "en": [
+      24,
+      "mercado"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "0%",
+     "etiqueta": "PISO CERO",
+     "color": "verde",
+     "x": 50,
+     "y": 42,
+     "tam": 13,
+     "en": [
+      25,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    26
+   ],
+   "capitulo": "los papeles",
+   "contador": [
+    {
+     "en": [
+      26
+     ],
+     "texto": "los |dos papeles"
+    },
+    {
+     "en": [
+      27
+     ],
+     "texto": "papel |1 de 2"
+    },
+    {
+     "en": [
+      28
+     ],
+     "texto": "papel |2 de 2"
+    }
+   ],
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 12,
+     "en": [
+      26
+     ],
+     "items": [
+      {
+       "texto": "El acta de defunción",
+       "en": [
+        27,
+        "acta"
+       ]
+      },
+      {
+       "texto": "El formulario de reclamo",
+       "en": [
+        28,
+        "formulario"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "feliz",
+     "gorro": "casco",
+     "en": [
+      27,
+      "el"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    29
+   ],
+   "capitulo": "qué hacer",
+   "contador": "hoy |con tu familia",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 20,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "globo",
+     "texto": "Aquí está mi póliza",
+     "piensa": false,
+     "cola": 1,
+     "x": 24,
+     "y": 24,
+     "en": [
+      29,
+      "póliza"
+     ],
+     "sale": [
+      31,
+      "Si"
+     ]
+    },
+    {
+     "id": "f",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 76,
+     "y": 42,
+     "tam": 30,
+     "etiqueta": "BENEFICIARIO",
+     "en": [
+      30,
+      "beneficiario"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 76,
+     "y": 78,
+     "en": [
+      30,
+      "día"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "yo",
+     "a": "f",
+     "en": [
+      31,
+      "dinero"
+     ],
+     "hasta": [
+      32,
+      "recibe"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    33
+   ],
+   "capitulo": "el link",
+   "contador": "link |biografía",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aplica aquí",
+     "x": 28,
+     "y": 50,
+     "en": [
+      33
+     ]
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "color": "principal",
+     "x": 72,
+     "y": 24,
+     "tam": 6,
+     "en": [
+      34,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      34,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 66,
+     "tam": 30,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      36,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    37
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    37,
+    "Sígueme"
+   ],
+   "compartir": [
+    38,
+    "compártelo"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,666 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: de cada diez incapacidades largas, cerca de nueve vienen de enfermedad y no de accidente. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 3,
+  "fondo": "cuadricula",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu miedo",
+   "contador": "incapacidad |larga",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 92,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       2,
+       "accidente"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "¿Y si me caigo del techo?",
+     "piensa": true,
+     "cola": -1,
+     "x": 42,
+     "y": 20,
+     "en": [
+      0,
+      "techo"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "1 de 10",
+     "etiqueta": "accidente",
+     "x": 50,
+     "y": 44,
+     "tam": 12,
+     "color": "principal",
+     "en": [
+      2,
+      "solo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "lo que no ves",
+   "contador": "te tumba |otra cosa",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 70,
+     "y": 93,
+     "tam": 34,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "texto",
+     "texto": "¿Qué sí te tumba?",
+     "x": 30,
+     "y": 35,
+     "tam": 6,
+     "color": "principal",
+     "en": [
+      3,
+      "tumba"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "3 preguntas",
+     "x": 30,
+     "y": 58,
+     "tam": 6,
+     "color": "tinta",
+     "en": [
+      5,
+      "tres"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "para tu agente",
+     "x": 30,
+     "y": 72,
+     "tam": 5,
+     "color": "tinta",
+     "en": [
+      6,
+      "agente"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    7
+   ],
+   "capitulo": "el problema",
+   "filas": [
+    "RIESGO",
+    "OCULTO"
+   ],
+   "en": [
+    7,
+    "oculto"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    8
+   ],
+   "capitulo": "la causa",
+   "contador": "enfermedad |9 de 10",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "cifra",
+     "texto": "9 de 10",
+     "etiqueta": "enfermedad",
+     "x": 50,
+     "y": 38,
+     "tam": 13,
+     "color": "principal"
+    },
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 88,
+     "tam": 24,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 3,
+     "etiqueta": "ESPALDA",
+     "en": [
+      9,
+      "espalda"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 72,
+     "y": 80,
+     "tam": 26,
+     "etiqueta": "CÁNCER",
+     "en": [
+      10,
+      "cáncer"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    11
+   ],
+   "capitulo": "los números",
+   "contador": "nuevas |43%",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Incapacidades nuevas",
+     "en": [
+      11
+     ],
+     "renglones": [
+      {
+       "texto": "Espalda y huesos",
+       "valor": "28%",
+       "en": [
+        11,
+        "Solo"
+       ]
+      },
+      {
+       "texto": "Cáncer",
+       "valor": "15%",
+       "en": [
+        11,
+        "dos"
+       ]
+      }
+     ],
+     "total": {
+      "texto": "Juntos",
+      "valor": "43%",
+      "en": [
+       11,
+       "43"
+      ]
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 22,
+     "cara": "sorprendido",
+     "gorro": "casco",
+     "en": [
+      12,
+      "nuevas"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "cuánto dura",
+   "contador": "duración |35 meses",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 28,
+     "y": 45,
+     "tam": 32,
+     "etiqueta": "35 MESES",
+     "en": [
+      13
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 72,
+     "y": 94,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "ropa": 1,
+     "en": [
+      14,
+      "incapacidad"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "Casi 3 años",
+     "x": 72,
+     "y": 38,
+     "tam": 6,
+     "color": "principal",
+     "en": [
+      15,
+      "tres"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    16
+   ],
+   "capitulo": "sin cheque",
+   "contador": "sin |ingreso",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 28,
+     "y": 38,
+     "tam": 28,
+     "etiqueta": "SIN CHEQUE",
+     "en": [
+      16
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 72,
+     "y": 38,
+     "tam": 28,
+     "etiqueta": "LA RENTA",
+     "en": [
+      16,
+      "renta"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "c",
+     "en": [
+      17,
+      "cheque"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 26,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 4,
+     "en": [
+      17,
+      "solo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    18
+   ],
+   "capitulo": "el hueco",
+   "contador": "plan |de accidentes",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "90%",
+    "etiqueta": "sin cubrir",
+    "en": [
+     19,
+     "cerca"
+    ]
+   },
+   "cae": {
+    "objeto": "hospital",
+    "letrero": "ENFERMO",
+    "en": [
+     19,
+     "90"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "la salida",
+   "contador": "seguro |en vida",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "cifra",
+     "texto": "IUL",
+     "etiqueta": "seguro indexado",
+     "x": 50,
+     "y": 35,
+     "tam": 14,
+     "color": "principal",
+     "en": [
+      20,
+      "sirve"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "beneficios en vida",
+     "x": 50,
+     "y": 66,
+     "tam": 6,
+     "color": "verde",
+     "en": [
+      22,
+      "beneficios"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    23
+   ],
+   "capitulo": "si te enfermas",
+   "contador": "dinero |en vida",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "h",
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 28,
+     "y": 40,
+     "tam": 30,
+     "en": [
+      23
+     ]
+    },
+    {
+     "id": "p",
+     "que": "persona",
+     "x": 72,
+     "y": 94,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      23,
+      "enfermedad"
+     ],
+     "cambia": {
+      "en": [
+       25,
+       "recuperas"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "dinero",
+     "de": "h",
+     "a": "p",
+     "en": [
+      24,
+      "dinero"
+     ],
+     "hasta": [
+      25,
+      "renta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    26
+   ],
+   "capitulo": "piso cero",
+   "contador": "piso |0%",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 95,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "ES TUYO",
+     "en": [
+      26
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "No pierde por la caída",
+     "x": 50,
+     "y": 18,
+     "tam": 5,
+     "color": "verde",
+     "en": [
+      27,
+      "pierde"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "0%",
+     "etiqueta": "piso",
+     "x": 50,
+     "y": 45,
+     "tam": 13,
+     "color": "verde",
+     "en": [
+      28,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    29
+   ],
+   "capitulo": "qué preguntar",
+   "contador": [
+    {
+     "en": [
+      29
+     ],
+     "texto": "preguntas |3"
+    },
+    {
+     "en": [
+      30
+     ],
+     "texto": "pregunta |1 de 3"
+    },
+    {
+     "en": [
+      31
+     ],
+     "texto": "pregunta |2 de 3"
+    },
+    {
+     "en": [
+      32
+     ],
+     "texto": "pregunta |3 de 3"
+    }
+   ],
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 10,
+     "en": [
+      29
+     ],
+     "items": [
+      {
+       "texto": "¿Qué enfermedades cubre?",
+       "en": [
+        30,
+        "enfermedades"
+       ]
+      },
+      {
+       "texto": "¿Cuánto adelanta?",
+       "en": [
+        31,
+        "adelanta"
+       ]
+      },
+      {
+       "texto": "¿Cómo se activa?",
+       "en": [
+        32,
+        "activa"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 22,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 1,
+     "en": [
+      29,
+      "Ahora"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    33
+   ],
+   "capitulo": "tu paso",
+   "contador": "asesor |certificado",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí va tu link",
+     "x": 28,
+     "y": 48,
+     "en": [
+      33
+     ]
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "TU LINK",
+     "x": 72,
+     "y": 22,
+     "tam": 6,
+     "color": "principal",
+     "en": [
+      34,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      34,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 68,
+     "tam": 30,
+     "en": [
+      36,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    37
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    37,
+    "Sígueme"
+   ],
+   "compartir": [
+    38,
+    "compártelo"
+   ]
+  }
+ ]
+}

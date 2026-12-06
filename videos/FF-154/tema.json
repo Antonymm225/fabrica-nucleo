@@ -1,0 +1,137 @@
+{
+ "titulo": "La salud del retiro: Medicare no alcanza",
+ "angulo": "Casi todos creen que Medicare cubre la salud en el retiro, pero Fidelity calcula $172,500 de gasto médico por persona (unos $345,000 una pareja), más del doble de lo que la gente imagina, y sin contar el cuidado de largo plazo.",
+ "explicacion": "Medicare ayuda, pero no paga todo. Quedan primas, deducibles y copagos, y eso se suma durante 20 años o más. Fidelity calcula que una persona de 65 años que se retira en 2025 gasta en promedio $172,500 en salud, y una pareja unos $345,000. La gente cree que serán unos $75,000. Si empiezas a los 30 y ahorras $150 al mes, a los 65 puedes tener esa cuenta cubierta con el 10% anual y piso cero.",
+ "datos": [
+  {
+   "dato": "Gasto médico promedio en el retiro para una persona de 65 años que se retira en 2025, con Medicare incluido (Fidelity, estimado por persona, en dólares después de impuestos)",
+   "valor": 172500,
+   "unidad": "$",
+   "fuente": "https://alumni.fidelity.com/news/1290139"
+  },
+  {
+   "dato": "Gasto médico estimado para una pareja de 65 años que se retira en 2025, sin contar el cuidado de largo plazo",
+   "valor": 345000,
+   "unidad": "$",
+   "fuente": "https://www.thestreet.com/health/fidelity-warns-health-care-could-derail-retirement"
+  },
+  {
+   "dato": "Lo que el estadounidense promedio cree que gastará en salud en el retiro",
+   "valor": 75000,
+   "unidad": "$",
+   "fuente": "https://www.thestreet.com/health/fidelity-warns-health-care-could-derail-retirement"
+  },
+  {
+   "dato": "Estimado de Fidelity de 2024 por persona (el de 2025 subió más de 4%)",
+   "valor": 165000,
+   "unidad": "$",
+   "fuente": "https://www.thestreet.com/health/fidelity-warns-health-care-could-derail-retirement"
+  },
+  {
+   "dato": "Primer estimado de Fidelity en 2002",
+   "valor": 80000,
+   "unidad": "$",
+   "fuente": "https://finance.yahoo.com/news/fidelity-investments-releases-2025-retiree-123000341.html"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Diferencia entre el estimado de Fidelity por persona y lo que la gente cree",
+   "expresion": "172500-75000",
+   "resultado": 97500
+  },
+  {
+   "descripcion": "Cuántas veces es el estimado de Fidelity mayor que lo que la gente cree",
+   "expresion": "round(172500/75000,2)",
+   "resultado": 2.3
+  },
+  {
+   "descripcion": "Cuántas veces es el estimado de la pareja mayor que lo que la gente cree (por persona)",
+   "expresion": "round(345000/75000,2)",
+   "resultado": 4.6
+  },
+  {
+   "descripcion": "Aporte total de $150 al mes ($1,800 al año) de los 30 a los 64 años (35 años)",
+   "expresion": "1800*35",
+   "resultado": 63000
+  },
+  {
+   "descripcion": "Valor a los 65 de $1,800 al año aportados al inicio de cada año por 35 años al 10% anual (empieza a los 30)",
+   "expresion": "round(1800*((1.1**35-1)/0.1)*1.1,2)",
+   "resultado": 536628.25
+  },
+  {
+   "descripcion": "Ganancia por interés de ese ahorro (valor final menos lo aportado)",
+   "expresion": "round(1800*((1.1**35-1)/0.1)*1.1-1800*35,2)",
+   "resultado": 473628.25
+  },
+  {
+   "descripcion": "Aporte anual necesario desde los 30 para llegar a $172,500 a los 65 al 10%",
+   "expresion": "round(172500/(((1.1**35-1)/0.1)*1.1),2)",
+   "resultado": 578.61
+  },
+  {
+   "descripcion": "Aporte mensual equivalente para llegar a $172,500",
+   "expresion": "round(172500/(((1.1**35-1)/0.1)*1.1)/12,2)",
+   "resultado": 48.22
+  },
+  {
+   "descripcion": "Aporte anual necesario desde los 30 para llegar a $345,000 (pareja) a los 65 al 10%",
+   "expresion": "round(345000/(((1.1**35-1)/0.1)*1.1),2)",
+   "resultado": 1157.23
+  },
+  {
+   "descripcion": "Aporte mensual equivalente para llegar a $345,000",
+   "expresion": "round(345000/(((1.1**35-1)/0.1)*1.1)/12,2)",
+   "resultado": 96.44
+  },
+  {
+   "descripcion": "Sobra del ahorro de $150 al mes después de cubrir los $345,000 de la pareja",
+   "expresion": "round(1800*((1.1**35-1)/0.1)*1.1-345000,2)",
+   "resultado": 191628.25
+  }
+ ],
+ "consejo": "Cuando pienses en tu retiro, suma la salud como una cuenta aparte: Medicare no la paga toda. Calcula cuánto necesitas (Fidelity tiene una calculadora gratis) y empieza a ahorrar para eso desde ahora. Una opción es un seguro de vida indexado (IUL), que crece hasta un 10% al año, con piso cero. Con unos $48 al mes desde los 30 se llega a $172,500 a los 65, y con $150 al mes pasa de $536,000. Todo con el supuesto del 10% anual, que es el máximo de un buen año y no está garantizado. Habla con un agente con licencia para ver tu caso.",
+ "que_no_decir": [
+  "No decir que Medicare no sirve o que no cubre nada: sí cubre una parte importante.",
+  "No prometer que el 10% es fijo ni garantizado: es el máximo de un año bueno, y el piso es 0%.",
+  "No decir que el dato de $172,500 es lo que tú vas a gastar: es un promedio estimado por Fidelity, y depende de cada persona.",
+  "No mezclar el cuidado de largo plazo (asilo) con este número: Fidelity no lo incluye, y ese tema ya se trató en otro video.",
+  "No decir que el IUL es una inversión en la bolsa ni que el retiro queda resuelto con él.",
+  "No prometer que los $536,628 son seguros: es una proyección con 10% todos los años, y el promedio real casi siempre queda por debajo.",
+  "No decir que $48 al mes alcanzan para cubrir toda la salud del retiro: es solo el promedio estimado de Fidelity, sin cuidado de largo plazo."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "La salud en el retiro cuesta cientos de miles, aun con Medicare.",
+ "gancho_pedido": "La salud en el retiro cuesta cientos de miles, aun con Medicare.",
+ "ganchos_recientes": [
+  "Criar a un hijo cuesta cientos de miles, / y casi la mitad se va en 5 años. / Justo cuando tienes menos ahorrado. / Al final te digo el número",
+  "Cuatro de cada diez no pueden pagar / una llanta de cuatrocientos dólares. / Si una llanta ya los tumba, / ¿qué pasa si te enfermas tres meses?",
+  "Si llegas a los sesenta y cinco, / casi la mitad pasa de los 85. / Y tu ahorro lo contaste hasta ahí. / Al final te digo cuántos dólares al mes",
+  "Si falta mamá, papá tiene que pagar guardería. / Y en muchos estados cuesta más que la renta. / Al final te digo la cuenta de tres números / que tienes que hacer hoy con tu pareja.",
+  "La compensación del trabajo no cubre / lo que te pasa fuera del trabajo. / Y ahí pasa la mayoría. / Al final te digo la pregunta",
+  "Lo que hoy cuesta mil dólares, / en 25 años cuesta el doble. / Y tus mil dólares guardados siguen quietos. / Al final te digo el número",
+  "Si faltas sin testamento, / el estado decide quién recibe tus cosas. / Y tu pareja, si no se casaron, / puede quedarse con cero.",
+  "Le tienes miedo a caerte del techo. / Pero de cada 10 incapacidades largas, / solo una viene de un accidente. / Y lo que sí te tumba"
+ ]
+}

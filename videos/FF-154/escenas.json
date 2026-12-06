@@ -1,0 +1,607 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: unos $48 al mes desde joven, con crecimiento de 10% anual todos los años. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 4,
+  "fondo": "liso",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu salud",
+   "contador": "retiro |salud",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 22,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       1,
+       "cientos"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "Medicare lo paga todo",
+     "piensa": true,
+     "cola": -1,
+     "x": 27,
+     "y": 20,
+     "en": [
+      0,
+      "Medicare"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 76,
+     "y": 50,
+     "tam": 22,
+     "en": [
+      0,
+      "salud"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "cientos de miles",
+     "color": "principal",
+     "x": 74,
+     "y": 80,
+     "tam": 4.5,
+     "en": [
+      1,
+      "cientos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "el plan",
+   "contador": "desde |hoy",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "¿cuánto al mes?",
+     "color": "principal",
+     "x": 50,
+     "y": 22,
+     "tam": 6,
+     "en": [
+      2,
+      "Al"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 27,
+     "y": 62,
+     "tam": 28,
+     "etiqueta": "DESDE HOY",
+     "en": [
+      3,
+      "treinta"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 73,
+     "y": 62,
+     "tam": 28,
+     "etiqueta": "TU CUENTA",
+     "en": [
+      3,
+      "cubrir"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    4
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "GASTO",
+    "MEDICO"
+   ],
+   "en": [
+    4,
+    "médico"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    5
+   ],
+   "capitulo": "lo que queda",
+   "contador": "lo demás |lo pagas tú",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 6,
+     "tam": 82,
+     "titulo": "Lo que Medicare deja",
+     "en": [
+      5
+     ],
+     "renglones": [
+      {
+       "texto": "Primas",
+       "valor": "tú",
+       "en": [
+        6,
+        "primas"
+       ]
+      },
+      {
+       "texto": "Deducibles",
+       "valor": "tú",
+       "en": [
+        6,
+        "deducibles"
+       ]
+      },
+      {
+       "texto": "Copagos",
+       "valor": "tú",
+       "en": [
+        6,
+        "copagos"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 2,
+      "en": [
+       7,
+       "suma"
+      ],
+      "texto": "¡se suma!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 22,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "en": [
+      7,
+      "años"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    8
+   ],
+   "capitulo": "el promedio",
+   "contador": "gasto en salud |en el retiro",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 14,
+     "y": 95,
+     "tam": 28,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "UNA PERSONA"
+    },
+    {
+     "que": "torre",
+     "x": 37,
+     "y": 95,
+     "tam": 52,
+     "valor": 172500,
+     "max": 345000,
+     "prefijo": "$",
+     "en": [
+      9,
+      "gasta"
+     ],
+     "hasta": [
+      9,
+      "172,500"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 62,
+     "y": 95,
+     "tam": 28,
+     "cara": "preocupado",
+     "gorro": "sombrero",
+     "ropa": 2,
+     "etiqueta": "PAREJA",
+     "en": [
+      10,
+      "Una"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 86,
+     "y": 95,
+     "tam": 52,
+     "valor": 345000,
+     "max": 345000,
+     "prefijo": "$",
+     "en": [
+      10,
+      "pareja"
+     ],
+     "hasta": [
+      10,
+      "345,000"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    11
+   ],
+   "capitulo": "lo que crees",
+   "contador": "crees |$75,000",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 94,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 3,
+     "cambia": {
+      "en": [
+       13,
+       "doble"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "Serán unos $75,000",
+     "piensa": true,
+     "cola": -1,
+     "x": 30,
+     "y": 18,
+     "en": [
+      12,
+      "cree"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "+$97,500",
+     "etiqueta": "te faltan",
+     "color": "principal",
+     "x": 68,
+     "y": 48,
+     "tam": 9,
+     "en": [
+      14,
+      "97,500"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "tu bolsillo",
+   "contador": "tú pagas |la diferencia",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 72,
+     "y": 94,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ"
+    },
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 28,
+     "y": 42,
+     "tam": 30,
+     "etiqueta": "TU QUINCENA",
+     "en": [
+      16,
+      "bolsillo"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "c",
+     "en": [
+      17,
+      "cobras"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    18
+   ],
+   "capitulo": "la salida",
+   "contador": "cuenta |aparte",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "h",
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 27,
+     "y": 32,
+     "tam": 28,
+     "etiqueta": "SALUD"
+    },
+    {
+     "id": "a",
+     "que": "objeto",
+     "objeto": "alcancia",
+     "x": 72,
+     "y": 58,
+     "tam": 28,
+     "etiqueta": "CUENTA APARTE",
+     "en": [
+      18,
+      "cuenta"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "h",
+     "a": "a",
+     "en": [
+      18,
+      "cuenta"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "IUL",
+     "color": "verde",
+     "x": 72,
+     "y": 58,
+     "en": [
+      19,
+      "IUL"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "cómo crece",
+   "contador": "crece |hasta 10%",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 1,
+     "final": 10,
+     "barras": 10,
+     "desdeTexto": "HOY",
+     "hastaTexto": "AL RETIRO",
+     "etiqueta": "tu cuenta",
+     "x": 50,
+     "y": 88,
+     "en": [
+      21,
+      "tuyo"
+     ],
+     "hasta": [
+      22,
+      "caída"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "hasta 10%",
+     "color": "verde",
+     "x": 50,
+     "y": 22,
+     "tam": 9,
+     "en": [
+      21,
+      "hasta"
+     ],
+     "sale": [
+      23,
+      "Tiene"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "color": "verde",
+     "x": 50,
+     "y": 22,
+     "tam": 6,
+     "en": [
+      23,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    24
+   ],
+   "capitulo": "el número",
+   "contador": "ahorras |$48 al mes",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 94,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "etiqueta": "DESDE HOY"
+    },
+    {
+     "que": "cifra",
+     "texto": "$48",
+     "etiqueta": "al mes",
+     "color": "verde",
+     "x": 68,
+     "y": 50,
+     "tam": 11,
+     "en": [
+      25,
+      "48"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    26
+   ],
+   "capitulo": "al retiro",
+   "contador": "podrías llegar |$172,500",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "+$172,500",
+    "etiqueta": "al retiro",
+    "en": [
+     26,
+     "172,500"
+    ]
+   },
+   "cae": {
+    "objeto": "alcancia",
+    "letrero": "TU SALUD",
+    "en": [
+     27,
+     "persona"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    28
+   ],
+   "capitulo": "qué hacer",
+   "contador": "paso |el link",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí está tu link",
+     "x": 27,
+     "y": 45
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "color": "verde",
+     "x": 72,
+     "y": 30,
+     "tam": 7,
+     "en": [
+      29,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      29,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 72,
+     "tam": 30,
+     "en": [
+      31,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    32
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    32,
+    "Sígueme"
+   ],
+   "compartir": [
+    33,
+    "compártelo"
+   ]
+  }
+ ]
+}

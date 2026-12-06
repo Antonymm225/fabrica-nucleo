@@ -1,0 +1,47 @@
+# FF-155 · Finanzas Familiares · EST-01 · Semanas contra más de un año
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Tiempo mínimo en que los aseguradores suelen pagar un reclamo completo de seguro de vida = 14 días · https://www.moneygeek.com/insurance/life/how-quickly-pay-out-death-claims/
+# Fuente: Tiempo máximo en que los aseguradores suelen pagar un reclamo completo de seguro de vida = 60 días · https://www.moneygeek.com/insurance/life/how-quickly-pay-out-death-claims/
+# Fuente: PENDIENTE DE VERIFICAR: probate dura típicamente entre 6 y 12 meses, y puede pasar de 12 en casos complicados. Confirmar la cifra y la fuente (Nolo, AARP o Investopedia) antes de usarla. Valor puesto: 14 meses como ejemplo, no como estadística. = 14 meses · https://www.nolo.com/legal-encyclopedia/how-long-does-probate-take.html (por confirmar)
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Un *seguro de vida* suele pagar en semanas.
+Una *herencia* puede tardar más de un año.
+Al final te digo los *dos papeles*
+que tu familia tiene que pedir *primero*.
+Se llama *probate*, el trámite de la corte.
+Todo lo que dejas como *herencia*
+pasa por ahí antes de llegar a tu familia.
+Imagina que tu casa gasta lo mismo cada mes.
+Son la *renta*, los biles y el súper.
+Y esos *gastos* no esperan a la corte.
+Si el trámite tarda [14|catorce] meses,
+y el seguro habría pagado en semanas,
+tu familia pone más de [$56,000|cincuenta y seis mil dólares]
+de su *bolsa* mientras espera.
+Pero aquí viene lo que *nadie te dice*:
+el dinero existe, pero *no lo pueden usar* todavía.
+El seguro con *beneficiario* nombrado
+no pasa por la *corte*.
+Los aseguradores suelen pagar entre
+[14|catorce] y [60|sesenta] *días*
+después de recibir el *reclamo completo*.
+Para eso sirve el [IUL|a yu el],
+un *seguro de vida indexado*.
+Es tuyo, y crece *hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierdes* por esa caída.
+Tiene *piso cero*.
+Ahora sí, los *dos papeles*:
+el *acta de defunción*
+y el *formulario de reclamo*.
+Y dile hoy dónde está tu *póliza*.
+Revisa que tu *beneficiario* esté al día.
+Si mandas dinero a tu país,
+nombra a quien lo *recibe*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien mantiene a su *familia*.

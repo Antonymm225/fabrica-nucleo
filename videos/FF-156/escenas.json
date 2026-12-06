@@ -1,0 +1,740 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: ganas $1,200 a la semana y pasas 27 días laborales sin trabajar. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 0,
+  "fondo": "puntos",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "lo que más pega",
+   "contador": "trabajo |en riesgo",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 92,
+     "tam": 36,
+     "cara": "neutro",
+     "gorro": "casco",
+     "cambia": {
+      "en": [
+       1,
+       "espalda"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "id": "h",
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 75,
+     "y": 45,
+     "tam": 30,
+     "en": [
+      0,
+      "gente"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "h",
+     "en": [
+      1,
+      "infarto"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¡Mi espalda!",
+     "piensa": false,
+     "cola": 1,
+     "x": 28,
+     "y": 24,
+     "en": [
+      1,
+      "espalda"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "lo que no ves",
+   "contador": "renglón |escondido",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Tu seguro de vida",
+     "en": [
+      2
+     ],
+     "renglones": [
+      {
+       "texto": "Datos de tu póliza",
+       "valor": "ok",
+       "en": [
+        3,
+        "renglón"
+       ]
+      },
+      {
+       "texto": "Renglón escondido",
+       "valor": "???",
+       "en": [
+        4,
+        "nadie"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       4,
+       "lee"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "en": [
+      2,
+      "alarma"
+     ],
+     "cambia": {
+      "en": [
+       4,
+       "nadie"
+      ],
+      "cara": "sorprendido"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "TRAMPA",
+    "CALLADA"
+   ],
+   "en": [
+    5,
+    "trampa"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "el Seguro Social",
+   "contador": "incapacidad |1 de 3",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 18,
+     "y": 94,
+     "tam": 26,
+     "cara": "neutro",
+     "gorro": "gorra"
+    },
+    {
+     "que": "cifra",
+     "texto": "1 de 3",
+     "x": 50,
+     "y": 33,
+     "tam": 14,
+     "etiqueta": "con incapacidad",
+     "color": "principal",
+     "en": [
+      6,
+      "uno"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 26,
+     "cara": "neutro",
+     "gorro": "casco",
+     "ropa": 2,
+     "en": [
+      7,
+      "trabajadores"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 82,
+     "y": 94,
+     "tam": 26,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "etiqueta": "ESPALDA",
+     "en": [
+      8,
+      "huesos"
+     ],
+     "cambia": {
+      "en": [
+       9,
+       "espalda"
+      ],
+      "cara": "preocupado"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "construcción",
+   "contador": "construcción |42%",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 94,
+     "tam": 34,
+     "cara": "sorprendido",
+     "gorro": "casco",
+     "cambia": {
+      "en": [
+       11,
+       "espalda"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "cifra",
+     "texto": "42%",
+     "x": 50,
+     "y": 28,
+     "tam": 12,
+     "etiqueta": "de espalda",
+     "color": "principal",
+     "en": [
+      10,
+      "42"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 72,
+     "y": 78,
+     "tam": 22,
+     "etiqueta": "OBRA",
+     "en": [
+      10,
+      "construcción"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    12
+   ],
+   "capitulo": "lo que nadie dice",
+   "contador": "sin cheque |27 días",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 50,
+     "y": 22,
+     "tam": 28
+    },
+    {
+     "que": "cifra",
+     "contar": true,
+     "valor": 27,
+     "prefijo": "",
+     "x": 50,
+     "y": 52,
+     "tam": 9,
+     "etiqueta": "días",
+     "color": "principal",
+     "en": [
+      13,
+      "27"
+     ],
+     "hasta": [
+      13,
+      "días"
+     ]
+    },
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 50,
+     "y": 82,
+     "tam": 22,
+     "etiqueta": "SIN CHEQUE",
+     "en": [
+      14,
+      "semanas"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "c",
+     "en": [
+      14,
+      "cheque"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "no cobras |$6,500",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Ejemplo",
+     "en": [
+      15
+     ],
+     "renglones": [
+      {
+       "texto": "Días sin trabajar",
+       "valor": "27",
+       "en": [
+        15,
+        "ejemplo"
+       ]
+      },
+      {
+       "texto": "Semanas sin sueldo",
+       "valor": "5.4",
+       "en": [
+        15,
+        "semanas"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       16,
+       "cobras"
+      ],
+      "texto": "¡OJO!"
+     },
+     "total": {
+      "texto": "No cobras",
+      "valor": "$6,500",
+      "en": [
+       16,
+       "6,500"
+      ]
+     }
+    },
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 95,
+     "tam": 26,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "en": [
+      17
+     ],
+     "cambia": {
+      "en": [
+       18,
+       "poquito"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 75,
+     "y": 78,
+     "tam": 20,
+     "etiqueta": "LA RENTA",
+     "en": [
+      17,
+      "renta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    19
+   ],
+   "capitulo": "revisa",
+   "contador": "revisa |tu seguro",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 94,
+     "tam": 36,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 1
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué dice mi seguro?",
+     "piensa": true,
+     "cola": 1,
+     "x": 30,
+     "y": 22,
+     "en": [
+      19,
+      "antes"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 55,
+     "tam": 28,
+     "etiqueta": "TU SEGURO",
+     "en": [
+      20,
+      "seguro"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "beneficios en vida",
+   "contador": "beneficios |en vida",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 6,
+     "en": [
+      21
+     ],
+     "items": [
+      {
+       "texto": "Beneficios en vida",
+       "en": [
+        22,
+        "beneficios"
+       ]
+      },
+      {
+       "texto": "Crónica, crítica o terminal",
+       "en": [
+        23,
+        "crónica"
+       ]
+      },
+      {
+       "texto": "Usas parte del dinero en vida",
+       "en": [
+        24,
+        "dinero"
+       ]
+      }
+     ]
+    },
+    {
+     "id": "p",
+     "que": "persona",
+     "x": 25,
+     "y": 95,
+     "tam": 26,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "en": [
+      22,
+      "beneficios"
+     ],
+     "cambia": {
+      "en": [
+       24,
+       "vida"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "id": "hs",
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 75,
+     "y": 80,
+     "tam": 22,
+     "en": [
+      23,
+      "enfermedad"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "hs",
+     "a": "p",
+     "en": [
+      24,
+      "dinero"
+     ],
+     "hasta": [
+      24,
+      "vida"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    25
+   ],
+   "capitulo": "el IUL",
+   "contador": "IUL |piso cero",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "grafica",
+     "x": 50,
+     "y": 85,
+     "inicio": 2,
+     "final": 9,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "nunca baja",
+     "en": [
+      25
+     ],
+     "hasta": [
+      26,
+      "indexado"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "color": "principal",
+     "tam": 6,
+     "x": 50,
+     "y": 12,
+     "en": [
+      25,
+      "IUL"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    27
+   ],
+   "capitulo": "el piso",
+   "contador": "crece |hasta 10%",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "hasta 10%",
+    "etiqueta": "al año",
+    "en": [
+     27,
+     "10%"
+    ]
+   },
+   "cae": {
+    "objeto": "alcancia",
+    "letrero": "PISO 0",
+    "en": [
+     29,
+     "piso"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "qué preguntar",
+   "contador": "pregunta |y pide",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 6,
+     "en": [
+      30
+     ],
+     "items": [
+      {
+       "texto": "¿La espalda sola cuenta?",
+       "en": [
+        30,
+        "espalda"
+       ]
+      },
+      {
+       "texto": "Depende de la póliza",
+       "en": [
+        31,
+        "póliza"
+       ]
+      },
+      {
+       "texto": "Pídelo por escrito",
+       "en": [
+        32,
+        "escrito"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 95,
+     "tam": 28,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "cambia": {
+      "en": [
+       32,
+       "firmar"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "check",
+     "x": 72,
+     "y": 82,
+     "en": [
+      32,
+      "escrito"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    33
+   ],
+   "capitulo": "da el paso",
+   "contador": "comenta |IUL",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí está tu link",
+     "x": 28,
+     "y": 58,
+     "en": [
+      33
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "IUL",
+     "piensa": false,
+     "cola": 1,
+     "x": 28,
+     "y": 16,
+     "en": [
+      33,
+      "IUL"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 58,
+     "tam": 34,
+     "en": [
+      35,
+      "caso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    37
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    37,
+    "Sígueme"
+   ],
+   "compartir": [
+    38,
+    "compártelo"
+   ]
+  }
+ ]
+}

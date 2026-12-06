@@ -1,0 +1,84 @@
+{
+ "titulo": "Semanas contra más de un año",
+ "angulo": "El mismo dinero llega en semanas si está en un seguro con beneficiario, pero puede tardar más de un año si pasa por la corte como herencia.",
+ "explicacion": "Cuando alguien falta, la familia sigue pagando renta, troca y comida desde el primer mes. Un seguro de vida con beneficiario nombrado se cobra con el acta de defunción y el formulario de reclamo. Los aseguradores suelen pagar entre 14 y 60 días después de recibir el reclamo completo. Lo que se deja como herencia puede pasar por probate, el trámite de la corte, que muchas veces pasa del año. La diferencia no está en cuánto dinero hay, sino en cuándo llega.",
+ "datos": [
+  {
+   "dato": "Tiempo mínimo en que los aseguradores suelen pagar un reclamo completo de seguro de vida",
+   "valor": 14,
+   "unidad": "días",
+   "fuente": "https://www.moneygeek.com/insurance/life/how-quickly-pay-out-death-claims/"
+  },
+  {
+   "dato": "Tiempo máximo en que los aseguradores suelen pagar un reclamo completo de seguro de vida",
+   "valor": 60,
+   "unidad": "días",
+   "fuente": "https://www.moneygeek.com/insurance/life/how-quickly-pay-out-death-claims/"
+  },
+  {
+   "dato": "PENDIENTE DE VERIFICAR: probate dura típicamente entre 6 y 12 meses, y puede pasar de 12 en casos complicados. Confirmar la cifra y la fuente (Nolo, AARP o Investopedia) antes de usarla. Valor puesto: 14 meses como ejemplo, no como estadística.",
+   "valor": 14,
+   "unidad": "meses",
+   "fuente": "https://www.nolo.com/legal-encyclopedia/how-long-does-probate-take.html (por confirmar)"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "EJEMPLO HIPOTÉTICO: gasto mensual de la casa de $4,500 durante 14 meses de probate",
+   "expresion": "4500*14",
+   "resultado": 63000
+  },
+  {
+   "descripcion": "Mismo gasto mensual durante 1.5 meses (45 días, punto medio del rango de pago del seguro)",
+   "expresion": "4500*1.5",
+   "resultado": 6750
+  },
+  {
+   "descripcion": "Gastos que la familia tiene que cubrir de su bolsa por esperar la herencia en lugar de cobrar el seguro",
+   "expresion": "4500*14-4500*1.5",
+   "resultado": 56250
+  },
+  {
+   "descripcion": "Meses de diferencia entre probate (14 meses) y seguro (1.5 meses)",
+   "expresion": "14-1.5",
+   "resultado": 12.5
+  }
+ ],
+ "consejo": "Pon beneficiario nombrado en tu seguro de vida y revisa que el nombre esté al día (esposa, hijos o la persona que depende de ti). Dile a tu familia dónde está la póliza y con qué compañía. Cuando haga falta, que pidan el formulario de reclamo y el acta de defunción. Si tu familia depende de tus envíos de dinero, nombra a quien los recibe.",
+ "que_no_decir": [
+  "No decir que el seguro paga «siempre» en 14 días. Es lo habitual, no una garantía.",
+  "No decir que toda herencia tarda más de un año. Muchas tardan 6 a 12 meses y algunos estados tienen trámites simplificados para sucesiones pequeñas.",
+  "No decir que el seguro evita todo trámite. Hace falta el reclamo, el acta de defunción y que la póliza esté vigente.",
+  "No repetir el «20 meses» ni la imagen del juez, que ya usó FF-104.",
+  "No presentar los $4,500 al mes ni los $56,250 como cifras reales. Son un ejemplo hipotético.",
+  "No hablar de cuánto crece o se junta el IUL, ni de retiro.",
+  "No prometer rendimientos fijos. El 10% es el máximo de un buen año y el piso es cero."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "Un seguro de vida suele pagar en semanas. Una herencia puede tardar más de un año.",
+ "gancho_pedido": "Un seguro de vida suele pagar en semanas. Una herencia puede tardar más de un año.",
+ "ganchos_recientes": [
+  "Cuatro de cada diez no pueden pagar / una llanta de cuatrocientos dólares. / Si una llanta ya los tumba, / ¿qué pasa si te enfermas tres meses?",
+  "Si llegas a los sesenta y cinco, / casi la mitad pasa de los 85. / Y tu ahorro lo contaste hasta ahí. / Al final te digo cuántos dólares al mes",
+  "Si falta mamá, papá tiene que pagar guardería. / Y en muchos estados cuesta más que la renta. / Al final te digo la cuenta de tres números / que tienes que hacer hoy con tu pareja.",
+  "La compensación del trabajo no cubre / lo que te pasa fuera del trabajo. / Y ahí pasa la mayoría. / Al final te digo la pregunta",
+  "Lo que hoy cuesta mil dólares, / en 25 años cuesta el doble. / Y tus mil dólares guardados siguen quietos. / Al final te digo el número",
+  "Si faltas sin testamento, / el estado decide quién recibe tus cosas. / Y tu pareja, si no se casaron, / puede quedarse con cero.",
+  "Le tienes miedo a caerte del techo. / Pero de cada 10 incapacidades largas, / solo una viene de un accidente. / Y lo que sí te tumba",
+  "Aunque tengas Medicare, tu salud en el retiro / puede costar cientos de miles. / Al final te digo cuánto separar al mes / desde los treinta para cubrir esa cuenta."
+ ]
+}

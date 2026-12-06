@@ -1,0 +1,631 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: aportas $2,435 al año de los 35 a los 65 años, suponiendo un crecimiento de 10% cada año. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 1,
+  "fondo": "rayas",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "te dijeron",
+   "contador": "Medicare |¿gratis?",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 92,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       1,
+       "uno"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "id": "g",
+     "que": "texto",
+     "texto": "GRATIS",
+     "x": 72,
+     "y": 28,
+     "tam": 8,
+     "color": "verde",
+     "en": [
+      0,
+      "gratis"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "g",
+     "en": [
+      1,
+      "lleva"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 66,
+     "tam": 26,
+     "etiqueta": "TU CHEQUE",
+     "en": [
+      2,
+      "cheque"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "tres renglones",
+   "contador": "antes de |Medicare",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 92,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "sombrero",
+     "ropa": 2,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué debo sumar?",
+     "piensa": true,
+     "cola": 1,
+     "x": 28,
+     "y": 25,
+     "en": [
+      3,
+      "tres"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 50,
+     "tam": 30,
+     "etiqueta": "EL RETIRO",
+     "en": [
+      4,
+      "sesenta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "COSTO",
+    "OCULTO"
+   ],
+   "en": [
+    5,
+    "costo"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "tu cheque",
+   "contador": "mensualidad |$202.90",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Tu cheque del mes",
+     "en": [
+      7
+     ],
+     "renglones": [
+      {
+       "texto": "Seguro Social",
+       "valor": "$2,071",
+       "en": [
+        7,
+        "2,071"
+       ]
+      },
+      {
+       "texto": "Medicare Parte B",
+       "valor": "$202.90",
+       "en": [
+        8,
+        "202.90"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       8,
+       "mensualidad"
+      ],
+      "texto": "¡OJO!"
+     },
+     "total": {
+      "texto": "En un año",
+      "valor": "$2,435",
+      "en": [
+       10,
+       "2,435"
+      ]
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "en": [
+      9,
+      "descuentan"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    11
+   ],
+   "capitulo": "el hospital",
+   "contador": "deducible |$1,736",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 72,
+     "y": 92,
+     "tam": 32,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "ropa": 3,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 27,
+     "y": 28,
+     "tam": 30,
+     "etiqueta": "HOSPITAL",
+     "en": [
+      12,
+      "hospitalización"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "$1,736",
+     "x": 30,
+     "y": 65,
+     "tam": 10,
+     "color": "gris",
+     "en": [
+      13,
+      "1,736"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    14
+   ],
+   "capitulo": "el veinte",
+   "contador": "tú pagas |20%",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 92,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       15,
+       "freno"
+      ],
+      "cara": "enojado"
+     }
+    },
+    {
+     "que": "cifra",
+     "texto": "20%",
+     "x": 68,
+     "y": 42,
+     "tam": 14,
+     "color": "gris",
+     "etiqueta": "SIN FRENO",
+     "en": [
+      14,
+      "20%"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    16
+   ],
+   "capitulo": "un año",
+   "contador": "año con |hospital",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "$4,400",
+    "etiqueta": "en un año",
+    "en": [
+     16,
+     "año"
+    ]
+   },
+   "cae": {
+    "objeto": "cartera",
+    "letrero": "CHEQUE",
+    "en": [
+     16,
+     "4,400"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    17
+   ],
+   "capitulo": "tu cuenta",
+   "contador": "renglones |3",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 26,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 1
+    },
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      17,
+      "tres"
+     ],
+     "items": [
+      {
+       "texto": "Mensualidad de la Parte B",
+       "en": [
+        18,
+        "mensualidad"
+       ]
+      },
+      {
+       "texto": "Deducibles de A y B",
+       "en": [
+        18,
+        "deducibles"
+       ]
+      },
+      {
+       "texto": "El 20% sin freno",
+       "en": [
+        18,
+        "20%"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    19
+   ],
+   "capitulo": "qué hacer",
+   "contador": "aparta |$2,435",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 25,
+     "y": 40,
+     "tam": 30,
+     "etiqueta": "TU CHEQUE",
+     "en": [
+      19,
+      "Aparta"
+     ]
+    },
+    {
+     "id": "a",
+     "que": "objeto",
+     "objeto": "alcancia",
+     "x": 75,
+     "y": 40,
+     "tam": 28,
+     "etiqueta": "TU AHORRO",
+     "en": [
+      19,
+      "año"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "c",
+     "a": "a",
+     "en": [
+      19,
+      "lo"
+     ],
+     "hasta": [
+      20,
+      "año"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "$2,435",
+     "x": 50,
+     "y": 78,
+     "tam": 10,
+     "color": "verde",
+     "en": [
+      20,
+      "2,435"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "la opción",
+   "contador": "crece |hasta 10%",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 92,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "sombrero",
+     "ropa": 4,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "x": 68,
+     "y": 18,
+     "tam": 9,
+     "color": "principal",
+     "en": [
+      21,
+      "IUL"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "hasta 10%",
+     "x": 68,
+     "y": 42,
+     "tam": 11,
+     "color": "verde",
+     "en": [
+      23,
+      "hasta"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "NO PIERDES",
+     "x": 68,
+     "y": 70,
+     "tam": 5,
+     "color": "verde",
+     "en": [
+      24,
+      "pierdes"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    25
+   ],
+   "capitulo": "piso cero",
+   "contador": "piso |cero",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 74,
+     "y": 92,
+     "tam": 32,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "x": 28,
+     "y": 20,
+     "tam": 7,
+     "color": "verde",
+     "en": [
+      25,
+      "piso"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 28,
+     "y": 58,
+     "tam": 24,
+     "etiqueta": "HOY",
+     "en": [
+      26,
+      "empiezas"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "tu retiro",
+   "contador": "retiro |unos $440,000",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 2435,
+     "final": 440000,
+     "barras": 10,
+     "desdeTexto": "HOY",
+     "hastaTexto": "AL RETIRO",
+     "etiqueta": "para tu retiro",
+     "x": 50,
+     "y": 88,
+     "en": [
+      27,
+      "los"
+     ],
+     "hasta": [
+      28,
+      "440,000"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    31
+   ],
+   "capitulo": "el link",
+   "contador": "tu familia |tu retiro",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aplica aquí",
+     "x": 28,
+     "y": 45,
+     "en": [
+      31
+     ]
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "x": 72,
+     "y": 22,
+     "tam": 8,
+     "color": "principal",
+     "en": [
+      32,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      32,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 65,
+     "tam": 30,
+     "en": [
+      34,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    35
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    35,
+    "Sígueme"
+   ],
+   "compartir": [
+    36,
+    "compártelo"
+   ]
+  }
+ ]
+}

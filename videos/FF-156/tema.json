@@ -1,0 +1,101 @@
+{
+ "titulo": "La espalda, la razón número uno",
+ "angulo": "Casi todos le temen al infarto o al cáncer, pero la categoría que más trabajadores saca del trabajo con incapacidad del Seguro Social es la de huesos y músculos, donde entra la espalda, y no trae una señal de alarma.",
+ "explicacion": "El dolor de espalda es la causa más común de incapacidad ligada al trabajo. Casi 1 de cada 3 trabajadores con incapacidad del Seguro Social está ahí por huesos, músculos y espalda. En construcción, la espalda es cerca del 42% de esas lesiones. Un caso típico de espalda te deja unos 27 días sin trabajar, más de 5 semanas sin cheque. Esa cuenta no avisa como un infarto, llega de a poco y la casa sigue gastando igual.",
+ "datos": [
+  {
+   "dato": "Porcentaje de trabajadores con incapacidad del Seguro Social (diciembre 2024) cuya causa principal es una enfermedad de huesos, músculos y tejido conectivo, la categoría más grande de todas",
+   "valor": 34.1,
+   "unidad": "%",
+   "fuente": "https://www.ssa.gov/policy/docs/statcomps/di_asr/2024/di_asr24.pdf"
+  },
+  {
+   "dato": "Adultos en EE. UU. con dolor de espalda crónico severo",
+   "valor": 8.2,
+   "unidad": "%",
+   "fuente": "https://www.nccih.nih.gov/research/research-results/us-national-survey-identifies-associations-between-chronic-severe-back-pain-and-disability"
+  },
+  {
+   "dato": "De los adultos con dolor de espalda crónico severo, quienes reportan dificultad para moverse, trabajar, convivir o cuidarse solos",
+   "valor": 74.8,
+   "unidad": "%",
+   "fuente": "https://www.nccih.nih.gov/research/research-results/us-national-survey-identifies-associations-between-chronic-severe-back-pain-and-disability"
+  },
+  {
+   "dato": "Mediana de días de trabajo perdidos por una lesión de espalda baja con reclamo por tiempo perdido (California)",
+   "valor": 27,
+   "unidad": "días laborales",
+   "fuente": "https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0253268"
+  },
+  {
+   "dato": "Parte de las lesiones de músculo y hueso en construcción que fueron de espalda (2017)",
+   "valor": 42,
+   "unidad": "%",
+   "fuente": "https://stacks.cdc.gov/view/cdc/86273/cdc_86273_DS1.pdf"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "34.1% equivale a 1 de cada cuántos trabajadores con incapacidad",
+   "expresion": "round(100/34.1, 2)",
+   "resultado": 2.93
+  },
+  {
+   "descripcion": "De una cuadrilla de 8 con incapacidad del Seguro Social, cuántos están por huesos y músculos",
+   "expresion": "round(8*0.341, 2)",
+   "resultado": 2.73
+  },
+  {
+   "descripcion": "27 días laborales convertidos a semanas de 5 días",
+   "expresion": "round(27/5, 2)",
+   "resultado": 5.4
+  },
+  {
+   "descripcion": "Ejemplo ilustrativo: sueldo que no cobras si ganas $1,200 a la semana y pierdes 27 días laborales",
+   "expresion": "round(27/5*1200, 2)",
+   "resultado": 6480.0
+  },
+  {
+   "descripcion": "De cada 10 lesiones de músculo y hueso en construcción, cuántas son de espalda",
+   "expresion": "round(10*0.42, 2)",
+   "resultado": 4.2
+  }
+ ],
+ "consejo": "Antes de que te duela la espalda, revisa tu seguro de vida y pregunta si tiene beneficios en vida. Pregunta qué enfermedades crónicas o críticas activan el adelanto y cómo prueban que no puedes hacer tus actividades diarias. Pregunta también si el dolor de espalda por sí solo cuenta, porque casi siempre depende de la póliza. Un seguro como el IUL puede dar acceso a parte del beneficio en vida si te enfermas, pero hay que confirmar los términos. Pide el detalle por escrito antes de firmar.",
+ "que_no_decir": [
+  "Que el IUL paga siempre si te duele la espalda: depende de cómo defina la póliza la enfermedad crónica o crítica y de la certificación de un doctor.",
+  "Que el Seguro Social te rechaza todas las veces: las cifras de aprobación inicial que encontré vienen de despachos de abogados, no de una fuente oficial.",
+  "Que el 34.1% es solo dolor de espalda: es toda la categoría de huesos, músculos y tejido conectivo.",
+  "Que 27 días es lo que dura cualquier dolor de espalda: es la mediana de casos con reclamo por tiempo perdido en California.",
+  "Que el ejemplo de $1,200 a la semana es dato real: es un ejemplo ilustrativo.",
+  "Prometer rendimientos, cifras de ahorro o proyecciones del IUL.",
+  "Decir que los tres beneficios del IUL aplican igual en todas las pólizas."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "comenta",
+ "idea": "El dolor de espalda es de las primeras causas de dejar de trabajar.",
+ "gancho_pedido": "El dolor de espalda es de las primeras causas de dejar de trabajar.",
+ "ganchos_recientes": [
+  "Si llegas a los sesenta y cinco, / casi la mitad pasa de los 85. / Y tu ahorro lo contaste hasta ahí. / Al final te digo cuántos dólares al mes",
+  "Si falta mamá, papá tiene que pagar guardería. / Y en muchos estados cuesta más que la renta. / Al final te digo la cuenta de tres números / que tienes que hacer hoy con tu pareja.",
+  "La compensación del trabajo no cubre / lo que te pasa fuera del trabajo. / Y ahí pasa la mayoría. / Al final te digo la pregunta",
+  "Lo que hoy cuesta mil dólares, / en 25 años cuesta el doble. / Y tus mil dólares guardados siguen quietos. / Al final te digo el número",
+  "Si faltas sin testamento, / el estado decide quién recibe tus cosas. / Y tu pareja, si no se casaron, / puede quedarse con cero.",
+  "Le tienes miedo a caerte del techo. / Pero de cada 10 incapacidades largas, / solo una viene de un accidente. / Y lo que sí te tumba",
+  "Aunque tengas Medicare, tu salud en el retiro / puede costar cientos de miles. / Al final te digo cuánto separar al mes / desde los treinta para cubrir esa cuenta.",
+  "Un seguro de vida suele pagar en semanas. / Una herencia puede tardar más de un año. / Al final te digo los dos papeles / que tu familia tiene que pedir primero."
+ ]
+}

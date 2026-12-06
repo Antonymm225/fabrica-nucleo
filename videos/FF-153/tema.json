@@ -1,0 +1,100 @@
+{
+ "titulo": "Incapacidad: casi nunca es accidente",
+ "angulo": "Todos le tememos a la caída del techo, pero de cada 10 incapacidades largas, solo 1 viene de una lesión o accidente y 9 vienen de enfermedad.",
+ "explicacion": "Cuando piensas en quedar sin trabajar, piensas en caerte de un techo. Pero según los reclamos de incapacidad de largo plazo, las lesiones y envenenamientos son apenas cerca del 10%. El resto viene de enfermedad: dolor de espalda y huesos, cáncer y otras. Una incapacidad así dura en promedio casi 35 meses, unos 3 años. Por eso un plan que solo piensa en accidentes deja fuera el 90% del riesgo.",
+ "datos": [
+  {
+   "dato": "Parte de las incapacidades largas causadas por lesiones y envenenamientos (el resto es enfermedad), según el CDA",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://www.insurance.com/other-insurance/long-term-disability-insurance"
+  },
+  {
+   "dato": "Duración promedio de una incapacidad de largo plazo (casi 35 meses)",
+   "valor": 34.6,
+   "unidad": "meses",
+   "fuente": "https://www.disabilityquotes.com/disability-insurance-statistics"
+  },
+  {
+   "dato": "Trastornos musculoesqueléticos (espalda, huesos, articulaciones) como causa de nuevas incapacidades, 2023",
+   "valor": 27.6,
+   "unidad": "%",
+   "fuente": "https://doctordisability.com/disabled-odds/"
+  },
+  {
+   "dato": "Cáncer como causa de nuevas incapacidades, 2023",
+   "valor": 15.0,
+   "unidad": "%",
+   "fuente": "https://doctordisability.com/disabled-odds/"
+  },
+  {
+   "dato": "Incapacidades causadas por enfermedad y no por lesión (otro estudio del CDA)",
+   "valor": 91,
+   "unidad": "%",
+   "fuente": "https://www.disabled-world.com/disability/insurance/claims/disabling-conditions.php"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "De cada 10 incapacidades largas, cuántas son por enfermedad (100% menos 10% de lesiones)",
+   "expresion": "10*(100-10)/100",
+   "resultado": 9.0
+  },
+  {
+   "descripcion": "En una cuadrilla de 8 casos de incapacidad larga, cuántos son por enfermedad, aprox.",
+   "expresion": "round(8*0.9,2)",
+   "resultado": 7.2
+  },
+  {
+   "descripcion": "Años que dura en promedio una incapacidad larga (34.6 meses)",
+   "expresion": "round(34.6/12,2)",
+   "resultado": 2.88
+  },
+  {
+   "descripcion": "Parte de las incapacidades nuevas que vienen solo de espalda/huesos y cáncer (27.6% + 15%)",
+   "expresion": "round(27.6+15.0,2)",
+   "resultado": 42.6
+  },
+  {
+   "descripcion": "Cuántas veces más común es enfermedad que lesión (90 / 10)",
+   "expresion": "round(90/10,2)",
+   "resultado": 9.0
+  }
+ ],
+ "consejo": "Deja de pensar en la incapacidad como 'qué pasa si me caigo'. Piensa en 'qué pasa si me enfermo y no puedo trabajar por 3 años'. Pídele a un agente con licencia que te explique si tu seguro de vida (como un IUL) trae beneficios en vida por enfermedad crónica, crítica o terminal. Pregunta qué enfermedades cubre, cuánto adelanta y cómo se activa. Eso protege la parte que un seguro de accidentes no cubre.",
+ "que_no_decir": [
+  "No digas que los accidentes en el techo no importan. Solo que son la minoría de las incapacidades largas.",
+  "No presentes el 90% como cifra de todos los trabajadores. Son reclamos de seguros de incapacidad de largo plazo (CDA); usa 'cerca del 90%'.",
+  "No prometas que el IUL paga por cualquier enfermedad. Depende de la póliza y de cómo defina la condición.",
+  "No digas que el beneficio en vida es automático ni gratis en todas las pólizas.",
+  "No uses el 1 de cada 4 ni la compensación del trabajo como centro del video (ya se hicieron).",
+  "No hables de cuánto crece o se junta el IUL ni de proyecciones de ahorro o retiro."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "La mayoría de las incapacidades largas son por enfermedad, no por accidente.",
+ "gancho_pedido": "La mayoría de las incapacidades largas son por enfermedad, no por accidente.",
+ "ganchos_recientes": [
+  "Los hispanos vivimos más que el promedio, / y por eso tu retiro te alcanza menos. / Casi nadie lo toma en cuenta al ahorrar. / Al final te digo hasta qué edad",
+  "Criar a un hijo cuesta cientos de miles, / y casi la mitad se va en 5 años. / Justo cuando tienes menos ahorrado. / Al final te digo el número",
+  "Cuatro de cada diez no pueden pagar / una llanta de cuatrocientos dólares. / Si una llanta ya los tumba, / ¿qué pasa si te enfermas tres meses?",
+  "Si llegas a los sesenta y cinco, / casi la mitad pasa de los 85. / Y tu ahorro lo contaste hasta ahí. / Al final te digo cuántos dólares al mes",
+  "Si falta mamá, papá tiene que pagar guardería. / Y en muchos estados cuesta más que la renta. / Al final te digo la cuenta de tres números / que tienes que hacer hoy con tu pareja.",
+  "La compensación del trabajo no cubre / lo que te pasa fuera del trabajo. / Y ahí pasa la mayoría. / Al final te digo la pregunta",
+  "Lo que hoy cuesta mil dólares, / en 25 años cuesta el doble. / Y tus mil dólares guardados siguen quietos. / Al final te digo el número",
+  "Si faltas sin testamento, / el estado decide quién recibe tus cosas. / Y tu pareja, si no se casaron, / puede quedarse con cero."
+ ]
+}

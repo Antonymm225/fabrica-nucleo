@@ -1,0 +1,45 @@
+# FF-154 · Finanzas Familiares · EST-01 · Medicare no alcanza
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Gasto médico promedio en el retiro para una persona de 65 años que se retira en 2025, con Medicare incluido (Fidelity, estimado por persona, en dólares después de impuestos) = 172500 $ · https://alumni.fidelity.com/news/1290139
+# Fuente: Gasto médico estimado para una pareja de 65 años que se retira en 2025, sin contar el cuidado de largo plazo = 345000 $ · https://www.thestreet.com/health/fidelity-warns-health-care-could-derail-retirement
+# Fuente: Lo que el estadounidense promedio cree que gastará en salud en el retiro = 75000 $ · https://www.thestreet.com/health/fidelity-warns-health-care-could-derail-retirement
+# Fuente: Estimado de Fidelity de 2024 por persona (el de 2025 subió más de 4%) = 165000 $ · https://www.thestreet.com/health/fidelity-warns-health-care-could-derail-retirement
+# Fuente: Primer estimado de Fidelity en 2002 = 80000 $ · https://finance.yahoo.com/news/fidelity-investments-releases-2025-retiree-123000341.html
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Aunque tengas *Medicare*, tu salud en el retiro
+puede costar *cientos de miles*.
+Al final te digo cuánto separar al mes
+desde los treinta para cubrir esa cuenta.
+Se llama el *gasto médico* del retiro.
+Medicare ayuda, pero no paga *todo*.
+Quedan primas, deducibles y *copagos*.
+Y eso se suma por *muchos años*.
+Un estudio calcula que, ya en el retiro,
+una persona gasta en salud [$172,500|ciento setenta y dos mil quinientos].
+Una pareja, unos [$345,000|trescientos cuarenta y cinco mil].
+Pero aquí viene lo que *nadie* te dice:
+la gente cree que serán solo [$75,000|setenta y cinco mil].
+Es más del *doble*.
+Te faltan [$97,500|noventa y siete mil quinientos] por persona.
+Es un promedio, el tuyo puede *variar*.
+Esa diferencia sale de *tu bolsillo*,
+justo cuando ya *no cobras* quincena.
+Por eso, suma la salud como *cuenta aparte*.
+Una opción es el [IUL|a yu el],
+un *seguro de vida indexado*.
+Es tuyo y crece *hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierdes* por esa caída.
+Tiene *piso cero*.
+Ahora sí, el número exacto:
+[$48|cuarenta y ocho] al mes, desde los treinta.
+Al retirarte podrías llegar a [$172,500|ciento setenta y dos mil quinientos].
+Eso es el promedio de *una persona*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien cree que *Medicare* paga todo.

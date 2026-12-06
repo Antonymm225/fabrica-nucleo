@@ -1,0 +1,128 @@
+{
+ "titulo": "Medicare no es gratis",
+ "angulo": "Casi todos creen que a los 65 Medicare es gratis, pero la mensualidad de $202.90 te la descuentan del cheque del Seguro Social, y el 20% que te toca pagar no tiene tope.",
+ "explicacion": "Medicare no es un regalo del gobierno. La Parte A casi siempre no cobra mensualidad, pero tiene un deducible de $1,736 cada vez que te hospitalizan. La Parte B, la de doctores y consultas, cobra $202.90 al mes en 2026 y un deducible de $283 al año. Después del deducible, tú pagas el 20% de cada servicio, y Medicare original no tiene un máximo de gasto al año. Esa mensualidad se come cerca del 10% del cheque promedio del Seguro Social, y para eso hay que haber ahorrado antes.",
+ "datos": [
+  {
+   "dato": "Mensualidad estándar de Medicare Parte B en 2026 (subió $17.90 desde 2025)",
+   "valor": 202.9,
+   "unidad": "$",
+   "fuente": "https://www.medicarerights.org/medicare-watch/2025/11/20/2026-medicare-premiums-announced-last-weeks-of-open-enrollment"
+  },
+  {
+   "dato": "Deducible anual de la Parte B en 2026",
+   "valor": 283,
+   "unidad": "$",
+   "fuente": "https://www.medicarerights.org/medicare-watch/2025/11/20/2026-medicare-premiums-announced-last-weeks-of-open-enrollment"
+  },
+  {
+   "dato": "Deducible de la Parte A (hospital) en 2026, por período de beneficio",
+   "valor": 1736,
+   "unidad": "$",
+   "fuente": "https://canhr.org/cms-announced-the-2026-medicare-parts-a-and-b-premiums-deductibles-and-coinsurance/"
+  },
+  {
+   "dato": "Coinsurance de la Parte B después del deducible (Medicare original no tiene tope anual de gasto)",
+   "valor": 20,
+   "unidad": "%",
+   "fuente": "https://health.usnews.com/medicare/articles/what-is-medicare-part-b"
+  },
+  {
+   "dato": "Beneficio promedio de jubilación del Seguro Social en 2026 (tras el COLA de 2.8%)",
+   "valor": 2071,
+   "unidad": "$",
+   "fuente": "https://retirehub.org/articles/2026-06-01/social-security-changes-2026-planning-window/"
+  },
+  {
+   "dato": "La mensualidad de la Parte B se descuenta directo del cheque del Seguro Social en la mayoría de los casos",
+   "valor": 202.9,
+   "unidad": "$",
+   "fuente": "https://www.seniorsimple.org/articles/how-are-social-security-benefits-calculated-guide"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Mensualidad de la Parte B en un año completo",
+   "expresion": "202.90*12",
+   "resultado": 2434.8
+  },
+  {
+   "descripcion": "Porcentaje del cheque promedio del Seguro Social ($2,071) que se va solo en la mensualidad",
+   "expresion": "round(202.90/2071*100,2)",
+   "resultado": 9.8
+  },
+  {
+   "descripcion": "Año con una hospitalización: mensualidad Parte B + deducible Parte B + deducible Parte A, antes de cualquier 20%",
+   "expresion": "202.90*12+283+1736",
+   "resultado": 4453.8
+  },
+  {
+   "descripcion": "El 20% que te toca de $10,000 en servicios de la Parte B, después del deducible de $283",
+   "expresion": "(10000-283)*0.2",
+   "resultado": 1943.4
+  },
+  {
+   "descripcion": "Año con $10,000 en servicios de Parte B: mensualidad + deducible + 20%",
+   "expresion": "202.90*12+283+(10000-283)*0.2",
+   "resultado": 4661.2
+  },
+  {
+   "descripcion": "Proyección IUL al 10% máximo: aportas $2,434.80 al inicio de cada año de los 35 a los 65 (30 años) y el dinero crece con interés anual",
+   "expresion": "round(2434.80*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 440561.05
+  },
+  {
+   "descripcion": "Total que aportaste en esos 30 años",
+   "expresion": "2434.80*30",
+   "resultado": 73044.0
+  },
+  {
+   "descripcion": "Parte que puso el interés compuesto (proyección al máximo del 10%)",
+   "expresion": "round(2434.80*((1.1**30-1)/0.1)*1.1-2434.80*30,2)",
+   "resultado": 367517.05
+  }
+ ],
+ "consejo": "Antes de los 65, haz tu cuenta de Medicare: mensualidad de la Parte B, deducibles y el 20% sin tope. Aparta cada año lo que será esa mensualidad, unos $2,435, en un plan que crezca, como un IUL (crece hasta 10% al año, piso cero). Si empiezas a los 35, a los 65 puedes tener hasta unos $440,000 en la proyección máxima. Así el costo de Medicare lo paga tu ahorro y no tu cheque. Pide a un agente con licencia que te muestre números reales con tu edad y tu salud.",
+ "que_no_decir": [
+  "Que Medicare es malo o que no sirve. Sí sirve, solo que no es gratis.",
+  "Que el 10% es una tasa fija o garantizada. Es el máximo de un buen año; un mal año vale 0%.",
+  "Que los $440,000 están asegurados. Es una proyección al máximo del 10% cada año.",
+  "Que la Parte A nunca cobra mensualidad. La mayoría no la paga, pero quien tiene pocos años de trabajo reportado sí la paga (hasta $565 al mes en 2026).",
+  "Que el IUL es una inversión en la bolsa o que sustituye a Medicare.",
+  "Cifras de otros videos: los $172,500 de Fidelity, el cuidado de largo plazo y el 40% del Seguro Social.",
+  "Que los montos de 2026 se quedan igual. Cambian cada año."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "Medicare no es gratis: tiene mensualidad, deducibles y copagos.",
+ "gancho_pedido": "Medicare no es gratis: tiene mensualidad, deducibles y copagos.",
+ "ganchos_recientes": [
+  "Si falta mamá, papá tiene que pagar guardería. / Y en muchos estados cuesta más que la renta. / Al final te digo la cuenta de tres números / que tienes que hacer hoy con tu pareja.",
+  "La compensación del trabajo no cubre / lo que te pasa fuera del trabajo. / Y ahí pasa la mayoría. / Al final te digo la pregunta",
+  "Lo que hoy cuesta mil dólares, / en 25 años cuesta el doble. / Y tus mil dólares guardados siguen quietos. / Al final te digo el número",
+  "Si faltas sin testamento, / el estado decide quién recibe tus cosas. / Y tu pareja, si no se casaron, / puede quedarse con cero.",
+  "Le tienes miedo a caerte del techo. / Pero de cada 10 incapacidades largas, / solo una viene de un accidente. / Y lo que sí te tumba",
+  "Aunque tengas Medicare, tu salud en el retiro / puede costar cientos de miles. / Al final te digo cuánto separar al mes / desde los treinta para cubrir esa cuenta.",
+  "Un seguro de vida suele pagar en semanas. / Una herencia puede tardar más de un año. / Al final te digo los dos papeles / que tu familia tiene que pedir primero.",
+  "¿Qué crees que saca más gente del trabajo? / No es el infarto. Es la espalda. / Y no trae ninguna alarma. / Al final te enseño un renglón"
+ ]
+}

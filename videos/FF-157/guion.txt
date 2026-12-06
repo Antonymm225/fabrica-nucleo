@@ -1,0 +1,49 @@
+# FF-157 · Finanzas Familiares · EST-01 · Medicare no es gratis
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Mensualidad estándar de Medicare Parte B en 2026 (subió $17.90 desde 2025) = 202.9 $ · https://www.medicarerights.org/medicare-watch/2025/11/20/2026-medicare-premiums-announced-last-weeks-of-open-enrollment
+# Fuente: Deducible anual de la Parte B en 2026 = 283 $ · https://www.medicarerights.org/medicare-watch/2025/11/20/2026-medicare-premiums-announced-last-weeks-of-open-enrollment
+# Fuente: Deducible de la Parte A (hospital) en 2026, por período de beneficio = 1736 $ · https://canhr.org/cms-announced-the-2026-medicare-parts-a-and-b-premiums-deductibles-and-coinsurance/
+# Fuente: Coinsurance de la Parte B después del deducible (Medicare original no tiene tope anual de gasto) = 20 % · https://health.usnews.com/medicare/articles/what-is-medicare-part-b
+# Fuente: Beneficio promedio de jubilación del Seguro Social en 2026 (tras el COLA de 2.8%) = 2071 $ · https://retirehub.org/articles/2026-06-01/social-security-changes-2026-planning-window/
+# Fuente: La mensualidad de la Parte B se descuenta directo del cheque del Seguro Social en la mayoría de los casos = 202.9 $ · https://www.seniorsimple.org/articles/how-are-social-security-benefits-calculated-guide
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Te dijeron que Medicare es *gratis*.
+Pero se lleva *uno de cada diez* dólares
+de tu cheque del *Seguro Social*.
+Al final te digo los *tres renglones*
+que debes sumar antes de los sesenta y cinco.
+Se llama el *costo oculto* de Medicare.
+En Estados Unidos, el cheque promedio es
+de [$2,071|dos mil setenta y un dólares] al mes.
+De ahí sale la *mensualidad*: [$202.90|doscientos dos dólares con noventa centavos].
+Casi siempre te la descuentan *directo*.
+En un año son [$2,435|dos mil cuatrocientos treinta y cinco].
+Pero aquí viene lo que *nadie* te dice.
+Cada hospitalización trae un *deducible*
+de [$1,736|mil setecientos treinta y seis].
+Y en el doctor pagas el [20%|veinte por ciento]
+de *cada* servicio, y no tiene *freno*.
+Un año con hospital ya son más de [$4,400|cuatro mil cuatrocientos].
+Ahora sí, los *tres renglones* de tu cuenta:
+*mensualidad*, *deducibles* y [20%|veinte por ciento].
+Aparta cada año lo que será la *mensualidad*,
+unos [$2,435|dos mil cuatrocientos treinta y cinco] al año.
+Una opción es un [IUL|a yu el],
+un *seguro de vida indexado*.
+Tu dinero puede crecer *hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierdes* por esa caída.
+Tiene *piso cero*.
+Si empiezas a los treinta y cinco con eso,
+a los sesenta y cinco podrías llegar
+a unos [$440,000|cuatrocientos cuarenta mil] para tu *retiro*.
+Depende de cuánto aportas y *desde cuándo* empiezas.
+Así Medicare lo paga tu *ahorro*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien ya espera *Medicare*.

@@ -1,0 +1,127 @@
+{
+ "titulo": "Los 5 años que nadie te paga",
+ "angulo": "Cobrar a los 62 no solo te da un cheque 30% más chico para siempre: además tienes que pagar tú, con otro dinero, los 5 años antes de que llegue el cheque completo.",
+ "explicacion": "Para quien nació en 1960 o después, el Seguro Social completo llega a los 67. Si tu cuerpo dice basta a los 62 y cobras entonces, te pagan 70% de por vida. Si esperas a los 67, tienes 60 meses sin cheque que alguien tiene que pagar. En ambos casos, la brecha la llenas con tus ahorros. Un ahorro con interés compuesto, como un IUL con crecimiento de hasta 10% al año y piso cero, es el dinero que se arma durante años para esa brecha.",
+ "datos": [
+  {
+   "dato": "Edad de retiro completo para nacidos en 1960 o después",
+   "valor": 67,
+   "unidad": "años",
+   "fuente": "https://www.moneycrashers.com/social-security-full-retirement-age"
+  },
+  {
+   "dato": "Porcentaje del cheque completo que se paga por vida si cobras a los 62",
+   "valor": 70,
+   "unidad": "%",
+   "fuente": "https://www.moneycrashers.com/social-security-full-retirement-age"
+  },
+  {
+   "dato": "Recorte de por vida al cobrar a los 62 (60 meses antes de los 67)",
+   "valor": 30,
+   "unidad": "%",
+   "fuente": "https://www.cbsnews.com/news/how-much-the-average-social-security-recipient-earns-monthly-2025-how-to-boost-it/"
+  },
+  {
+   "dato": "Cheque promedio mensual de jubilado en 2025",
+   "valor": 1976,
+   "unidad": "$",
+   "fuente": "https://www.cbsnews.com/news/how-much-the-average-social-security-recipient-earns-monthly-2025-how-to-boost-it/"
+  },
+  {
+   "dato": "Ejemplo ilustrativo: cheque completo a los 67 (supuesto del ejemplo)",
+   "valor": 2000,
+   "unidad": "$",
+   "fuente": "https://www.moneycrashers.com/social-security-full-retirement-age"
+  },
+  {
+   "dato": "Meses entre los 62 y los 67",
+   "valor": 60,
+   "unidad": "meses",
+   "fuente": "https://www.moneycrashers.com/social-security-full-retirement-age"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Cheque mensual si cobras a los 62 con cheque completo de $2,000 (70%)",
+   "expresion": "round(2000*0.70,2)",
+   "resultado": 1400.0
+  },
+  {
+   "descripcion": "Dinero que pierdes cada mes por cobrar a los 62",
+   "expresion": "round(2000-2000*0.70,2)",
+   "resultado": 600.0
+  },
+  {
+   "descripcion": "Dinero que pierdes cada año por cobrar a los 62",
+   "expresion": "round(600*12,2)",
+   "resultado": 7200.0
+  },
+  {
+   "descripcion": "Pérdida en 20 años de retiro por el recorte (sin ajustes por inflación)",
+   "expresion": "round(600*12*20,2)",
+   "resultado": 144000.0
+  },
+  {
+   "descripcion": "Costo de cubrir 60 meses con $2,000 al mes mientras llega el cheque completo",
+   "expresion": "round(2000*60,2)",
+   "resultado": 120000.0
+  },
+  {
+   "descripcion": "Total aportado: $300 al mes ($3,600 al año) de los 30 a los 60 años",
+   "expresion": "round(3600*30,2)",
+   "resultado": 108000.0
+  },
+  {
+   "descripcion": "Valor a los 60 años con $3,600 al inicio de cada año, 10% anual, 30 años (máximo de un buen año, no garantizado)",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 651396.33
+  },
+  {
+   "descripcion": "Cuántas veces cubre ese ahorro los 60 meses de $2,000",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1/120000,2)",
+   "resultado": 5.43
+  }
+ ],
+ "consejo": "Calcula cuánto necesitas para cubrir 60 meses de tus gastos básicos (renta, troca, comida) por si tu cuerpo dice basta antes de los 67. Empieza hoy un ahorro aparte para esa brecha. Pregunta por un IUL, que crece con interés compuesto, tiene piso cero y lo abres tú sin depender del patrón. Pide que te muestren la proyección con una tasa más baja que 10%, y no cuentes con cobrar a los 62 como plan.",
+ "que_no_decir": [
+  "No prometas que el IUL rinde 10% cada año: es el máximo de un buen año, no una tasa fija.",
+  "No presentes los $651,396 como garantizado, es una proyección al 10%.",
+  "No digas que cobrar a los 62 es mala idea para todos: a veces el cuerpo no deja otra opción.",
+  "No digas que los roofers se retiran a cierta edad promedio: no hay cifra oficial verificada.",
+  "No uses el cheque de $2,000 como dato oficial: es un ejemplo, el promedio real es $1,976.",
+  "No hables del 30% de recorte como gancho principal, ya lo usan otros videos."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "Cinco años entre que el cuerpo dice basta y el cheque completo llega. ¿Con qué los cubres?",
+ "gancho_pedido": "Cinco años entre que el cuerpo dice basta y el cheque completo llega. ¿Con qué los cubres?",
+ "ganchos_recientes": [
+  "Dices «estoy joven y sano», / y crees que el seguro puede esperar. / Pues hoy es cuando sale más barato. / Al final te digo la frase exacta",
+  "Después de un infarto, / el doctor te prohíbe cargar peso. / ¿Y tu trabajo? / Un bulto de shingles pesa hasta 80 libras.",
+  "Cobrar a los 62 parece agarrar lo tuyo. / Pero te deja un cheque más chico / para siempre, aunque cumplas 67. / Al final te digo cuántos meses",
+  "Ese seguro que firmaste con tu troca / lo pagas tú, pero si faltas cobra el banco. / Y tu familia no ve ni un dólar. / Al final te digo el renglón del contrato",
+  "El que se sube a un techo / no vuelve igual después de un derrame. / Y hay una pregunta que casi nadie hace / antes de firmar un seguro.",
+  "A los 62 tu cuerpo ya no quiere techo, / pero el Seguro Social completo llega a los 67. / En medio hay cinco años sin cheque. / Y nadie te dice quién los paga.",
+  "Un seguro de vida tuyo / se va contigo de trabajo en trabajo. / El del patrón, no. / Al final te digo las dos palabras",
+  "Unas rodillas operadas / son meses sin subir una escalera. / Y hay algo que debes preguntar / antes de operarte. Y no es al doctor."
+ ]
+}

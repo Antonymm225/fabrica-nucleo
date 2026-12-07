@@ -1,0 +1,49 @@
+# FF-172 · Finanzas Familiares · EST-01 · El hueco de los 62 a los 67
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Edad para el Seguro Social completo si naciste en 1960 o después = 67 años · https://www.ssa.gov/oact/quickcalc/early_late.html
+# Fuente: Recorte máximo en el cheque si cobras a los 62 (nacido en 1960 o después) = 30 % · https://www.ssa.gov/oact/quickcalc/early_late.html
+# Fuente: Reducción por cada mes antes de la edad completa (5/9 de 1%), hasta 36 meses = 0.556 % · https://www.law.cornell.edu/cfr/text/20/404.410
+# Fuente: Porcentaje de trabajadores de construcción de 55 años o más en 2020 = 22.7 % · https://www.bls.gov/spotlight/2022/the-construction-industry-labor-force-2003-to-2020/home.htm
+# Fuente: Porcentaje de trabajadores de construcción de 55 años o más en 2003 = 11.5 % · https://www.bls.gov/spotlight/2022/the-construction-industry-labor-force-2003-to-2020/home.htm
+# Fuente: Edad promedio del trabajador de construcción en el estudio (no será elegible para el beneficio completo hasta los 67) = 42.6 años · https://pmc.ncbi.nlm.nih.gov/articles/PMC6862229/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+A los [62|sesenta y dos] tu cuerpo ya no quiere *techo*,
+pero el *Seguro Social* completo llega a los [67|sesenta y siete].
+En medio hay *cinco años* sin cheque.
+Y nadie te dice quién los *paga*.
+Al final te hago la *cuenta* exacta
+y te digo con qué se llena ese *hueco*.
+Se llama el *hueco* del Seguro Social.
+Son [60|sesenta] *meses* entre una fecha y otra.
+Tu *cuerpo* marca los [62|sesenta y dos].
+El *papel* marca los [67|sesenta y siete].
+Y esos meses de en medio los pagas *tú*.
+Si cobras a los [62|sesenta y dos],
+te *recortan* [30%|treinta por ciento] el cheque para siempre.
+En un cheque de ejemplo: [$600|seiscientos dólares] menos al mes.
+Si *esperas* a los [67|sesenta y siete],
+te quedas *sin ingreso* esos cinco años.
+Y aquí viene lo que *nadie* te dice:
+Más de [22%|veintidós por ciento] de los que trabajan en *construcción*
+ya pasaron los [55|cincuenta y cinco] años.
+Y el *techo* no se vuelve más ligero.
+Ahora sí, la *cuenta* exacta:
+[60|sesenta] *meses* de gastos del hogar,
+en un ejemplo, son [$120,000|ciento veinte mil dólares] de *hueco*.
+Se llena con un *ahorro propio*.
+Una opción es un [IUL|a yu el],
+un *seguro de vida indexado*.
+Es tuyo, puede crecer *hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, tiene *piso cero*.
+Si empiezas temprano y aportas [$81,000|ochenta y un mil dólares] en total,
+a los [62|sesenta y dos] podrías llegar a unos [$399,000|trescientos noventa y nueve mil dólares].
+Con eso cubres el *hueco* completo.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien trabaja *sin retiro*.

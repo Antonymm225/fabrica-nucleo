@@ -1,0 +1,595 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: cheque y gasto de ejemplo, con aportes que suman $81,000 hasta los 62 y crecimiento de hasta 10% al año. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 4,
+  "fondo": "rayas",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu cuerpo",
+   "contador": "edad |62 a 67",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      0
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 72,
+     "y": 28,
+     "tam": 30,
+     "etiqueta": "EL TECHO",
+     "en": [
+      0,
+      "techo"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 74,
+     "y": 68,
+     "tam": 26,
+     "etiqueta": "COMPLETO: 67",
+     "en": [
+      1,
+      "67"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "el hueco",
+   "contador": "sin cheque |cinco años",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 24,
+     "y": 58,
+     "tam": 28,
+     "etiqueta": "CINCO AÑOS",
+     "en": [
+      2
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 76,
+     "y": 93,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 2,
+     "en": [
+      3,
+      "nadie"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Quién los paga?",
+     "piensa": true,
+     "cola": 1,
+     "x": 72,
+     "y": 16,
+     "en": [
+      3,
+      "quién"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    6
+   ],
+   "capitulo": "la trampa",
+   "contador": "hueco |60 meses",
+   "filas": [
+    "HUECO",
+    "SOCIAL"
+   ],
+   "en": [
+    6,
+    "hueco"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "dos fechas",
+   "contador": "meses |60",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 35,
+     "tam": 32,
+     "etiqueta": "SESENTA MESES",
+     "en": [
+      7
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 34,
+     "etiqueta": "TU CUERPO",
+     "cara": "preocupado",
+     "gorro": "casco",
+     "en": [
+      8,
+      "cuerpo"
+     ],
+     "cambia": {
+      "en": [
+       10,
+       "pagas"
+      ],
+      "cara": "enojado"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "Ya no aguanto el techo",
+     "cola": -1,
+     "x": 24,
+     "y": 22,
+     "en": [
+      8,
+      "cuerpo"
+     ],
+     "sale": [
+      9,
+      "papel"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "SOLO A LOS 67",
+     "color": "rojo",
+     "x": 72,
+     "y": 35,
+     "en": [
+      9,
+      "papel"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    11
+   ],
+   "capitulo": "tu cheque",
+   "contador": "recorte |30%",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 6,
+     "tam": 82,
+     "titulo": "Seguro Social",
+     "en": [
+      11
+     ],
+     "renglones": [
+      {
+       "texto": "Si cobras a los 62",
+       "valor": "-30%",
+       "en": [
+        11,
+        "62"
+       ]
+      },
+      {
+       "texto": "Pierdes al mes",
+       "valor": "$600",
+       "en": [
+        13,
+        "600"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 0,
+      "en": [
+       12,
+       "recortan"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 22,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 3,
+     "en": [
+      13,
+      "menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    14
+   ],
+   "capitulo": "si esperas",
+   "contador": "ingreso |$0",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "id": "c",
+     "x": 72,
+     "y": 45,
+     "tam": 34,
+     "etiqueta": "SIN INGRESO",
+     "en": [
+      14
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 1,
+     "piel": 2,
+     "en": [
+      14,
+      "esperas"
+     ],
+     "cambia": {
+      "en": [
+       15,
+       "sin"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "tacha",
+     "sobre": "c",
+     "en": [
+      15,
+      "ingreso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    16
+   ],
+   "capitulo": "construcción",
+   "contador": "mayores |de 55",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 95,
+     "tam": 30,
+     "etiqueta": "CONSTRUCCIÓN",
+     "cara": "neutro",
+     "gorro": "casco",
+     "piel": 3,
+     "en": [
+      16
+     ],
+     "cambia": {
+      "en": [
+       19,
+       "techo"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "cifra",
+     "texto": "+22%",
+     "x": 50,
+     "y": 36,
+     "tam": 12,
+     "etiqueta": "55 años o más",
+     "color": "principal",
+     "en": [
+      17,
+      "22%"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 76,
+     "y": 80,
+     "tam": 24,
+     "etiqueta": "EL TECHO",
+     "en": [
+      19,
+      "techo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "la cuenta",
+   "contador": "hueco |$120,000",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 26,
+     "y": 24,
+     "tam": 28,
+     "etiqueta": "SESENTA MESES",
+     "en": [
+      20
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 74,
+     "y": 24,
+     "tam": 28,
+     "etiqueta": "GASTO AL MES",
+     "en": [
+      21,
+      "gastos"
+     ]
+    },
+    {
+     "que": "cifra",
+     "contar": true,
+     "valor": 120000,
+     "prefijo": "$",
+     "x": 50,
+     "y": 62,
+     "tam": 13,
+     "etiqueta": "el hueco",
+     "color": "principal",
+     "en": [
+      22,
+      "120,000"
+     ],
+     "hasta": [
+      22,
+      "hueco"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    23
+   ],
+   "capitulo": "qué hacer",
+   "contador": "ahorro |propio",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "ropa": 4,
+     "piel": 1,
+     "en": [
+      23
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "alcancia",
+     "x": 72,
+     "y": 50,
+     "tam": 30,
+     "etiqueta": "AHORRO PROPIO",
+     "en": [
+      23,
+      "ahorro"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "SEGURO DE VIDA",
+     "color": "verde",
+     "x": 72,
+     "y": 50,
+     "en": [
+      25,
+      "seguro"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    26
+   ],
+   "capitulo": "el seguro",
+   "contador": "hasta |10% al año",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 81000,
+     "final": 399000,
+     "barras": 12,
+     "desdeTexto": "APORTAS",
+     "hastaTexto": "A LOS 62",
+     "etiqueta": "crece hasta 10%",
+     "x": 50,
+     "y": 88,
+     "en": [
+      26
+     ],
+     "hasta": [
+      27,
+      "cero"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "color": "verde",
+     "x": 50,
+     "y": 14,
+     "tam": 5,
+     "en": [
+      27,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    28
+   ],
+   "capitulo": "tu retiro",
+   "contador": "a los |62",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "+$399,000",
+    "etiqueta": "podrías llegar a",
+    "en": [
+     29,
+     "399,000"
+    ]
+   },
+   "cae": {
+    "objeto": "alcancia",
+    "letrero": "AHORRO",
+    "en": [
+     30,
+     "hueco"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    31
+   ],
+   "capitulo": "da el paso",
+   "contador": "link |en biografía",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aplica aquí: link",
+     "x": 28,
+     "y": 50,
+     "en": [
+      31
+     ]
+    },
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 58,
+     "tam": 32,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      31,
+      "quieres"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "fam",
+     "a": "cel",
+     "en": [
+      32,
+      "link"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 72,
+     "y": 26,
+     "en": [
+      34,
+      "opción"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    35
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    35,
+    "Sígueme"
+   ],
+   "compartir": [
+    36,
+    "compártelo"
+   ]
+  }
+ ]
+}

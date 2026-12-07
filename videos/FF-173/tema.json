@@ -1,0 +1,108 @@
+{
+ "titulo": "El seguro que cambia de patrón contigo",
+ "angulo": "Tu seguro de vida del trabajo dura lo que dura el trabajo, y en construcción un trabajo dura en promedio unos 4 años; tu hijo necesita protección 18.",
+ "explicacion": "El seguro de vida de grupo depende de que sigas empleado: cuando el empleo termina, normalmente la cobertura también. En construcción, la mitad de los trabajadores lleva 4.2 años o menos con su patrón. Si tu hijo acaba de nacer y te faltan 18 años para criarlo, vas a pasar por unos 4 patrones en ese tiempo. Cada cambio es un riesgo: si faltas en el hueco entre trabajos, o te mudas a una empresa chica sin seguro, tu familia no recibe nada. Un seguro a tu nombre no le pregunta a tu patrón: sigue igual si cambias de techo, de cuadrilla o de estado.",
+ "datos": [
+  {
+   "dato": "Años típicos (mediana) con el mismo patrón en construcción, enero 2024",
+   "valor": 4.2,
+   "unidad": "años",
+   "fuente": "https://www.bls.gov/news.release/tenure.t05.htm"
+  },
+  {
+   "dato": "Años típicos (mediana) con el mismo patrón en construcción, enero 2026",
+   "valor": 3.9,
+   "unidad": "años",
+   "fuente": "https://www.bls.gov/news.release/tenure.t05.htm"
+  },
+  {
+   "dato": "Años típicos (mediana) con el mismo patrón en el sector privado, enero 2024",
+   "valor": 3.5,
+   "unidad": "años",
+   "fuente": "https://www.bls.gov/news.release/archives/tenure_09262024.pdf"
+  },
+  {
+   "dato": "Plazo común para convertir o portar el seguro de grupo después de dejar el empleo",
+   "valor": 31,
+   "unidad": "días",
+   "fuente": "https://www.debofsky.com/articles/life-insurance-continuation-employer-duties-employee-rights/"
+  },
+  {
+   "dato": "Trabajadores de empresas chicas con acceso a seguro de vida en el trabajo (fuente secundaria)",
+   "valor": 39,
+   "unidad": "%",
+   "fuente": "https://www.bestmoney.com/life-insurance/learn-more/workplace-life-insurance-coverage-gap-data-study"
+  },
+  {
+   "dato": "Trabajadores de empresas grandes con acceso a seguro de vida en el trabajo (fuente secundaria)",
+   "valor": 87,
+   "unidad": "%",
+   "fuente": "https://www.bestmoney.com/life-insurance/learn-more/workplace-life-insurance-coverage-gap-data-study"
+  },
+  {
+   "dato": "Trabajadores con seguro de vida de empleador (LIMRA 2025)",
+   "valor": 55,
+   "unidad": "%",
+   "fuente": "https://localnews8.com/stacker-financial-protection/2026/07/21/millions-rely-on-employer-sponsored-life-insurance-data-shows-it-might-not-be-enough/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Patrones aproximados mientras tu hijo crece de 0 a 18 años, con 4.2 años por trabajo",
+   "expresion": "round(18/4.2,2)",
+   "resultado": 4.29
+  },
+  {
+   "descripcion": "Mismo cálculo con 3.9 años por trabajo (dato de 2026)",
+   "expresion": "round(18/3.9,2)",
+   "resultado": 4.62
+  },
+  {
+   "descripcion": "Cuántos cambios de trabajo caben en 18 años con 4.2 años por trabajo (cambios = patrones menos 1, aprox.)",
+   "expresion": "round(18/4.2-1,2)",
+   "resultado": 3.29
+  },
+  {
+   "descripcion": "Diferencia de acceso al seguro en el trabajo entre empresa grande y chica, en puntos porcentuales",
+   "expresion": "87-39",
+   "resultado": 48
+  }
+ ],
+ "consejo": "No dependas del seguro del trabajo como tu base. Si lo tienes, tómalo como un extra. Aparte, abre un seguro de vida a tu nombre (IUL) que no dependa de ningún patrón y siga igual cuando cambies de trabajo. Ponle beneficiario a tu familia. Si hoy tienes seguro de grupo, revisa en tu papelería de beneficios si tiene conversión o portabilidad y cuántos días tienes para pedirla.",
+ "que_no_decir": [
+  "No decir que el seguro del patrón es malo o que no sirve: es un buen extra mientras sigues en ese trabajo.",
+  "No decir que todos los seguros de grupo se pierden al instante: muchos tienen conversión o portabilidad, con plazo corto.",
+  "No decir que vas a tener exactamente 4 patrones: es una mediana, no un pronóstico.",
+  "No repetir las cifras de otros videos: el faltante de $450,000, los 31 días como gancho principal, ni los 8 patrones en 30 años.",
+  "No dar cifras de lo que se junta en el IUL ni proyecciones; solo decir que crece hasta 10% al año con piso cero.",
+  "No presentar el 39% y el 87% como cifras oficiales del gobierno: vienen de una fuente secundaria.",
+  "No prometer que te aprueban sin examen: el precio y la aprobación dependen de tu edad y tu salud."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "Un seguro de vida tuyo se va contigo de trabajo en trabajo. El del patrón, no.",
+ "gancho_pedido": "Un seguro de vida tuyo se va contigo de trabajo en trabajo. El del patrón, no.",
+ "ganchos_recientes": [
+  "Aunque el tratamiento de cáncer salga bien, / tu cuerpo no vuelve al trabajo en semanas. / Y hay una pregunta para tu patrón / que decide si la ley te protege.",
+  "Trabajaste 30 años de verdad, / y el Seguro Social te anota ceros. / Al final te digo el sitio exacto / donde ves tus ceros, año por año.",
+  "Dices «estoy joven y sano», / y crees que el seguro puede esperar. / Pues hoy es cuando sale más barato. / Al final te digo la frase exacta",
+  "Después de un infarto, / el doctor te prohíbe cargar peso. / ¿Y tu trabajo? / Un bulto de shingles pesa hasta 80 libras.",
+  "Cobrar a los 62 parece agarrar lo tuyo. / Pero te deja un cheque más chico / para siempre, aunque cumplas 67. / Al final te digo cuántos meses",
+  "Ese seguro que firmaste con tu troca / lo pagas tú, pero si faltas cobra el banco. / Y tu familia no ve ni un dólar. / Al final te digo el renglón del contrato",
+  "El que se sube a un techo / no vuelve igual después de un derrame. / Y hay una pregunta que casi nadie hace / antes de firmar un seguro.",
+  "A los 62 tu cuerpo ya no quiere techo, / pero el Seguro Social completo llega a los 67. / En medio hay cinco años sin cheque. / Y nadie te dice quién los paga."
+ ]
+}

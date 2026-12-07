@@ -1,0 +1,171 @@
+{
+ "ficha": {
+  "titulo": "Los cinco años sin cheque completo",
+  "angulo": "Tú planeas retirarte a los 67, pero 4 de cada 10 jubilados salieron del trabajo antes de lo planeado, y 3 de cada 10 de ellos fue por salud. Los 5 años de hueco los pagas tú.",
+  "explicacion": "El Seguro Social completo llega a los 67, pero el cuerpo de quien trabaja en el techo o la obra muchas veces avisa antes. Según la encuesta de EBRI de 2025, 40% de los jubilados dejó de trabajar antes de lo que pensaba, y 31% de ellos lo hizo por un problema de salud o una discapacidad. Eso deja 5 años (de los 62 a los 67) en los que tu casa sigue gastando y el cheque completo todavía no llega. Si esos 5 años cuestan $2,500 al mes, son $150,000. Ejemplo con el 10% máximo del IUL: si empiezas a los 35 con $400 al mes, hasta los 62 podrías juntar unos $639,408, que cubre ese hueco más de 4 veces. El 10% es el máximo de un buen año, no una promesa, y el piso es cero.",
+  "datos": [
+   {
+    "dato": "Jubilados que dejaron de trabajar antes de lo que planeaban (EBRI/Greenwald, Retirement Confidence Survey 2025)",
+    "valor": 40,
+    "unidad": "%",
+    "fuente": "https://www.ebri.org/docs/default-source/rcs/2025-rcs/rcs_25-fs-2.pdf?sfvrsn=f3e3042f_2"
+   },
+   {
+    "dato": "De los que se retiraron antes de lo planeado, los que lo hicieron por un problema de salud o discapacidad (RCS 2025)",
+    "valor": 31,
+    "unidad": "%",
+    "fuente": "https://www.ebri.org/docs/default-source/rcs/2025-rcs/rcs_25-fs-2.pdf?sfvrsn=f3e3042f_2"
+   },
+   {
+    "dato": "Jubilados que dijeron haberse retirado antes de los 60 años (RCS 2025), frente a solo 11% de los trabajadores que planean hacerlo (cifra de RCS 2023)",
+    "valor": 27,
+    "unidad": "%",
+    "fuente": "https://www.ebri.org/docs/default-source/rcs/2025-rcs/rcs_25-fs-2.pdf?sfvrsn=f3e3042f_2"
+   },
+   {
+    "dato": "Gasto mensual de ejemplo para la casa en el hueco (supuesto del video, no es dato de una fuente)",
+    "valor": 2500,
+    "unidad": "$",
+    "fuente": "https://www.ebri.org/docs/default-source/rcs/2025-rcs/rcs_25-fs-2.pdf?sfvrsn=f3e3042f_2"
+   },
+   {
+    "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+    "valor": 10,
+    "unidad": "%",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   },
+   {
+    "dato": "Piso del IUL: no pierde por la caída del mercado",
+    "valor": 0,
+    "unidad": "%",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   },
+   {
+    "dato": "Retiro: 'podrías llegar hasta medio millón'",
+    "valor": 500000,
+    "unidad": "$",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   }
+  ],
+  "calculos": [
+   {
+    "descripcion": "Costo de 5 años (60 meses) de gastos de la casa a $2,500 al mes, de los 62 a los 67",
+    "expresion": "2500*60",
+    "resultado": 150000
+   },
+   {
+    "descripcion": "Lo que aportas de tu bolsa: $400 al mes ($4,800 al año) durante 27 años, de los 35 a los 62",
+    "expresion": "4800*27",
+    "resultado": 129600
+   },
+   {
+    "descripcion": "Proyección al 10% anual máximo: $4,800 al inicio de cada año por 27 años (de los 35 a los 62)",
+    "expresion": "round(4800*((1.1**27-1)/0.1)*1.1,2)",
+    "resultado": 639407.69
+   },
+   {
+    "descripcion": "Parte de esa proyección que sería interés (proyección menos lo aportado)",
+    "expresion": "round(4800*((1.1**27-1)/0.1)*1.1-4800*27,2)",
+    "resultado": 509807.69
+   },
+   {
+    "descripcion": "Cuántas veces cubre el hueco de 5 años la proyección",
+    "expresion": "round(4800*((1.1**27-1)/0.1)*1.1/150000,2)",
+    "resultado": 4.26
+   },
+   {
+    "descripcion": "Sobrante después de pagar los 5 años de hueco",
+    "expresion": "round(4800*((1.1**27-1)/0.1)*1.1-150000,2)",
+    "resultado": 489407.69
+   }
+  ],
+  "consejo": "Calcula cuánto gasta tu casa al mes y multiplícalo por 60: ese es tu hueco de los 62 a los 67. Pregunta a un agente con licencia cuánto aporte mensual de un IUL te ayudaría a cubrirlo. Mientras más joven empieces, más fácil es. Pide que te muestren una proyección con un año malo (0%) incluido, no solo con el 10%.",
+  "que_no_decir": [
+   "No prometas que el IUL da 10% todos los años: es el máximo de un año bueno, y un año malo vale 0%.",
+   "No digas que $639,408 es una cifra garantizada: es una proyección ilustrativa con el 10% todos los años.",
+   "No digas que el Seguro Social a los 62 paga un porcentaje exacto ni que esa edad es obligatoria: ya se habló de eso en otros videos.",
+   "No presentes los $2,500 al mes como dato oficial: es un ejemplo, cada casa es distinta.",
+   "No digas que el 40% de jubilados se retiró por salud: 40% se retiró antes de lo planeado, y 31% de esos lo hizo por salud o discapacidad.",
+   "No des el IUL como inversión ni como sustituto de un fondo de emergencia, y no prometas impuestos o retiros sin condiciones.",
+   "No uses cifras ya publicadas de otros videos: 70% a los 62, $1,537, 5 meses de espera ni 40% de reemplazo."
+  ],
+  "con_iul": true,
+  "beneficio_iul": "ahorro para el retiro",
+  "cta_iul": "biografia",
+  "idea": "Cinco años entre que el cuerpo dice basta y el cheque completo llega. ¿Con qué los cubres?",
+  "gancho_pedido": "Cinco años entre que el cuerpo dice basta y el cheque completo llega. ¿Con qué los cubres?",
+  "ganchos_recientes": [
+   "Dices «estoy joven y sano», / y crees que el seguro puede esperar. / Pues hoy es cuando sale más barato. / Al final te digo la frase exacta",
+   "Después de un infarto, / el doctor te prohíbe cargar peso. / ¿Y tu trabajo? / Un bulto de shingles pesa hasta 80 libras.",
+   "Cobrar a los 62 parece agarrar lo tuyo. / Pero te deja un cheque más chico / para siempre, aunque cumplas 67. / Al final te digo cuántos meses",
+   "Ese seguro que firmaste con tu troca / lo pagas tú, pero si faltas cobra el banco. / Y tu familia no ve ni un dólar. / Al final te digo el renglón del contrato",
+   "El que se sube a un techo / no vuelve igual después de un derrame. / Y hay una pregunta que casi nadie hace / antes de firmar un seguro.",
+   "A los 62 tu cuerpo ya no quiere techo, / pero el Seguro Social completo llega a los 67. / En medio hay cinco años sin cheque. / Y nadie te dice quién los paga.",
+   "Un seguro de vida tuyo / se va contigo de trabajo en trabajo. / El del patrón, no. / Al final te digo las dos palabras",
+   "Unas rodillas operadas / son meses sin subir una escalera. / Y hay algo que debes preguntar / antes de operarte. Y no es al doctor."
+  ]
+ },
+ "video": {
+  "ganchos": [
+   "Si planeas retirarte a los [67|sesenta y siete], / estás contando con cinco años que tu cuerpo quizá no te da. / Al final te digo el número que sí debes calcular.",
+   "Trabajar hasta los [67|sesenta y siete] / es el plan que más le falla al que trabaja con el cuerpo. / Al final te digo la cuenta que casi nadie hace.",
+   "Tu cuerpo no espera al Seguro Social completo. / Y a la espera nadie le pone dueño, / hasta que te toca pagarla a ti.",
+   "Dos roofers planean retirarse a los [67|sesenta y siete]. / A uno el cuerpo le avisa a los [62|sesenta y dos], al otro no. / Al final te digo quién paga esa diferencia.",
+   "Entre que tu cuerpo dice basta / y llega el cheque completo, pasan cinco años. / Al final te digo cuánto cuestan en tu casa.",
+   "Cinco años entre que tu cuerpo dice basta / y llega tu cheque completo. / ¿Con qué los cubres? / Al final te digo el número por el que multiplicas los gastos de tu casa.",
+   "Hay cinco años de gastos de tu casa / que nadie te avisó que pagas tú. / Al final te digo el número para calcularlos.",
+   "Nunca digas en tu casa «me retiro a los [67|sesenta y siete]» / sin hacer antes esta cuenta. / Al final te digo por cuánto se multiplica."
+  ],
+  "gancho_elegido": "Cinco años entre que tu cuerpo dice basta / y llega tu cheque completo. / ¿Con qué los cubres? — Frena el scroll porque habla de lo que el roofer o el obrero ya siente en la espalda y las rodillas. Termina en una pregunta que duele, y el open loop promete un número concreto que no se puede adivinar.",
+  "titulo": "Los cinco años sin cheque completo",
+  "lineas": [
+   "Cinco años entre que tu *cuerpo* dice basta",
+   "y llega tu *cheque completo*.",
+   "¿Con qué los cubres?",
+   "Al final te digo el *número*",
+   "por el que *multiplicas* los gastos de tu casa.",
+   "Se llama el *hueco* de cinco años.",
+   "Tú planeas esperar tu *Seguro Social* completo.",
+   "Pero [40%|cuarenta por ciento] de los jubilados",
+   "dejó de trabajar *antes* de lo planeado.",
+   "Y si vives del *techo* o la obra,",
+   "el *cuerpo* te avisa primero.",
+   "Pero aquí viene lo que *nadie* te dice:",
+   "de esos, [31%|treinta y uno por ciento]",
+   "se fue por un problema de *salud*.",
+   "En esos cinco años, aquí en Estados Unidos,",
+   "tu casa sigue gastando",
+   "y el *Seguro Social* completo no llega.",
+   "Si tu casa gasta [$2,500|dos mil quinientos dólares] al mes,",
+   "son [$150,000|ciento cincuenta mil dólares] en esos cinco años.",
+   "Son renta, biles y comida *sin cheque*.",
+   "Por eso hay quien guarda *aparte* desde joven.",
+   "Una opción es el [IUL|a yu el],",
+   "un *seguro de vida indexado*.",
+   "Es tuyo, y tu dinero puede crecer",
+   "*hasta un* [10%|diez por ciento] al año.",
+   "Si el mercado cae, *no pierdes* por esa caída.",
+   "Tiene *piso cero*.",
+   "Si empiezas *joven* y aportas",
+   "[$400|cuatrocientos dólares] al mes,",
+   "durante [27|veintisiete] años, podrías llegar",
+   "a unos [$639,000|seiscientos treinta y nueve mil].",
+   "Eso cubre ese *hueco* más de cuatro veces.",
+   "Ahora sí, el *número* que te dije:",
+   "multiplica lo que gasta tu casa",
+   "por sesenta *meses*.",
+   "Ese resultado es tu *hueco* de cinco años.",
+   "Si quieres aplicar a un [IUL|a yu el],",
+   "te dejo el *link* en mi biografía.",
+   "Un *asesor certificado* ve tu caso a detalle",
+   "y busca la mejor *opción* para tu familia.",
+   "*Sígueme* para más videos de finanzas,",
+   "y compártelo con quien trabaja con su *cuerpo*."
+  ],
+  "escenas_json": "[{\"tipo\":\"lienzo\",\"desde\":[0],\"capitulo\":\"el hueco\",\"contador\":\"faltan |5 años\",\"elementos\":[{\"que\":\"persona\",\"x\":22,\"y\":92,\"tam\":34,\"cara\":\"preocupado\",\"gorro\":\"casco\",\"etiqueta\":\"TÚ\"},{\"que\":\"objeto\",\"objeto\":\"calendario\",\"x\":80,\"y\":36,\"tam\":22,\"etiqueta\":\"CINCO AÑOS\",\"en\":[0,\"Cinco\"]},{\"que\":\"objeto\",\"objeto\":\"billete\",\"x\":80,\"y\":74,\"tam\":18,\"etiqueta\":\"CHEQUE\",\"en\":[1,\"cheque\"]},{\"que\":\"globo\",\"texto\":\"¿Con qué los cubro?\",\"piensa\":true,\"cola\":1,\"x\":26,\"y\":13,\"en\":[2,\"qué\"]}]},{\"tipo\":\"lienzo\",\"desde\":[3],\"capitulo\":\"el número\",\"contador\":\"el número |× ?\",\"entrada\":\"corte\",\"elementos\":[{\"que\":\"texto\",\"texto\":\"¿Por cuál número?\",\"x\":50,\"y\":18,\"tam\":6,\"color\":\"principal\"},{\"que\":\"cifra\",\"texto\":\"× ?\",\"x\":72,\"y\":62,\"tam\":12,\"color\":\"principal\",\"en\":[4,\"multiplicas\"]},{\"que\":\"objeto\",\"objeto\":\"casa\",\"x\":28,\"y\":62,\"tam\":28,\"etiqueta\":\"TUS GASTOS\",\"en\":[4,\"gastos\"]}]},{\"tipo\":\"tablero\",\"desde\":[5],\"capitulo\":\"la trampa\",\"filas\":[\"HUECO\",\"RETIRO\"],\"en\":[5,\"hueco\"],\"entrada\":\"destello\"},{\"tipo\":\"lienzo\",\"desde\":[6],\"capitulo\":\"tu plan\",\"contador\":\"tu plan |esperar\",\"entrada\":\"ola\",\"elementos\":[{\"que\":\"persona\",\"x\":24,\"y\":92,\"tam\":34,\"cara\":\"feliz\",\"gorro\":\"casco\",\"etiqueta\":\"TÚ\",\"cambia\":{\"en\":[8,\"antes\"],\"cara\":\"preocupado\"}},{\"que\":\"globo\",\"texto\":\"Aguanto hasta el retiro\",\"piensa\":true,\"cola\":1,\"x\":24,\"y\":24,\"en\":[6,\"planeas\"]},{\"que\":\"cifra\",\"texto\":\"40%\",\"x\":72,\"y\":50,\"tam\":11,\"color\":\"principal\",\"etiqueta\":\"SE RETIRÓ ANTES\",\"en\":[7,\"40%\"]}]},{\"tipo\":\"lienzo\",\"desde\":[9],\"capitulo\":\"tu cuerpo\",\"contador\":\"el cuerpo |avisa\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"objeto\",\"objeto\":\"casa\",\"x\":22,\"y\":28,\"tam\":26,\"etiqueta\":\"EL TECHO\"},{\"que\":\"persona\",\"x\":76,\"y\":92,\"tam\":34,\"cara\":\"neutro\",\"gorro\":\"casco\",\"etiqueta\":\"TÚ\",\"en\":[9,\"vives\"],\"cambia\":{\"en\":[10,\"avisa\"],\"cara\":\"sorprendido\"}},{\"que\":\"globo\",\"texto\":\"¡Ay, mi espalda!\",\"piensa\":false,\"cola\":-1,\"x\":76,\"y\":24,\"en\":[10,\"cuerpo\"],\"sale\":[11,\"Pero\"]},{\"que\":\"cifra\",\"texto\":\"31%\",\"x\":42,\"y\":58,\"tam\":8,\"color\":\"principal\",\"etiqueta\":\"DE ESOS\",\"en\":[12,\"31%\"]}]},{\"tipo\":\"lienzo\",\"desde\":[13],\"capitulo\":\"sin cheque\",\"contador\":\"sin cheque |5 años\",\"entrada\":\"corte\",\"elementos\":[{\"que\":\"objeto\",\"objeto\":\"hospital\",\"x\":28,\"y\":32,\"tam\":26,\"etiqueta\":\"SALUD\"},{\"que\":\"objeto\",\"objeto\":\"calendario\",\"x\":72,\"y\":32,\"tam\":24,\"etiqueta\":\"CINCO AÑOS\",\"en\":[14,\"cinco\"]},{\"que\":\"persona\",\"x\":72,\"y\":92,\"tam\":30,\"cara\":\"preocupado\",\"gorro\":\"gorra\",\"etiqueta\":\"TÚ\",\"en\":[15,\"casa\"]},{\"id\":\"ch\",\"que\":\"objeto\",\"objeto\":\"billete\",\"x\":28,\"y\":72,\"tam\":20,\"etiqueta\":\"NO LLEGA\",\"en\":[16,\"Seguro\"]},{\"que\":\"tacha\",\"sobre\":\"ch\",\"en\":[16,\"llega\"]}]},{\"tipo\":\"lienzo\",\"desde\":[17],\"capitulo\":\"la cuenta\",\"contador\":\"hueco |$150,000\",\"entrada\":\"destello\",\"elementos\":[{\"que\":\"recibo\",\"x\":50,\"y\":8,\"tam\":82,\"titulo\":\"Gastos de tu casa\",\"en\":[17],\"renglones\":[{\"texto\":\"Cada mes\",\"valor\":\"$2,500\",\"en\":[17,\"2,500\"]},{\"texto\":\"Años sin cheque\",\"valor\":\"5\",\"en\":[18,\"cinco\"]}],\"marca\":{\"fila\":1,\"en\":[18,\"años\"],\"texto\":\"¡OJO!\"},\"total\":{\"texto\":\"El hueco\",\"valor\":\"$150,000\",\"en\":[18,\"150,000\"]}},{\"que\":\"persona\",\"x\":50,\"y\":95,\"tam\":22,\"cara\":\"preocupado\",\"gorro\":\"sombrero\",\"en\":[19,\"renta\"]}]},{\"tipo\":\"lienzo\",\"desde\":[20],\"capitulo\":\"guarda aparte\",\"contador\":\"ahorro |para el retiro\",\"entrada\":\"cuadritos\",\"elementos\":[{\"id\":\"p\",\"que\":\"persona\",\"x\":24,\"y\":92,\"tam\":34,\"cara\":\"feliz\",\"gorro\":\"gorra\",\"ropa\":2,\"etiqueta\":\"DESDE JOVEN\"},{\"id\":\"c\",\"que\":\"objeto\",\"objeto\":\"cartera\",\"x\":72,\"y\":55,\"tam\":28,\"etiqueta\":\"TU AHORRO\",\"en\":[20,\"aparte\"]},{\"que\":\"dinero\",\"de\":\"p\",\"a\":\"c\",\"en\":[20,\"aparte\"],\"hasta\":[21,\"IUL\"]},{\"que\":\"texto\",\"texto\":\"IUL\",\"x\":72,\"y\":22,\"tam\":8,\"color\":\"principal\",\"en\":[21,\"IUL\"]}]},{\"tipo\":\"lienzo\",\"desde\":[23],\"capitulo\":\"cómo crece\",\"contador\":\"crece |hasta 10%\",\"entrada\":\"ola\",\"elementos\":[{\"que\":\"grafica\",\"inicio\":100,\"final\":400,\"barras\":10,\"desdeTexto\":\"HOY\",\"hastaTexto\":\"AL RETIRO\",\"etiqueta\":\"PISO CERO\",\"hasta\":[26,\"cero\"],\"x\":50,\"y\":88},{\"que\":\"texto\",\"texto\":\"Hasta 10% al año\",\"x\":50,\"y\":14,\"tam\":5,\"color\":\"verde\",\"en\":[24,\"hasta\"]}]},{\"tipo\":\"lienzo\",\"desde\":[27],\"capitulo\":\"si empiezas\",\"contador\":\"aportas |$400 al mes\",\"entrada\":\"corte\",\"elementos\":[{\"que\":\"persona\",\"x\":22,\"y\":92,\"tam\":32,\"cara\":\"feliz\",\"gorro\":\"casco\",\"etiqueta\":\"TÚ, JOVEN\",\"cambia\":{\"en\":[30,\"639,000\"],\"cara\":\"sorprendido\"}},{\"que\":\"texto\",\"texto\":\"$400 al mes\",\"x\":30,\"y\":20,\"tam\":5,\"color\":\"principal\",\"en\":[28,\"400\"]},{\"que\":\"torre\",\"x\":76,\"y\":95,\"tam\":55,\"valor\":639000,\"max\":639000,\"prefijo\":\"$\",\"etiqueta\":\"AL RETIRO\",\"en\":[29,\"podrías\"],\"hasta\":[30,\"639,000\"]}]},{\"tipo\":\"oscura\",\"desde\":[31],\"capitulo\":\"el premio\",\"contador\":\"cubre |4 veces\",\"entrada\":\"destello\",\"cifra\":{\"texto\":\"4 VECES\",\"etiqueta\":\"tu hueco cubierto\",\"en\":[31,\"cubre\"]},\"cae\":{\"objeto\":\"familia\",\"letrero\":\"CUBIERTO\",\"en\":[31,\"veces\"]}},{\"tipo\":\"lienzo\",\"desde\":[32],\"capitulo\":\"la cuenta\",\"contador\":\"gasto |× 60 meses\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"objeto\",\"objeto\":\"casa\",\"x\":50,\"y\":22,\"tam\":24,\"etiqueta\":\"LO QUE GASTA\"},{\"que\":\"cifra\",\"texto\":\"× 60\",\"x\":50,\"y\":56,\"tam\":12,\"color\":\"principal\",\"etiqueta\":\"MESES\",\"en\":[34,\"sesenta\"]},{\"que\":\"check\",\"x\":50,\"y\":88,\"en\":[35,\"hueco\"]}]},{\"tipo\":\"lienzo\",\"desde\":[36],\"capitulo\":\"da el paso\",\"contador\":\"último |paso\",\"entrada\":\"destello\",\"elementos\":[{\"id\":\"cel\",\"que\":\"celular\",\"modo\":\"mensaje\",\"texto\":\"Aquí va el link\",\"x\":28,\"y\":50},{\"id\":\"lk\",\"que\":\"texto\",\"texto\":\"LINK\",\"x\":72,\"y\":26,\"tam\":8,\"color\":\"principal\",\"en\":[37,\"link\"]},{\"que\":\"flecha\",\"de\":\"cel\",\"a\":\"lk\",\"en\":[37,\"link\"]},{\"que\":\"objeto\",\"objeto\":\"familia\",\"x\":72,\"y\":72,\"tam\":28,\"en\":[39,\"familia\"]}]},{\"tipo\":\"cierre\",\"desde\":[40],\"capitulo\":\"síguenos\",\"contador\":\"finanzas |familiares\",\"entrada\":\"ola\",\"nombre\":\"Finanzas Familiares\",\"sub\":\"dinero claro para tu familia\",\"seguir\":[40,\"Sígueme\"],\"compartir\":[41,\"compártelo\"]}]",
+  "aviso": "Ejemplo: gastos de la casa de $2,500 al mes durante 5 años, y aportes de $400 al mes durante 27 años con crecimiento de hasta 10% al año. Contenido educativo, no es asesoría financiera."
+ },
+ "errores": [
+  "línea 28: la cifra $400 no sale de la ficha del tema (datos o cálculos)"
+ ]
+}

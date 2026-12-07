@@ -1,0 +1,53 @@
+# FF-175 · Finanzas Familiares · EST-01 · Los cinco años que nadie te paga
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Edad de retiro completo para nacidos en 1960 o después = 67 años · https://www.moneycrashers.com/social-security-full-retirement-age
+# Fuente: Porcentaje del cheque completo que se paga por vida si cobras a los 62 = 70 % · https://www.moneycrashers.com/social-security-full-retirement-age
+# Fuente: Recorte de por vida al cobrar a los 62 (60 meses antes de los 67) = 30 % · https://www.cbsnews.com/news/how-much-the-average-social-security-recipient-earns-monthly-2025-how-to-boost-it/
+# Fuente: Cheque promedio mensual de jubilado en 2025 = 1976 $ · https://www.cbsnews.com/news/how-much-the-average-social-security-recipient-earns-monthly-2025-how-to-boost-it/
+# Fuente: Ejemplo ilustrativo: cheque completo a los 67 (supuesto del ejemplo) = 2000 $ · https://www.moneycrashers.com/social-security-full-retirement-age
+# Fuente: Meses entre los 62 y los 67 = 60 meses · https://www.moneycrashers.com/social-security-full-retirement-age
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+¿Con qué vas a pagar *cinco años*
+entre que tu cuerpo dice *basta*
+y llega el *cheque completo*?
+Al final te digo el *número exacto*
+que necesitas juntar para cubrirlos.
+Se llama el *hueco de cinco años*.
+En Estados Unidos, el *cheque completo*
+llega a los [67|sesenta y siete].
+Pero a veces el cuerpo no te deja *escoger*.
+Si cobras a los [62|sesenta y dos],
+te pagan solo [70%|setenta por ciento] *de por vida*.
+Y si esperas a los [67|sesenta y siete],
+son [60|sesenta] meses *sin cheque*.
+Y aquí viene lo que nadie te dice:
+en los dos casos, tú *llenas el hueco*
+con tus propios *ahorros*.
+Digamos que tu cheque completo es [$2,000|dos mil dólares].
+A los [62|sesenta y dos] te llegan [$1,400|mil cuatrocientos dólares].
+Son [$600|seiscientos dólares] menos cada *mes*,
+o [$7,200|siete mil doscientos dólares] menos al *año*.
+Ahora sí, el *número exacto*:
+cubrir [60|sesenta] meses con [$2,000|dos mil dólares] al mes
+son [$120,000|ciento veinte mil dólares] de *tu bolsillo*.
+Eso se junta con un ahorro *aparte*,
+que crezca con *interés compuesto*.
+Una opción es un [IUL|a yu el],
+un *seguro de vida indexado*.
+Es tuyo, no depende de tu *patrón*.
+Tu dinero puede crecer *hasta un* [10%|diez por ciento] al año,
+y si el mercado cae, *no pierdes*.
+Tiene *piso cero*.
+Si empiezas a los [30|treinta] y ahorras cada año,
+a los [60|sesenta] podrías llegar a unos
+[$651,000|seiscientos cincuenta y un mil dólares] para tu *retiro*.
+Depende de cuándo *empieces*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien sueña con *retirarse temprano*.

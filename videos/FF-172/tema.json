@@ -1,0 +1,137 @@
+{
+ "titulo": "Los 5 años entre 62 y 67",
+ "angulo": "El Seguro Social completo no te espera a ti: tu cuerpo marca los 62, el papel marca los 67, y esos 60 meses en medio los tienes que pagar tú.",
+ "explicacion": "La edad para el Seguro Social completo es 67 si naciste en 1960 o después. Si el cuerpo ya no aguanta el techo a los 62, hay 60 meses entre una fecha y otra. Si cobras a los 62, el cheque baja 30% para siempre. Si esperas, te quedas cinco años sin ingreso. La salida práctica es tener ahorro propio que cubra esos 5 años. Ejemplo hipotético: $250 al mes desde los 35 hasta los 62, en un IUL al máximo de 10% anual (un buen año, no garantizado; un año malo vale 0%, sin pérdida), puede llegar a unos $399,630 a los 62.",
+ "datos": [
+  {
+   "dato": "Edad para el Seguro Social completo si naciste en 1960 o después",
+   "valor": 67,
+   "unidad": "años",
+   "fuente": "https://www.ssa.gov/oact/quickcalc/early_late.html"
+  },
+  {
+   "dato": "Recorte máximo en el cheque si cobras a los 62 (nacido en 1960 o después)",
+   "valor": 30,
+   "unidad": "%",
+   "fuente": "https://www.ssa.gov/oact/quickcalc/early_late.html"
+  },
+  {
+   "dato": "Reducción por cada mes antes de la edad completa (5/9 de 1%), hasta 36 meses",
+   "valor": 0.556,
+   "unidad": "%",
+   "fuente": "https://www.law.cornell.edu/cfr/text/20/404.410"
+  },
+  {
+   "dato": "Porcentaje de trabajadores de construcción de 55 años o más en 2020",
+   "valor": 22.7,
+   "unidad": "%",
+   "fuente": "https://www.bls.gov/spotlight/2022/the-construction-industry-labor-force-2003-to-2020/home.htm"
+  },
+  {
+   "dato": "Porcentaje de trabajadores de construcción de 55 años o más en 2003",
+   "valor": 11.5,
+   "unidad": "%",
+   "fuente": "https://www.bls.gov/spotlight/2022/the-construction-industry-labor-force-2003-to-2020/home.htm"
+  },
+  {
+   "dato": "Edad promedio del trabajador de construcción en el estudio (no será elegible para el beneficio completo hasta los 67)",
+   "valor": 42.6,
+   "unidad": "años",
+   "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6862229/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Meses entre los 62 y los 67",
+   "expresion": "(67-62)*12",
+   "resultado": 60
+  },
+  {
+   "descripcion": "Recorte por los primeros 36 meses (5/9 de 1% por mes), en %",
+   "expresion": "round(36*5/9,2)",
+   "resultado": 20.0
+  },
+  {
+   "descripcion": "Recorte por los otros 24 meses (5/12 de 1% por mes), en %",
+   "expresion": "round(24*5/12,2)",
+   "resultado": 10.0
+  },
+  {
+   "descripcion": "Ejemplo hipotético: cheque completo de $2,000 al mes, cobrado a los 62 queda en",
+   "expresion": "round(2000*0.70,2)",
+   "resultado": 1400.0
+  },
+  {
+   "descripcion": "Dólares que pierdes cada mes con ese cheque de ejemplo",
+   "expresion": "round(2000*0.30,2)",
+   "resultado": 600.0
+  },
+  {
+   "descripcion": "Hueco de ingreso de 5 años si necesitas $2,000 al mes (ejemplo hipotético)",
+   "expresion": "round(2000*60,2)",
+   "resultado": 120000.0
+  },
+  {
+   "descripcion": "Total aportado: $3,000 al año ($250 al mes) de los 35 a los 62, 27 aportes",
+   "expresion": "round(3000*27,2)",
+   "resultado": 81000.0
+  },
+  {
+   "descripcion": "Proyección a los 62 con 10% anual, aporte al inicio de cada año, interés anual (máximo de un buen año, no garantizado)",
+   "expresion": "round(3000*((1.1)**27-1)/0.1*1.1,2)",
+   "resultado": 399629.81
+  },
+  {
+   "descripcion": "Ganancia por interés sobre lo aportado",
+   "expresion": "round(3000*((1.1)**27-1)/0.1*1.1-81000,2)",
+   "resultado": 318629.81
+  },
+  {
+   "descripcion": "Lo que queda de la proyección después de cubrir el hueco de 5 años (sin contar el interés que seguiría ganando)",
+   "expresion": "round(3000*((1.1)**27-1)/0.1*1.1-120000,2)",
+   "resultado": 279629.81
+  }
+ ],
+ "consejo": "No dejes que el Seguro Social decida tu fecha. Entra a ssa.gov/myaccount, mira tu cheque estimado a los 62 y a los 67, y calcula cuánto necesitas al mes para los 60 meses en medio. Empieza un ahorro propio, aunque sea $250 al mes, que se pueda usar en ese puente. Un IUL es una opción para ese ahorro: crece hasta 10% en un buen año y con piso cero. Pide a un agente con licencia que te muestre el cuadro real de tu póliza.",
+ "que_no_decir": [
+  "No prometas que el IUL da 10% cada año: es el máximo de un buen año, no una tasa fija, y el promedio real queda por debajo.",
+  "No digas que los $399,630 están garantizados: es una proyección ilustrativa con el máximo.",
+  "No digas que cobrar a los 62 siempre es un error: depende de la salud y de la necesidad de cada quien.",
+  "No digas que el cheque de $2,000 o el gasto de $2,000 al mes son cifras oficiales: son ejemplos.",
+  "No repitas el 70% a los 62 como gancho central ni el cheque que no se corrige a los 67, porque ya están en FF-052 y FF-169.",
+  "No uses la palabra gratis ni garantizado para el IUL, y no lo compares como si fuera una cuenta de retiro: es un seguro de vida."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "A los 62 el cuerpo ya no quiere techo, y el Seguro Social completo llega a los 67.",
+ "gancho_pedido": "A los 62 el cuerpo ya no quiere techo, y el Seguro Social completo llega a los 67.",
+ "ganchos_recientes": [
+  "Cuando se acaba tu seguro temporal, / renovar no es seguir con lo mismo. / Es pagar 5 veces más. / Hay una palabra en tu póliza",
+  "Aunque el tratamiento de cáncer salga bien, / tu cuerpo no vuelve al trabajo en semanas. / Y hay una pregunta para tu patrón / que decide si la ley te protege.",
+  "Trabajaste 30 años de verdad, / y el Seguro Social te anota ceros. / Al final te digo el sitio exacto / donde ves tus ceros, año por año.",
+  "Dices «estoy joven y sano», / y crees que el seguro puede esperar. / Pues hoy es cuando sale más barato. / Al final te digo la frase exacta",
+  "Después de un infarto, / el doctor te prohíbe cargar peso. / ¿Y tu trabajo? / Un bulto de shingles pesa hasta 80 libras.",
+  "Cobrar a los 62 parece agarrar lo tuyo. / Pero te deja un cheque más chico / para siempre, aunque cumplas 67. / Al final te digo cuántos meses",
+  "Ese seguro que firmaste con tu troca / lo pagas tú, pero si faltas cobra el banco. / Y tu familia no ve ni un dólar. / Al final te digo el renglón del contrato",
+  "El que se sube a un techo / no vuelve igual después de un derrame. / Y hay una pregunta que casi nadie hace / antes de firmar un seguro."
+ ]
+}

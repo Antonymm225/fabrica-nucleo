@@ -1,0 +1,83 @@
+{
+ "titulo": "Rodillas operadas, escalera parada",
+ "angulo": "Operarte la rodilla no es una semana de descanso: el promedio para volver a trabajar después de una prótesis de rodilla es de 8 a 12 semanas, y en trabajos de fuerza el regreso al oficio completo es más lento.",
+ "explicacion": "Una cirugía de rodilla no es como una cita al doctor. El promedio reportado para volver a trabajar después de una prótesis de rodilla va de 8 a 12 semanas, y en otros estudios llegó a casi 14. Para alguien que sube escaleras y techos todo el día, esas semanas son meses sin cheque completo. La renta, la troca y la comida siguen llegando igual. La cirugía es el plan del doctor, y el plan de tu casa es otra cosa.",
+ "datos": [
+  {
+   "dato": "Mínimo del promedio de semanas para volver a trabajar después de prótesis de rodilla (revisión sistemática)",
+   "valor": 8,
+   "unidad": "semanas",
+   "fuente": "https://www.researchgate.net/publication/258856815_SAT0320_Return_to_Work_After_Total_Knee_and_Hip_Arthroplasty_a_Systematic_Review"
+  },
+  {
+   "dato": "Máximo del promedio de semanas para volver a trabajar después de prótesis de rodilla (revisión sistemática)",
+   "valor": 12,
+   "unidad": "semanas",
+   "fuente": "https://www.researchgate.net/publication/258856815_SAT0320_Return_to_Work_After_Total_Knee_and_Hip_Arthroplasty_a_Systematic_Review"
+  },
+  {
+   "dato": "Promedio más largo de regreso al trabajo reportado en la revisión (cadera y rodilla)",
+   "valor": 13.9,
+   "unidad": "semanas",
+   "fuente": "https://www.researchgate.net/publication/258856815_SAT0320_Return_to_Work_After_Total_Knee_and_Hip_Arthroplasty_a_Systematic_Review"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "8 semanas convertidas a meses (4.33 semanas por mes)",
+   "expresion": "round(8/4.33,2)",
+   "resultado": 1.85
+  },
+  {
+   "descripcion": "12 semanas convertidas a meses",
+   "expresion": "round(12/4.33,2)",
+   "resultado": 2.77
+  },
+  {
+   "descripcion": "13.9 semanas convertidas a meses",
+   "expresion": "round(13.9/4.33,2)",
+   "resultado": 3.21
+  },
+  {
+   "descripcion": "Ejemplo ilustrativo (supuesto, no dato): sueldo de $1,200 a la semana por 12 semanas sin cobrar",
+   "expresion": "1200*12",
+   "resultado": 14400
+  }
+ ],
+ "consejo": "Antes de programar una cirugía de rodilla, pregunta al doctor cuántas semanas sin cargar peso ni subir escaleras y calcula cuánto cuesta ese tiempo en tu casa. Con esa cuenta en mano, revisa qué dinero tendrías disponible mientras no trabajas. Ahí es donde entra el IUL: algunas pólizas dejan usar parte del beneficio en vida si una enfermedad crónica o crítica te deja sin poder trabajar, según lo defina la póliza. Pregunta a un agente con licencia qué condiciones cubre la tuya y cómo se activa.",
+ "que_no_decir": [
+  "No decir que el IUL cubre cualquier cirugía de rodilla: el beneficio en vida depende de enfermedad crónica, crítica o terminal según la póliza.",
+  "No prometer que el Seguro Social o la compensación del trabajo pagan por la cirugía.",
+  "No dar el sueldo de $1,200 a la semana como dato: es un ejemplo.",
+  "No usar la cifra de 18.6% en trabajos pesados hasta confirmar la fuente.",
+  "No dar tiempos de recuperación como garantía: cada caso es distinto y los marca el doctor.",
+  "No hacer promesas de cuánto crece o se junta en el IUL."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "Unas rodillas operadas son meses sin subir una escalera.",
+ "gancho_pedido": "Unas rodillas operadas son meses sin subir una escalera.",
+ "ganchos_recientes": [
+  "Trabajaste 30 años de verdad, / y el Seguro Social te anota ceros. / Al final te digo el sitio exacto / donde ves tus ceros, año por año.",
+  "Dices «estoy joven y sano», / y crees que el seguro puede esperar. / Pues hoy es cuando sale más barato. / Al final te digo la frase exacta",
+  "Después de un infarto, / el doctor te prohíbe cargar peso. / ¿Y tu trabajo? / Un bulto de shingles pesa hasta 80 libras.",
+  "Cobrar a los 62 parece agarrar lo tuyo. / Pero te deja un cheque más chico / para siempre, aunque cumplas 67. / Al final te digo cuántos meses",
+  "Ese seguro que firmaste con tu troca / lo pagas tú, pero si faltas cobra el banco. / Y tu familia no ve ni un dólar. / Al final te digo el renglón del contrato",
+  "El que se sube a un techo / no vuelve igual después de un derrame. / Y hay una pregunta que casi nadie hace / antes de firmar un seguro.",
+  "A los 62 tu cuerpo ya no quiere techo, / pero el Seguro Social completo llega a los 67. / En medio hay cinco años sin cheque. / Y nadie te dice quién los paga.",
+  "Un seguro de vida tuyo / se va contigo de trabajo en trabajo. / El del patrón, no. / Al final te digo las dos palabras"
+ ]
+}

@@ -1,0 +1,49 @@
+# FF-170 · Finanzas Familiares · EST-01 · El seguro del préstamo es del banco
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: En el seguro de crédito (credit life) el beneficiario es el prestamista y paga solo el saldo del préstamo, no a tu familia = 100 % del pago va al prestamista · https://www.westernsouthern.com/life-insurance/credit-life-insurance
+# Fuente: El seguro de crédito es estrictamente opcional: ninguna ley exige comprarlo = 0 leyes que lo exigen · https://www.broadridgeadvisor.com/KT/trns.aspx?xd=INMOD-LI-20&il=ff&xsl=content
+# Fuente: El seguro de protección de hipoteca (MPI) es un seguro temporal decreciente: el beneficio baja con el saldo del préstamo, pero la prima se mantiene igual, y el beneficiario es el prestamista = 1 beneficiario: el prestamista · https://www.policygenius.com/life-insurance/mortgage-protection-life-insurance/
+# Fuente: El modelo de regulación de la NAIC (reguladores de seguros de EE. UU.) considera razonable un seguro de crédito si se espera que pague en reclamos al menos 60% de lo que cobra en primas = 60 % mínimo de pérdida esperado · https://content.naic.org/sites/default/files/MO370.pdf
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Ese seguro que firmaste con tu *troca*
+lo pagas tú, pero si faltas *cobra el banco*.
+Y tu familia no ve *ni un dólar*.
+Al final te digo el *renglón* del contrato
+que dice a quién le pagan.
+Se llama *seguro de crédito*.
+Te lo ofrecen junto con el *préstamo*.
+Pero es *opcional*.
+En Estados Unidos, ninguna ley te obliga.
+Digamos un *préstamo* de troca
+a [60|sesenta] meses, con [9%|nueve por ciento] de *interés*.
+Pagas casi [$623|seiscientos veintitrés dólares] al mes.
+Y el vendedor te suma el *seguro*:
+la prima se mete *al préstamo*.
+Y esa prima también cobra *intereses*.
+Ahora pagas [$25|veinticinco dólares] más cada mes.
+Pero aquí viene lo que nadie te dice:
+el seguro se *encoge* mientras pagas.
+A la mitad del plazo solo cubre el *saldo*:
+unos [$16,700|dieciséis mil setecientos dólares] que todavía debes.
+Si faltas ese día, se lo pagan *al banco*.
+Tu familia recibe [$0|cero dólares].
+Y la renta de ese mes *sigue ahí*.
+Ahora sí, el renglón: *beneficiario*.
+Si ahí dice el banco,
+no lo firmes pensando que protege *a tu familia*.
+Antes de firmar, pregunta: ¿es *opcional*?
+¿Quién es el *beneficiario*?
+¿Está sumado al *préstamo*?
+Para proteger a tu familia, hay otra salida:
+un [IUL|a yu el], un *seguro de vida indexado*,
+donde tú nombras al *beneficiario*.
+Si faltas, el dinero llega a *tu casa*,
+y ellos deciden: la renta o los *biles*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien financia su *troca*.

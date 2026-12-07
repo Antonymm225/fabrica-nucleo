@@ -1,0 +1,46 @@
+# FF-169 · Finanzas Familiares · EST-01 · El recorte que no se devuelve
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Edad completa de retiro (FRA) para nacidos en 1960 o después = 67 años · https://www.ssa.gov/benefits/retirement/planner/agereduction.html
+# Fuente: Porcentaje del cheque completo que recibes si cobras a los 62 con FRA de 67 (recorte de 30%) = 70 % · https://www.ssa.gov/benefits/retirement/planner/agereduction.html
+# Fuente: Aumento por cada año que esperas después de la FRA, hasta los 70 = 8 % · https://www.ssa.gov/benefits/retirement/planner/delayret.html
+# Fuente: Cheque completo de ejemplo a los 67 (hipotético, no es promedio oficial) = 2000 $ · https://www.ssa.gov/benefits/retirement/planner/agereduction.html
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Cobrar a los [62|sesenta y dos] parece *agarrar lo tuyo*.
+Pero te deja un *cheque más chico*
+para siempre, aunque cumplas [67|sesenta y siete].
+Al final te digo cuántos *meses*
+tienes que esperar para que el *cheque grande* gane.
+Se llama el *recorte fijo*.
+Si naciste en [1960|mil novecientos sesenta] o después,
+tu edad completa de retiro es [67|sesenta y siete].
+Si cobras a los [62|sesenta y dos],
+te pagan solo el [70%|setenta por ciento].
+Digamos que tu *cheque completo* es [$2,000|dos mil dólares].
+A los [62|sesenta y dos] recibes [$1,400|mil cuatrocientos].
+Son [$600|seiscientos dólares] menos: casi *una renta* cada mes.
+Y lo peor: los ajustes por *costo de vida*
+se calculan sobre el cheque *ya recortado*.
+Son [$7,200|siete mil doscientos dólares] menos cada año.
+Ahora sí, los *meses* exactos:
+[140|ciento cuarenta] meses después de los [67|sesenta y siete],
+ahí el *cheque grande* te alcanza.
+Antes de decidir, mira tu cuenta del *Seguro Social*.
+Compara tu cheque a los [62|sesenta y dos], [67|sesenta y siete] y [70|setenta].
+Cobrar temprano debe ser *tu decisión*, no necesidad.
+Necesitas *ahorro propio* que crezca.
+Una opción: [IUL|a yu el], un *seguro de vida indexado*.
+Es tuyo y crece *hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierdes* por esa caída.
+Tiene *piso cero*.
+Si empiezas con tiempo y aportas [$66,000|sesenta y seis mil],
+a los [62|sesenta y dos] podrías llegar a unos [$235,000|doscientos treinta y cinco mil].
+Depende de cuánto aportas y *cuándo empiezas*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien piensa cobrar *temprano*.

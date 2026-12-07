@@ -1,0 +1,746 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: un sueldo de ejemplo y doce semanas sin cobrar. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 0,
+  "fondo": "cuadricula",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "el infarto",
+   "contador": "doctor |no cargar",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       1,
+       "prohíbe"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 72,
+     "y": 38,
+     "tam": 30,
+     "en": [
+      0,
+      "infarto"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "NO CARGAR",
+     "color": "rojo",
+     "x": 72,
+     "y": 38,
+     "en": [
+      1,
+      "cargar"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "el peso",
+   "contador": "un bulto |80 libras",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 72,
+     "y": 93,
+     "tam": 34,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       4,
+       "pregunta"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "cifra",
+     "texto": "80 libras",
+     "x": 28,
+     "y": 55,
+     "tam": 9,
+     "color": "principal",
+     "en": [
+      3,
+      "80"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué le pregunto a mi póliza?",
+     "piensa": true,
+     "cola": -1,
+     "x": 72,
+     "y": 22,
+     "en": [
+      5,
+      "póliza"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    6
+   ],
+   "capitulo": "el problema",
+   "filas": [
+    "SIN",
+    "CHEQUE"
+   ],
+   "en": [
+    6,
+    "cheque"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "la recuperación",
+   "contador": "hasta |4 meses",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "id": "doc",
+     "x": 16,
+     "y": 93,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "nada",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "EL DOCTOR",
+     "en": [
+      7,
+      "doctor"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "Ya puedes vivir, no cargar.",
+     "cola": -1,
+     "x": 24,
+     "y": 22,
+     "en": [
+      7,
+      "puedes"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 48,
+     "y": 93,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      8,
+      "cargar"
+     ],
+     "cambia": {
+      "en": [
+       9,
+       "meses"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 80,
+     "y": 50,
+     "tam": 28,
+     "etiqueta": "HASTA 4 MESES",
+     "en": [
+      9,
+      "meses"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    11
+   ],
+   "capitulo": "el permiso",
+   "contador": "permiso |sin sueldo",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 6,
+     "tam": 82,
+     "titulo": "Permiso FMLA",
+     "en": [
+      11
+     ],
+     "renglones": [
+      {
+       "texto": "Te guarda el puesto",
+       "valor": "12 sem",
+       "en": [
+        12,
+        "puesto"
+       ]
+      },
+      {
+       "texto": "Sueldo",
+       "valor": "$0",
+       "en": [
+        13,
+        "sueldo"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       13,
+       "sin"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "en": [
+      11,
+      "aquí"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    14
+   ],
+   "capitulo": "tu empresa",
+   "contador": "menos de |50",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "id": "emp",
+     "objeto": "tienda",
+     "x": 24,
+     "y": 36,
+     "tam": 30,
+     "etiqueta": "EMPRESA",
+     "en": [
+      14,
+      "cubre"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "menos de 50",
+     "x": 77,
+     "y": 20,
+     "tam": 4.5,
+     "color": "principal",
+     "en": [
+      14,
+      "menos"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "SIN PERMISO",
+     "color": "rojo",
+     "x": 24,
+     "y": 40,
+     "en": [
+      15,
+      "hay"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 72,
+     "y": 94,
+     "tam": 28,
+     "cara": "preocupado",
+     "gorro": "sombrero",
+     "etiqueta": "CONTRATO",
+     "en": [
+      15,
+      "cobras"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    16
+   ],
+   "capitulo": "sin cobrar",
+   "contador": [
+    {
+     "en": [
+      16
+     ],
+     "texto": "sin cheque |12 semanas"
+    },
+    {
+     "en": [
+      18
+     ],
+     "texto": "sin cobrar |$12,000"
+    }
+   ],
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "objeto",
+     "id": "car",
+     "objeto": "cartera",
+     "x": 50,
+     "y": 20,
+     "tam": 24,
+     "etiqueta": "TU CHEQUE",
+     "en": [
+      16,
+      "Con"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "car",
+     "en": [
+      17,
+      "cheque"
+     ]
+    },
+    {
+     "que": "cifra",
+     "contar": true,
+     "valor": 12000,
+     "prefijo": "$",
+     "x": 50,
+     "y": 52,
+     "tam": 11,
+     "color": "principal",
+     "etiqueta": "NO ENTRAN",
+     "en": [
+      18,
+      "12,000"
+     ],
+     "hasta": [
+      18,
+      "entran"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "en": [
+      17,
+      "semanas"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    19
+   ],
+   "capitulo": "seguro social",
+   "contador": "meses |12 contra 4",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "SEGURO SOCIAL",
+     "x": 50,
+     "y": 14,
+     "tam": 5,
+     "color": "principal",
+     "en": [
+      19,
+      "Seguro"
+     ]
+    },
+    {
+     "que": "torre",
+     "id": "t12",
+     "x": 28,
+     "y": 95,
+     "tam": 55,
+     "valor": 12,
+     "max": 12,
+     "etiqueta": "PIDE: 12 MESES",
+     "en": [
+      20,
+      "dure"
+     ],
+     "hasta": [
+      20,
+      "meses"
+     ]
+    },
+    {
+     "que": "torre",
+     "id": "t4",
+     "x": 72,
+     "y": 95,
+     "tam": 55,
+     "valor": 4,
+     "max": 12,
+     "color": "gris",
+     "etiqueta": "TÚ: 4 MESES",
+     "en": [
+      21,
+      "recuperas"
+     ],
+     "hasta": [
+      21,
+      "4"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "t4",
+     "en": [
+      22,
+      "cubre"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    23
+   ],
+   "capitulo": "qué hacer",
+   "contador": [
+    {
+     "en": [
+      23
+     ],
+     "texto": "paso |1 de 2"
+    },
+    {
+     "en": [
+      25
+     ],
+     "texto": "paso |2 de 2"
+    }
+   ],
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 10,
+     "en": [
+      23
+     ],
+     "items": [
+      {
+       "texto": "Cuenta cuántas semanas aguantas",
+       "en": [
+        23,
+        "cuenta"
+       ]
+      },
+      {
+       "texto": "Un IUL con beneficios en vida",
+       "en": [
+        25,
+        "seguro"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "en": [
+      23,
+      "Primero"
+     ],
+     "cambia": {
+      "en": [
+       25,
+       "seguro"
+      ],
+      "cara": "feliz"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    26
+   ],
+   "capitulo": "en vida",
+   "contador": "beneficio |en vida",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "EN VIDA",
+    "etiqueta": "TU BENEFICIO",
+    "en": [
+     26,
+     "beneficios"
+    ]
+   },
+   "cae": {
+    "objeto": "hospital",
+    "letrero": "CRÍTICA",
+    "en": [
+     27,
+     "enfermedad"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "tu dinero",
+   "contador": "crece |hasta 10%",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 20,
+     "y": 13,
+     "tam": 18,
+     "etiqueta": "TUYO"
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "x": 76,
+     "y": 14,
+     "tam": 5,
+     "color": "verde",
+     "en": [
+      32,
+      "piso"
+     ]
+    },
+    {
+     "que": "grafica",
+     "inicio": 10,
+     "final": 20,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "HASTA 10% AL AÑO",
+     "en": [
+      31,
+      "hasta"
+     ],
+     "hasta": [
+      32,
+      "cae"
+     ],
+     "x": 50,
+     "y": 92
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    33
+   ],
+   "capitulo": "la pregunta",
+   "contador": "pregunta |a tu póliza",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 6,
+     "tam": 82,
+     "titulo": "Tu póliza",
+     "en": [
+      33
+     ],
+     "renglones": [
+      {
+       "texto": "Enfermedad crítica",
+       "valor": "¿?",
+       "en": [
+        34,
+        "define"
+       ]
+      },
+      {
+       "texto": "Enfermedad crónica",
+       "valor": "¿?",
+       "en": [
+        35,
+        "define"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       35,
+       "distinto"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "neutro",
+     "gorro": "casco",
+     "en": [
+      33,
+      "Ahora"
+     ],
+     "cambia": {
+      "en": [
+       34,
+       "enfermedad"
+      ],
+      "cara": "sorprendido"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    36
+   ],
+   "capitulo": "tu salida",
+   "contador": "aplica |con el link",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "celular",
+     "id": "cel",
+     "modo": "mensaje",
+     "texto": "Aquí está tu link",
+     "x": 28,
+     "y": 48,
+     "en": [
+      36,
+      "Si"
+     ]
+    },
+    {
+     "que": "texto",
+     "id": "lnk",
+     "texto": "EL LINK",
+     "x": 72,
+     "y": 22,
+     "tam": 5,
+     "color": "principal",
+     "en": [
+      37,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lnk",
+     "en": [
+      37,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 68,
+     "tam": 30,
+     "en": [
+      39,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    40
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    40,
+    "Sígueme"
+   ],
+   "compartir": [
+    41,
+    "compártelo"
+   ]
+  }
+ ]
+}

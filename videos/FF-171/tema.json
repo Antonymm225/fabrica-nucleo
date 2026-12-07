@@ -1,0 +1,113 @@
+{
+ "titulo": "Volver a trabajar no es volver al techo",
+ "angulo": "Sobrevivir al derrame y 'volver a trabajar' no es lo mismo que volver al techo: el trabajo manual es de los que menos se conservan, y 1 de cada 4 derrames es repetido.",
+ "explicacion": "Tú piensas: si salgo del hospital caminando, el lunes regreso al techo. Los estudios dicen otra cosa. El trabajo físico se relaciona con menos gente que conserva su empleo después de un derrame. Además, cerca de 1 de cada 4 derrames en Estados Unidos es de alguien que ya había tenido uno. El techo pide equilibrio, fuerza y cero mareos, y eso es lo último que regresa, si regresa. Nadie te puede prometer cuándo vuelves, y la casa sigue gastando mientras tanto.",
+ "datos": [
+  {
+   "dato": "Derrames cerebrales por año en Estados Unidos",
+   "valor": 795000,
+   "unidad": "personas",
+   "fuente": "https://www.heart.org/-/media/Files/About-Us/Policy-Research/Fact-Sheets/Stroke/Stroke-in-the-US-Fact-Sheet.pdf?sc_lang=en"
+  },
+  {
+   "dato": "De esos, personas que nunca habían tenido un derrame",
+   "valor": 610000,
+   "unidad": "personas",
+   "fuente": "https://www.heart.org/-/media/Files/About-Us/Policy-Research/Fact-Sheets/Stroke/Stroke-in-the-US-Fact-Sheet.pdf?sc_lang=en"
+  },
+  {
+   "dato": "De esos, derrames repetidos (recurrentes)",
+   "valor": 185000,
+   "unidad": "personas",
+   "fuente": "https://www.heart.org/-/media/Files/About-Us/Policy-Research/Fact-Sheets/Stroke/Stroke-in-the-US-Fact-Sheet.pdf?sc_lang=en"
+  },
+  {
+   "dato": "Rango de personas que vuelven a trabajar después de un derrame según estudios (mínimo)",
+   "valor": 4,
+   "unidad": "%",
+   "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10418317/"
+  },
+  {
+   "dato": "Rango de personas que vuelven a trabajar después de un derrame según estudios (máximo)",
+   "valor": 90,
+   "unidad": "%",
+   "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10418317/"
+  },
+  {
+   "dato": "Estimado combinado de quienes vuelven a trabajar a los 2 años de un derrame (promedio de varios estudios, trabajo de cualquier tipo)",
+   "valor": 67.4,
+   "unidad": "%",
+   "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10977381/"
+  },
+  {
+   "dato": "Revisión de revisiones: evidencia moderada de que el trabajo manual se relaciona con menor retención del empleo después del derrame (dato cualitativo, sin cifra)",
+   "valor": 1,
+   "unidad": "evidencia moderada (1 = sí)",
+   "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9437659/"
+  },
+  {
+   "dato": "El derrame es una causa principal de incapacidad seria y de larga duración (dato cualitativo, CDC)",
+   "valor": 1,
+   "unidad": "CDC lo afirma (1 = sí)",
+   "fuente": "https://www.cdc.gov/stroke/data-research/facts-stats/index.html"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Porcentaje de derrames que son repetidos (185,000 de 795,000)",
+   "expresion": "round(185000/795000*100, 2)",
+   "resultado": 23.27
+  },
+  {
+   "descripcion": "Porcentaje de derrames que son primera vez",
+   "expresion": "round(610000/795000*100, 2)",
+   "resultado": 76.73
+  },
+  {
+   "descripcion": "Porcentaje que NO vuelve a trabajar a los 2 años, según el estimado combinado (100 - 67.4)",
+   "expresion": "round(100-67.4, 2)",
+   "resultado": 32.6
+  },
+  {
+   "descripcion": "Cuántos puntos de diferencia hay entre el mejor y el peor estudio de regreso al trabajo (90 - 4)",
+   "expresion": "round(90-4, 2)",
+   "resultado": 86
+  }
+ ],
+ "consejo": "Pregunta hoy qué cubre tu seguro de vida o si puedes tener uno con beneficios en vida. Algunas pólizas, entre ellas el IUL, permiten usar parte del beneficio si te diagnostican una enfermedad crónica, crítica o terminal y no puedes trabajar. Ese dinero llega a ti, no al hospital. Revisa cómo define la póliza cada enfermedad y cuánto adelanta. Mientras más joven y sano estés al contratarlo, mejor.",
+ "que_no_decir": [
+  "No decir que el derrame te impide volver al techo para siempre: muchos sí vuelven a trabajar y los estudios van de 4% a 90%.",
+  "No decir que el 67.4% aplica solo a roofers: es un promedio de cualquier tipo de trabajo.",
+  "No dar cifras de derrame entre hispanos, ni reglas del Seguro Social, que no se verificaron.",
+  "No prometer que el IUL paga siempre por derrame: depende de la póliza y de cómo defina la enfermedad.",
+  "No decir que 1 de cada 4 derrames es repetido como probabilidad personal: es el dato de todos los derrames del país.",
+  "No repetir el ángulo de que el derrame es de las primeras causas de incapacidad (ya está en FF-108)."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "comenta",
+ "idea": "El que se sube a un techo no puede volver igual después de un derrame.",
+ "gancho_pedido": "El que se sube a un techo no puede volver igual después de un derrame.",
+ "ganchos_recientes": [
+  "Aunque no lo necesites, / el IRS te obliga a sacar tu retiro. / Y a pagar impuestos por cada dólar. / Al final te digo tu edad exacta,",
+  "Cuando se acaba tu seguro temporal, / renovar no es seguir con lo mismo. / Es pagar 5 veces más. / Hay una palabra en tu póliza",
+  "Aunque el tratamiento de cáncer salga bien, / tu cuerpo no vuelve al trabajo en semanas. / Y hay una pregunta para tu patrón / que decide si la ley te protege.",
+  "Trabajaste 30 años de verdad, / y el Seguro Social te anota ceros. / Al final te digo el sitio exacto / donde ves tus ceros, año por año.",
+  "Dices «estoy joven y sano», / y crees que el seguro puede esperar. / Pues hoy es cuando sale más barato. / Al final te digo la frase exacta",
+  "Después de un infarto, / el doctor te prohíbe cargar peso. / ¿Y tu trabajo? / Un bulto de shingles pesa hasta 80 libras.",
+  "Cobrar a los 62 parece agarrar lo tuyo. / Pero te deja un cheque más chico / para siempre, aunque cumplas 67. / Al final te digo cuántos meses",
+  "Ese seguro que firmaste con tu troca / lo pagas tú, pero si faltas cobra el banco. / Y tu familia no ve ni un dólar. / Al final te digo el renglón del contrato"
+ ]
+}

@@ -1,0 +1,121 @@
+{
+ "titulo": "El recorte que no se devuelve",
+ "angulo": "Cobrar a los 62 parece 'agarrar lo que es tuyo', pero fija un cheque más chico para toda la vida, y no se corrige cuando cumples 67.",
+ "explicacion": "Si naciste en 1960 o después, tu edad completa de retiro es 67. Si cobras a los 62, el Seguro Social te paga cerca del 70% de tu cheque completo. Ese recorte no se quita cuando cumples 67, y los ajustes por costo de vida se calculan sobre el cheque ya recortado. Con un cheque completo de $2,000, a los 62 recibes $1,400, o sea $600 menos cada mes. Esperar a los 67 solo empieza a ganarte alrededor de los 78 años y 8 meses. La salida es llegar a los 62 con ahorro propio que crece, para no tener que cobrar temprano por necesidad.",
+ "datos": [
+  {
+   "dato": "Edad completa de retiro (FRA) para nacidos en 1960 o después",
+   "valor": 67,
+   "unidad": "años",
+   "fuente": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html"
+  },
+  {
+   "dato": "Porcentaje del cheque completo que recibes si cobras a los 62 con FRA de 67 (recorte de 30%)",
+   "valor": 70,
+   "unidad": "%",
+   "fuente": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html"
+  },
+  {
+   "dato": "Aumento por cada año que esperas después de la FRA, hasta los 70",
+   "valor": 8,
+   "unidad": "%",
+   "fuente": "https://www.ssa.gov/benefits/retirement/planner/delayret.html"
+  },
+  {
+   "dato": "Cheque completo de ejemplo a los 67 (hipotético, no es promedio oficial)",
+   "valor": 2000,
+   "unidad": "$",
+   "fuente": "https://www.ssa.gov/benefits/retirement/planner/agereduction.html"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Cheque mensual a los 62 si el cheque completo es $2,000 (70%)",
+   "expresion": "2000*0.70",
+   "resultado": 1400.0
+  },
+  {
+   "descripcion": "Lo que pierdes cada mes por cobrar a los 62",
+   "expresion": "2000-2000*0.70",
+   "resultado": 600.0
+  },
+  {
+   "descripcion": "Lo que pierdes cada año",
+   "expresion": "600*12",
+   "resultado": 7200.0
+  },
+  {
+   "descripcion": "Total que cobras entre los 62 y los 67 (5 años)",
+   "expresion": "1400*12*5",
+   "resultado": 84000.0
+  },
+  {
+   "descripcion": "Meses después de los 67 para que el cheque más grande te alcance (equilibrio, unos 78 años y 8 meses)",
+   "expresion": "84000/600",
+   "resultado": 140.0
+  },
+  {
+   "descripcion": "Dinero que dejas de recibir si vives de los 62 a los 87 con el cheque recortado (25 años, sin ajuste por costo de vida)",
+   "expresion": "7200*25",
+   "resultado": 180000.0
+  },
+  {
+   "descripcion": "Aportes totales: $3,000 al año de los 40 a los 61 (22 aportes)",
+   "expresion": "3000*22",
+   "resultado": 66000.0
+  },
+  {
+   "descripcion": "Proyección IUL al 10% anual, aporte al inicio de cada año, empezando a los 40 y llegando a los 62 (no garantizado)",
+   "expresion": "round(3000*((1.1**22-1)/0.1)*1.1,2)",
+   "resultado": 235629.07
+  },
+  {
+   "descripcion": "Cuántas veces cubre esa proyección los 5 años de cheque que cobrarías temprano ($84,000)",
+   "expresion": "round(235629.07/84000,2)",
+   "resultado": 2.81
+  }
+ ],
+ "consejo": "Antes de cobrar a los 62, entra a ssa.gov/myaccount, mira tu cheque estimado a los 62, a los 67 y a los 70, y compara. Si necesitas ese dinero para vivir, empieza hoy a juntar tu propio ahorro (por ejemplo, un IUL con piso cero que crece hasta 10% al año) para que cobrar temprano sea una decisión tuya y no una necesidad. Si ya cobras, la SSA te deja retirar la solicitud solo dentro de los primeros 12 meses, y tendrías que devolver lo cobrado. Confírmalo con la SSA antes de decirlo en el video.",
+ "que_no_decir": [
+  "No digas que cobrar a los 62 siempre es mala decisión: si tu salud es mala o necesitas el dinero, puede ser lo correcto.",
+  "No prometas que el IUL te dará 10% cada año: es el máximo de un buen año, y un año malo vale 0%.",
+  "No presentes los $235,629 como garantizados: es una proyección ilustrativa al 10% constante.",
+  "No uses $2,000 como si fuera el cheque promedio de la SSA: es un ejemplo.",
+  "No digas que el Seguro Social 'te quita' dinero: la reducción es una regla del sistema, por cobrar más años.",
+  "No des a entender que el IUL reemplaza al Seguro Social ni que es la única salida.",
+  "No hables de impuestos del IUL ni de retiros sin revisar las reglas de la póliza."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "Cobrar el Seguro Social a los 62 te lo recorta para siempre.",
+ "gancho_pedido": "Cobrar el Seguro Social a los 62 te lo recorta para siempre.",
+ "ganchos_recientes": [
+  "La mayoría de los seguros temporales / se acaban sin haber pagado nada. / Y puede que tú pagues uno hoy. / Al final te doy las tres preguntas",
+  "Un mes sin trabajar no es un mes apretado. / Son cuatro semanas de renta, troca y comida / sin un solo cheque. / Al final te digo las dos preguntas",
+  "Aunque no lo necesites, / el IRS te obliga a sacar tu retiro. / Y a pagar impuestos por cada dólar. / Al final te digo tu edad exacta,",
+  "Cuando se acaba tu seguro temporal, / renovar no es seguir con lo mismo. / Es pagar 5 veces más. / Hay una palabra en tu póliza",
+  "Aunque el tratamiento de cáncer salga bien, / tu cuerpo no vuelve al trabajo en semanas. / Y hay una pregunta para tu patrón / que decide si la ley te protege.",
+  "Trabajaste 30 años de verdad, / y el Seguro Social te anota ceros. / Al final te digo el sitio exacto / donde ves tus ceros, año por año.",
+  "Dices «estoy joven y sano», / y crees que el seguro puede esperar. / Pues hoy es cuando sale más barato. / Al final te digo la frase exacta",
+  "Después de un infarto, / el doctor te prohíbe cargar peso. / ¿Y tu trabajo? / Un bulto de shingles pesa hasta 80 libras."
+ ]
+}

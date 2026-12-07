@@ -1,0 +1,738 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: préstamo de troca a 60 meses con 9% anual y una prima ilustrativa financiada dentro del préstamo. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 2,
+  "fondo": "cruces",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu troca",
+   "contador": "seguro |del préstamo",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 36,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       2,
+       "dólar"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 72,
+     "y": 26,
+     "tam": 30,
+     "en": [
+      0,
+      "troca"
+     ]
+    },
+    {
+     "id": "b",
+     "que": "objeto",
+     "objeto": "banco",
+     "x": 72,
+     "y": 66,
+     "tam": 28,
+     "etiqueta": "EL BANCO",
+     "en": [
+      1,
+      "pagas"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "yo",
+     "a": "b",
+     "en": [
+      1,
+      "faltas"
+     ],
+     "hasta": [
+      1,
+      "banco"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "el renglón",
+   "contador": "contrato |sin leer",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Contrato del préstamo",
+     "en": [
+      3
+     ],
+     "renglones": [
+      {
+       "texto": "Préstamo",
+       "valor": "Troca",
+       "en": [
+        3,
+        "final"
+       ]
+      },
+      {
+       "texto": "Beneficiario",
+       "valor": "¿?",
+       "en": [
+        3,
+        "renglón"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       4,
+       "pagan"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 24,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "en": [
+      4,
+      "quién"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "la trampa",
+   "contador": "seguro de |crédito",
+   "filas": [
+    "SEGURO",
+    "CREDITO"
+   ],
+   "en": [
+    5,
+    "crédito"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "te lo ofrecen",
+   "contador": "seguro |opcional",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 94,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "EL VENDEDOR"
+    },
+    {
+     "que": "globo",
+     "texto": "¿Le agrego el seguro al préstamo?",
+     "piensa": false,
+     "cola": -1,
+     "x": 30,
+     "y": 22,
+     "en": [
+      6,
+      "ofrecen"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 78,
+     "y": 94,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       8,
+       "ley"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "texto",
+     "texto": "OPCIONAL",
+     "color": "verde",
+     "tam": 6,
+     "x": 50,
+     "y": 52,
+     "en": [
+      7,
+      "opcional"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "préstamo |de troca",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 26,
+     "y": 24,
+     "tam": 30,
+     "etiqueta": "TU TROCA"
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 74,
+     "y": 24,
+     "tam": 26,
+     "etiqueta": "60 MESES, 9%",
+     "en": [
+      10,
+      "60"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "$623",
+     "etiqueta": "al mes",
+     "color": "principal",
+     "x": 50,
+     "y": 62,
+     "tam": 13,
+     "en": [
+      11,
+      "623"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    12
+   ],
+   "capitulo": "el seguro",
+   "contador": "seguro |en el préstamo",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Tu préstamo",
+     "en": [
+      12
+     ],
+     "renglones": [
+      {
+       "texto": "Pago de la troca",
+       "valor": "$623",
+       "en": [
+        12
+       ]
+      },
+      {
+       "texto": "Seguro (prima)",
+       "valor": "SUMADO",
+       "en": [
+        13,
+        "prima"
+       ]
+      },
+      {
+       "texto": "Interés del seguro",
+       "valor": "9%",
+       "en": [
+        14,
+        "intereses"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       13,
+       "préstamo"
+      ],
+      "texto": "¡OJO!"
+     },
+     "total": {
+      "texto": "Pago extra al mes",
+      "valor": "+$25",
+      "en": [
+       15,
+       "25"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    16
+   ],
+   "capitulo": "se encoge",
+   "contador": [
+    {
+     "en": [
+      16
+     ],
+     "texto": "cobertura |al firmar"
+    },
+    {
+     "en": [
+      18
+     ],
+     "texto": "cobertura |$16,700"
+    }
+   ],
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "torre",
+     "x": 28,
+     "y": 93,
+     "tam": 55,
+     "valor": 100,
+     "max": 100,
+     "prefijo": "",
+     "etiqueta": "AL FIRMAR",
+     "en": [
+      16
+     ],
+     "hasta": [
+      16,
+      "nadie"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "SE ENCOGE",
+     "color": "principal",
+     "tam": 6,
+     "x": 50,
+     "y": 14,
+     "en": [
+      17,
+      "encoge"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 72,
+     "y": 93,
+     "tam": 55,
+     "valor": 55.58,
+     "max": 100,
+     "prefijo": "",
+     "color": "gris",
+     "etiqueta": "A LA MITAD",
+     "en": [
+      18,
+      "mitad"
+     ],
+     "hasta": [
+      19,
+      "16,700"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    20
+   ],
+   "capitulo": "lo que recibes",
+   "contador": "tu familia |$0",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "$0",
+    "etiqueta": "para tu familia",
+    "en": [
+     21,
+     "recibe"
+    ]
+   },
+   "cae": {
+    "objeto": "banco",
+    "letrero": "AL BANCO",
+    "en": [
+     20,
+     "banco"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    23
+   ],
+   "capitulo": "la clave",
+   "contador": "mira el |beneficiario",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "BENEFICIARIO",
+     "color": "principal",
+     "tam": 6,
+     "x": 50,
+     "y": 12,
+     "en": [
+      23
+     ]
+    },
+    {
+     "id": "bk",
+     "que": "objeto",
+     "objeto": "banco",
+     "x": 28,
+     "y": 52,
+     "tam": 28,
+     "etiqueta": "EL BANCO",
+     "en": [
+      24,
+      "banco"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "NO PROTEGE",
+     "color": "rojo",
+     "x": 28,
+     "y": 52,
+     "en": [
+      25,
+      "protege"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 52,
+     "tam": 28,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      25,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    26
+   ],
+   "capitulo": "qué hacer",
+   "contador": [
+    {
+     "en": [
+      26
+     ],
+     "texto": "pregunta |1 de 3"
+    },
+    {
+     "en": [
+      27
+     ],
+     "texto": "pregunta |2 de 3"
+    },
+    {
+     "en": [
+      28
+     ],
+     "texto": "pregunta |3 de 3"
+    }
+   ],
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      26
+     ],
+     "items": [
+      {
+       "texto": "¿Es opcional?",
+       "en": [
+        26,
+        "opcional"
+       ]
+      },
+      {
+       "texto": "¿Quién es el beneficiario?",
+       "en": [
+        27,
+        "beneficiario"
+       ]
+      },
+      {
+       "texto": "¿Está sumado al préstamo?",
+       "en": [
+        28,
+        "préstamo"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 22,
+     "cara": "neutro",
+     "gorro": "casco",
+     "en": [
+      26,
+      "firmar"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    29
+   ],
+   "capitulo": "otra salida",
+   "contador": "seguro |de vida",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 94,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       31,
+       "nombras"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 80,
+     "y": 56,
+     "tam": 24,
+     "en": [
+      29,
+      "familia"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "color": "principal",
+     "tam": 6,
+     "x": 80,
+     "y": 80,
+     "en": [
+      30,
+      "IUL"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "Yo nombro al beneficiario",
+     "piensa": false,
+     "cola": -1,
+     "x": 28,
+     "y": 18,
+     "en": [
+      31,
+      "nombras"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "tu familia",
+   "contador": "tú |nombras",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "bi",
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 74,
+     "y": 32,
+     "tam": 24,
+     "etiqueta": "EL DINERO",
+     "en": [
+      32
+     ]
+    },
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 26,
+     "y": 32,
+     "tam": 30,
+     "etiqueta": "TU CASA",
+     "en": [
+      32,
+      "dinero"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "bi",
+     "a": "c",
+     "en": [
+      32,
+      "llega"
+     ],
+     "hasta": [
+      32,
+      "casa"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 32,
+     "cara": "feliz",
+     "gorro": "pelo",
+     "ropa": 4,
+     "piel": 2,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      33,
+      "ellos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    34
+   ],
+   "capitulo": "siguiente paso",
+   "contador": "asesor |certificado",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Link para aplicar",
+     "x": 28,
+     "y": 50,
+     "en": [
+      34
+     ]
+    },
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 50,
+     "tam": 30,
+     "en": [
+      34,
+      "aplicar"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "fam",
+     "en": [
+      35,
+      "link"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    38
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    38,
+    "Sígueme"
+   ],
+   "compartir": [
+    39,
+    "compártelo"
+   ]
+  }
+ ]
+}

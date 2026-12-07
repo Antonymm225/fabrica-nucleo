@@ -1,0 +1,112 @@
+{
+ "titulo": "El permiso del doctor no es permiso del trabajo",
+ "angulo": "Un infarto puede dejarte sano para vivir pero prohibido para cargar, y esa recuperación es muy larga para tus ahorros y muy corta para el Seguro Social, que pide una incapacidad de 12 meses.",
+ "explicacion": "Después de un infarto, el doctor puede ponerte un límite de peso. Un bulto de shingles pesa entre 60 y 80 libras. Si tu trabajo es pesado, la recuperación puede ser de 3 a 4 meses. El Seguro Social por incapacidad pide que la condición dure al menos 12 meses, así que esos 4 meses quedan fuera. El permiso FMLA protege el puesto 12 semanas, pero no paga sueldo y no cubre a empresas con menos de 50 empleados.",
+ "datos": [
+  {
+   "dato": "Peso típico de un bulto de shingles arquitectónico (rango alto)",
+   "valor": 80,
+   "unidad": "libras",
+   "fuente": "https://www.procrafthomeproducts.com/how-much-does-a-bundle-of-roofing-shingles-weigh/"
+  },
+  {
+   "dato": "Peso típico de un bulto de shingles GAF Timberline",
+   "valor": 70,
+   "unidad": "libras",
+   "fuente": "https://www.h2ouse.org/how-much-does-a-bundle-of-shingles-weigh/"
+  },
+  {
+   "dato": "Regreso al trabajo tras infarto de trabajo manual pesado (extremo alto)",
+   "valor": 4,
+   "unidad": "meses",
+   "fuente": "https://my.klarity.health/returning-to-normal-life-after-a-heart-attack-driving-work-sex-and-travel/"
+  },
+  {
+   "dato": "Regreso al trabajo tras infarto, la mayoría (extremo alto; el trabajo físico puede tardar más)",
+   "valor": 3,
+   "unidad": "meses",
+   "fuente": "https://www.heart.org/en/health-topics/heart-attack/life-after-a-heart-attack/heart-attack-recovery-faqs"
+  },
+  {
+   "dato": "Permiso FMLA protegido y sin sueldo",
+   "valor": 12,
+   "unidad": "semanas",
+   "fuente": "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/employeeguide.pdf"
+  },
+  {
+   "dato": "Empleados mínimos que debe tener el patrón para que aplique FMLA",
+   "valor": 50,
+   "unidad": "empleados",
+   "fuente": "https://www.dol.gov/sites/dolgov/files/WHD/legacy/files/employeeguide.pdf"
+  },
+  {
+   "dato": "Duración mínima de la condición para el Seguro Social por incapacidad",
+   "valor": 12,
+   "unidad": "meses",
+   "fuente": "https://www.clevelandheart.com/disability-benefits-for-heart-failure-how-to-qualify/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Veces que un bulto de 70 libras supera un límite de ejemplo de 10 libras",
+   "expresion": "round(70/10, 2)",
+   "resultado": 7.0
+  },
+  {
+   "descripcion": "Semanas de recuperación (4 meses de trabajo pesado) que quedan fuera del FMLA de 12 semanas",
+   "expresion": "16-12",
+   "resultado": 4
+  },
+  {
+   "descripcion": "Sueldo perdido en 16 semanas, ejemplo de $1,000 por semana",
+   "expresion": "16*1000",
+   "resultado": 16000
+  },
+  {
+   "descripcion": "Sueldo perdido en 12 semanas de FMLA sin pago",
+   "expresion": "12*1000",
+   "resultado": 12000
+  },
+  {
+   "descripcion": "Meses que le faltan a la recuperación de 4 meses para llegar a los 12 que pide el Seguro Social",
+   "expresion": "12-4",
+   "resultado": 8
+  }
+ ],
+ "consejo": "Antes de que pase, pregúntate cuántas semanas aguantarías sin cobrar si el doctor te prohíbe cargar. Revisa si tu patrón tiene 50 empleados o más. Si cobras por contrato, no hay permiso ni sueldo. Pide información sobre un seguro de vida con beneficios en vida: si te diagnostican una enfermedad crítica, crónica o terminal, puedes usar parte del beneficio mientras sigues vivo. Pregunta cómo define la póliza cada enfermedad.",
+ "que_no_decir": [
+  "No prometas que el IUL paga siempre ni que cubre todo infarto. Depende de la póliza y de cómo defina la enfermedad.",
+  "No des el límite de 10 libras ni 3 o 4 meses como regla: los fija cada doctor según tu caso.",
+  "No digas que el patrón tiene que darte un trabajo ligero, sin confirmarlo.",
+  "No digas que el Seguro Social nunca paga: solo aplica si la incapacidad dura 12 meses o más.",
+  "No uses el sueldo de $1,000 por semana como dato real. Es un ejemplo.",
+  "No menciones proyecciones de ahorro ni cuánto se junta en el IUL."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "Después de un infarto, el doctor te puede prohibir cargar peso. ¿Y tu trabajo?",
+ "gancho_pedido": "Después de un infarto, el doctor te puede prohibir cargar peso. ¿Y tu trabajo?",
+ "ganchos_recientes": [
+  "El cheque del Seguro Social / también puede pagar impuestos. / Y depende de lo que sacas / de tus otras cuentas de retiro.",
+  "La mayoría de los seguros temporales / se acaban sin haber pagado nada. / Y puede que tú pagues uno hoy. / Al final te doy las tres preguntas",
+  "Un mes sin trabajar no es un mes apretado. / Son cuatro semanas de renta, troca y comida / sin un solo cheque. / Al final te digo las dos preguntas",
+  "Aunque no lo necesites, / el IRS te obliga a sacar tu retiro. / Y a pagar impuestos por cada dólar. / Al final te digo tu edad exacta,",
+  "Cuando se acaba tu seguro temporal, / renovar no es seguir con lo mismo. / Es pagar 5 veces más. / Hay una palabra en tu póliza",
+  "Aunque el tratamiento de cáncer salga bien, / tu cuerpo no vuelve al trabajo en semanas. / Y hay una pregunta para tu patrón / que decide si la ley te protege.",
+  "Trabajaste 30 años de verdad, / y el Seguro Social te anota ceros. / Al final te digo el sitio exacto / donde ves tus ceros, año por año.",
+  "Dices «estoy joven y sano», / y crees que el seguro puede esperar. / Pues hoy es cuando sale más barato. / Al final te digo la frase exacta"
+ ]
+}

@@ -1,0 +1,115 @@
+{
+ "titulo": "El seguro del préstamo es del banco",
+ "angulo": "Pagas una prima por un seguro que, si faltas, le paga al banco; tu familia recibe $0 en efectivo, el seguro se encoge con tu deuda y la prima puede entrar al préstamo y pagar intereses.",
+ "explicacion": "El seguro de crédito (credit life) que te ofrecen con la troca o el préstamo nombra al prestamista como beneficiario. Si faltas, la aseguradora paga el saldo directo al banco y tu familia no recibe cheque. Además es opcional: ninguna ley te obliga a comprarlo, y muchas veces la prima se suma al préstamo y también paga intereses. La cobertura baja a medida que pagas, así que se achica justo cuando la familia sigue necesitando dinero para renta y comida. Un seguro de vida con beneficiario que tú nombras paga a tu familia, y ellos deciden qué pagar.",
+ "datos": [
+  {
+   "dato": "En el seguro de crédito (credit life) el beneficiario es el prestamista y paga solo el saldo del préstamo, no a tu familia",
+   "valor": 100,
+   "unidad": "% del pago va al prestamista",
+   "fuente": "https://www.westernsouthern.com/life-insurance/credit-life-insurance"
+  },
+  {
+   "dato": "El seguro de crédito es estrictamente opcional: ninguna ley exige comprarlo",
+   "valor": 0,
+   "unidad": "leyes que lo exigen",
+   "fuente": "https://www.broadridgeadvisor.com/KT/trns.aspx?xd=INMOD-LI-20&il=ff&xsl=content"
+  },
+  {
+   "dato": "El seguro de protección de hipoteca (MPI) es un seguro temporal decreciente: el beneficio baja con el saldo del préstamo, pero la prima se mantiene igual, y el beneficiario es el prestamista",
+   "valor": 1,
+   "unidad": "beneficiario: el prestamista",
+   "fuente": "https://www.policygenius.com/life-insurance/mortgage-protection-life-insurance/"
+  },
+  {
+   "dato": "El modelo de regulación de la NAIC (reguladores de seguros de EE. UU.) considera razonable un seguro de crédito si se espera que pague en reclamos al menos 60% de lo que cobra en primas",
+   "valor": 60,
+   "unidad": "% mínimo de pérdida esperado",
+   "fuente": "https://content.naic.org/sites/default/files/MO370.pdf"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Pago mensual de un préstamo de troca de $30,000 a 60 meses y 9% anual (ejemplo ilustrativo)",
+   "expresion": "round(30000*(0.09/12)/(1-(1+0.09/12)**-60),2)",
+   "resultado": 622.75
+  },
+  {
+   "descripcion": "Saldo del préstamo en el mes 30, que es lo máximo que pagaría el seguro de crédito ese día",
+   "expresion": "round(30000*(1+0.09/12)**30-622.7506567906162*((1+0.09/12)**30-1)/(0.09/12),2)",
+   "resultado": 16674.2
+  },
+  {
+   "descripcion": "Saldo en el mes 48: lo que queda de cobertura",
+   "expresion": "round(30000*(1+0.09/12)**48-622.7506567906162*((1+0.09/12)**48-1)/(0.09/12),2)",
+   "resultado": 7121.1
+  },
+  {
+   "descripcion": "Porcentaje del préstamo que sigue cubierto en el mes 30",
+   "expresion": "round(16674.198787510697/30000*100,2)",
+   "resultado": 55.58
+  },
+  {
+   "descripcion": "Pago mensual si la prima hipotética de $1,200 se financia dentro del préstamo ($31,200)",
+   "expresion": "round(31200*(0.09/12)/(1-(1+0.09/12)**-60),2)",
+   "resultado": 647.66
+  },
+  {
+   "descripcion": "Aumento del pago mensual por financiar la prima",
+   "expresion": "round(647.6606830622408-622.7506567906162,2)",
+   "resultado": 24.91
+  },
+  {
+   "descripcion": "Costo total extra por meter la prima de $1,200 al préstamo (prima más intereses)",
+   "expresion": "round(647.6606830622408*60-622.7506567906162*60,2)",
+   "resultado": 1494.6
+  },
+  {
+   "descripcion": "Intereses pagados solo por haber financiado la prima",
+   "expresion": "round(647.6606830622408*60-622.7506567906162*60-1200,2)",
+   "resultado": 294.6
+  },
+  {
+   "descripcion": "Dinero en efectivo que recibe tu familia del seguro de crédito (todo va al banco)",
+   "expresion": "round(16674.2-16674.2,2)",
+   "resultado": 0.0
+  }
+ ],
+ "consejo": "Cuando firmes la troca o el préstamo, pregunta: «¿Este seguro es opcional? ¿Quién es el beneficiario? ¿Está sumado al préstamo?». Si el beneficiario es el banco, no lo firmes pensando que protege a tu familia. Pide por escrito la prima y el beneficiario antes de firmar. Para proteger a tu familia, busca un seguro de vida con beneficiario que tú nombras, donde el dinero llegue a tu casa y ellos decidan qué pagar. Ahí entra el IUL.",
+ "que_no_decir": [
+  "No digas que el seguro de crédito es una estafa ni que es ilegal: es legal y opcional.",
+  "No digas que el banco te obliga a comprarlo; es voluntario, aunque te lo ofrezcan como si fuera parte del trato.",
+  "No prometas que el IUL cuesta lo mismo que este seguro ni que te lo aprueban seguro.",
+  "No presentes los números del ejemplo ($30,000, 9%, prima de $1,200) como cotización real: son ilustrativos.",
+  "No digas que pagar el préstamo no ayuda a la familia: sí ayuda, pero solo cubre esa deuda, no la renta ni la comida.",
+  "No des cifras de pérdida o de ganancia de las aseguradoras que no estén en la fuente, como el 60% mínimo de la NAIC.",
+  "No hables de lo que crece el dinero del IUL ni de proyecciones de retiro en este video."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "El seguro que te vende el banco con el préstamo protege al banco, no a tu familia.",
+ "gancho_pedido": "El seguro que te vende el banco con el préstamo protege al banco, no a tu familia.",
+ "ganchos_recientes": [
+  "Un mes sin trabajar no es un mes apretado. / Son cuatro semanas de renta, troca y comida / sin un solo cheque. / Al final te digo las dos preguntas",
+  "Aunque no lo necesites, / el IRS te obliga a sacar tu retiro. / Y a pagar impuestos por cada dólar. / Al final te digo tu edad exacta,",
+  "Cuando se acaba tu seguro temporal, / renovar no es seguir con lo mismo. / Es pagar 5 veces más. / Hay una palabra en tu póliza",
+  "Aunque el tratamiento de cáncer salga bien, / tu cuerpo no vuelve al trabajo en semanas. / Y hay una pregunta para tu patrón / que decide si la ley te protege.",
+  "Trabajaste 30 años de verdad, / y el Seguro Social te anota ceros. / Al final te digo el sitio exacto / donde ves tus ceros, año por año.",
+  "Dices «estoy joven y sano», / y crees que el seguro puede esperar. / Pues hoy es cuando sale más barato. / Al final te digo la frase exacta",
+  "Después de un infarto, / el doctor te prohíbe cargar peso. / ¿Y tu trabajo? / Un bulto de shingles pesa hasta 80 libras.",
+  "Cobrar a los 62 parece agarrar lo tuyo. / Pero te deja un cheque más chico / para siempre, aunque cumplas 67. / Al final te digo cuántos meses"
+ ]
+}

@@ -1,0 +1,666 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: cheque completo de $2,000 a los 67 y aportes de $66,000 en total hasta los 62, con crecimiento de hasta 10% anual. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 1,
+  "fondo": "liso",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu cheque",
+   "contador": "cobras a los |62",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       1,
+       "chico"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 30,
+     "tam": 26,
+     "etiqueta": "62 AÑOS",
+     "en": [
+      0,
+      "62"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 72,
+     "y": 66,
+     "tam": 24,
+     "giro": -8,
+     "etiqueta": "CHEQUE CHICO",
+     "en": [
+      1,
+      "cheque"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "los meses",
+   "contador": "cuántos |meses",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 28,
+     "y": 50,
+     "tam": 34,
+     "etiqueta": "MESES"
+    },
+    {
+     "que": "persona",
+     "x": 70,
+     "y": 94,
+     "tam": 34,
+     "cara": "sorprendido",
+     "gorro": "sombrero",
+     "etiqueta": "TÚ",
+     "en": [
+      3,
+      "cuántos"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Cuántos meses?",
+     "piensa": true,
+     "cola": -1,
+     "x": 70,
+     "y": 22,
+     "en": [
+      4,
+      "esperar"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "la trampa",
+   "contador": "recorte |fijo",
+   "filas": [
+    "RECORTE",
+    "FIJO"
+   ],
+   "en": [
+    5,
+    "recorte"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "la regla",
+   "contador": "te pagan |70%",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Seguro Social",
+     "en": [
+      6
+     ],
+     "renglones": [
+      {
+       "texto": "Naciste en",
+       "valor": "1960",
+       "en": [
+        6,
+        "1960"
+       ]
+      },
+      {
+       "texto": "Edad completa",
+       "valor": "67",
+       "en": [
+        7,
+        "67"
+       ]
+      },
+      {
+       "texto": "Cobras a los",
+       "valor": "62",
+       "en": [
+        8,
+        "62"
+       ]
+      },
+      {
+       "texto": "Te pagan",
+       "valor": "70%",
+       "en": [
+        9,
+        "70%"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 3,
+      "en": [
+       9,
+       "solo"
+      ],
+      "texto": "¡OJO!"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "pierdes |$600 al mes",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "torre",
+     "x": 22,
+     "y": 95,
+     "tam": 50,
+     "valor": 2000,
+     "max": 2000,
+     "prefijo": "$",
+     "en": [
+      10,
+      "tu"
+     ],
+     "hasta": [
+      10,
+      "2,000"
+     ],
+     "etiqueta": "COMPLETO"
+    },
+    {
+     "que": "torre",
+     "x": 56,
+     "y": 95,
+     "tam": 50,
+     "valor": 1400,
+     "max": 2000,
+     "prefijo": "$",
+     "color": "gris",
+     "en": [
+      11,
+      "recibes"
+     ],
+     "hasta": [
+      11,
+      "1,400"
+     ],
+     "etiqueta": "A LOS 62"
+    },
+    {
+     "que": "cifra",
+     "texto": "-$600",
+     "x": 86,
+     "y": 42,
+     "tam": 9,
+     "color": "principal",
+     "etiqueta": "cada mes",
+     "en": [
+      12,
+      "600"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "lo peor",
+   "contador": "la diferencia |crece",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 94,
+     "tam": 34,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       14,
+       "recortado"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "id": "aj",
+     "que": "objeto",
+     "objeto": "moneda",
+     "x": 70,
+     "y": 28,
+     "tam": 20,
+     "etiqueta": "AJUSTE",
+     "en": [
+      13,
+      "ajustes"
+     ]
+    },
+    {
+     "id": "ch",
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 70,
+     "y": 64,
+     "tam": 28,
+     "etiqueta": "CHEQUE CHICO",
+     "en": [
+      14,
+      "cheque"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "aj",
+     "a": "ch",
+     "en": [
+      14,
+      "cheque"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "cada año",
+   "contador": "pierdes |$7,200",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 3,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "cifra",
+     "contar": true,
+     "valor": 7200,
+     "prefijo": "$",
+     "x": 50,
+     "y": 38,
+     "tam": 11,
+     "color": "principal",
+     "en": [
+      15,
+      "Son"
+     ],
+     "hasta": [
+      15,
+      "7,200"
+     ],
+     "etiqueta": "menos cada año"
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    16
+   ],
+   "capitulo": "los meses",
+   "contador": "esperar |gana",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "140 MESES",
+    "etiqueta": "después de los 67",
+    "en": [
+     17,
+     "140"
+    ]
+   },
+   "cae": {
+    "objeto": "calendario",
+    "letrero": "ALCANZA",
+    "en": [
+     18,
+     "alcanza"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    19
+   ],
+   "capitulo": "qué hacer",
+   "contador": [
+    {
+     "en": [
+      19
+     ],
+     "texto": "paso |1 de 3"
+    },
+    {
+     "en": [
+      20
+     ],
+     "texto": "paso |2 de 3"
+    },
+    {
+     "en": [
+      21
+     ],
+     "texto": "paso |3 de 3"
+    }
+   ],
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      19
+     ],
+     "items": [
+      {
+       "texto": "Mira tu cuenta del Seguro Social",
+       "en": [
+        19,
+        "cuenta"
+       ]
+      },
+      {
+       "texto": "Compara tu cheque a 62, 67 y 70",
+       "en": [
+        20,
+        "Compara"
+       ]
+      },
+      {
+       "texto": "Decide con números, no con prisa",
+       "en": [
+        21,
+        "decisión"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "en": [
+      21,
+      "Cobrar"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    22
+   ],
+   "capitulo": "tu ahorro",
+   "contador": "tu ahorro |crece",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "grafica",
+     "x": 50,
+     "y": 88,
+     "inicio": 100,
+     "final": 1000,
+     "barras": 10,
+     "desdeTexto": "HOY",
+     "hastaTexto": "A LOS 62",
+     "etiqueta": "tu ahorro",
+     "en": [
+      22,
+      "Necesitas"
+     ],
+     "hasta": [
+      23,
+      "indexado"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    24
+   ],
+   "capitulo": "piso cero",
+   "contador": "piso |cero",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 94,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       26,
+       "piso"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "cifra",
+     "texto": "hasta 10%",
+     "x": 50,
+     "y": 28,
+     "tam": 10,
+     "color": "verde",
+     "etiqueta": "al año",
+     "en": [
+      24,
+      "hasta"
+     ]
+    },
+    {
+     "id": "al",
+     "que": "objeto",
+     "objeto": "alcancia",
+     "x": 74,
+     "y": 70,
+     "tam": 24,
+     "etiqueta": "TU DINERO",
+     "en": [
+      25,
+      "mercado"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "PISO CERO",
+     "color": "verde",
+     "x": 74,
+     "y": 70,
+     "en": [
+      26,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "tu retiro",
+   "contador": "a los 62 |$235,000",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 20,
+     "y": 94,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "cifra",
+     "texto": "$66,000",
+     "x": 66,
+     "y": 16,
+     "tam": 9,
+     "etiqueta": "aportas",
+     "en": [
+      27,
+      "66,000"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 66,
+     "y": 95,
+     "tam": 52,
+     "valor": 235000,
+     "max": 235000,
+     "prefijo": "$",
+     "en": [
+      28,
+      "llegar"
+     ],
+     "hasta": [
+      28,
+      "235,000"
+     ],
+     "etiqueta": "A LOS 62"
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "siguiente paso",
+   "contador": "tu familia |protegida",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aplica aquí",
+     "x": 28,
+     "y": 40
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "x": 28,
+     "y": 78,
+     "color": "principal",
+     "en": [
+      31,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "lk",
+     "a": "cel",
+     "en": [
+      31,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 55,
+     "tam": 36,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      32,
+      "asesor"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    34
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    34,
+    "Sígueme"
+   ],
+   "compartir": [
+    35,
+    "compártelo"
+   ]
+  }
+ ]
+}

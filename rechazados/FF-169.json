@@ -1,0 +1,206 @@
+{
+ "ficha": {
+  "titulo": "El recorte que no se quita",
+  "angulo": "Mucha gente cree que el recorte de cobrar a los 62 se acaba al llegar a los 67, pero es de por vida: el cheque se queda 30% más chico para siempre.",
+  "explicacion": "A los 62 puedes empezar a cobrar el Seguro Social, pero si tu edad de retiro completo es 67, te pagan solo 70% de tu cheque. Ese recorte no se quita a los 67 ni después. Quien lo pide a los 62 recibe 60 meses extra de cheques, pero cada mes cobra menos por el resto de su vida. Con un cheque de ejemplo de $2,000 a los 67, a los 62 sería de $1,400, o sea $600 menos cada mes. Ese hueco lo llena un ahorro propio que empezaste antes.",
+  "datos": [
+   {
+    "dato": "Recorte permanente al cobrar a los 62 si tu edad de retiro completo es 67 (nacidos en 1960 o después)",
+    "valor": 30,
+    "unidad": "%",
+    "fuente": "https://qz.com/social-security-claiming-age-62-67-70"
+   },
+   {
+    "dato": "Parte del cheque completo que se cobra a los 62 (edad completa 67)",
+    "valor": 70,
+    "unidad": "%",
+    "fuente": "https://qz.com/social-security-claiming-age-62-67-70"
+   },
+   {
+    "dato": "Recorte por cada mes antes de la edad completa, primeros 36 meses (5/9 de 1%)",
+    "valor": 0.56,
+    "unidad": "%",
+    "fuente": "https://www.ssa.gov/oact/quickcalc/early_late.html"
+   },
+   {
+    "dato": "Recorte por cada mes extra pasados los 36 meses (5/12 de 1%)",
+    "valor": 0.42,
+    "unidad": "%",
+    "fuente": "https://www.ssa.gov/policy/docs/statcomps/supplement/2015/apnd.html"
+   },
+   {
+    "dato": "Parte de quienes cobraron por primera vez en 2024 que lo hicieron a los 62",
+    "valor": 26,
+    "unidad": "%",
+    "fuente": "https://finance.yahoo.com/economy/policy/articles/many-people-start-claiming-social-180500155.html"
+   },
+   {
+    "dato": "Cheque promedio mensual de un jubilado, diciembre 2025",
+    "valor": 2071.3,
+    "unidad": "$",
+    "fuente": "https://www.fool.com/retirement/social-security/2026/10/05/if-your-social-security-benefit-is-larger-than-this-you-re-getting-more-from-the-program-than-most/"
+   },
+   {
+    "dato": "Beneficio a los 70 si la edad completa es 67 (créditos de 8% al año)",
+    "valor": 124,
+    "unidad": "%",
+    "fuente": "https://qz.com/social-security-claiming-age-62-67-70"
+   },
+   {
+    "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+    "valor": 10,
+    "unidad": "%",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   },
+   {
+    "dato": "Piso del IUL: no pierde por la caída del mercado",
+    "valor": 0,
+    "unidad": "%",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   },
+   {
+    "dato": "Retiro: 'podrías llegar hasta medio millón'",
+    "valor": 500000,
+    "unidad": "$",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   }
+  ],
+  "calculos": [
+   {
+    "descripcion": "Cheque a los 62 si a los 67 serían $2,000 (70%)",
+    "expresion": "2000*0.70",
+    "resultado": 1400.0
+   },
+   {
+    "descripcion": "Dólares menos cada mes por cobrar a los 62",
+    "expresion": "2000-2000*0.70",
+    "resultado": 600.0
+   },
+   {
+    "descripcion": "Dólares menos cada año",
+    "expresion": "(2000-1400)*12",
+    "resultado": 7200.0
+   },
+   {
+    "descripcion": "Ventaja de cobrar 5 años antes: 60 cheques de $1,400",
+    "expresion": "1400*60",
+    "resultado": 84000.0
+   },
+   {
+    "descripcion": "Meses después de los 67 para que el cheque más grande alcance esa ventaja",
+    "expresion": "84000/600",
+    "resultado": 140.0
+   },
+   {
+    "descripcion": "Años de ese plazo (alcanza a los ~78.7 años)",
+    "expresion": "round(140/12,2)",
+    "resultado": 11.67
+   },
+   {
+    "descripcion": "Lo que se pierde en 20 años de cobro a los 62 contra los 67",
+    "expresion": "600*12*20",
+    "resultado": 144000.0
+   },
+   {
+    "descripcion": "Aportes totales de $2,400 al año de los 35 a los 62 (27 años)",
+    "expresion": "2400*27",
+    "resultado": 64800.0
+   },
+   {
+    "descripcion": "Proyección al 10% anual (máximo de un buen año), aporte al inicio de cada año, de 35 a 62",
+    "expresion": "round(sum(2400*1.1**(27-k) for k in range(27)),2)",
+    "resultado": 319703.85
+   },
+   {
+    "descripcion": "Interés ganado en esa proyección",
+    "expresion": "round(sum(2400*1.1**(27-k) for k in range(27)),2)-2400*27",
+    "resultado": 254903.85
+   }
+  ],
+  "consejo": "Antes de pedir el Seguro Social a los 62, entra a ssa.gov y abre tu cuenta 'my Social Security'. Ahí ves tu cheque exacto a los 62, a los 67 y a los 70. Si puedes, espera. Si no puedes esperar, empieza hoy un ahorro propio, como un IUL con piso cero, para llenar ese hueco de unos $600 al mes. Entre más joven empieces, menos pesa cada aporte.",
+  "que_no_decir": [
+   "No prometas que el 10% es lo que va a crecer cada año: es el máximo de un buen año, y un año malo vale 0%.",
+   "No digas que cobrar a los 62 es siempre un error: si hay enfermedad, necesidad o poca esperanza de vida, puede tener sentido.",
+   "No digas que el recorte se quita a los 67: es permanente.",
+   "No uses el cheque de $2,000 como si fuera el tuyo: es un ejemplo, y el tuyo está en ssa.gov.",
+   "No digas que el Seguro Social se va a acabar: en el futuro se podría recortar, pero no desaparece.",
+   "No digas que el IUL reemplaza el Seguro Social ni que es un plan sin riesgo ni costos.",
+   "No des el punto de equilibrio de ~78 años como regla para todos: depende de cada caso."
+  ],
+  "con_iul": true,
+  "beneficio_iul": "ahorro para el retiro",
+  "cta_iul": "biografia",
+  "idea": "Cobrar el Seguro Social a los 62 te lo recorta para siempre.",
+  "gancho_pedido": "Cobrar el Seguro Social a los 62 te lo recorta para siempre.",
+  "ganchos_recientes": [
+   "La mayoría de los seguros temporales / se acaban sin haber pagado nada. / Y puede que tú pagues uno hoy. / Al final te doy las tres preguntas",
+   "Un mes sin trabajar no es un mes apretado. / Son cuatro semanas de renta, troca y comida / sin un solo cheque. / Al final te digo las dos preguntas",
+   "Aunque no lo necesites, / el IRS te obliga a sacar tu retiro. / Y a pagar impuestos por cada dólar. / Al final te digo tu edad exacta,",
+   "Cuando se acaba tu seguro temporal, / renovar no es seguir con lo mismo. / Es pagar 5 veces más. / Hay una palabra en tu póliza",
+   "Aunque el tratamiento de cáncer salga bien, / tu cuerpo no vuelve al trabajo en semanas. / Y hay una pregunta para tu patrón / que decide si la ley te protege.",
+   "Trabajaste 30 años de verdad, / y el Seguro Social te anota ceros. / Al final te digo el sitio exacto / donde ves tus ceros, año por año.",
+   "Dices «estoy joven y sano», / y crees que el seguro puede esperar. / Pues hoy es cuando sale más barato. / Al final te digo la frase exacta",
+   "Después de un infarto, / el doctor te prohíbe cargar peso. / ¿Y tu trabajo? / Un bulto de shingles pesa hasta 80 libras."
+  ]
+ },
+ "video": {
+  "ganchos": [
+   "Error de hoy: Si pides tu Seguro Social a los 62, / tu cheque se queda más chico para siempre. / Y no se arregla a los 67. / Al final te digo cuántos años tienes que vivir para que esperar valga la pena.",
+   "Contradicción: Cobrar antes te da más cheques, / y aun así te deja con menos. / Hay una cuenta de años que casi nadie hace. / Al final te digo a qué edad se alcanza.",
+   "Secreto del otro lado: La oficina del Seguro Social te deja pedirlo antes de tiempo. / Lo que no te explican es lo que pierdes cada mes. / Al final te digo en cuántos años te alcanza el cheque grande.",
+   "Dos personas: Dos roofers ganan lo mismo y tienen el mismo cheque. / Uno cobra antes, el otro espera. / A uno le llegan seiscientos dólares menos cada mes, para siempre. / Al final te digo cuántos años tarda el otro en alcanzarlo.",
+   "Reloj: Cuando cumples 62, el Seguro Social te abre una puerta. / Pero esa puerta solo se cruza en un sentido. / Al final te digo cuántos años tienes que vivir para que esperar valga la pena.",
+   "Pregunta que pica: ¿Cuánto te quita el Seguro Social por cobrar temprano? / Treinta por ciento. Y no regresa. / Al final te digo a qué edad te alcanza el cheque grande.",
+   "Lo que te deben: Hay dinero de tu retiro que se pierde el día que lo pides antes. / Nadie te avisa cuánto es. / Al final te digo en cuántos años lo recuperas.",
+   "Frase prohibida: Nunca le digas al Seguro Social «ya quiero cobrar» / sin hacer primero una cuenta de años. / Al final te digo cuál es."
+  ],
+  "gancho_elegido": "Si pides tu Seguro Social a los 62, / tu cheque se queda más chico para siempre. / Y no se arregla a los 67. / Al final te digo cuántos años tienes que vivir para que esperar valga la pena. — Frena el scroll porque habla de algo que él mismo puede hacer, le dice que el daño dura toda la vida y deja un número concreto por descubrir.",
+  "titulo": "El recorte que no se quita",
+  "lineas": [
+   "Si pides tu *Seguro Social* a los [62|sesenta y dos],",
+   "tu cheque se queda *más chico* para siempre.",
+   "Y no se arregla a los [67|sesenta y siete].",
+   "Al final te digo cuántos *años* tienes que vivir",
+   "para que *esperar* sí valga la pena.",
+   "Se llama el *recorte eterno*.",
+   "Aquí en Estados Unidos, si naciste en [1960|mil novecientos sesenta]",
+   "o después, tu edad completa es [67|sesenta y siete],",
+   "digamos que tu cheque sería [$2,000|dos mil dólares].",
+   "Pero si lo pides a los [62|sesenta y dos],",
+   "te pagan solo el [70%|setenta por ciento].",
+   "Te llegan [$1,400|mil cuatrocientos dólares],",
+   "o sea [$600|seiscientos dólares] *menos* cada mes.",
+   "Pero aquí viene lo que nadie te dice:",
+   "Y cobras cinco años de cheques *extra*.",
+   "Son [$84,000|ochenta y cuatro mil dólares] por *adelantado*.",
+   "Ahora sí, la cuenta de los *años*:",
+   "el cheque grande te alcanza en casi *doce años*,",
+   "contados desde los [67|sesenta y siete].",
+   "Cada caso es *distinto*: haz tu cuenta.",
+   "Entra a ssa.gov y abre *my Social Security*.",
+   "Ahí ves tu cheque *exacto* a cada edad.",
+   "Ese hueco lo llena un *ahorro tuyo*.",
+   "Como un [IUL|a yu el], un *seguro de vida indexado*.",
+   "Es *tuyo* y crece *hasta un* [10%|diez por ciento] al año.",
+   "Si el mercado cae, *no pierde* por esa caída.",
+   "Tiene *piso cero*.",
+   "Si empiezas joven y aportas cada mes,",
+   "podrías llegar hasta *medio millón* para tu retiro,",
+   "depende de *cuándo empieces*.",
+   "Si quieres aplicar a un [IUL|a yu el],",
+   "te dejo el *link* en mi biografía.",
+   "Un *asesor certificado* ve tu caso a detalle",
+   "y busca la mejor *opción* para tu familia.",
+   "*Sígueme* para más videos de finanzas,",
+   "y compártelo con quien quiere *jubilarse temprano*."
+  ],
+  "escenas_json": "[{\"tipo\":\"lienzo\",\"desde\":[0],\"capitulo\":\"tu cheque\",\"contador\":\"recorte |30%\",\"elementos\":[{\"que\":\"persona\",\"x\":26,\"y\":92,\"tam\":36,\"cara\":\"neutro\",\"gorro\":\"casco\",\"cambia\":{\"en\":[1,\"chico\"],\"cara\":\"preocupado\"}},{\"que\":\"objeto\",\"objeto\":\"billete\",\"x\":70,\"y\":38,\"tam\":34,\"giro\":-8,\"en\":[1,\"cheque\"]},{\"que\":\"cifra\",\"texto\":\"-30%\",\"etiqueta\":\"para siempre\",\"color\":\"principal\",\"x\":66,\"y\":72,\"tam\":9,\"en\":[1,\"siempre\"]}]},{\"tipo\":\"lienzo\",\"desde\":[2],\"capitulo\":\"a los 67\",\"contador\":\"a los |67\",\"entrada\":\"cuadritos\",\"elementos\":[{\"id\":\"cal\",\"que\":\"objeto\",\"objeto\":\"calendario\",\"x\":20,\"y\":60,\"tam\":26,\"etiqueta\":\"A LOS 67\",\"en\":[2]},{\"que\":\"tacha\",\"sobre\":\"cal\",\"en\":[2,\"arregla\"]},{\"que\":\"persona\",\"x\":76,\"y\":94,\"tam\":32,\"cara\":\"preocupado\",\"gorro\":\"gorra\",\"ropa\":2,\"en\":[3,\"Al\"]},{\"que\":\"globo\",\"texto\":\"¿Cuántos años viviré?\",\"piensa\":true,\"cola\":-1,\"x\":76,\"y\":22,\"en\":[3,\"cuántos\"]}]},{\"tipo\":\"tablero\",\"desde\":[5],\"capitulo\":\"la trampa\",\"filas\":[\"RECORTE\",\"ETERNO\"],\"en\":[5,\"eterno\"],\"entrada\":\"destello\"},{\"tipo\":\"lienzo\",\"desde\":[6],\"capitulo\":\"el ejemplo\",\"contador\":\"cheque |$2,000\",\"entrada\":\"corte\",\"elementos\":[{\"que\":\"recibo\",\"x\":50,\"y\":8,\"tam\":82,\"titulo\":\"Seguro Social\",\"en\":[6],\"renglones\":[{\"texto\":\"Edad completa\",\"valor\":\"67\",\"en\":[7,\"67\"]},{\"texto\":\"Tu cheque (ejemplo)\",\"valor\":\"$2,000\",\"en\":[8,\"2,000\"]}]},{\"que\":\"persona\",\"x\":50,\"y\":95,\"tam\":24,\"cara\":\"neutro\",\"gorro\":\"casco\",\"etiqueta\":\"TÚ\",\"en\":[6]}]},{\"tipo\":\"lienzo\",\"desde\":[9],\"capitulo\":\"lo que pierdes\",\"contador\":\"te llegan |$1,400\",\"entrada\":\"ola\",\"elementos\":[{\"que\":\"persona\",\"x\":15,\"y\":95,\"tam\":28,\"cara\":\"feliz\",\"gorro\":\"casco\",\"etiqueta\":\"ESPERAS\",\"en\":[9]},{\"que\":\"torre\",\"x\":38,\"y\":95,\"tam\":50,\"valor\":2000,\"max\":2000,\"prefijo\":\"$\",\"en\":[9],\"hasta\":[9,\"pides\"]},{\"que\":\"persona\",\"x\":64,\"y\":95,\"tam\":28,\"cara\":\"preocupado\",\"gorro\":\"gorra\",\"ropa\":2,\"etiqueta\":\"COBRAS ANTES\",\"en\":[9,\"pides\"]},{\"que\":\"torre\",\"x\":87,\"y\":95,\"tam\":50,\"valor\":1400,\"max\":2000,\"prefijo\":\"$\",\"color\":\"gris\",\"en\":[10,\"pagan\"],\"hasta\":[11,\"1,400\"]},{\"que\":\"cifra\",\"texto\":\"-$600\",\"etiqueta\":\"cada mes\",\"color\":\"principal\",\"x\":50,\"y\":22,\"tam\":9,\"en\":[12,\"600\"]}]},{\"tipo\":\"lienzo\",\"desde\":[13],\"capitulo\":\"lo que nadie dice\",\"contador\":\"cheques |extra\",\"entrada\":\"destello\",\"elementos\":[{\"que\":\"persona\",\"x\":25,\"y\":93,\"tam\":32,\"cara\":\"sorprendido\",\"gorro\":\"casco\",\"en\":[13]},{\"id\":\"c60\",\"que\":\"objeto\",\"objeto\":\"calendario\",\"x\":72,\"y\":32,\"tam\":28,\"etiqueta\":\"5 AÑOS EXTRA\",\"en\":[14,\"cobras\"]},{\"que\":\"sello\",\"texto\":\"+$84,000\",\"color\":\"verde\",\"x\":72,\"y\":32,\"en\":[15,\"84,000\"]}]},{\"tipo\":\"cifra\",\"desde\":[16],\"capitulo\":\"los años\",\"contador\":\"alcanza |casi 12 años\",\"entrada\":\"cuadritos\",\"objeto\":\"calendario\",\"valor\":12,\"prefijo\":\"\",\"sufijo\":\" años\",\"etiqueta\":\"para igualar\",\"hasta\":[17,\"doce\"],\"insignia\":{\"texto\":\"desde los 67\",\"en\":[18,\"67\"]}},{\"tipo\":\"lienzo\",\"desde\":[20],\"capitulo\":\"qué hacer\",\"contador\":[{\"en\":[20],\"texto\":\"paso |1 de 2\"},{\"en\":[21],\"texto\":\"paso |2 de 2\"}],\"entrada\":\"corte\",\"elementos\":[{\"que\":\"lista\",\"x\":50,\"y\":10,\"en\":[20],\"items\":[{\"texto\":\"Entra a ssa.gov\",\"en\":[20,\"ssa.gov\"]},{\"texto\":\"Abre my Social Security\",\"en\":[20,\"Security\"]},{\"texto\":\"Mira tu cheque a cada edad\",\"en\":[21,\"exacto\"]}]},{\"que\":\"persona\",\"x\":50,\"y\":96,\"tam\":24,\"cara\":\"feliz\",\"gorro\":\"casco\",\"en\":[21,\"cheque\"]}]},{\"tipo\":\"lienzo\",\"desde\":[22],\"capitulo\":\"tu ahorro\",\"contador\":\"ahorro |tuyo\",\"entrada\":\"ola\",\"elementos\":[{\"que\":\"persona\",\"x\":25,\"y\":93,\"tam\":34,\"cara\":\"feliz\",\"gorro\":\"gorra\",\"ropa\":3,\"en\":[22]},{\"que\":\"objeto\",\"objeto\":\"alcancia\",\"x\":72,\"y\":32,\"tam\":30,\"etiqueta\":\"TU AHORRO\",\"en\":[22,\"ahorro\"]},{\"que\":\"texto\",\"texto\":\"Seguro indexado\",\"color\":\"principal\",\"x\":72,\"y\":64,\"tam\":4,\"en\":[23,\"indexado\"]}]},{\"tipo\":\"lienzo\",\"desde\":[24],\"capitulo\":\"cómo crece\",\"contador\":\"crece |hasta 10%\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"cifra\",\"texto\":\"hasta 10%\",\"etiqueta\":\"al año\",\"color\":\"verde\",\"x\":50,\"y\":26,\"tam\":11,\"en\":[24,\"Es\"]},{\"que\":\"persona\",\"x\":14,\"y\":94,\"tam\":28,\"cara\":\"preocupado\",\"gorro\":\"casco\",\"en\":[25,\"mercado\"],\"cambia\":{\"en\":[26,\"piso\"],\"cara\":\"feliz\"}},{\"que\":\"objeto\",\"objeto\":\"cartera\",\"x\":80,\"y\":66,\"tam\":22,\"etiqueta\":\"TU DINERO\",\"en\":[25,\"mercado\"]},{\"que\":\"sello\",\"texto\":\"PISO CERO\",\"color\":\"verde\",\"x\":80,\"y\":66,\"en\":[26,\"piso\"]}]},{\"tipo\":\"lienzo\",\"desde\":[27],\"capitulo\":\"si empiezas joven\",\"contador\":\"aportas |cada mes\",\"entrada\":\"destello\",\"elementos\":[{\"que\":\"grafica\",\"inicio\":1,\"final\":500000,\"barras\":14,\"desdeTexto\":\"HOY\",\"hastaTexto\":\"TU RETIRO\",\"etiqueta\":\"tu ahorro\",\"x\":50,\"y\":88,\"en\":[27],\"hasta\":[27,\"mes\"]},{\"que\":\"texto\",\"texto\":\"Empieza joven\",\"color\":\"principal\",\"x\":50,\"y\":12,\"tam\":5,\"en\":[27,\"joven\"]}]},{\"tipo\":\"oscura\",\"desde\":[28],\"capitulo\":\"tu retiro\",\"contador\":\"retiro |hasta medio millón\",\"entrada\":\"corte\",\"cifra\":{\"texto\":\"+$500,000\",\"etiqueta\":\"hasta, para tu retiro\",\"en\":[28,\"medio\"]},\"cae\":{\"objeto\":\"alcancia\",\"letrero\":\"RETIRO\",\"en\":[29,\"cuándo\"]}},{\"tipo\":\"lienzo\",\"desde\":[30],\"capitulo\":\"tu link\",\"contador\":\"link |en mi biografía\",\"entrada\":\"ola\",\"elementos\":[{\"id\":\"cel\",\"que\":\"celular\",\"modo\":\"mensaje\",\"texto\":\"Link para aplicar\",\"x\":28,\"y\":62,\"en\":[30]},{\"id\":\"lnk\",\"que\":\"texto\",\"texto\":\"LINK\",\"color\":\"principal\",\"x\":28,\"y\":22,\"tam\":6,\"en\":[31,\"link\"]},{\"que\":\"flecha\",\"de\":\"cel\",\"a\":\"lnk\",\"en\":[31,\"link\"]},{\"que\":\"objeto\",\"objeto\":\"familia\",\"x\":72,\"y\":62,\"tam\":34,\"etiqueta\":\"TU FAMILIA\",\"en\":[33,\"familia\"]}]},{\"tipo\":\"cierre\",\"desde\":[34],\"capitulo\":\"síguenos\",\"contador\":\"finanzas |familiares\",\"entrada\":\"ola\",\"nombre\":\"Finanzas Familiares\",\"sub\":\"dinero claro para tu familia\",\"seguir\":[34,\"Sígueme\"],\"compartir\":[35,\"compártelo\"]}]",
+  "aviso": "Ejemplo: cheque de $2,000 a los 67 y retiro con crecimiento de hasta 10% al año, según cuándo empieces. Contenido educativo, no es asesoría financiera."
+ },
+ "errores": [
+  "cálculo inválido (round(sum(2400*1.1**(27-k) for k in range(27)),2)): expresión no permitida",
+  "cálculo inválido (round(sum(2400*1.1**(27-k) for k in range(27)),2)-2400*27): expresión no permitida",
+  "línea 0: la cifra 62 no sale de la ficha del tema (datos o cálculos)",
+  "línea 9: la cifra 62 no sale de la ficha del tema (datos o cálculos)"
+ ]
+}

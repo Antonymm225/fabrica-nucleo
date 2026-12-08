@@ -1,0 +1,52 @@
+# FF-183 · Finanzas Familiares · EST-01 · El cáncer que se paga en sueldo
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Caída del ingreso por trabajo (labor-market earnings) hasta 2 años después del diagnóstico de cáncer en EE.UU., y se mantuvo bajo (estudio con datos PSID, Cancer 2015) = 40 % · https://acsjournals.onlinelibrary.wiley.com/doi/10.1002/cncr.29510
+# Fuente: Caída del ingreso total de la familia por el cáncer, que se recuperó a los 4 años = 20 % · https://acsjournals.onlinelibrary.wiley.com/doi/10.1002/cncr.29510
+# Fuente: Horas de trabajo perdidas en el primer año tras el diagnóstico (hasta, unas 5 semanas de tiempo completo) = 200 horas · https://ascopost.com/issues/november-10-2015/a-cancer-diagnosis-can-lead-to-significant-loss-of-working-hours-income.aspx
+# Fuente: Baja en la probabilidad de seguir empleado después del diagnóstico = 10 % · https://ascopost.com/issues/november-10-2015/a-cancer-diagnosis-can-lead-to-significant-loss-of-working-hours-income.aspx
+# Fuente: Caída promedio de ingreso por trabajo en los hombres a los 3 y 5 años del diagnóstico, con unas 300 horas de trabajo perdidas al año = 60 % · https://www.washingtonpost.com/news/to-your-health/wp/2015/10/27/crunching-the-numbers-on-cancers-financial-toll-on-average-patients-see-a-20-percent-drop-in-income-within-two-years/
+# Fuente: Pacientes con cáncer de pulmón (33%) y de mama (43%) que dejaron de trabajar después del diagnóstico; la encuesta es pequeña (319 pacientes) = 33 % (mínimo, pulmón) · https://www.researchgate.net/publication/345804387_The_impact_of_a_cancer_diagnosis_on_worker_productivity_Results_from_a_survey_of_cancer_patients_and_caregivers
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+El cáncer más caro no es el del hospital.
+Es el de quien *deja de cobrar*.
+Y ningún *seguro médico* te devuelve eso.
+Al final te digo las *tres preguntas*
+que haces antes de firmar *cualquier póliza*.
+Se llama el *sueldo perdido*.
+Un estudio de *cáncer* en Estados Unidos
+siguió a las mismas personas, antes y *después*.
+En dos años, su sueldo bajó casi [40%|cuarenta por ciento].
+Y siguió *bajo* después.
+Piensa en un roofer que gana
+[$46,800|cuarenta y seis mil ochocientos] al *año*.
+Con esa caída, pierde [$18,720|dieciocho mil setecientos veinte] al año.
+Son casi cinco meses de *cheques*.
+Y nadie te los *devuelve*.
+El *seguro médico* paga al hospital.
+Pero no paga la *renta* ni la troca.
+Y aquí viene lo que *nadie te dice*:
+el ingreso de tu casa bajó [20%|veinte por ciento],
+porque tu *familia* cubrió el hueco.
+¿Y si en tu casa nadie puede cubrirlo?
+Una salida es el [IUL|a yu el],
+un *seguro de vida indexado*.
+Si te diagnostican una enfermedad *crónica*, crítica o terminal,
+puedes usar parte *en vida*,
+según lo que diga tu *póliza*.
+Ese dinero te ayuda con la *renta*
+mientras te *recuperas*.
+Es tuyo y crece *hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde* por eso.
+Tiene *piso cero*.
+Ahora sí, las *tres preguntas*:
+¿Cómo define la *enfermedad*?
+¿Cuánto dinero *adelantan* en vida?
+¿Viene *incluido* o cuesta extra?
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien vive del *cheque semanal*.

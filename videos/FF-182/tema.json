@@ -1,0 +1,130 @@
+{
+ "titulo": "El terreno que cuesta más que el funeral",
+ "angulo": "El terreno del cementerio se paga aparte y, según el estado, puede costar más que el funeral con cremación: $7,052 en California contra $775 en Alaska.",
+ "explicacion": "Mucha gente cree que 'el funeral' incluye el lugar donde te entierran, pero el terreno lo vende el cementerio y se cobra aparte. En California el terreno promedio cuesta $7,052, más que un funeral con cremación ($6,280). En Alaska el promedio es de $775. Además del terreno, el cementerio cobra abrir y cerrar la tumba y muchas veces pide una bóveda o un forro. La FTC dice que la ley estatal no exige bóveda ni forro, aunque muchos cementerios sí lo piden. La Regla Funeraria de la FTC tampoco cubre a los cementerios, salvo los que venden bienes y servicios funerarios, así que muchos no tienen que darte una lista de precios.",
+ "datos": [
+  {
+   "dato": "Precio promedio de un terreno en California (el más caro)",
+   "valor": 7052,
+   "unidad": "$",
+   "fuente": "https://bluemountaineagle.com/2024/05/01/how-much-does-it-cost-to-die-cremation-burial-plots-caskets-urns-headstones-more/"
+  },
+  {
+   "dato": "Precio promedio de un terreno en Nueva York",
+   "valor": 6742,
+   "unidad": "$",
+   "fuente": "https://bluemountaineagle.com/2024/05/01/how-much-does-it-cost-to-die-cremation-burial-plots-caskets-urns-headstones-more/"
+  },
+  {
+   "dato": "Precio promedio de un terreno en Alaska (el más barato)",
+   "valor": 775,
+   "unidad": "$",
+   "fuente": "https://bluemountaineagle.com/2024/05/01/how-much-does-it-cost-to-die-cremation-burial-plots-caskets-urns-headstones-more/"
+  },
+  {
+   "dato": "Mediana de funeral con velorio y cremación (NFDA 2023)",
+   "valor": 6280,
+   "unidad": "$",
+   "fuente": "https://passings.io/resources/cost-of-funeral-average"
+  },
+  {
+   "dato": "Mediana de funeral con velorio y entierro, sin terreno ni bóveda (NFDA 2023)",
+   "valor": 8300,
+   "unidad": "$",
+   "fuente": "https://passings.io/resources/cost-of-funeral-average"
+  },
+  {
+   "dato": "Mediana de la bóveda (NFDA 2023)",
+   "valor": 1695,
+   "unidad": "$",
+   "fuente": "https://cremationclear.com/guides/cremation-vs-burial-cost/"
+  },
+  {
+   "dato": "Costo típico de un forro de tumba (estimado de guía de la industria)",
+   "valor": 900,
+   "unidad": "$",
+   "fuente": "https://funeralcostfinder.com/guides/how-much-does-a-burial-cost/"
+  },
+  {
+   "dato": "Terreno individual en cementerio privado: tope del rango",
+   "valor": 10000,
+   "unidad": "$",
+   "fuente": "https://choicemutual.com/blog/burial-plot-cost/"
+  },
+  {
+   "dato": "Costo típico de abrir y cerrar la tumba: tope del rango",
+   "valor": 3000,
+   "unidad": "$",
+   "fuente": "https://funeralcostfinder.com/guides/how-much-does-a-burial-cost/"
+  },
+  {
+   "dato": "La ley estatal no exige bóveda ni forro; la Regla Funeraria de la FTC no cubre cementerios que no vendan bienes y servicios funerarios",
+   "valor": 0,
+   "unidad": "$",
+   "fuente": "https://www.bulkorder.ftc.gov/system/files/publications/541a_shopping_for_funeral_services.pdf"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Cuánto más cuesta el terreno promedio en California que el funeral con cremación",
+   "expresion": "7052-6280",
+   "resultado": 772
+  },
+  {
+   "descripcion": "Cuántas veces es más caro el terreno de California que el de Alaska",
+   "expresion": "round(7052/775,2)",
+   "resultado": 9.1
+  },
+  {
+   "descripcion": "Diferencia en dólares entre terreno de California y de Alaska",
+   "expresion": "7052-775",
+   "resultado": 6277
+  },
+  {
+   "descripcion": "Qué porcentaje del funeral con entierro ($8,300) es el terreno de California",
+   "expresion": "round(7052/8300*100,2)",
+   "resultado": 84.96
+  },
+  {
+   "descripcion": "Ahorro si el cementerio acepta un forro en vez de bóveda",
+   "expresion": "1695-900",
+   "resultado": 795
+  }
+ ],
+ "consejo": "Antes de que pase algo, pregunta en el cementerio de tu zona la lista de precios por escrito: terreno, abrir y cerrar, bóveda o forro, y cuidado perpetuo. Decide también con tu familia si prefieren entierro o cremación. Cuando sumes todo, calcula cuánto necesitaría tu familia en efectivo al día siguiente. Un seguro de vida con beneficiario nombrado, como el IUL de este video, le da a tu familia dinero para pagar ese terreno y lo que viene después, sin que tengan que juntar una colecta.",
+ "que_no_decir": [
+  "El terreno siempre cuesta más que el funeral (solo pasa en algunos estados o con cremación; en Alaska cuesta $775)",
+  "La ley te obliga a comprar bóveda (la FTC dice que la ley estatal no la exige, aunque muchos cementerios sí la piden)",
+  "El cementerio te engaña o te estafa (no hay evidencia; solo se cobra aparte y casi nadie lo sabe)",
+  "Los precios del terreno son oficiales o fijos (son promedios que varían según la ciudad y el cementerio)",
+  "Que el IUL paga el funeral garantizado o que el dinero llega sin condiciones",
+  "Repetir los $8,300 del funeral con entierro ni los $13,000 de la factura total como gancho (ya se usaron en FF-093)"
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "Un terreno en el cementerio puede costar más que el funeral.",
+ "gancho_pedido": "Un terreno en el cementerio puede costar más que el funeral.",
+ "ganchos_recientes": [
+  "Unas rodillas operadas / son meses sin subir una escalera. / Y hay algo que debes preguntar / antes de operarte. Y no es al doctor.",
+  "¿Con qué vas a pagar cinco años / entre que tu cuerpo dice basta / y llega el cheque completo? / Al final te digo el número exacto",
+  "Si en tu casa trabajan los dos, / necesitan dos seguros, no uno. / Y hay un hueco que nadie ve. / Al final te digo los dos renglones",
+  "Te operan la espalda y el doctor dice: / 6 meses sin cargar. Haz la cuenta. / La operación la paga el seguro médico. / Al final te digo la pregunta exacta",
+  "Nadie contrata a un rufero de sesenta y cinco. / Y tu retiro es a los sesenta y siete. / Al final te digo la edad que sí cuenta, / y cuánto apartar al mes para llegar.",
+  "El que gana menos en tu casa / también necesita seguro. / Ese sueldo no es extra: / es el que cierra las cuentas.",
+  "La diálisis son tres días a la semana, / conectado a una máquina. ¿Qué trabajo aguanta eso? / Y no puedes cambiar el día / cuando hay una obra grande.",
+  "El plan de trabajar hasta que el cuerpo aguante / tiene un problema: el cuerpo avisa antes. / Hay una cuenta que no depende de tu espalda. / Al final te digo el número exacto"
+ ]
+}

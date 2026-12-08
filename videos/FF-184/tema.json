@@ -1,0 +1,132 @@
+{
+ "titulo": "El retiro que se acorta",
+ "angulo": "Planeas ahorrar hasta los 65, pero casi la mitad se sale antes, y quitar solo 5 años del final borra casi 40% del dinero, porque los últimos años son los que más crecen.",
+ "explicacion": "Casi la mitad de los jubilados (46%) dejó de trabajar antes de lo que planeó, y la razón más citada fue un problema de salud o una discapacidad (41%). Los que aún trabajan esperan retirarse a los 66, pero los jubilados reportan haberlo hecho a los 62. El plan casi siempre se hace para 35 años de ahorro, pero el cuerpo puede cortar el plan en 30. Con $200 al mes desde los 30 y 10% al año (el máximo de un buen año, no una promesa), parar a los 60 en vez de a los 65 deja unos $281,000 menos, aunque solo son $12,000 de aportes. Por eso conviene planear el retiro para los 60 y tratar los años después de eso como un extra.",
+ "datos": [
+  {
+   "dato": "Jubilados que dejaron de trabajar antes de lo planeado (EBRI RCS 2026)",
+   "valor": 46,
+   "unidad": "%",
+   "fuente": "https://www.ebri.org/docs/default-source/rcs/2026-rcs/rcs_26-fs-2.pdf"
+  },
+  {
+   "dato": "De los que se retiraron antes de lo planeado, los que lo hicieron por un problema de salud o discapacidad (EBRI RCS 2026)",
+   "valor": 41,
+   "unidad": "%",
+   "fuente": "https://www.ebri.org/docs/default-source/rcs/2026-rcs/rcs_26-fs-2.pdf"
+  },
+  {
+   "dato": "Trabajadores que planean retirarse antes de los 60 (EBRI RCS 2026)",
+   "valor": 12,
+   "unidad": "%",
+   "fuente": "https://www.ebri.org/docs/default-source/rcs/2026-rcs/rcs_26-fs-2.pdf"
+  },
+  {
+   "dato": "Jubilados que de verdad se retiraron antes de los 60 (EBRI RCS 2026)",
+   "valor": 29,
+   "unidad": "%",
+   "fuente": "https://www.ebri.org/docs/default-source/rcs/2026-rcs/rcs_26-fs-2.pdf"
+  },
+  {
+   "dato": "Edad promedio a la que los no jubilados esperan retirarse (Gallup)",
+   "valor": 66,
+   "unidad": "años",
+   "fuente": "https://news.gallup.com/poll/506330/americans-outlook-retirement-worsened.aspx"
+  },
+  {
+   "dato": "Edad promedio a la que los jubilados dicen que se retiraron (Gallup)",
+   "valor": 62,
+   "unidad": "años",
+   "fuente": "https://news.gallup.com/poll/506330/americans-outlook-retirement-worsened.aspx"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Aporte anual: $200 al mes por 12 meses",
+   "expresion": "200*12",
+   "resultado": 2400
+  },
+  {
+   "descripcion": "Total aportado de los 30 a los 60 (30 años)",
+   "expresion": "2400*30",
+   "resultado": 72000
+  },
+  {
+   "descripcion": "Total aportado de los 30 a los 65 (35 años, el plan)",
+   "expresion": "2400*35",
+   "resultado": 84000
+  },
+  {
+   "descripcion": "Aportes extra del plan de 65 contra parar a los 60",
+   "expresion": "2400*35-2400*30",
+   "resultado": 12000
+  },
+  {
+   "descripcion": "Valor a los 60 con 10% al año, aporte al inicio de cada año, 30 años (máximo de un buen año, no garantizado)",
+   "expresion": "round(2400*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 434264.22
+  },
+  {
+   "descripcion": "Valor a los 65 con 10% al año, 35 años (el plan original)",
+   "expresion": "round(2400*((1.1**35-1)/0.1)*1.1,2)",
+   "resultado": 715504.33
+  },
+  {
+   "descripcion": "Dinero que se pierde por salirte a los 60 en vez de a los 65",
+   "expresion": "round(2400*((1.1**35-1)/0.1)*1.1-2400*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 281240.11
+  },
+  {
+   "descripcion": "Porcentaje del plan que se pierde por salirte 5 años antes",
+   "expresion": "round((1-(2400*((1.1**30-1)/0.1)*1.1)/(2400*((1.1**35-1)/0.1)*1.1))*100,2)",
+   "resultado": 39.31
+  },
+  {
+   "descripcion": "Ganancia por interés de los 30 a los 60 (valor menos aportes)",
+   "expresion": "round(2400*((1.1**30-1)/0.1)*1.1-2400*30,2)",
+   "resultado": 362264.22
+  }
+ ],
+ "consejo": "Haz tu plan de retiro para los 60, no para los 67. Empieza hoy aunque sea con $200 al mes y ponlo en algo que crezca con interés compuesto y no baje cuando el mercado cae, como un IUL (crece hasta 10% al año, piso cero). Si trabajas hasta más tarde, ese tiempo es un extra y no el plan. Si tu cuerpo te saca antes, el dinero ya está creciendo.",
+ "que_no_decir": [
+  "Que el IUL te garantiza 10% cada año: el 10% es el máximo de un buen año, y un año malo vale 0%.",
+  "Que casi todos se retiran por salud: la salud es la razón más citada entre quienes se retiraron antes de lo planeado (41%), pero no es la única.",
+  "Que 46% se retira por salud: el 46% es la parte que se retiró antes de lo planeado, y el 41% es una parte de ese grupo.",
+  "Que los $434,264 o los $715,504 son una promesa: son una proyección al máximo de 10% anual, aporte al inicio de cada año.",
+  "Que el IUL es solo para quien se enferma o que reemplaza el Seguro Social.",
+  "Prometer que con $200 al mes alcanza para retirarse sin preocupaciones."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "La mitad de la gente se retira antes de lo que planeaba, casi siempre por salud.",
+ "gancho_pedido": "La mitad de la gente se retira antes de lo que planeaba, casi siempre por salud.",
+ "ganchos_recientes": [
+  "Si en tu casa trabajan los dos, / necesitan dos seguros, no uno. / Y hay un hueco que nadie ve. / Al final te digo los dos renglones",
+  "Te operan la espalda y el doctor dice: / 6 meses sin cargar. Haz la cuenta. / La operación la paga el seguro médico. / Al final te digo la pregunta exacta",
+  "Nadie contrata a un rufero de sesenta y cinco. / Y tu retiro es a los sesenta y siete. / Al final te digo la edad que sí cuenta, / y cuánto apartar al mes para llegar.",
+  "El que gana menos en tu casa / también necesita seguro. / Ese sueldo no es extra: / es el que cierra las cuentas.",
+  "La diálisis son tres días a la semana, / conectado a una máquina. ¿Qué trabajo aguanta eso? / Y no puedes cambiar el día / cuando hay una obra grande.",
+  "El plan de trabajar hasta que el cuerpo aguante / tiene un problema: el cuerpo avisa antes. / Hay una cuenta que no depende de tu espalda. / Al final te digo el número exacto",
+  "Un terreno en el cementerio / puede costar más que el funeral. / En Estados Unidos, casi nadie lo sabe. / Al final te digo los cuatro renglones",
+  "El cáncer más caro no es el del hospital. / Es el de quien deja de cobrar. / Y ningún seguro médico te devuelve eso. / Al final te digo las tres preguntas"
+ ]
+}

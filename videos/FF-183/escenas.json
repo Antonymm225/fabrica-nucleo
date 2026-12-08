@@ -1,0 +1,665 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: un trabajador que gana $46,800 al año y cuyo ingreso por trabajo baja 40% (promedio de un estudio, no un dato fijo). Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 3,
+  "fondo": "cuadricula",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "el cáncer",
+   "contador": "pierdes |tu sueldo",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 28,
+     "y": 38,
+     "tam": 28,
+     "etiqueta": "la cuenta"
+    },
+    {
+     "id": "w",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 38,
+     "tam": 26,
+     "etiqueta": "tu sueldo",
+     "en": [
+      1,
+      "deja"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "casco",
+     "en": [
+      1,
+      "Es"
+     ],
+     "cambia": {
+      "en": [
+       1,
+       "cobrar"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "tacha",
+     "sobre": "w",
+     "en": [
+      1,
+      "cobrar"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "el hueco",
+   "contador": "te devuelve |nada",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 92,
+     "tam": 36,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 2
+    },
+    {
+     "que": "globo",
+     "texto": "¿Y mi sueldo?",
+     "piensa": true,
+     "cola": -1,
+     "x": 28,
+     "y": 24
+    },
+    {
+     "que": "texto",
+     "texto": "3 preguntas antes de firmar",
+     "x": 72,
+     "y": 52,
+     "tam": 5,
+     "color": "principal",
+     "en": [
+      3,
+      "preguntas"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "el problema",
+   "filas": [
+    "SUELDO",
+    "PERDIDO"
+   ],
+   "en": [
+    5,
+    "perdido"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "el estudio",
+   "contador": "caída |40%",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 20,
+     "y": 92,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 1,
+     "piel": 2,
+     "etiqueta": "ANTES"
+    },
+    {
+     "que": "persona",
+     "x": 80,
+     "y": 92,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "casco",
+     "ropa": 1,
+     "piel": 2,
+     "etiqueta": "DESPUÉS",
+     "en": [
+      7,
+      "antes"
+     ],
+     "cambia": {
+      "en": [
+       8,
+       "bajó"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "cifra",
+     "texto": "-40%",
+     "x": 50,
+     "y": 38,
+     "tam": 13,
+     "color": "principal",
+     "en": [
+      8,
+      "40%"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 50,
+     "y": 74,
+     "tam": 18,
+     "etiqueta": "2 años",
+     "en": [
+      8,
+      "dos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "gana |$46,800 al año",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Sueldo del roofer",
+     "en": [
+      10
+     ],
+     "renglones": [
+      {
+       "texto": "Sueldo al año",
+       "valor": "$46,800",
+       "en": [
+        11,
+        "46,800"
+       ]
+      },
+      {
+       "texto": "Caída del estudio",
+       "valor": "40%",
+       "en": [
+        11,
+        "año"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 24,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "ROOFER",
+     "en": [
+      10,
+      "roofer"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    12
+   ],
+   "capitulo": "lo que pierdes",
+   "contador": "pierdes |$18,720",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "-$18,720",
+    "etiqueta": "sueldo al año",
+    "en": [
+     12,
+     "18,720"
+    ]
+   },
+   "cae": {
+    "objeto": "cartera",
+    "letrero": "SIN PAGO",
+    "en": [
+     13,
+     "cheques"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "seguro médico",
+   "contador": "paga |solo el hospital",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 25,
+     "y": 35,
+     "tam": 28,
+     "etiqueta": "hospital"
+    },
+    {
+     "id": "ca",
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 74,
+     "y": 30,
+     "tam": 26,
+     "etiqueta": "la renta",
+     "en": [
+      16,
+      "renta"
+     ]
+    },
+    {
+     "id": "tr",
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 74,
+     "y": 68,
+     "tam": 26,
+     "etiqueta": "la troca",
+     "en": [
+      16,
+      "troca"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 92,
+     "tam": 26,
+     "cara": "enojado",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "en": [
+      16,
+      "Pero"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "ca",
+     "en": [
+      16,
+      "troca"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "tr",
+     "en": [
+      16,
+      "troca"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    17
+   ],
+   "capitulo": "lo que nadie dice",
+   "contador": "ingreso |-20%",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 92,
+     "tam": 32,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "ropa": 3,
+     "cambia": {
+      "en": [
+       20,
+       "nadie"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "cifra",
+     "texto": "-20%",
+     "x": 55,
+     "y": 42,
+     "tam": 12,
+     "color": "principal",
+     "etiqueta": "ingreso casa",
+     "en": [
+      18,
+      "20%"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 76,
+     "y": 80,
+     "tam": 24,
+     "en": [
+      19,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "el IUL",
+   "contador": "beneficios |en vida",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "x": 50,
+     "y": 20,
+     "tam": 9,
+     "color": "principal"
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 26,
+     "y": 55,
+     "tam": 28,
+     "etiqueta": "enfermedad",
+     "en": [
+      23,
+      "enfermedad"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 74,
+     "y": 92,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 3,
+     "en": [
+      22,
+      "seguro"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    24
+   ],
+   "capitulo": "en vida",
+   "contador": "dinero |mientras te recuperas",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "k",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 28,
+     "y": 24,
+     "tam": 24,
+     "etiqueta": "tu IUL",
+     "en": [
+      24
+     ]
+    },
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 28,
+     "y": 94,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "cambia": {
+      "en": [
+       27,
+       "recuperas"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "dinero",
+     "de": "k",
+     "a": "yo",
+     "en": [
+      24,
+      "usar"
+     ],
+     "hasta": [
+      25,
+      "póliza"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 74,
+     "y": 55,
+     "tam": 30,
+     "etiqueta": "la renta",
+     "en": [
+      26,
+      "renta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    28
+   ],
+   "capitulo": "tu dinero",
+   "contador": "crece |hasta 10%",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "hasta 10% al año",
+     "x": 50,
+     "y": 14,
+     "tam": 6,
+     "color": "verde"
+    },
+    {
+     "que": "grafica",
+     "inicio": 1,
+     "final": 4,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "nunca baja de cero",
+     "en": [
+      28,
+      "crece"
+     ],
+     "hasta": [
+      30,
+      "cero"
+     ],
+     "x": 50,
+     "y": 88
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    31
+   ],
+   "capitulo": "las 3 preguntas",
+   "contador": "antes de |firmar",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      31
+     ],
+     "items": [
+      {
+       "texto": "¿Cómo define la enfermedad?",
+       "en": [
+        32,
+        "define"
+       ]
+      },
+      {
+       "texto": "¿Cuánto adelantan en vida?",
+       "en": [
+        33,
+        "adelantan"
+       ]
+      },
+      {
+       "texto": "¿Viene incluido o cuesta extra?",
+       "en": [
+        34,
+        "incluido"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 24,
+     "cara": "feliz",
+     "gorro": "casco"
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    35
+   ],
+   "capitulo": "tu familia",
+   "contador": "te dejo |el link",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí está tu link",
+     "x": 28,
+     "y": 45
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "x": 72,
+     "y": 28,
+     "tam": 7,
+     "color": "principal",
+     "en": [
+      36,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      36,
+      "biografía"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 75,
+     "tam": 28,
+     "en": [
+      38,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    39
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    39,
+    "Sígueme"
+   ],
+   "compartir": [
+    40,
+    "compártelo"
+   ]
+  }
+ ]
+}

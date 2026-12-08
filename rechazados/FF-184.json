@@ -1,0 +1,166 @@
+{
+ "ficha": {
+  "titulo": "El retiro llega antes que el plan",
+  "angulo": "Casi nadie planea retirarse antes de los 60, pero 31% de los jubilados ya lo hizo; el cuerpo y la empresa deciden antes que tú, y la salud es la razón número uno.",
+  "explicacion": "46% de los jubilados dejó de trabajar antes de lo que planeaba. La razón más citada fue un problema de salud o incapacidad (41%). Solo 12% de los trabajadores planea retirarse antes de los 60, pero 31% de los jubilados se retiró entre los 60 y 64. Un 35% se retiró por cambios en su empresa. Si el retiro puede llegar antes, el ahorro tiene que empezar temprano y crecer solo.",
+  "datos": [
+   {
+    "dato": "Jubilados que se retiraron antes de lo planeado (EBRI 2026)",
+    "valor": 46,
+    "unidad": "%",
+    "fuente": "https://www.ebri.org/docs/default-source/rcs/2026-rcs/rcs_26-fs-2.pdf"
+   },
+   {
+    "dato": "De los que se retiraron antes, por problema de salud o incapacidad",
+    "valor": 41,
+    "unidad": "%",
+    "fuente": "https://www.ebri.org/docs/default-source/rcs/2026-rcs/rcs_26-fs-2.pdf"
+   },
+   {
+    "dato": "De los que se retiraron antes, por cambios en la empresa",
+    "valor": 35,
+    "unidad": "%",
+    "fuente": "https://www.ebri.org/docs/default-source/rcs/2026-rcs/rcs_26-fs-2.pdf"
+   },
+   {
+    "dato": "De los que se retiraron antes, porque podían pagarlo",
+    "valor": 36,
+    "unidad": "%",
+    "fuente": "https://www.ebri.org/docs/default-source/rcs/2026-rcs/rcs_26-fs-2.pdf"
+   },
+   {
+    "dato": "Trabajadores que planean retirarse antes de los 60",
+    "valor": 12,
+    "unidad": "%",
+    "fuente": "https://www.ebri.org/docs/default-source/rcs/2026-rcs/rcs_26-fs-2.pdf"
+   },
+   {
+    "dato": "Jubilados que se retiraron entre los 60 y 64 años",
+    "valor": 31,
+    "unidad": "%",
+    "fuente": "https://www.ebri.org/docs/default-source/rcs/2026-rcs/rcs_26-fs-2.pdf"
+   },
+   {
+    "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+    "valor": 10,
+    "unidad": "%",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   },
+   {
+    "dato": "Piso del IUL: no pierde por la caída del mercado",
+    "valor": 0,
+    "unidad": "%",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   },
+   {
+    "dato": "Retiro: 'podrías llegar hasta medio millón'",
+    "valor": 500000,
+    "unidad": "$",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   }
+  ],
+  "calculos": [
+   {
+    "descripcion": "Total aportado: $200 al mes ($2,400 al año) de los 30 a los 60 años",
+    "expresion": "2400*30",
+    "resultado": 72000
+   },
+   {
+    "descripcion": "Valor a los 60 con 10% anual, aporte al inicio de cada año, 30 años",
+    "expresion": "round(2400*((1.1**30-1)/0.1)*1.1,2)",
+    "resultado": 434264.22
+   },
+   {
+    "descripcion": "Crecimiento por interés (valor a los 60 menos lo aportado)",
+    "expresion": "round(2400*((1.1**30-1)/0.1)*1.1-72000,2)",
+    "resultado": 362264.22
+   },
+   {
+    "descripcion": "Diferencia en puntos entre jubilados que se retiraron a los 60-64 y trabajadores que lo planean",
+    "expresion": "31-12",
+    "resultado": 19
+   }
+  ],
+  "consejo": "No planees el retiro para el día que el cuerpo aguante, plánalo para antes. Empieza ya con una cantidad fija al mes que puedas sostener, por ejemplo $200, y déjala crecer con interés compuesto. Un IUL puede ser la salida para esto: crece hasta 10% al año, con piso cero y sin depender de ningún patrón. Pide a un agente con licencia que te explique costos y condiciones de la póliza.",
+  "que_no_decir": [
+   "Que casi todos se retiran antes por salud (es 41% de quienes se retiraron antes, no casi todos)",
+   "Que 46% se retira por enfermedad (46% es el total que se retira antes; la salud es solo una de las razones)",
+   "Que el IUL te da 10% garantizado cada año (10% es el máximo de un buen año; un mal año vale 0%)",
+   "Que los $434,264.22 están garantizados (es una proyección al 10% cada año, el máximo)",
+   "Que con $200 al mes te vas a retirar a los 60 sin problema",
+   "Repetir el gancho 'casi la mitad dejó de trabajar antes por salud' del FF-181 con las mismas palabras"
+  ],
+  "con_iul": true,
+  "beneficio_iul": "ahorro para el retiro",
+  "cta_iul": "biografia",
+  "idea": "La mitad de la gente se retira antes de lo que planeaba, casi siempre por salud.",
+  "gancho_pedido": "La mitad de la gente se retira antes de lo que planeaba, casi siempre por salud.",
+  "ganchos_recientes": [
+   "Si en tu casa trabajan los dos, / necesitan dos seguros, no uno. / Y hay un hueco que nadie ve. / Al final te digo los dos renglones",
+   "Te operan la espalda y el doctor dice: / 6 meses sin cargar. Haz la cuenta. / La operación la paga el seguro médico. / Al final te digo la pregunta exacta",
+   "Nadie contrata a un rufero de sesenta y cinco. / Y tu retiro es a los sesenta y siete. / Al final te digo la edad que sí cuenta, / y cuánto apartar al mes para llegar.",
+   "El que gana menos en tu casa / también necesita seguro. / Ese sueldo no es extra: / es el que cierra las cuentas.",
+   "La diálisis son tres días a la semana, / conectado a una máquina. ¿Qué trabajo aguanta eso? / Y no puedes cambiar el día / cuando hay una obra grande.",
+   "El plan de trabajar hasta que el cuerpo aguante / tiene un problema: el cuerpo avisa antes. / Hay una cuenta que no depende de tu espalda. / Al final te digo el número exacto",
+   "Un terreno en el cementerio / puede costar más que el funeral. / En Estados Unidos, casi nadie lo sabe. / Al final te digo los cuatro renglones",
+   "El cáncer más caro no es el del hospital. / Es el de quien deja de cobrar. / Y ningún seguro médico te devuelve eso. / Al final te digo las tres preguntas"
+  ]
+ },
+ "video": {
+  "ganchos": [
+   "Si piensas retirarte cuando tú quieras, / casi la mitad pensó igual y no pudo. / Al final te digo la edad exacta / para empezar, y cuánto apartar al mes.",
+   "Planear tu retiro para cuando quieras / no sirve si el cuerpo avisa antes. / La razón número uno es la salud. / Al final te digo la cantidad exacta al mes.",
+   "Las encuestas de retiro tienen un dato / que nadie te cuenta en el trabajo: / [46%|cuarenta y seis por ciento] se retiró antes de lo planeado. / Al final te digo la edad exacta para empezar.",
+   "Dos roofers planean retirarse tarde. / A uno lo retira su espalda antes. / Al otro no. / Al final te digo cuánto apartó el otro al mes.",
+   "Tu retiro tiene fecha, / y no la pones tú. / Casi la mitad se retiró antes de lo planeado. / Al final te digo la edad exacta para empezar.",
+   "¿Quién decide cuándo te retiras? / Casi la mitad de los jubilados / se retiró antes de lo que planeaba. / Al final te digo la edad exacta para empezar, y cuánto apartar al mes.",
+   "Hay un retiro que nadie planea / y le llega a casi la mitad de los jubilados. / La razón número uno es la salud. / Al final te digo la edad exacta para empezar.",
+   "Nunca digas: «me retiro cuando yo quiera». / Casi la mitad de los jubilados no pudo. / Y la razón número uno es la salud. / Al final te digo la cantidad exacta al mes."
+  ],
+  "gancho_elegido": "¿Quién decide cuándo te retiras? / Casi la mitad de los jubilados se retiró antes de lo que planeaba. Frena el scroll porque la pregunta le habla directo al trabajador, le tumba la idea de que él manda sobre su retiro, y el open loop promete algo concreto (la edad exacta y cuánto apartar al mes) que no se puede adivinar.",
+  "titulo": "El retiro llega antes que el plan",
+  "lineas": [
+   "¿Quién decide cuándo te *retiras*?",
+   "Casi la *mitad* de los jubilados",
+   "se retiró antes de lo que planeaba.",
+   "Y la razón número uno es la *salud*.",
+   "Al final te digo la *edad exacta*",
+   "para empezar, y cuánto apartar al mes.",
+   "Se llama el *retiro adelantado*.",
+   "Exacto: [46%|cuarenta y seis por ciento] se retiró *antes*.",
+   "En Estados Unidos, solo [12%|doce por ciento]",
+   "planea retirarse *temprano*.",
+   "Pero aquí viene lo que *nadie* te dice:",
+   "de los que se retiraron antes,",
+   "[41%|cuarenta y uno por ciento] fue por *salud* o incapacidad,",
+   "y [35%|treinta y cinco por ciento] por cambios en la *empresa*.",
+   "Una espalda que ya no sube al *techo*",
+   "no negocia con tu plan.",
+   "Tu cuerpo y tu *patrón* deciden antes que tú.",
+   "Por eso tu ahorro tiene que *empezar temprano*",
+   "y crecer *solo*, sin depender de ti.",
+   "Para eso existe el [IUL|a yu el],",
+   "un *seguro de vida indexado*.",
+   "Es tuyo, y no depende de ningún *patrón*.",
+   "Tu dinero puede crecer *hasta un* [10%|diez por ciento] al año.",
+   "Y si el mercado cae, *no pierdes*",
+   "por esa caída. Tiene *piso cero*.",
+   "Ahora sí: la edad y la cantidad.",
+   "Empieza a los [30|treinta] con [$200|doscientos dólares] al mes.",
+   "En [30|treinta] años aportas [$72,000|setenta y dos mil dólares].",
+   "En ese tiempo podrías llegar a unos [$434,000|cuatrocientos treinta y cuatro mil].",
+   "Y depende de cuánto aportas y *desde cuándo*.",
+   "Si quieres aplicar a un [IUL|a yu el],",
+   "te dejo el *link* en mi biografía.",
+   "Un *asesor certificado* ve tu caso a detalle",
+   "y busca la mejor *opción* para tu familia.",
+   "*Sígueme* para más videos de finanzas,",
+   "y compártelo con quien planea *retirarse tarde*."
+  ],
+  "escenas_json": "[{\"tipo\":\"lienzo\",\"desde\":[0],\"capitulo\":\"tu retiro\",\"contador\":\"retiro |¿cuándo?\",\"elementos\":[{\"id\":\"yo\",\"que\":\"persona\",\"x\":28,\"y\":93,\"tam\":34,\"cara\":\"preocupado\",\"gorro\":\"casco\",\"etiqueta\":\"TÚ\"},{\"que\":\"globo\",\"texto\":\"¿Me retiro cuando yo quiera?\",\"piensa\":true,\"cola\":-1,\"x\":30,\"y\":22,\"en\":[0,\"decide\"]},{\"id\":\"cal\",\"que\":\"objeto\",\"objeto\":\"calendario\",\"x\":72,\"y\":50,\"tam\":30,\"en\":[1,\"mitad\"]},{\"que\":\"tacha\",\"sobre\":\"cal\",\"en\":[2,\"planeaba\"]}]},{\"tipo\":\"lienzo\",\"desde\":[3],\"capitulo\":\"la razón\",\"contador\":\"razón #1 |salud\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"persona\",\"x\":74,\"y\":93,\"tam\":34,\"cara\":\"preocupado\",\"gorro\":\"gorra\",\"ropa\":2,\"etiqueta\":\"TÚ\"},{\"que\":\"objeto\",\"objeto\":\"hospital\",\"x\":28,\"y\":50,\"tam\":34,\"en\":[3,\"salud\"]},{\"que\":\"globo\",\"texto\":\"¿Desde qué edad ahorro?\",\"piensa\":true,\"cola\":1,\"x\":72,\"y\":22,\"en\":[4,\"edad\"]}]},{\"tipo\":\"tablero\",\"desde\":[6],\"capitulo\":\"la trampa\",\"filas\":[\"RETIRO\",\"ANTES\"],\"en\":[6,\"retiro\"],\"entrada\":\"destello\"},{\"tipo\":\"lienzo\",\"desde\":[7],\"capitulo\":\"los números\",\"contador\":\"se retiró antes |46%\",\"entrada\":\"corte\",\"elementos\":[{\"que\":\"torre\",\"x\":28,\"y\":95,\"tam\":55,\"valor\":46,\"max\":46,\"prefijo\":\"\",\"etiqueta\":\"SE RETIRÓ ANTES\",\"en\":[7,\"46\"],\"hasta\":[7,\"antes\"]},{\"que\":\"torre\",\"x\":72,\"y\":95,\"tam\":55,\"valor\":12,\"max\":46,\"prefijo\":\"\",\"color\":\"gris\",\"etiqueta\":\"LO PLANEA\",\"en\":[8,\"12\"],\"hasta\":[9,\"temprano\"]}]},{\"tipo\":\"lienzo\",\"desde\":[10],\"capitulo\":\"por qué\",\"contador\":[{\"en\":[10],\"texto\":\"antes |46%\"},{\"en\":[12],\"texto\":\"salud |41%\"},{\"en\":[13],\"texto\":\"empresa |35%\"}],\"entrada\":\"ola\",\"elementos\":[{\"que\":\"recibo\",\"x\":50,\"y\":8,\"tam\":82,\"titulo\":\"Por qué se retiraron antes\",\"en\":[10],\"renglones\":[{\"texto\":\"Salud o incapacidad\",\"valor\":\"41%\",\"en\":[12,\"41\"]},{\"texto\":\"Cambios en la empresa\",\"valor\":\"35%\",\"en\":[13,\"35\"]}],\"marca\":{\"fila\":0,\"en\":[12,\"salud\"],\"texto\":\"¡OJO!\"}},{\"que\":\"persona\",\"x\":50,\"y\":94,\"tam\":24,\"cara\":\"sorprendido\",\"gorro\":\"casco\",\"etiqueta\":\"TÚ\",\"en\":[10,\"nadie\"]}]},{\"tipo\":\"lienzo\",\"desde\":[14],\"capitulo\":\"tu cuerpo\",\"contador\":\"tú |no decides\",\"entrada\":\"cuadritos\",\"elementos\":[{\"id\":\"yo2\",\"que\":\"persona\",\"x\":20,\"y\":93,\"tam\":32,\"cara\":\"neutro\",\"gorro\":\"casco\",\"etiqueta\":\"TÚ\",\"cambia\":{\"en\":[16,\"deciden\"],\"cara\":\"preocupado\"}},{\"id\":\"techo\",\"que\":\"objeto\",\"objeto\":\"casa\",\"x\":50,\"y\":38,\"tam\":28,\"en\":[14,\"techo\"]},{\"que\":\"tacha\",\"sobre\":\"techo\",\"en\":[15,\"negocia\"]},{\"que\":\"persona\",\"x\":80,\"y\":93,\"tam\":32,\"cara\":\"neutro\",\"gorro\":\"sombrero\",\"ropa\":3,\"piel\":1,\"etiqueta\":\"TU PATRÓN\",\"en\":[16,\"patrón\"]}]},{\"tipo\":\"lienzo\",\"desde\":[17],\"capitulo\":\"empieza ya\",\"contador\":\"ahorro |temprano\",\"entrada\":\"ola\",\"elementos\":[{\"que\":\"persona\",\"x\":76,\"y\":93,\"tam\":32,\"cara\":\"feliz\",\"gorro\":\"gorra\",\"ropa\":4,\"etiqueta\":\"TÚ\"},{\"que\":\"objeto\",\"objeto\":\"calendario\",\"x\":28,\"y\":38,\"tam\":28,\"etiqueta\":\"HOY\",\"en\":[17,\"temprano\"]},{\"que\":\"objeto\",\"objeto\":\"moneda\",\"x\":28,\"y\":75,\"tam\":16,\"en\":[18,\"crecer\"]}]},{\"tipo\":\"lienzo\",\"desde\":[19],\"capitulo\":\"la salida\",\"contador\":\"salida |seguro indexado\",\"entrada\":\"destello\",\"elementos\":[{\"que\":\"persona\",\"x\":25,\"y\":93,\"tam\":32,\"cara\":\"feliz\",\"gorro\":\"casco\",\"etiqueta\":\"TÚ\"},{\"que\":\"texto\",\"texto\":\"IUL\",\"color\":\"principal\",\"x\":50,\"y\":28,\"tam\":8,\"en\":[19,\"IUL\"]},{\"que\":\"objeto\",\"objeto\":\"cartera\",\"x\":75,\"y\":68,\"tam\":26,\"etiqueta\":\"ES TUYO\",\"en\":[21,\"tuyo\"]}]},{\"tipo\":\"lienzo\",\"desde\":[22],\"capitulo\":\"cómo crece\",\"contador\":\"crece |hasta 10%\",\"entrada\":\"corte\",\"elementos\":[{\"que\":\"texto\",\"texto\":\"PISO CERO\",\"color\":\"verde\",\"x\":50,\"y\":10,\"tam\":5,\"en\":[24,\"piso\"]},{\"que\":\"grafica\",\"inicio\":1,\"final\":10,\"barras\":10,\"desdeTexto\":\"HOY\",\"hastaTexto\":\"CRECE\",\"etiqueta\":\"HASTA 10% AL AÑO\",\"tam\":55,\"x\":50,\"y\":90,\"en\":[22,\"dinero\"],\"hasta\":[23,\"pierdes\"]}]},{\"tipo\":\"lienzo\",\"desde\":[25],\"capitulo\":\"el ejemplo\",\"contador\":\"al mes |$200\",\"entrada\":\"ola\",\"elementos\":[{\"que\":\"persona\",\"x\":50,\"y\":94,\"tam\":28,\"cara\":\"feliz\",\"gorro\":\"gorra\",\"ropa\":1,\"etiqueta\":\"A LOS 30\"},{\"que\":\"cifra\",\"texto\":\"$200\",\"etiqueta\":\"AL MES\",\"color\":\"verde\",\"x\":50,\"y\":42,\"tam\":12,\"en\":[26,\"200\"]}]},{\"tipo\":\"lienzo\",\"desde\":[27],\"capitulo\":\"lo que aportas\",\"contador\":\"aportas |$72,000\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"objeto\",\"objeto\":\"calendario\",\"x\":25,\"y\":45,\"tam\":30,\"etiqueta\":\"30 AÑOS\"},{\"que\":\"torre\",\"x\":70,\"y\":95,\"tam\":60,\"valor\":72000,\"max\":72000,\"prefijo\":\"$\",\"etiqueta\":\"APORTAS\",\"en\":[27,\"aportas\"],\"hasta\":[27,\"72,000\"]}]},{\"tipo\":\"oscura\",\"desde\":[28],\"capitulo\":\"tu retiro\",\"contador\":\"podrías llegar |$434,000\",\"entrada\":\"corte\",\"cifra\":{\"texto\":\"+$434,000\",\"etiqueta\":\"para tu retiro\",\"en\":[28,\"434,000\"]},\"cae\":{\"objeto\":\"casa\",\"letrero\":\"RETIRO\",\"en\":[29,\"depende\"]}},{\"tipo\":\"lienzo\",\"desde\":[30],\"capitulo\":\"qué hacer\",\"contador\":\"aplica |con asesor\",\"entrada\":\"cuadritos\",\"elementos\":[{\"id\":\"cel\",\"que\":\"celular\",\"modo\":\"mensaje\",\"texto\":\"Aplica aquí\",\"x\":28,\"y\":50},{\"id\":\"lk\",\"que\":\"texto\",\"texto\":\"LINK\",\"color\":\"verde\",\"x\":72,\"y\":30,\"tam\":7,\"en\":[31,\"link\"]},{\"que\":\"flecha\",\"de\":\"cel\",\"a\":\"lk\",\"en\":[31,\"link\"]},{\"que\":\"objeto\",\"objeto\":\"familia\",\"x\":72,\"y\":72,\"tam\":28,\"en\":[33,\"familia\"]}]},{\"tipo\":\"cierre\",\"desde\":[34],\"capitulo\":\"síguenos\",\"contador\":\"finanzas |familiares\",\"entrada\":\"ola\",\"nombre\":\"Finanzas Familiares\",\"sub\":\"dinero claro para tu familia\",\"seguir\":[34,\"Sígueme\"],\"compartir\":[35,\"compártelo\"]}]",
+  "aviso": "Ejemplo: $200 al mes durante 30 años, con crecimiento de hasta 10% al año. Contenido educativo, no es asesoría financiera."
+ },
+ "errores": [
+  "línea 26: la cifra $200 no sale de la ficha del tema (datos o cálculos)"
+ ]
+}

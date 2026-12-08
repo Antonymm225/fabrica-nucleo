@@ -1,0 +1,49 @@
+# FF-184 · Finanzas Familiares · EST-01 · El retiro que se acorta
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Jubilados que dejaron de trabajar antes de lo planeado (EBRI RCS 2026) = 46 % · https://www.ebri.org/docs/default-source/rcs/2026-rcs/rcs_26-fs-2.pdf
+# Fuente: De los que se retiraron antes de lo planeado, los que lo hicieron por un problema de salud o discapacidad (EBRI RCS 2026) = 41 % · https://www.ebri.org/docs/default-source/rcs/2026-rcs/rcs_26-fs-2.pdf
+# Fuente: Trabajadores que planean retirarse antes de los 60 (EBRI RCS 2026) = 12 % · https://www.ebri.org/docs/default-source/rcs/2026-rcs/rcs_26-fs-2.pdf
+# Fuente: Jubilados que de verdad se retiraron antes de los 60 (EBRI RCS 2026) = 29 % · https://www.ebri.org/docs/default-source/rcs/2026-rcs/rcs_26-fs-2.pdf
+# Fuente: Edad promedio a la que los no jubilados esperan retirarse (Gallup) = 66 años · https://news.gallup.com/poll/506330/americans-outlook-retirement-worsened.aspx
+# Fuente: Edad promedio a la que los jubilados dicen que se retiraron (Gallup) = 62 años · https://news.gallup.com/poll/506330/americans-outlook-retirement-worsened.aspx
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+En Estados Unidos, casi la mitad de los *jubilados*
+dejó de trabajar *antes* de lo planeado.
+Y la razón más común es la *salud*.
+Al final te digo la *edad exacta*
+para la que debes *planear* tu retiro.
+Se llama el *retiro que se acorta*.
+Tú planeas ahorrar hasta los [65|sesenta y cinco].
+Los que aún trabajan esperan retirarse a los [66|sesenta y seis].
+Los jubilados dicen que fue a los [62|sesenta y dos].
+Y aquí viene lo que *nadie* te dice:
+los últimos años son los que *más crecen*.
+Si empiezas a los [30|treinta] con [$2,400|dos mil cuatrocientos dólares] al año,
+y crece *hasta un* [10%|diez por ciento] al año,
+si llegas a los [65|sesenta y cinco] podrías juntar
+unos [$715,000|setecientos quince mil dólares].
+Pero si tu cuerpo te para a los [60|sesenta],
+son unos [$434,000|cuatrocientos treinta y cuatro mil].
+Cinco años menos, [$281,000|doscientos ochenta y un mil] menos.
+Y solo dejaste de aportar [$12,000|doce mil dólares].
+Casi [40%|cuarenta por ciento] de tu *retiro*, borrado.
+Ahora sí, la edad: *planea* para los [60|sesenta].
+Si trabajas más años, es un *extra*,
+no el *plan*.
+Para eso existe el [IUL|a yu el],
+un *seguro de vida indexado*.
+Es tuyo, y tu dinero puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierdes* por esa caída.
+Tiene *piso cero*.
+Si tu cuerpo te saca antes,
+el dinero ya estaba *creciendo*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien piensa *retirarse tarde*.

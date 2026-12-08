@@ -1,0 +1,56 @@
+# FF-182 · Finanzas Familiares · EST-01 · El terreno que cuesta más que el funeral
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Precio promedio de un terreno en California (el más caro) = 7052 $ · https://bluemountaineagle.com/2024/05/01/how-much-does-it-cost-to-die-cremation-burial-plots-caskets-urns-headstones-more/
+# Fuente: Precio promedio de un terreno en Nueva York = 6742 $ · https://bluemountaineagle.com/2024/05/01/how-much-does-it-cost-to-die-cremation-burial-plots-caskets-urns-headstones-more/
+# Fuente: Precio promedio de un terreno en Alaska (el más barato) = 775 $ · https://bluemountaineagle.com/2024/05/01/how-much-does-it-cost-to-die-cremation-burial-plots-caskets-urns-headstones-more/
+# Fuente: Mediana de funeral con velorio y cremación (NFDA 2023) = 6280 $ · https://passings.io/resources/cost-of-funeral-average
+# Fuente: Mediana de funeral con velorio y entierro, sin terreno ni bóveda (NFDA 2023) = 8300 $ · https://passings.io/resources/cost-of-funeral-average
+# Fuente: Mediana de la bóveda (NFDA 2023) = 1695 $ · https://cremationclear.com/guides/cremation-vs-burial-cost/
+# Fuente: Costo típico de un forro de tumba (estimado de guía de la industria) = 900 $ · https://funeralcostfinder.com/guides/how-much-does-a-burial-cost/
+# Fuente: Terreno individual en cementerio privado: tope del rango = 10000 $ · https://choicemutual.com/blog/burial-plot-cost/
+# Fuente: Costo típico de abrir y cerrar la tumba: tope del rango = 3000 $ · https://funeralcostfinder.com/guides/how-much-does-a-burial-cost/
+# Fuente: La ley estatal no exige bóveda ni forro; la Regla Funeraria de la FTC no cubre cementerios que no vendan bienes y servicios funerarios = 0 $ · https://www.bulkorder.ftc.gov/system/files/publications/541a_shopping_for_funeral_services.pdf
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Un *terreno* en el cementerio
+puede costar más que el *funeral*.
+En Estados Unidos, casi *nadie* lo sabe.
+Al final te digo los *cuatro renglones*
+que debes pedir *por escrito*.
+Se llama el *terreno aparte*.
+En California, el terreno promedio
+cuesta [$7,052|siete mil cincuenta y dos].
+Un funeral con *cremación* cuesta [$6,280|seis mil doscientos ochenta].
+O sea, el *terreno* cuesta [$772|setecientos setenta y dos] más.
+En Alaska, ese terreno cuesta [$775|setecientos setenta y cinco].
+Pero aquí viene lo que *nadie* te dice:
+el terreno es solo el *principio*.
+Abrir y cerrar la *tumba*
+puede costar hasta [$3,000|tres mil dólares].
+Y muchos piden *bóveda*, de unos [$1,695|mil seiscientos noventa y cinco].
+Pero la ley estatal *no te obliga*.
+Si aceptan un *forro*, ahorras [$795|setecientos noventa y cinco].
+Y muchos cementerios no están obligados
+a darte una *lista de precios*.
+Ahora sí, los *cuatro renglones* por escrito:
+Uno, el *terreno*.
+Dos, abrir y cerrar la *tumba*.
+Tres, la *bóveda* o el forro.
+Cuatro, el *cuidado perpetuo*.
+Pídelos hoy, antes de que *pase algo*.
+Y si *faltas* mañana,
+¿quién paga ese terreno?
+¿Tu familia, con una *colecta*?
+Para eso sirve el [IUL|a yu el],
+un *seguro de vida indexado*.
+Nombras a tu *beneficiario*,
+y a tu familia le llega *el dinero*.
+Es tuyo, crece *hasta un* [10%|diez por ciento] al año,
+y tiene *piso cero*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien nunca preguntó por el *terreno*.

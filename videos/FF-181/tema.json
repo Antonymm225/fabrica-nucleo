@@ -1,0 +1,112 @@
+{
+ "titulo": "El cuerpo avisa antes que el plan",
+ "angulo": "Casi la mitad de los jubilados dejó de trabajar antes de lo que planeó, y la causa más citada fue un problema de salud o una incapacidad. El plan de «trabajar hasta que el cuerpo aguante» falla por ahí.",
+ "explicacion": "La encuesta de EBRI/Greenwald de 2026 dice que 46% de los jubilados salió del trabajo antes de lo planeado. De ellos, 41% dice que fue por un problema de salud o una incapacidad. Entre los trabajadores, solo 12% planea retirarse antes de los 60, pero 29% de los jubilados sí lo hizo. Además, 39% de los trabajadores espera retirarse a los 70 o más, o nunca, y solo 10% de los jubilados lo logró. Lo que sí puedes controlar es empezar a ahorrar temprano: $300 al mes desde los 30, con una proyección de 10% anual (el máximo de un buen año, no una tasa fija), pueden ser unos $651,396 a los 60.",
+ "datos": [
+  {
+   "dato": "Jubilados que dejaron de trabajar antes de lo planeado",
+   "valor": 46,
+   "unidad": "%",
+   "fuente": "https://www.ebri.org/docs/default-source/rcs/2026-rcs/rcs_26-fs-2.pdf"
+  },
+  {
+   "dato": "De los que se retiraron antes de lo planeado, porcentaje que lo hizo por problema de salud o incapacidad",
+   "valor": 41,
+   "unidad": "%",
+   "fuente": "https://www.ebri.org/docs/default-source/rcs/2026-rcs/rcs_26-fs-2.pdf"
+  },
+  {
+   "dato": "Trabajadores que planean retirarse antes de los 60",
+   "valor": 12,
+   "unidad": "%",
+   "fuente": "https://www.ebri.org/docs/default-source/rcs/2026-rcs/rcs_26-fs-2.pdf"
+  },
+  {
+   "dato": "Jubilados que sí se retiraron antes de los 60",
+   "valor": 29,
+   "unidad": "%",
+   "fuente": "https://www.ebri.org/docs/default-source/rcs/2026-rcs/rcs_26-fs-2.pdf"
+  },
+  {
+   "dato": "Trabajadores que esperan retirarse a los 70 o más, o nunca",
+   "valor": 39,
+   "unidad": "%",
+   "fuente": "https://www.ebri.org/docs/default-source/rcs/2026-rcs/rcs_26-fs-2.pdf"
+  },
+  {
+   "dato": "Jubilados que dicen que se retiraron a los 70 o más, o nunca",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://www.ebri.org/docs/default-source/rcs/2026-rcs/rcs_26-fs-2.pdf"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Aporte anual de $300 al mes",
+   "expresion": "300*12",
+   "resultado": 3600
+  },
+  {
+   "descripcion": "Total aportado de los 30 a los 60 (30 años)",
+   "expresion": "3600*30",
+   "resultado": 108000
+  },
+  {
+   "descripcion": "Valor a los 60 con 10% anual, aporte al inicio de cada año, 30 años (proyección, no garantía)",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 651396.33
+  },
+  {
+   "descripcion": "Parte que es interés compuesto (valor final menos lo aportado)",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1-3600*30,2)",
+   "resultado": 543396.33
+  },
+  {
+   "descripcion": "Diferencia entre los jubilados que se retiraron antes de los 60 y los trabajadores que lo planean (puntos porcentuales)",
+   "expresion": "29-12",
+   "resultado": 17
+  }
+ ],
+ "consejo": "No apuestes todo a trabajar hasta los 67. Planea como si tu cuerpo pudiera pedirte salir antes, y empieza hoy con una cantidad fija al mes que no dependa de tu espalda ni de tus rodillas. Pide una cotización de un IUL con un agente con licencia. Este seguro de vida tiene piso cero y crece hasta 10% en un buen año. Aunque no te llegue el aviso, ese dinero ya va creciendo para ti.",
+ "que_no_decir": [
+  "No prometas que el IUL siempre da 10%: ese es el máximo de un buen año, y un año malo vale 0%.",
+  "No presentes los $651,396 como garantizado: es una proyección con 10% todos los años.",
+  "No digas que todos se retiran antes por salud: es 46% de los jubilados, y de ellos 41% por salud o incapacidad.",
+  "No digas que tendrás los $651,396 a los 60 como si fuera un dato de tu caso: depende de la póliza, el agente y la edad de inicio.",
+  "No repetir cifras de otros videos: Seguro Social 40% y 67 años, la edad promedio del rufero, ni las pensiones.",
+  "No des consejos de inversión ni de impuestos personalizados."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "comenta",
+ "idea": "El plan de \"trabajar hasta que el cuerpo aguante\" tiene un problema: el cuerpo avisa antes.",
+ "gancho_pedido": "El plan de \"trabajar hasta que el cuerpo aguante\" tiene un problema: el cuerpo avisa antes.",
+ "ganchos_recientes": [
+  "Un seguro de vida tuyo / se va contigo de trabajo en trabajo. / El del patrón, no. / Al final te digo las dos palabras",
+  "Unas rodillas operadas / son meses sin subir una escalera. / Y hay algo que debes preguntar / antes de operarte. Y no es al doctor.",
+  "¿Con qué vas a pagar cinco años / entre que tu cuerpo dice basta / y llega el cheque completo? / Al final te digo el número exacto",
+  "Si en tu casa trabajan los dos, / necesitan dos seguros, no uno. / Y hay un hueco que nadie ve. / Al final te digo los dos renglones",
+  "Te operan la espalda y el doctor dice: / 6 meses sin cargar. Haz la cuenta. / La operación la paga el seguro médico. / Al final te digo la pregunta exacta",
+  "Nadie contrata a un rufero de sesenta y cinco. / Y tu retiro es a los sesenta y siete. / Al final te digo la edad que sí cuenta, / y cuánto apartar al mes para llegar.",
+  "El que gana menos en tu casa / también necesita seguro. / Ese sueldo no es extra: / es el que cierra las cuentas.",
+  "La diálisis son tres días a la semana, / conectado a una máquina. ¿Qué trabajo aguanta eso? / Y no puedes cambiar el día / cuando hay una obra grande."
+ ]
+}

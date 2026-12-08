@@ -1,0 +1,117 @@
+{
+ "titulo": "El cáncer que se paga en sueldo",
+ "angulo": "Todos miran la cuenta del hospital, pero los estudios muestran que lo que más se pierde es el sueldo: el ingreso de trabajo cae cerca de 40% en dos años, y el seguro médico no te devuelve nada de eso.",
+ "explicacion": "Cuando se habla de cáncer, la gente piensa en la cuenta del hospital. Pero un estudio de EE.UU. que siguió a las mismas personas antes y después del diagnóstico encontró que lo que ganaban por trabajar bajó casi 40% en dos años y siguió bajo después. El seguro médico tiene un tope de lo que pagas, y esa pérdida de sueldo no tiene tope ni seguro. El ingreso de toda la casa bajó cerca de 20% porque otros miembros de la familia ayudaron a cubrir parte del hueco. Con un sueldo de $900 por semana, un 40% de caída son unos $18,720 al año que nadie te devuelve, y eso pega más fuerte en quien vive del cuerpo, como el que cobra por semana o por trabajo.",
+ "datos": [
+  {
+   "dato": "Caída del ingreso por trabajo (labor-market earnings) hasta 2 años después del diagnóstico de cáncer en EE.UU., y se mantuvo bajo (estudio con datos PSID, Cancer 2015)",
+   "valor": 40,
+   "unidad": "%",
+   "fuente": "https://acsjournals.onlinelibrary.wiley.com/doi/10.1002/cncr.29510"
+  },
+  {
+   "dato": "Caída del ingreso total de la familia por el cáncer, que se recuperó a los 4 años",
+   "valor": 20,
+   "unidad": "%",
+   "fuente": "https://acsjournals.onlinelibrary.wiley.com/doi/10.1002/cncr.29510"
+  },
+  {
+   "dato": "Horas de trabajo perdidas en el primer año tras el diagnóstico (hasta, unas 5 semanas de tiempo completo)",
+   "valor": 200,
+   "unidad": "horas",
+   "fuente": "https://ascopost.com/issues/november-10-2015/a-cancer-diagnosis-can-lead-to-significant-loss-of-working-hours-income.aspx"
+  },
+  {
+   "dato": "Baja en la probabilidad de seguir empleado después del diagnóstico",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://ascopost.com/issues/november-10-2015/a-cancer-diagnosis-can-lead-to-significant-loss-of-working-hours-income.aspx"
+  },
+  {
+   "dato": "Caída promedio de ingreso por trabajo en los hombres a los 3 y 5 años del diagnóstico, con unas 300 horas de trabajo perdidas al año",
+   "valor": 60,
+   "unidad": "%",
+   "fuente": "https://www.washingtonpost.com/news/to-your-health/wp/2015/10/27/crunching-the-numbers-on-cancers-financial-toll-on-average-patients-see-a-20-percent-drop-in-income-within-two-years/"
+  },
+  {
+   "dato": "Pacientes con cáncer de pulmón (33%) y de mama (43%) que dejaron de trabajar después del diagnóstico; la encuesta es pequeña (319 pacientes)",
+   "valor": 33,
+   "unidad": "% (mínimo, pulmón)",
+   "fuente": "https://www.researchgate.net/publication/345804387_The_impact_of_a_cancer_diagnosis_on_worker_productivity_Results_from_a_survey_of_cancer_patients_and_caregivers"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Ejemplo supuesto: un trabajador que gana $900 a la semana, ingreso anual",
+   "expresion": "900*52",
+   "resultado": 46800
+  },
+  {
+   "descripcion": "Sueldo que se pierde en un año si el ingreso por trabajo baja 40%",
+   "expresion": "46800*0.40",
+   "resultado": 18720
+  },
+  {
+   "descripcion": "Lo que le queda al año con esa caída",
+   "expresion": "46800-18720",
+   "resultado": 28080
+  },
+  {
+   "descripcion": "Semanas de trabajo completo que son 200 horas perdidas (a 40 horas por semana)",
+   "expresion": "200/40",
+   "resultado": 5
+  },
+  {
+   "descripcion": "Sueldo que no entra por esas 5 semanas con $900 por semana",
+   "expresion": "5*900",
+   "resultado": 4500
+  },
+  {
+   "descripcion": "Sueldo perdido al año si la caída es 60% (hombres, a los 3 y 5 años)",
+   "expresion": "46800*0.60",
+   "resultado": 28080
+  },
+  {
+   "descripcion": "Semanas de trabajo completo que son 300 horas perdidas al año",
+   "expresion": "300/40",
+   "resultado": 7.5
+  }
+ ],
+ "consejo": "Haz esta cuenta con tu propio sueldo: cuánto es el 40% de lo que ganas en un año y de dónde saldría si tu cheque baja. El seguro médico paga al hospital, pero no paga la renta ni la troca. Pregúntale a un agente de seguros de vida si una póliza de seguro de vida indexado (IUL) con beneficios en vida te permite usar parte del dinero si te diagnostican una enfermedad crónica, crítica o terminal. Pregunta cómo define cada enfermedad, cuánto se puede adelantar, y si ese beneficio viene incluido o cuesta extra.",
+ "que_no_decir": [
+  "No decir que el cáncer siempre te deja sin trabajo: muchos regresan, y el estudio habla de promedios.",
+  "No decir que el hospital sale barato o que el seguro médico lo cubre todo.",
+  "No inventar que el IUL paga siempre en cualquier diagnóstico: depende de la póliza y de cómo defina la enfermedad.",
+  "No prometer rendimientos, ni cuánto se junta en el IUL, ni hablar de retiro.",
+  "No presentar el ejemplo de $900 a la semana como dato de un estudio: es un ejemplo supuesto.",
+  "No usar la cifra de 66.5% de bancarrota médica, ni 4 de cada 10 con cáncer, ni 45 días a 6 meses de ausencia: ya se usaron en otros videos.",
+  "No decir que el 40% es una caída garantizada: es el promedio del estudio, y la familia recupera parte con otros ingresos."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "El cáncer más caro no es el del hospital: es el del que deja de cobrar.",
+ "gancho_pedido": "El cáncer más caro no es el del hospital: es el del que deja de cobrar.",
+ "ganchos_recientes": [
+  "¿Con qué vas a pagar cinco años / entre que tu cuerpo dice basta / y llega el cheque completo? / Al final te digo el número exacto",
+  "Si en tu casa trabajan los dos, / necesitan dos seguros, no uno. / Y hay un hueco que nadie ve. / Al final te digo los dos renglones",
+  "Te operan la espalda y el doctor dice: / 6 meses sin cargar. Haz la cuenta. / La operación la paga el seguro médico. / Al final te digo la pregunta exacta",
+  "Nadie contrata a un rufero de sesenta y cinco. / Y tu retiro es a los sesenta y siete. / Al final te digo la edad que sí cuenta, / y cuánto apartar al mes para llegar.",
+  "El que gana menos en tu casa / también necesita seguro. / Ese sueldo no es extra: / es el que cierra las cuentas.",
+  "La diálisis son tres días a la semana, / conectado a una máquina. ¿Qué trabajo aguanta eso? / Y no puedes cambiar el día / cuando hay una obra grande.",
+  "El plan de trabajar hasta que el cuerpo aguante / tiene un problema: el cuerpo avisa antes. / Hay una cuenta que no depende de tu espalda. / Al final te digo el número exacto",
+  "Un terreno en el cementerio / puede costar más que el funeral. / En Estados Unidos, casi nadie lo sabe. / Al final te digo los cuatro renglones"
+ ]
+}

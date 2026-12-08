@@ -1,0 +1,749 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: una casa con dos sueldos que juntos suman $105,000 al año, un caso inventado para ilustrar. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 2,
+  "fondo": "puntos",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "dos sueldos",
+   "contador": "dos sueldos |dos seguros",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 18,
+     "y": 93,
+     "tam": 34,
+     "etiqueta": "TÚ",
+     "cara": "neutro",
+     "gorro": "casco"
+    },
+    {
+     "que": "persona",
+     "x": 82,
+     "y": 93,
+     "tam": 34,
+     "etiqueta": "TU PAREJA",
+     "cara": "neutro",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 2,
+     "en": [
+      0,
+      "trabajan"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 50,
+     "y": 42,
+     "tam": 30,
+     "en": [
+      0,
+      "casa"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "DOS SEGUROS",
+     "color": "verde",
+     "x": 50,
+     "y": 42,
+     "en": [
+      1,
+      "seguros"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "el hueco",
+   "contador": "anota |esta noche",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 26,
+     "cara": "preocupado",
+     "gorro": "gorra"
+    },
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      3,
+      "dos"
+     ],
+     "items": [
+      {
+       "texto": "Renglón uno: ¿cuánto?",
+       "en": [
+        3,
+        "renglones"
+       ]
+      },
+      {
+       "texto": "Renglón dos: ¿cuánto?",
+       "en": [
+        4,
+        "papel"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "la trampa",
+   "contador": "trampa |sin seguro",
+   "filas": [
+    "SEGUNDO",
+    "SUELDO"
+   ],
+   "en": [
+    5,
+    "segundo"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "dos cheques",
+   "contador": "casa |dos cheques",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 50,
+     "y": 62,
+     "tam": 24,
+     "en": [
+      6
+     ]
+    },
+    {
+     "id": "a",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 18,
+     "y": 25,
+     "tam": 26,
+     "etiqueta": "TRAE MÁS",
+     "en": [
+      7,
+      "pagan"
+     ]
+    },
+    {
+     "id": "b",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 82,
+     "y": 25,
+     "tam": 26,
+     "etiqueta": "TRAE MENOS",
+     "en": [
+      7,
+      "cheques"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "a",
+     "a": "c",
+     "en": [
+      7,
+      "cheques"
+     ],
+     "hasta": [
+      8,
+      "Pero"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "b",
+     "a": "c",
+     "en": [
+      7,
+      "cheques"
+     ],
+     "hasta": [
+      8,
+      "Pero"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 18,
+     "y": 64,
+     "en": [
+      8,
+      "trae"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "el ejemplo",
+   "contador": [
+    {
+     "en": [
+      9
+     ],
+     "texto": "juntos |$105,000"
+    },
+    {
+     "en": [
+      11
+     ],
+     "texto": "al mes |$8,750"
+    }
+   ],
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 16,
+     "y": 95,
+     "tam": 26,
+     "etiqueta": "TÚ",
+     "cara": "feliz",
+     "gorro": "casco"
+    },
+    {
+     "que": "persona",
+     "x": 84,
+     "y": 95,
+     "tam": 26,
+     "etiqueta": "TU PAREJA",
+     "cara": "feliz",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 2,
+     "en": [
+      9,
+      "sueldos"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "$105,000",
+     "x": 50,
+     "y": 35,
+     "tam": 12,
+     "color": "principal",
+     "etiqueta": "al año",
+     "en": [
+      10,
+      "105,000"
+     ],
+     "sale": [
+      11,
+      "sea"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "$8,750",
+     "x": 50,
+     "y": 35,
+     "tam": 12,
+     "color": "verde",
+     "etiqueta": "al mes",
+     "en": [
+      11,
+      "8,750"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    12
+   ],
+   "capitulo": "si falta uno",
+   "contador": [
+    {
+     "en": [
+      12
+     ],
+     "texto": "falta |$3,750"
+    },
+    {
+     "en": [
+      13
+     ],
+     "texto": "quedan |$5,000 al mes"
+    }
+   ],
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 6,
+     "tam": 82,
+     "titulo": "Cada mes en tu casa",
+     "en": [
+      12
+     ],
+     "renglones": [
+      {
+       "texto": "Antes entraba",
+       "valor": "$8,750",
+       "en": [
+        12,
+        "falta"
+       ]
+      },
+      {
+       "texto": "Ahora entra",
+       "valor": "$5,000",
+       "en": [
+        13,
+        "5,000"
+       ]
+      },
+      {
+       "texto": "La renta",
+       "valor": "igual",
+       "en": [
+        14,
+        "renta"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 2,
+      "en": [
+       14,
+       "baja"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 26,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "en": [
+      12,
+      "falta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "lo que nadie dice",
+   "contador": "sueldo chico |42%",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 2,
+     "cambia": {
+      "en": [
+       16,
+       "42%"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "cifra",
+     "texto": "42%",
+     "x": 50,
+     "y": 38,
+     "tam": 14,
+     "color": "principal",
+     "etiqueta": "del ingreso",
+     "en": [
+      16,
+      "42%"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    18
+   ],
+   "capitulo": "tu hijo",
+   "contador": [
+    {
+     "en": [
+      18
+     ],
+     "texto": "tu hijo |6 años"
+    },
+    {
+     "en": [
+      20
+     ],
+     "texto": "pierde |$540,000"
+    }
+   ],
+   "entrada": "corte",
+   "cifra": {
+    "texto": "-$540,000",
+    "etiqueta": "sin ese sueldo",
+    "en": [
+     20,
+     "540,000"
+    ]
+   },
+   "cae": {
+    "objeto": "casa",
+    "letrero": "TU CASA",
+    "en": [
+     20,
+     "casa"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "la salida",
+   "contador": "tu seguro |de vida",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 95,
+     "tam": 34,
+     "etiqueta": "TÚ",
+     "cara": "feliz",
+     "gorro": "casco"
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 76,
+     "y": 68,
+     "tam": 32,
+     "en": [
+      22,
+      "seguro"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "SEGURO DE VIDA",
+     "color": "principal",
+     "x": 76,
+     "y": 38,
+     "tam": 4.5,
+     "en": [
+      22,
+      "seguro"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "Es mío. Me sigue de patrón en patrón.",
+     "piensa": false,
+     "cola": -1,
+     "x": 32,
+     "y": 20,
+     "en": [
+      23,
+      "tuyo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    25
+   ],
+   "capitulo": "piso cero",
+   "contador": "crece |hasta 10%",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "cifra",
+     "texto": "hasta 10%",
+     "x": 50,
+     "y": 22,
+     "tam": 11,
+     "color": "verde",
+     "etiqueta": "al año",
+     "en": [
+      25,
+      "dinero"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "EL MERCADO CAE",
+     "color": "gris",
+     "x": 50,
+     "y": 50,
+     "tam": 4.5,
+     "en": [
+      26,
+      "mercado"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 50,
+     "y": 76,
+     "tam": 22,
+     "en": [
+      26,
+      "pierde"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "PISO CERO",
+     "color": "verde",
+     "x": 50,
+     "y": 76,
+     "en": [
+      27,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    28
+   ],
+   "capitulo": "si faltas",
+   "contador": "si faltas |tu familia",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 28,
+     "y": 68,
+     "tam": 32,
+     "en": [
+      28
+     ]
+    },
+    {
+     "id": "b",
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 64,
+     "y": 28,
+     "tam": 20,
+     "en": [
+      28,
+      "recibe"
+     ]
+    },
+    {
+     "id": "h",
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 78,
+     "y": 70,
+     "tam": 30,
+     "en": [
+      29,
+      "casa"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "b",
+     "a": "h",
+     "en": [
+      28,
+      "apoyo"
+     ],
+     "hasta": [
+      29,
+      "pie"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "qué hacer",
+   "contador": [
+    {
+     "en": [
+      30
+     ],
+     "texto": "anota |dos renglones"
+    },
+    {
+     "en": [
+      33
+     ],
+     "texto": "pide |un seguro"
+    }
+   ],
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      30
+     ],
+     "items": [
+      {
+       "texto": "Cuánto aporta cada sueldo al mes",
+       "en": [
+        31,
+        "cada"
+       ]
+      },
+      {
+       "texto": "Cuánto sale de renta y biles",
+       "en": [
+        32,
+        "renta"
+       ]
+      },
+      {
+       "texto": "Un seguro para cada uno",
+       "en": [
+        33,
+        "seguro"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 26,
+     "cara": "feliz",
+     "gorro": "casco",
+     "en": [
+      33,
+      "pides"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    34
+   ],
+   "capitulo": "tu asesor",
+   "contador": "tu familia |protegida",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "IUL",
+     "x": 26,
+     "y": 58,
+     "tam": 28
+    },
+    {
+     "que": "globo",
+     "texto": "IUL",
+     "piensa": false,
+     "cola": -1,
+     "x": 72,
+     "y": 18,
+     "en": [
+      34,
+      "IUL"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 76,
+     "y": 74,
+     "tam": 26,
+     "en": [
+      37,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    38
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    38,
+    "Sígueme"
+   ],
+   "compartir": [
+    39,
+    "compártelo"
+   ]
+  }
+ ]
+}

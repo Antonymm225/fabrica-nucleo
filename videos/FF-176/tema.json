@@ -1,0 +1,82 @@
+{
+ "titulo": "Dos sueldos, dos seguros",
+ "angulo": "Casi todos aseguran solo al que 'trae más', pero si los dos cobran, la casa se sostiene con los dos sueldos, y el que se queda sin asegurar deja un hueco igual de grande.",
+ "explicacion": "Hoy en muchas familias hispanas trabajan los dos, y las cuentas de la casa se pagan con los dos cheques. Muchos compran o piden seguro solo para el esposo, o dejan el seguro del trabajo de uno, y piensan que el sueldo más chico 'no cuenta tanto'. Pero la renta, la troca y la escuela no bajan cuando falta el sueldo más chico. Si falta uno de los dos, la casa pierde justo ese pedazo de ingreso y el pago sigue igual. La salida es asegurar a cada uno según lo que aporta, y el IUL permite que cada quien tenga su propia protección, sin depender del patrón de ninguno.",
+ "datos": [
+  {
+   "dato": "Pew Research (2023): en 2022, esposas que son el sostén principal o único del hogar en matrimonios de pareja de sexos opuestos (cifra de memoria; VERIFICAR en el informe antes de usarla)",
+   "valor": 29,
+   "unidad": "%",
+   "fuente": "https://www.pewresearch.org/wp-content/uploads/sites/20/2023/04/Breadwinner-wives-full-report-FINAL.pdf"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Ejemplo ilustrativo (no es dato oficial): ingreso anual de la casa con dos sueldos de $60,000 y $45,000",
+   "expresion": "60000+45000",
+   "resultado": 105000
+  },
+  {
+   "descripcion": "Ejemplo: porcentaje del ingreso de la casa que aporta el sueldo de $45,000",
+   "expresion": "round(45000/105000*100,2)",
+   "resultado": 42.86
+  },
+  {
+   "descripcion": "Ejemplo: ingreso mensual que aporta el sueldo de $45,000",
+   "expresion": "45000/12",
+   "resultado": 3750.0
+  },
+  {
+   "descripcion": "Ejemplo: lo que la casa deja de recibir en 12 años (hasta que un hijo de 6 cumple 18) si falta ese sueldo",
+   "expresion": "45000*12",
+   "resultado": 540000
+  },
+  {
+   "descripcion": "Ejemplo: ingreso mensual que le queda a la casa si falta el sueldo de $45,000, contra los $8,750 de antes",
+   "expresion": "round((60000/12),2)",
+   "resultado": 5000.0
+  },
+  {
+   "descripcion": "Ejemplo: ingreso mensual de los dos sueldos juntos, antes de que falte uno",
+   "expresion": "round(105000/12,2)",
+   "resultado": 8750.0
+  }
+ ],
+ "consejo": "Haz la cuenta en casa. Escribe cuánto aporta cada sueldo cada mes y cuánto se paga de renta o hipoteca, troca y escuela. Después pregunta por un seguro de vida para cada uno, no solo para el que gana más. Revisa también si el seguro que tienes es del trabajo, porque se pierde si cambias de patrón. Así cada quien tiene su propia protección.",
+ "que_no_decir": [
+  "No presentar los números del ejemplo ($60,000, $45,000) como estadística real; son un caso inventado.",
+  "No decir que el 29% es cifra confirmada hasta verificarla en el informe de Pew.",
+  "No decir 'el sueldo de ella es el que menos importa'.",
+  "No mencionar cuánto se junta o crece el IUL, ni hablar de retiro o ahorro.",
+  "No repetir las cifras de FF-062 ($15,000 al mes de reemplazar a mamá), FF-099 (un año contra diez), FF-131 (10 años que se achican) ni FF-149 (guardería).",
+  "No prometer que el seguro 'resuelve todo'; solo cubre parte de lo que el sueldo aportaba.",
+  "No dar a entender que solo la mujer es la segunda asegurada; aplica a los dos, sea quien sea el que gana menos."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "comenta",
+ "idea": "Si en casa trabajan dos, se necesitan dos seguros.",
+ "gancho_pedido": "Si en casa trabajan dos, se necesitan dos seguros.",
+ "ganchos_recientes": [
+  "Después de un infarto, / el doctor te prohíbe cargar peso. / ¿Y tu trabajo? / Un bulto de shingles pesa hasta 80 libras.",
+  "Cobrar a los 62 parece agarrar lo tuyo. / Pero te deja un cheque más chico / para siempre, aunque cumplas 67. / Al final te digo cuántos meses",
+  "Ese seguro que firmaste con tu troca / lo pagas tú, pero si faltas cobra el banco. / Y tu familia no ve ni un dólar. / Al final te digo el renglón del contrato",
+  "El que se sube a un techo / no vuelve igual después de un derrame. / Y hay una pregunta que casi nadie hace / antes de firmar un seguro.",
+  "A los 62 tu cuerpo ya no quiere techo, / pero el Seguro Social completo llega a los 67. / En medio hay cinco años sin cheque. / Y nadie te dice quién los paga.",
+  "Un seguro de vida tuyo / se va contigo de trabajo en trabajo. / El del patrón, no. / Al final te digo las dos palabras",
+  "Unas rodillas operadas / son meses sin subir una escalera. / Y hay algo que debes preguntar / antes de operarte. Y no es al doctor.",
+  "¿Con qué vas a pagar cinco años / entre que tu cuerpo dice basta / y llega el cheque completo? / Al final te digo el número exacto"
+ ]
+}

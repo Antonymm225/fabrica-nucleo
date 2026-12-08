@@ -1,0 +1,106 @@
+{
+ "titulo": "El rufero de 65 que nadie contrata",
+ "angulo": "El techo no tiene edad de retiro en el papel, pero tu cuerpo y los patrones sí: un rufero promedio tiene 37.5 años y casi nadie llega a los 65 en el techo, así que el retiro tienes que planearlo para los 60, no para los 67.",
+ "explicacion": "El rufero típico en Estados Unidos tiene unos 37.5 años, y casi la mitad está entre los 35 y los 54. El trabajo es pesado y el cuerpo marca su propia fecha, mucho antes de los 65 o 67 que marca el papel. Por eso, el plan de retiro de un rufero tiene que contar con terminar de subir techos antes. Ejemplo: empiezas a los 30 y apartas $300 al mes ($3,600 al año) al inicio de cada año, con el 10% de un buen año, hasta los 60. Pones $108,000 de tu bolsillo y podrías juntar cerca de $651,396. Esa cifra es el techo de lo posible, no una promesa, porque el 10% es el máximo de un año bueno y un año malo vale 0%, sin pérdida.",
+ "datos": [
+  {
+   "dato": "Edad mediana de un rufero en EE. UU. (CSCE, citada por ServiceTitan)",
+   "valor": 37.5,
+   "unidad": "años",
+   "fuente": "https://www.servicetitan.com/blog/roofing-industry-statistics"
+  },
+  {
+   "dato": "Roofers menores de 24 años (casi la mitad tiene entre 35 y 54)",
+   "valor": 15,
+   "unidad": "%",
+   "fuente": "https://www.servicetitan.com/blog/roofing-industry-statistics"
+  },
+  {
+   "dato": "Roofers empleados en EE. UU. (BLS, citado por ServiceTitan)",
+   "valor": 135000,
+   "unidad": "personas",
+   "fuente": "https://www.servicetitan.com/blog/roofing-industry-statistics"
+  },
+  {
+   "dato": "Salario mediano anual de un rufero en 2023 (BLS, citado por ServiceTitan)",
+   "valor": 50000,
+   "unidad": "$",
+   "fuente": "https://www.servicetitan.com/blog/roofing-industry-statistics"
+  },
+  {
+   "dato": "Vacantes anuales previstas, sobre todo por roofers mayores que se retiran o cambian de oficio (BLS, citado por ServiceTitan)",
+   "valor": 13600,
+   "unidad": "vacantes por año",
+   "fuente": "https://www.servicetitan.com/blog/roofing-industry-statistics"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Aporte anual: $300 al mes por 12 meses",
+   "expresion": "300*12",
+   "resultado": 3600
+  },
+  {
+   "descripcion": "Total que pones de tu bolsillo de los 30 a los 60 (30 años)",
+   "expresion": "3600*30",
+   "resultado": 108000
+  },
+  {
+   "descripcion": "Valor a los 60 con aporte al inicio de cada año y 10% anual, 30 años",
+   "expresion": "round(3600*(((1.10)**30-1)/0.10)*1.10,2)",
+   "resultado": 651396.33
+  },
+  {
+   "descripcion": "Parte que es interés (valor a los 60 menos lo aportado)",
+   "expresion": "round(3600*(((1.10)**30-1)/0.10)*1.10-108000,2)",
+   "resultado": 543396.33
+  },
+  {
+   "descripcion": "Cuántas veces es el valor a los 60 frente a lo aportado",
+   "expresion": "round((3600*(((1.10)**30-1)/0.10)*1.10)/108000,2)",
+   "resultado": 6.03
+  }
+ ],
+ "consejo": "Haz tu plan de retiro para los 60, no para los 67, porque tu cuerpo no va a esperar. Empieza hoy a apartar una cantidad fija cada mes (por ejemplo $300) en algo que crezca con interés compuesto, como un seguro de vida indexado (IUL) con piso cero. No dependas de que un patrón te contrate a los 65. Ese dinero lo abres tú, y no depende de ningún patrón.",
+ "que_no_decir": [
+  "No digas que el 10% es lo que vas a ganar cada año: es el máximo de un buen año y un año malo vale 0%.",
+  "No prometas que juntarás $651,396: es una proyección ilustrativa con el 10% todos los años.",
+  "No digas que ningún rufero trabaja a los 65. No tengo el dato exacto de cuántos hay, así que di que son muy pocos solo si el equipo lo verifica con BLS.",
+  "No inventes porcentajes de lesiones ni de edad de retiro sin fuente verificada.",
+  "No hables del IUL como inversión en bolsa ni como garantía de rendimiento.",
+  "No uses cifras de Seguro Social, de 62 contra 67 años ni de incapacidad. Esos temas ya los cubrieron otros videos."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "Nadie contrata a un rufero de 65.",
+ "gancho_pedido": "Nadie contrata a un rufero de 65.",
+ "ganchos_recientes": [
+  "Ese seguro que firmaste con tu troca / lo pagas tú, pero si faltas cobra el banco. / Y tu familia no ve ni un dólar. / Al final te digo el renglón del contrato",
+  "El que se sube a un techo / no vuelve igual después de un derrame. / Y hay una pregunta que casi nadie hace / antes de firmar un seguro.",
+  "A los 62 tu cuerpo ya no quiere techo, / pero el Seguro Social completo llega a los 67. / En medio hay cinco años sin cheque. / Y nadie te dice quién los paga.",
+  "Un seguro de vida tuyo / se va contigo de trabajo en trabajo. / El del patrón, no. / Al final te digo las dos palabras",
+  "Unas rodillas operadas / son meses sin subir una escalera. / Y hay algo que debes preguntar / antes de operarte. Y no es al doctor.",
+  "¿Con qué vas a pagar cinco años / entre que tu cuerpo dice basta / y llega el cheque completo? / Al final te digo el número exacto",
+  "Si en tu casa trabajan los dos, / necesitan dos seguros, no uno. / Y hay un hueco que nadie ve. / Al final te digo los dos renglones",
+  "Te operan la espalda y el doctor dice: / 6 meses sin cargar. Haz la cuenta. / La operación la paga el seguro médico. / Al final te digo la pregunta exacta"
+ ]
+}

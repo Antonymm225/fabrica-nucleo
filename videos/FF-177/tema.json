@@ -1,0 +1,112 @@
+{
+ "titulo": "Seis meses sin cargar",
+ "angulo": "Después de una cirugía de espalda, el doctor te prohíbe cargar por meses, y en oficios pesados 37 de cada 100 pacientes siguen sin volver al trabajo a los 2 años. Lo que sale caro es el sueldo que no entra, no la operación.",
+ "explicacion": "Una cirugía de espalda (fusión lumbar) no es una semana de descanso. En trabajos de cargar, manejar o estar parado todo el día, la espera típica para volver es de 3 a 6 meses, y con una nota del doctor que limita lo que puedes cargar. Un roofer con sueldo típico ($55,440 al año) pierde unos $27,720 en 6 meses sin cobrar. Un estudio de fusión lumbar encontró que a los 24 meses solo 63% de los que hacen trabajo pesado habían regresado al trabajo, contra 86% en trabajo ligero. El seguro médico paga la cirugía, pero a tu casa no le llega nada por esos meses sin cobrar.",
+ "datos": [
+  {
+   "dato": "Sueldo anual típico de un roofer en EE. UU. (mediana, mayo 2025)",
+   "valor": 55440,
+   "unidad": "$",
+   "fuente": "https://www.bls.gov/ooh/construction-and-extraction/"
+  },
+  {
+   "dato": "Regreso al trabajo a 24 meses tras fusión lumbar, trabajo pesado",
+   "valor": 63,
+   "unidad": "%",
+   "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12357179/"
+  },
+  {
+   "dato": "Regreso al trabajo a 24 meses tras fusión lumbar, trabajo ligero",
+   "valor": 86,
+   "unidad": "%",
+   "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12357179/"
+  },
+  {
+   "dato": "Regreso al trabajo a 24 meses tras fusión lumbar, trabajo mediano",
+   "valor": 75,
+   "unidad": "%",
+   "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12357179/"
+  },
+  {
+   "dato": "Meses típicos de espera para volver a trabajos de cargar, manejar o estar parado todo el día (mínimo del rango)",
+   "valor": 3,
+   "unidad": "meses",
+   "fuente": "https://acibademinternational.com/blog/spinal-fusion-recovery-the-honest-timeline-from-hospital-to-full-life/"
+  },
+  {
+   "dato": "Meses típicos de espera para volver a trabajos de cargar, manejar o estar parado todo el día (máximo del rango)",
+   "valor": 6,
+   "unidad": "meses",
+   "fuente": "https://acibademinternational.com/blog/spinal-fusion-recovery-the-honest-timeline-from-hospital-to-full-life/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Sueldo semanal de un roofer típico",
+   "expresion": "round(55440/52,2)",
+   "resultado": 1066.15
+  },
+  {
+   "descripcion": "Sueldo mensual de un roofer típico",
+   "expresion": "round(55440/12,2)",
+   "resultado": 4620.0
+  },
+  {
+   "descripcion": "Sueldo que no entra en 6 meses sin cargar",
+   "expresion": "round(55440/12*6,2)",
+   "resultado": 27720.0
+  },
+  {
+   "descripcion": "Sueldo que no entra en 3 meses (el mínimo del rango)",
+   "expresion": "round(55440/12*3,2)",
+   "resultado": 13860.0
+  },
+  {
+   "descripcion": "De cada 100 en trabajo pesado, cuántos no habían vuelto a los 24 meses",
+   "expresion": "100-63",
+   "resultado": 37
+  },
+  {
+   "descripcion": "De una cuadrilla de 8 en trabajo pesado, cuántos no habrían vuelto a los 24 meses",
+   "expresion": "round(8*0.37,2)",
+   "resultado": 2.96
+  }
+ ],
+ "consejo": "Haz la cuenta de tu casa hoy: cuánto entra en un mes normal y cuánto tendrías si el cheque fuera $0 por 6 meses. Si el hueco es grande, pregunta por un seguro de vida con beneficios en vida (IUL). Muchas pólizas dejan usar parte del dinero si una enfermedad crónica, crítica o terminal te deja sin poder trabajar. Pregunta qué enfermedades cubre, cómo las define la póliza y cómo se pide ese adelanto. Revisa también si tu póliza de cirugía o tu seguro cubren días sin cobrar.",
+ "que_no_decir": [
+  "No prometas que el IUL paga una cirugía de espalda ni que cubre todo lo que cuesta estar sin cobrar.",
+  "No digas que 'todos' los de oficio pesado nunca vuelven: 63% sí regresó a los 24 meses.",
+  "No presentes los 6 meses como cifra fija: la espera típica va de 3 a 6 meses o más, según la persona y la cirugía.",
+  "No des consejo médico ni digas cuándo debe volver a trabajar cada persona.",
+  "No digas que el beneficio en vida aplica a cualquier lesión: depende de la póliza y de cómo defina la enfermedad.",
+  "No hables de proyecciones de ahorro ni de retiro, ni del costo de empezar tarde.",
+  "No repitas los temas ya hechos del Seguro Social: espera de 5 meses, primer «no» o monto del cheque."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "Una cirugía de espalda: seis meses sin cargar. Haz la cuenta.",
+ "gancho_pedido": "Una cirugía de espalda: seis meses sin cargar. Haz la cuenta.",
+ "ganchos_recientes": [
+  "Cobrar a los 62 parece agarrar lo tuyo. / Pero te deja un cheque más chico / para siempre, aunque cumplas 67. / Al final te digo cuántos meses",
+  "Ese seguro que firmaste con tu troca / lo pagas tú, pero si faltas cobra el banco. / Y tu familia no ve ni un dólar. / Al final te digo el renglón del contrato",
+  "El que se sube a un techo / no vuelve igual después de un derrame. / Y hay una pregunta que casi nadie hace / antes de firmar un seguro.",
+  "A los 62 tu cuerpo ya no quiere techo, / pero el Seguro Social completo llega a los 67. / En medio hay cinco años sin cheque. / Y nadie te dice quién los paga.",
+  "Un seguro de vida tuyo / se va contigo de trabajo en trabajo. / El del patrón, no. / Al final te digo las dos palabras",
+  "Unas rodillas operadas / son meses sin subir una escalera. / Y hay algo que debes preguntar / antes de operarte. Y no es al doctor.",
+  "¿Con qué vas a pagar cinco años / entre que tu cuerpo dice basta / y llega el cheque completo? / Al final te digo el número exacto",
+  "Si en tu casa trabajan los dos, / necesitan dos seguros, no uno. / Y hay un hueco que nadie ve. / Al final te digo los dos renglones"
+ ]
+}

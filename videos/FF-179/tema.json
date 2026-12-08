@@ -1,0 +1,121 @@
+{
+ "titulo": "El sueldo chico que sostiene la casa",
+ "angulo": "El que gana menos aporta cerca de 37% del ingreso, pero las cuentas fijas no se encogen 37%: sin ese sueldo la casa queda corta cada mes, aunque el 'grande' siga trabajando.",
+ "explicacion": "Casi todos aseguran solo al que gana más y creen que el otro sueldo es 'extra'. Pero en más de la mitad de las familias casadas trabajan los dos, y el segundo sueldo aporta cerca de 37% del ingreso. La renta, la troca y la comida no bajan cuando falta ese sueldo. En el ejemplo, la casa se queda $800 corta cada mes, y con un hijo de 6 años eso son 12 años de hueco. Un seguro de vida con beneficiario para el que gana menos tapa ese hueco, y el IUL es la forma de dejar esa protección armada.",
+ "datos": [
+  {
+   "dato": "Porcentaje de familias casadas donde trabajan esposa y esposo (2018)",
+   "valor": 53,
+   "unidad": "%",
+   "fuente": "https://www.bls.gov/opub/reports/womens-databook/2020/home.htm"
+  },
+  {
+   "dato": "Porcentaje del ingreso familiar que aportan las esposas que trabajan (2015, mediana)",
+   "valor": 37,
+   "unidad": "%",
+   "fuente": "https://www.bls.gov/opub/reports/womens-databook/2017/"
+  },
+  {
+   "dato": "Porcentaje de adultos con hueco de necesidad de seguro de vida (2026)",
+   "valor": 38,
+   "unidad": "%",
+   "fuente": "https://www.limra.com/siteassets/newsroom/liam/2026/2026-barometer-member-pr-toolkit.pdf"
+  },
+  {
+   "dato": "Ejemplo del video (no es dato de fuente): ingreso mensual del que gana más",
+   "valor": 3400,
+   "unidad": "$",
+   "fuente": "https://www.bls.gov/opub/reports/womens-databook/2017/"
+  },
+  {
+   "dato": "Ejemplo del video (no es dato de fuente): ingreso mensual del que gana menos",
+   "valor": 2000,
+   "unidad": "$",
+   "fuente": "https://www.bls.gov/opub/reports/womens-databook/2017/"
+  },
+  {
+   "dato": "Ejemplo del video (no es dato de fuente): gastos fijos mensuales (renta 1800, troca 650, comida 900, servicios y teléfono 450, gasolina y seguro del carro 400)",
+   "valor": 4200,
+   "unidad": "$",
+   "fuente": "https://www.bls.gov/opub/reports/womens-databook/2017/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Ingreso total de la casa al mes",
+   "expresion": "3400+2000",
+   "resultado": 5400
+  },
+  {
+   "descripcion": "Gastos fijos al mes en el ejemplo",
+   "expresion": "1800+650+900+450+400",
+   "resultado": 4200
+  },
+  {
+   "descripcion": "Porcentaje del ingreso que aporta el que gana menos",
+   "expresion": "round(2000/5400*100,2)",
+   "resultado": 37.04
+  },
+  {
+   "descripcion": "Hueco mensual si falta el que gana menos (solo queda $3,400)",
+   "expresion": "4200-3400",
+   "resultado": 800
+  },
+  {
+   "descripcion": "Hueco en un año",
+   "expresion": "800*12",
+   "resultado": 9600
+  },
+  {
+   "descripcion": "Hueco en 12 años (hijo de 6 a 18)",
+   "expresion": "800*12*12",
+   "resultado": 115200
+  },
+  {
+   "descripcion": "Porcentaje de los gastos fijos que NO baja aunque falte ese sueldo (se sigue pagando el 100%)",
+   "expresion": "round(4200/4200*100,2)",
+   "resultado": 100
+  },
+  {
+   "descripcion": "Hueco mensual si faltara el que gana más (solo queda $2,000), para comparar",
+   "expresion": "4200-2000",
+   "resultado": 2200
+  }
+ ],
+ "consejo": "Haz la cuenta de tu casa: suma lo que entra de cada sueldo y lo que sale fijo cada mes. Pregunta qué pasa si falta cada uno, no solo el que gana más. Cotiza protección para los dos, con beneficiario nombrado, y el IUL entra como la forma de dejarla armada.",
+ "que_no_decir": [
+  "No digas que el 37% y el ejemplo de $5,400 son datos de tu casa: son un promedio nacional y un ejemplo.",
+  "No digas que el sueldo de ella o de él es 'menos importante'.",
+  "No prometas que el seguro cubre exactamente $800 al mes: depende del monto y la póliza.",
+  "No des cifras de cuánto se junta en el IUL ni proyecciones de ahorro.",
+  "No repitas el 'sueldo de mamá de $15,000' ni el gancho de 'dos seguros' de videos anteriores: aquí la sorpresa es que el sueldo chico es el que cierra las cuentas.",
+  "No uses el 37% de 2015 como si fuera cifra de este año."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "El que gana menos en la casa también necesita seguro. Te explico por qué.",
+ "gancho_pedido": "El que gana menos en la casa también necesita seguro. Te explico por qué.",
+ "ganchos_recientes": [
+  "El que se sube a un techo / no vuelve igual después de un derrame. / Y hay una pregunta que casi nadie hace / antes de firmar un seguro.",
+  "A los 62 tu cuerpo ya no quiere techo, / pero el Seguro Social completo llega a los 67. / En medio hay cinco años sin cheque. / Y nadie te dice quién los paga.",
+  "Un seguro de vida tuyo / se va contigo de trabajo en trabajo. / El del patrón, no. / Al final te digo las dos palabras",
+  "Unas rodillas operadas / son meses sin subir una escalera. / Y hay algo que debes preguntar / antes de operarte. Y no es al doctor.",
+  "¿Con qué vas a pagar cinco años / entre que tu cuerpo dice basta / y llega el cheque completo? / Al final te digo el número exacto",
+  "Si en tu casa trabajan los dos, / necesitan dos seguros, no uno. / Y hay un hueco que nadie ve. / Al final te digo los dos renglones",
+  "Te operan la espalda y el doctor dice: / 6 meses sin cargar. Haz la cuenta. / La operación la paga el seguro médico. / Al final te digo la pregunta exacta",
+  "Nadie contrata a un rufero de sesenta y cinco. / Y tu retiro es a los sesenta y siete. / Al final te digo la edad que sí cuenta, / y cuánto apartar al mes para llegar."
+ ]
+}

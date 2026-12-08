@@ -1,0 +1,629 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: sueldo de $1,200 a la semana y 9 horas de diálisis que salen del trabajo. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 0,
+  "fondo": "cruces",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu semana",
+   "contador": "diálisis |3 días",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 27,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "casco",
+     "cambia": {
+      "en": [
+       1,
+       "máquina"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 45,
+     "tam": 32,
+     "etiqueta": "3 DÍAS FIJOS",
+     "en": [
+      0,
+      "semana"
+     ],
+     "sale": [
+      3,
+      "cuando"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué trabajo aguanta eso?",
+     "piensa": true,
+     "cola": -1,
+     "x": 30,
+     "y": 22,
+     "en": [
+      1,
+      "aguanta"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 72,
+     "y": 45,
+     "tam": 32,
+     "etiqueta": "OBRA GRANDE",
+     "en": [
+      3,
+      "obra"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    4
+   ],
+   "capitulo": "lo que sigue",
+   "contador": "hoja |al final",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2
+    },
+    {
+     "que": "texto",
+     "texto": "¿Qué hoja pedir?",
+     "color": "principal",
+     "x": 50,
+     "y": 35,
+     "tam": 6,
+     "en": [
+      4,
+      "hoja"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    6
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "DIAS",
+    "FIJOS"
+   ],
+   "en": [
+    6,
+    "fijos"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "la cuenta",
+   "contador": "sesiones |3 por semana",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 27,
+     "y": 40,
+     "tam": 32,
+     "etiqueta": "3 POR SEMANA",
+     "en": [
+      7
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "3 a 4 horas",
+     "color": "principal",
+     "x": 72,
+     "y": 40,
+     "tam": 6,
+     "en": [
+      8,
+      "horas"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 72,
+     "y": 94,
+     "tam": 26,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 3,
+     "en": [
+      8,
+      "dura"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "las horas",
+   "contador": "diálisis |9 a 12 horas",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "torre",
+     "x": 20,
+     "y": 95,
+     "tam": 52,
+     "valor": 9,
+     "max": 12,
+     "prefijo": "",
+     "etiqueta": "9 HORAS",
+     "en": [
+      9
+     ],
+     "hasta": [
+      9,
+      "9"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 50,
+     "y": 95,
+     "tam": 52,
+     "valor": 12,
+     "max": 12,
+     "prefijo": "",
+     "color": "gris",
+     "etiqueta": "12 HORAS",
+     "en": [
+      9,
+      "12"
+     ],
+     "hasta": [
+      9,
+      "horas"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 82,
+     "y": 55,
+     "tam": 24,
+     "etiqueta": "TRASLADO",
+     "en": [
+      11,
+      "traslado"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cifra",
+   "desde": [
+    13
+   ],
+   "capitulo": "al año",
+   "contador": "sesiones |156",
+   "entrada": "destello",
+   "objeto": "calendario",
+   "valor": 156,
+   "prefijo": "",
+   "sufijo": "",
+   "etiqueta": "sesiones al año",
+   "hasta": [
+    14,
+    "156"
+   ],
+   "insignia": {
+    "texto": "60 JORNADAS",
+    "en": [
+     15,
+     "60"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    17
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "dejas de cobrar |$270",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Tu semana (ejemplo)",
+     "en": [
+      17
+     ],
+     "renglones": [
+      {
+       "texto": "Horas de diálisis",
+       "valor": "9 h",
+       "en": [
+        17,
+        "9"
+       ]
+      },
+      {
+       "texto": "Salen del trabajo",
+       "valor": "9 h",
+       "en": [
+        17,
+        "trabajo"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       18,
+       "ejemplo"
+      ],
+      "texto": "¡OJO!"
+     },
+     "total": {
+      "texto": "Dejas de cobrar",
+      "valor": "$270",
+      "en": [
+       19,
+       "270"
+      ]
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "en": [
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "seguro social",
+   "contador": "mínimo |12 meses",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "Seguro Social",
+     "color": "tinta",
+     "x": 50,
+     "y": 20,
+     "tam": 5,
+     "en": [
+      20
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 50,
+     "y": 58,
+     "tam": 30,
+     "etiqueta": "12 MESES",
+     "en": [
+      21,
+      "dura"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    23
+   ],
+   "capitulo": "la salida",
+   "contador": "beneficio |en vida",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 25,
+     "y": 94,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "cambia": {
+      "en": [
+       25,
+       "pagarte"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "Mi IUL",
+     "piensa": false,
+     "cola": -1,
+     "x": 22,
+     "y": 16,
+     "en": [
+      23,
+      "IUL"
+     ]
+    },
+    {
+     "id": "h",
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 77,
+     "y": 58,
+     "tam": 26,
+     "etiqueta": "ENFERMEDAD",
+     "en": [
+      24,
+      "enfermedad"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "h",
+     "a": "yo",
+     "en": [
+      25,
+      "pagarte"
+     ],
+     "hasta": [
+      25,
+      "vida"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    26
+   ],
+   "capitulo": "el alivio",
+   "contador": "sueldo |en vida",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "EN VIDA",
+    "etiqueta": "beneficio",
+    "en": [
+     26,
+     "sueldo"
+    ]
+   },
+   "cae": {
+    "objeto": "casa",
+    "letrero": "TU CASA",
+    "en": [
+     27,
+     "casa"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    28
+   ],
+   "capitulo": "tu dinero",
+   "contador": "crece |hasta 10%",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 100,
+     "final": 150,
+     "barras": 6,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON EL TIEMPO",
+     "etiqueta": "HASTA 10% AL AÑO",
+     "x": 50,
+     "y": 88,
+     "en": [
+      28
+     ],
+     "hasta": [
+      29,
+      "año"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "color": "verde",
+     "x": 50,
+     "y": 12,
+     "tam": 5,
+     "en": [
+      31,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "qué pedir",
+   "contador": [
+    {
+     "en": [
+      32
+     ],
+     "texto": "pide |la hoja"
+    },
+    {
+     "en": [
+      33
+     ],
+     "texto": "paso |1 de 2"
+    },
+    {
+     "en": [
+      34
+     ],
+     "texto": "paso |2 de 2"
+    }
+   ],
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 12,
+     "en": [
+      32
+     ],
+     "items": [
+      {
+       "texto": "Qué enfermedades cubre",
+       "en": [
+        33,
+        "enfermedades"
+       ]
+      },
+      {
+       "texto": "Cómo define cada una",
+       "en": [
+        34,
+        "define"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 26,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "ropa": 2,
+     "en": [
+      32
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    35
+   ],
+   "capitulo": "tu familia",
+   "contador": "link |en biografía",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Tu link aquí",
+     "x": 25,
+     "y": 50,
+     "en": [
+      35
+     ]
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "color": "principal",
+     "x": 72,
+     "y": 22,
+     "tam": 6,
+     "en": [
+      36,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      36,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 68,
+     "tam": 28,
+     "en": [
+      38,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    39
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    39,
+    "Sígueme"
+   ],
+   "compartir": [
+    40,
+    "compártelo"
+   ]
+  }
+ ]
+}

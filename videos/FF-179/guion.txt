@@ -1,0 +1,51 @@
+# FF-179 · Finanzas Familiares · EST-01 · El sueldo chico que sostiene la casa
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Porcentaje de familias casadas donde trabajan esposa y esposo (2018) = 53 % · https://www.bls.gov/opub/reports/womens-databook/2020/home.htm
+# Fuente: Porcentaje del ingreso familiar que aportan las esposas que trabajan (2015, mediana) = 37 % · https://www.bls.gov/opub/reports/womens-databook/2017/
+# Fuente: Porcentaje de adultos con hueco de necesidad de seguro de vida (2026) = 38 % · https://www.limra.com/siteassets/newsroom/liam/2026/2026-barometer-member-pr-toolkit.pdf
+# Fuente: Ejemplo del video (no es dato de fuente): ingreso mensual del que gana más = 3400 $ · https://www.bls.gov/opub/reports/womens-databook/2017/
+# Fuente: Ejemplo del video (no es dato de fuente): ingreso mensual del que gana menos = 2000 $ · https://www.bls.gov/opub/reports/womens-databook/2017/
+# Fuente: Ejemplo del video (no es dato de fuente): gastos fijos mensuales (renta 1800, troca 650, comida 900, servicios y teléfono 450, gasolina y seguro del carro 400) = 4200 $ · https://www.bls.gov/opub/reports/womens-databook/2017/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+El que gana *menos* en tu casa
+también necesita *seguro*.
+Ese sueldo no es *extra*:
+es el que cierra las *cuentas*.
+Al final te digo la *resta* de dos números
+que muestra si tu casa *aguanta*.
+Se llama el *sueldo chico*.
+Piensa en una casa de dos *sueldos*.
+Él gana [$3,400|tres mil cuatrocientos dólares] al mes.
+Ella gana [$2,000|dos mil dólares].
+Ella aporta cerca del [37%|treinta y siete por ciento].
+Pero las cuentas no se *encogen* igual.
+Y aquí viene lo que *nadie* te dice:
+en Estados Unidos, más de la mitad
+de las familias casadas trabajan los *dos*.
+Y casi todos aseguran solo al que *gana más*.
+Pero los gastos fijos son [$4,200|cuatro mil doscientos].
+La *renta* sola es [$1,800|mil ochocientos].
+Si falta el *sueldo chico*,
+el grande sigue trabajando,
+pero solo entran [$3,400|tres mil cuatrocientos].
+Ahora sí, la *resta*:
+[$4,200|cuatro mil doscientos] menos [$3,400|tres mil cuatrocientos]
+son [$800|ochocientos] que faltan *cada mes*.
+Con un hijo de [6|seis] años,
+son [12|doce] años de *hueco*.
+Por eso aseguras también al que gana *menos*.
+Ahí entra el [IUL|a yu el], un *seguro de vida indexado*.
+Es *tuyo*, y puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde* por esa caída.
+Tiene *piso cero*.
+Si tú faltas, tu *familia* recibe el dinero
+y la casa no se *queda corta*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien vive de *dos sueldos*.

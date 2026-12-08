@@ -1,0 +1,136 @@
+{
+ "titulo": "Diálisis: tres días fijos",
+ "angulo": "La diálisis no es una cita médica: son 3 sesiones fijas a la semana que caen en horario de trabajo, para siempre, y casi nadie hace esa cuenta de horas.",
+ "explicacion": "La hemodiálisis en centro normalmente son 3 sesiones por semana, cada una de 3 a 4 horas, y suelen caer en horas de trabajo. Eso son de 9 a 12 horas a la semana, más o menos un cuarto de una semana de 40 horas, sin contar el traslado ni el cansancio después. No se puede cambiar de día cuando hay una obra grande. Para un oficio de fuerza como el techo o la construcción, aguantar eso en el trabajo es muy difícil. El Seguro Social considera la diálisis crónica como discapacidad solo si dura o se espera que dure al menos 12 meses seguidos.",
+ "datos": [
+  {
+   "dato": "Sesiones de hemodiálisis en centro por semana",
+   "valor": 3,
+   "unidad": "sesiones",
+   "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3082405/"
+  },
+  {
+   "dato": "Horas mínimas por sesión de hemodiálisis",
+   "valor": 3,
+   "unidad": "horas",
+   "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3082405/"
+  },
+  {
+   "dato": "Horas máximas por sesión de hemodiálisis",
+   "valor": 4,
+   "unidad": "horas",
+   "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC3082405/"
+  },
+  {
+   "dato": "Duración mínima de la diálisis para calificar en el listado 6.03 del Seguro Social (incapacidad)",
+   "valor": 12,
+   "unidad": "meses",
+   "fuente": "https://adisabilitylawyer.com/disability-conditions/kidney-failure/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Horas mínimas de diálisis por semana (3 sesiones x 3 horas)",
+   "expresion": "3*3",
+   "resultado": 9
+  },
+  {
+   "descripcion": "Horas máximas de diálisis por semana (3 sesiones x 4 horas)",
+   "expresion": "3*4",
+   "resultado": 12
+  },
+  {
+   "descripcion": "Porcentaje mínimo de una semana de 40 horas",
+   "expresion": "round(9/40*100,2)",
+   "resultado": 22.5
+  },
+  {
+   "descripcion": "Porcentaje máximo de una semana de 40 horas",
+   "expresion": "round(12/40*100,2)",
+   "resultado": 30.0
+  },
+  {
+   "descripcion": "Sesiones al año (3 por semana x 52 semanas)",
+   "expresion": "3*52",
+   "resultado": 156
+  },
+  {
+   "descripcion": "Horas mínimas conectado al año",
+   "expresion": "156*3",
+   "resultado": 468
+  },
+  {
+   "descripcion": "Horas máximas conectado al año",
+   "expresion": "156*4",
+   "resultado": 624
+  },
+  {
+   "descripcion": "Jornadas de 8 horas que equivalen a las horas mínimas al año",
+   "expresion": "round(468/8,2)",
+   "resultado": 58.5
+  },
+  {
+   "descripcion": "Jornadas de 8 horas que equivalen a las horas máximas al año",
+   "expresion": "round(624/8,2)",
+   "resultado": 78.0
+  },
+  {
+   "descripcion": "Ejemplo: sueldo de $1,200 a la semana, parte que se pierde si las 9 horas salen del trabajo",
+   "expresion": "round(1200*9/40,2)",
+   "resultado": 270.0
+  },
+  {
+   "descripcion": "Ejemplo: misma cuenta con las 12 horas",
+   "expresion": "round(1200*12/40,2)",
+   "resultado": 360.0
+  },
+  {
+   "descripcion": "Ejemplo: pérdida anual de sueldo con 9 horas por semana",
+   "expresion": "round(270*52,2)",
+   "resultado": 14040.0
+  },
+  {
+   "descripcion": "Ejemplo: pérdida anual de sueldo con 12 horas por semana",
+   "expresion": "round(360*52,2)",
+   "resultado": 18720.0
+  }
+ ],
+ "consejo": "Haz la cuenta de tu semana: cuántas horas de trabajo caben si 3 días tienes que estar conectado. Después revisa si tu familia tiene un plan que te pague en vida si te diagnostican una enfermedad crónica o crítica, para que el sueldo que dejas de cobrar no lo pague la casa. Pregunta por un seguro de vida indexado (IUL) con beneficios en vida, que crece hasta 10% al año con piso cero. Pide que te expliquen qué enfermedades cubre y cómo define cada una, porque depende de la póliza.",
+ "que_no_decir": [
+  "No prometas que el IUL paga automáticamente si te dan diálisis; depende de la póliza y de cómo defina la enfermedad.",
+  "No digas que toda persona con diálisis deja de trabajar; hay quien sigue trabajando con horario ajustado.",
+  "No des cifras de empleo en diálisis ni de costo del tratamiento sin verificarlas en la fuente.",
+  "Las cifras de sueldo ($1,200 a la semana) son un ejemplo, no un dato; dilo como ejemplo.",
+  "No digas que el Seguro Social paga desde el primer día.",
+  "No prometas aprobación del Seguro Social: el listado exige que la diálisis dure o se espere que dure 12 meses.",
+  "No afirmes que la diálisis siempre cae en horario de trabajo; la fuente dice que suele caer.",
+  "No uses cifras de ahorro, retiro ni de crecimiento del IUL en este video."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "La diálisis son tres días a la semana conectado. ¿Qué trabajo aguanta eso?",
+ "gancho_pedido": "La diálisis son tres días a la semana conectado. ¿Qué trabajo aguanta eso?",
+ "ganchos_recientes": [
+  "A los 62 tu cuerpo ya no quiere techo, / pero el Seguro Social completo llega a los 67. / En medio hay cinco años sin cheque. / Y nadie te dice quién los paga.",
+  "Un seguro de vida tuyo / se va contigo de trabajo en trabajo. / El del patrón, no. / Al final te digo las dos palabras",
+  "Unas rodillas operadas / son meses sin subir una escalera. / Y hay algo que debes preguntar / antes de operarte. Y no es al doctor.",
+  "¿Con qué vas a pagar cinco años / entre que tu cuerpo dice basta / y llega el cheque completo? / Al final te digo el número exacto",
+  "Si en tu casa trabajan los dos, / necesitan dos seguros, no uno. / Y hay un hueco que nadie ve. / Al final te digo los dos renglones",
+  "Te operan la espalda y el doctor dice: / 6 meses sin cargar. Haz la cuenta. / La operación la paga el seguro médico. / Al final te digo la pregunta exacta",
+  "Nadie contrata a un rufero de sesenta y cinco. / Y tu retiro es a los sesenta y siete. / Al final te digo la edad que sí cuenta, / y cuánto apartar al mes para llegar.",
+  "El que gana menos en tu casa / también necesita seguro. / Ese sueldo no es extra: / es el que cierra las cuentas."
+ ]
+}

@@ -1,0 +1,50 @@
+# FF-180 · Finanzas Familiares · EST-01 · Diálisis: tres días fijos
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Sesiones de hemodiálisis en centro por semana = 3 sesiones · https://pmc.ncbi.nlm.nih.gov/articles/PMC3082405/
+# Fuente: Horas mínimas por sesión de hemodiálisis = 3 horas · https://pmc.ncbi.nlm.nih.gov/articles/PMC3082405/
+# Fuente: Horas máximas por sesión de hemodiálisis = 4 horas · https://pmc.ncbi.nlm.nih.gov/articles/PMC3082405/
+# Fuente: Duración mínima de la diálisis para calificar en el listado 6.03 del Seguro Social (incapacidad) = 12 meses · https://adisabilitylawyer.com/disability-conditions/kidney-failure/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+La diálisis son *tres días* a la semana,
+conectado a una máquina. ¿Qué trabajo aguanta eso?
+Y no puedes cambiar el día
+cuando hay una *obra grande*.
+Al final te digo qué *hoja* pedir
+antes de que te toque a ti.
+Se llama *tres días fijos*.
+Son [3|tres] sesiones por semana.
+Cada una dura de [3|tres] a [4|cuatro] *horas*.
+Suman de [9|nueve] a [12|doce] horas.
+Es como un *cuarto* de tu semana de trabajo.
+Y eso sin contar el *traslado*
+ni el cansancio de *después*.
+Pero aquí viene lo que nadie te dice:
+al año son [156|ciento cincuenta y seis] *sesiones*.
+Casi [60|sesenta] jornadas de [8|ocho] horas,
+conectado en vez de estar en la *obra*.
+Si esas [9|nueve] horas salen del *trabajo*,
+en un *sueldo de ejemplo* de obra,
+dejas de cobrar [$270|doscientos setenta dólares] *cada semana*.
+El Seguro Social lo ve como *discapacidad*
+solo si dura o se espera que dure
+[12|doce] *meses* seguidos.
+Existe el [IUL|a yu el], un *seguro de vida indexado*.
+Si te da una enfermedad *crónica*, crítica o terminal,
+puede pagarte *en vida*, según la póliza.
+Así el sueldo que dejas de cobrar
+no lo paga *tu casa*.
+Es tuyo, y tu dinero puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Y si el mercado cae, *no pierde*.
+Tiene *piso cero*.
+Ahora sí, lo que debes pedir:
+la *hoja* con las enfermedades que cubre,
+y cómo define *cada una*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien vive de su *cuerpo*.

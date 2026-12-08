@@ -1,0 +1,761 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: él gana $3,400 y ella $2,000 al mes, con gastos fijos de $4,200. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 5,
+  "fondo": "liso",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu casa",
+   "contador": "dos |sueldos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 92,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "GANA MENOS",
+     "en": [
+      0,
+      "El"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Y mi seguro?",
+     "piensa": true,
+     "cola": 1,
+     "x": 28,
+     "y": 16,
+     "en": [
+      1,
+      "seguro"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 78,
+     "y": 58,
+     "tam": 24,
+     "en": [
+      3,
+      "cierra"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 78,
+     "y": 84,
+     "en": [
+      3,
+      "cuentas"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    4
+   ],
+   "capitulo": "la resta",
+   "contador": "tu casa |¿aguanta?",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 80,
+     "y": 92,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "ropa": 3,
+     "etiqueta": "TÚ",
+     "en": [
+      4,
+      "Al"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "LA RESTA",
+     "x": 25,
+     "y": 62,
+     "tam": 5,
+     "color": "principal",
+     "en": [
+      4,
+      "resta"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Aguanta mi casa?",
+     "piensa": true,
+     "cola": 1,
+     "x": 72,
+     "y": 16,
+     "en": [
+      5,
+      "aguanta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    6
+   ],
+   "capitulo": "el nombre",
+   "filas": [
+    "SUELDO",
+    "CHICO"
+   ],
+   "en": [
+    6,
+    "sueldo"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "dos sueldos",
+   "contador": [
+    {
+     "en": [
+      7
+     ],
+     "texto": "entran |$5,400"
+    },
+    {
+     "en": [
+      10
+     ],
+     "texto": "ella aporta |37%"
+    }
+   ],
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 14,
+     "y": 95,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "ÉL",
+     "en": [
+      7,
+      "Piensa"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 36,
+     "y": 95,
+     "tam": 55,
+     "valor": 3400,
+     "max": 3400,
+     "prefijo": "$",
+     "etiqueta": "$3,400",
+     "en": [
+      8,
+      "gana"
+     ],
+     "hasta": [
+      8,
+      "3,400"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 62,
+     "y": 95,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "pelo",
+     "ropa": 2,
+     "piel": 1,
+     "etiqueta": "ELLA",
+     "en": [
+      9,
+      "Ella"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 86,
+     "y": 95,
+     "tam": 55,
+     "valor": 2000,
+     "max": 3400,
+     "prefijo": "$",
+     "etiqueta": "$2,000",
+     "en": [
+      9,
+      "gana"
+     ],
+     "hasta": [
+      9,
+      "2,000"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    11
+   ],
+   "capitulo": "las cuentas",
+   "contador": "las cuentas |no bajan",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 50,
+     "y": 42,
+     "tam": 34,
+     "etiqueta": "NO SE ENCOGEN",
+     "en": [
+      11
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 16,
+     "y": 95,
+     "tam": 30,
+     "cara": "sorprendido",
+     "gorro": "casco",
+     "etiqueta": "ÉL",
+     "en": [
+      13,
+      "Estados"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 84,
+     "y": 95,
+     "tam": 30,
+     "cara": "sorprendido",
+     "gorro": "pelo",
+     "ropa": 2,
+     "etiqueta": "ELLA",
+     "en": [
+      14,
+      "familias"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "MÁS DE LA MITAD",
+     "x": 50,
+     "y": 80,
+     "tam": 4.5,
+     "color": "principal",
+     "en": [
+      13,
+      "mitad"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "gastos fijos",
+   "contador": "gastos fijos |$4,200",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 90,
+     "tam": 14,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "SOLO ÉL",
+     "en": [
+      15
+     ]
+    },
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 5,
+     "tam": 82,
+     "titulo": "Gastos fijos del mes",
+     "en": [
+      16,
+      "Pero"
+     ],
+     "renglones": [
+      {
+       "texto": "Renta",
+       "valor": "$1,800",
+       "en": [
+        16,
+        "Pero"
+       ]
+      },
+      {
+       "texto": "Troca",
+       "valor": "$650",
+       "en": [
+        16,
+        "gastos"
+       ]
+      },
+      {
+       "texto": "Comida",
+       "valor": "$900",
+       "en": [
+        16,
+        "fijos"
+       ]
+      },
+      {
+       "texto": "Servicios y gasolina",
+       "valor": "$850",
+       "en": [
+        16,
+        "son"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 0,
+      "en": [
+       17,
+       "renta"
+      ],
+      "texto": "¡OJO!"
+     },
+     "total": {
+      "texto": "Cada mes",
+      "valor": "$4,200",
+      "en": [
+       16,
+       "4,200"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    18
+   ],
+   "capitulo": "si falta",
+   "contador": "entran |$3,400",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "ella",
+     "que": "persona",
+     "x": 20,
+     "y": 95,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "pelo",
+     "ropa": 2,
+     "etiqueta": "ELLA",
+     "en": [
+      18,
+      "Si"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "ella",
+     "en": [
+      18,
+      "falta"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "ÉL",
+     "en": [
+      19,
+      "grande"
+     ],
+     "cambia": {
+      "en": [
+       20,
+       "solo"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 82,
+     "y": 38,
+     "tam": 26,
+     "en": [
+      20,
+      "solo"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "$3,400",
+     "x": 82,
+     "y": 68,
+     "tam": 9,
+     "en": [
+      20,
+      "3,400"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "la resta",
+   "contador": "falta |$800 al mes",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "LA RESTA",
+     "x": 50,
+     "y": 18,
+     "tam": 5,
+     "color": "tinta",
+     "en": [
+      21
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "$4,200 SALEN",
+     "x": 50,
+     "y": 37,
+     "tam": 5.5,
+     "color": "gris",
+     "en": [
+      22,
+      "4,200"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "- $3,400 ENTRAN",
+     "x": 50,
+     "y": 55,
+     "tam": 5.5,
+     "color": "verde",
+     "en": [
+      22,
+      "3,400"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "= $800 FALTAN",
+     "x": 50,
+     "y": 75,
+     "tam": 6.5,
+     "color": "principal",
+     "en": [
+      23,
+      "800"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    24
+   ],
+   "capitulo": "el hueco",
+   "contador": "hueco |12 años",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "-$800",
+    "etiqueta": "cada mes",
+    "en": [
+     24,
+     "hijo"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "12 AÑOS",
+    "en": [
+     25,
+     "hueco"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    26
+   ],
+   "capitulo": "la salida",
+   "contador": "seguro |para los dos",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 95,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "pelo",
+     "ropa": 2,
+     "etiqueta": "ELLA",
+     "en": [
+      26,
+      "Por"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "Yo me aseguro",
+     "cola": -1,
+     "x": 26,
+     "y": 16,
+     "en": [
+      26,
+      "menos"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 78,
+     "y": 56,
+     "tam": 24,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      27,
+      "entra"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "HASTA 10% AL AÑO",
+     "x": 72,
+     "y": 90,
+     "tam": 4,
+     "color": "verde",
+     "en": [
+      29,
+      "hasta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "piso cero",
+   "contador": "piso |cero",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 100,
+     "final": 140,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON EL TIEMPO",
+     "etiqueta": "NO PIERDE",
+     "x": 50,
+     "y": 86,
+     "en": [
+      30
+     ],
+     "hasta": [
+      31,
+      "cero"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "x": 50,
+     "y": 14,
+     "tam": 6,
+     "color": "verde",
+     "en": [
+      31,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "tu familia",
+   "contador": "si faltas |tu familia",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 20,
+     "y": 95,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      32,
+      "Si"
+     ]
+    },
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 64,
+     "y": 42,
+     "tam": 30,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      32,
+      "familia"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "yo",
+     "a": "fam",
+     "en": [
+      32,
+      "recibe"
+     ],
+     "hasta": [
+      32,
+      "dinero"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 64,
+     "y": 80,
+     "en": [
+      33,
+      "corta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    34
+   ],
+   "capitulo": "qué hacer",
+   "contador": "para aplicar |link",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aplica aquí",
+     "x": 28,
+     "y": 48,
+     "en": [
+      34
+     ]
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "x": 64,
+     "y": 30,
+     "tam": 6,
+     "color": "principal",
+     "en": [
+      35,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      35,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 72,
+     "tam": 28,
+     "en": [
+      37,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    38
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    38,
+    "Sígueme"
+   ],
+   "compartir": [
+    39,
+    "compártelo"
+   ]
+  }
+ ]
+}

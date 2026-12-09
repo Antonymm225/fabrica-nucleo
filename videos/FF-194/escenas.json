@@ -1,0 +1,644 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: un niño sano hoy que años después recibe un diagnóstico crónico. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 2,
+  "fondo": "liso",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu hijo",
+   "contador": "hijo |sano",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 94,
+     "tam": 32,
+     "cara": "feliz",
+     "gorro": "pelo",
+     "etiqueta": "TU HIJO",
+     "en": [
+      0,
+      "Tu"
+     ],
+     "cambia": {
+      "en": [
+       1,
+       "cerrar"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "texto",
+     "texto": "LA PUERTA",
+     "color": "principal",
+     "x": 72,
+     "y": 28,
+     "tam": 6,
+     "en": [
+      1,
+      "puerta"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "SIN CULPA",
+     "color": "tinta",
+     "x": 72,
+     "y": 55,
+     "tam": 6,
+     "en": [
+      2,
+      "culpa"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "la pregunta",
+   "contador": "pide |por escrito",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 94,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "en": [
+      3,
+      "Al"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué le pido al agente?",
+     "piensa": true,
+     "cola": 1,
+     "x": 28,
+     "y": 24,
+     "en": [
+      3,
+      "pregunta"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "POR ESCRITO",
+     "color": "principal",
+     "x": 72,
+     "y": 55,
+     "tam": 6,
+     "en": [
+      4,
+      "escrito"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "el problema",
+   "filas": [
+    "PUERTA",
+    "CERRADA"
+   ],
+   "en": [
+    5,
+    "puerta"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "lo que crees",
+   "contador": "crees |comida",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 94,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "en": [
+      6,
+      "Casi"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Será la mala comida?",
+     "piensa": true,
+     "cola": 1,
+     "x": 26,
+     "y": 22,
+     "en": [
+      6,
+      "diabetes"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "tienda",
+     "x": 74,
+     "y": 60,
+     "tam": 30,
+     "etiqueta": "COMIDA",
+     "en": [
+      7,
+      "comida"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    8
+   ],
+   "capitulo": "la verdad",
+   "contador": "tipo uno |86%",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "cifra",
+     "texto": "86%",
+     "color": "principal",
+     "x": 50,
+     "y": 30,
+     "tam": 13,
+     "etiqueta": "tipo uno",
+     "en": [
+      8,
+      "más"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "pelo",
+     "etiqueta": "NIÑO",
+     "en": [
+      9,
+      "ese"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "cada día",
+   "contador": "casos |por día",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "cifra",
+     "contar": true,
+     "valor": 64,
+     "color": "principal",
+     "x": 50,
+     "y": 30,
+     "tam": 13,
+     "etiqueta": "casos por día",
+     "en": [
+      10,
+      "Cada"
+     ],
+     "hasta": [
+      11,
+      "casos"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 22,
+     "y": 78,
+     "tam": 26,
+     "en": [
+      10,
+      "día"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 76,
+     "y": 95,
+     "tam": 28,
+     "cara": "preocupado",
+     "gorro": "pelo",
+     "etiqueta": "JOVEN",
+     "en": [
+      11,
+      "jóvenes"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    12
+   ],
+   "capitulo": "lo que nadie dice",
+   "contador": "seguro de |adulto",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 6,
+     "tam": 82,
+     "titulo": "Seguro de adulto",
+     "en": [
+      12
+     ],
+     "renglones": [
+      {
+       "texto": "Niño sano",
+       "valor": "normal",
+       "en": [
+        13,
+        "adulto"
+       ]
+      },
+      {
+       "texto": "Con diagnóstico",
+       "valor": "más caro",
+       "en": [
+        14,
+        "caro"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       15,
+       "negárselo"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 26,
+     "cara": "neutro",
+     "gorro": "pelo",
+     "etiqueta": "TU HIJO",
+     "en": [
+      13,
+      "diagnóstico"
+     ],
+     "cambia": {
+      "en": [
+       15,
+       "negárselo"
+      ],
+      "cara": "preocupado"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    16
+   ],
+   "capitulo": "la salida",
+   "contador": "póliza |de niño",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 20,
+     "y": 94,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "pelo",
+     "etiqueta": "TU HIJO",
+     "en": [
+      16,
+      "Por"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "color": "principal",
+     "x": 70,
+     "y": 28,
+     "tam": 9,
+     "en": [
+      17,
+      "IUL"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "seguro de vida indexado",
+     "color": "tinta",
+     "x": 70,
+     "y": 46,
+     "tam": 4.5,
+     "en": [
+      17,
+      "seguro"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 48,
+     "y": 94,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "en": [
+      18,
+      "Lo"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 82,
+     "y": 78,
+     "en": [
+      19,
+      "abierta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "si faltas",
+   "contador": "protección |familia",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 30,
+     "y": 55,
+     "tam": 38,
+     "en": [
+      20,
+      "Si"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 74,
+     "y": 94,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "pelo",
+     "etiqueta": "TU HIJO",
+     "en": [
+      21,
+      "hijo"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "PROTEGIDO",
+     "color": "verde",
+     "x": 30,
+     "y": 55,
+     "en": [
+      21,
+      "protección"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    22
+   ],
+   "capitulo": "tu dinero",
+   "contador": "crece |hasta 10%",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 1,
+     "final": 3,
+     "barras": 8,
+     "tam": 55,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "hasta 10% al año",
+     "x": 50,
+     "y": 88,
+     "en": [
+      22
+     ],
+     "hasta": [
+      22,
+      "año"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "NUNCA BAJA",
+     "color": "verde",
+     "x": 50,
+     "y": 15,
+     "tam": 5,
+     "en": [
+      23,
+      "pierde"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    24
+   ],
+   "capitulo": "piso cero",
+   "contador": "piso |0%",
+   "entrada": "destello",
+   "cifra": {
+    "texto": "0%",
+    "etiqueta": "piso cero",
+    "en": [
+     24,
+     "piso"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "TU HIJO",
+    "en": [
+     24,
+     "cero"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    26
+   ],
+   "capitulo": "qué pedir",
+   "contador": "paso |por escrito",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 10,
+     "en": [
+      26
+     ],
+     "items": [
+      {
+       "texto": "¿Qué pasa si se enferma?",
+       "en": [
+        26,
+        "enferma"
+       ]
+      },
+      {
+       "texto": "¿Qué costos tiene?",
+       "en": [
+        27,
+        "costos"
+       ]
+      },
+      {
+       "texto": "Compara con otra aseguradora",
+       "en": [
+        28,
+        "compara"
+       ]
+      },
+      {
+       "texto": "Tu propio seguro va primero",
+       "en": [
+        29,
+        "primero"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "tu familia",
+   "contador": "asesor |certificado",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "celular",
+     "id": "cel",
+     "modo": "mensaje",
+     "texto": "Link para aplicar",
+     "x": 26,
+     "y": 48,
+     "en": [
+      30,
+      "Si"
+     ]
+    },
+    {
+     "que": "texto",
+     "id": "lk",
+     "texto": "LINK",
+     "color": "principal",
+     "x": 74,
+     "y": 25,
+     "tam": 7,
+     "en": [
+      31,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      31,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 72,
+     "tam": 30,
+     "en": [
+      33,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    34
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    34,
+    "Sígueme"
+   ],
+   "compartir": [
+    35,
+    "compártelo"
+   ]
+  }
+ ]
+}

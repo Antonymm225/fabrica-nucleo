@@ -1,0 +1,133 @@
+{
+ "titulo": "Tus herramientas no son un plan de retiro",
+ "angulo": "Crees que tu troca y tus herramientas son tu ahorro, pero valen menos cada año, y nadie te las compra a precio de nuevo el día que tu cuerpo ya no pueda usarlas.",
+ "explicacion": "Muchos que trabajan por su cuenta dicen: 'mi retiro es mi equipo y mi negocio'. Pero una troca pierde cerca de 40% de su valor en 5 años, y el equipo pesado pierde entre 50% y 60%. Las herramientas se gastan y el negocio depende de tu cuerpo. Un ahorro aparte, con interés compuesto, hace lo contrario: crece cada año. Si empiezas a los 35 con $2,000 al año (unos $167 al mes) y llegas a los 60, el máximo con 10% anual es $216,363.53, de los cuales solo pusiste $50,000.",
+ "datos": [
+  {
+   "dato": "Una troca nueva pierde en promedio este porcentaje de su valor en 5 años (iSeeCars, 2025)",
+   "valor": 40.4,
+   "unidad": "%",
+   "fuente": "https://autos.yahoo.com/articles/trucks-terrible-5-depreciation-202500271.html"
+  },
+  {
+   "dato": "Pérdida acumulada típica de equipo de construcción usado al año 5 (rango 50-60%; se toma el 50% como piso)",
+   "valor": 50,
+   "unidad": "%",
+   "fuente": "https://www.ironmartonline.com/how-to-price-used-construction-equipment/"
+  },
+  {
+   "dato": "Trabajadores por cuenta propia sin ningún ahorro para el retiro (Transamerica 2025)",
+   "valor": 13,
+   "unidad": "%",
+   "fuente": "https://www.transamericainstitute.org/docs/research/workforce/retirement-in-the-usa-workforce-outlook-survey-report-2025.pdf"
+  },
+  {
+   "dato": "Trabajadores por cuenta propia con un plan escrito de retiro (Transamerica 2025)",
+   "valor": 22,
+   "unidad": "%",
+   "fuente": "https://www.transamericainstitute.org/docs/research/workforce/retirement-in-the-usa-workforce-outlook-survey-report-2025.pdf"
+  },
+  {
+   "dato": "Trabajadores por cuenta propia que citan su negocio como parte de su ahorro para el retiro (Transamerica 2025)",
+   "valor": 40,
+   "unidad": "%",
+   "fuente": "https://www.transamericainstitute.org/docs/research/workforce/retirement-in-the-usa-workforce-outlook-survey-report-2025.pdf"
+  },
+  {
+   "dato": "Dueños de negocio con cuenta IRA (informe de la SBA)",
+   "valor": 36,
+   "unidad": "%",
+   "fuente": "https://www.govinfo.gov/content/pkg/GOVPUB-SBA-PURL-gpo16972/pdf/GOVPUB-SBA-PURL-gpo16972.pdf"
+  },
+  {
+   "dato": "Quien trabaja por su cuenta paga las dos partes de Seguro Social y Medicare",
+   "valor": 15.3,
+   "unidad": "%",
+   "fuente": "https://www.aol.com/articles/guide-small-business-owner-friendly-165605000.html"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Herramientas y equipo de $10,000: valor a los 5 años si pierden 40.4%",
+   "expresion": "round(10000*(1-0.404),2)",
+   "resultado": 5960.0
+  },
+  {
+   "descripcion": "Dinero que se perdió en esos 5 años",
+   "expresion": "round(10000*0.404,2)",
+   "resultado": 4040.0
+  },
+  {
+   "descripcion": "Troca de $40,000: valor a los 5 años con 40.4% de pérdida",
+   "expresion": "round(40000*(1-0.404),2)",
+   "resultado": 23840.0
+  },
+  {
+   "descripcion": "Los mismos $10,000 en un ahorro con 10% en cada uno de los 5 años (máximo, no garantizado)",
+   "expresion": "round(10000*1.1**5,2)",
+   "resultado": 16105.1
+  },
+  {
+   "descripcion": "Empieza a los 35, $2,000 al año al inicio de cada año, 25 años hasta los 60, 10% anual",
+   "expresion": "round(2000*((1.1**25-1)/0.1)*1.1,2)",
+   "resultado": 216363.53
+  },
+  {
+   "descripcion": "Total que aportó de su bolsa en esos 25 años",
+   "expresion": "2000*25",
+   "resultado": 50000
+  },
+  {
+   "descripcion": "Parte que puso el interés compuesto",
+   "expresion": "round(2000*((1.1**25-1)/0.1)*1.1-2000*25,2)",
+   "resultado": 166363.53
+  },
+  {
+   "descripcion": "Aporte mensual equivalente a $2,000 al año",
+   "expresion": "round(2000/12,2)",
+   "resultado": 166.67
+  }
+ ],
+ "consejo": "Aparta una cantidad fija para tu retiro, aunque sea $167 al mes, en una cuenta separada de la del negocio, y trata tus herramientas como gasto de trabajo, no como ahorro. Si empiezas con un IUL, recuerda que el 10% es el máximo de un buen año y que un mal año vale 0%, no pérdida.",
+ "que_no_decir": [
+  "No prometas que vas a tener $216,363.53: es el máximo si cada año llega al 10%.",
+  "No digas que las herramientas o el negocio no valen nada: valen para trabajar, pero no sirven como retiro.",
+  "No uses el 40.4% de la troca como cifra exacta para herramientas de mano.",
+  "No repitas los ejemplos de contrato sin plan (FF-045, FF-139), de la edad del techo (FF-178), de $300 al mes a los 45 (FF-079) ni de empezar tarde (FF-006).",
+  "No digas que el IUL es la única forma de ahorrar para el retiro, ni que no tiene reglas o costos.",
+  "No des garantías de rendimiento ni consejo de impuestos personal."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "Tus herramientas no son un plan de retiro.",
+ "gancho_pedido": "Tus herramientas no son un plan de retiro.",
+ "ganchos_recientes": [
+  "Te dijeron que cremar es barato. / Con velorio, son $6,280. / La ley te deja pedir un papel, / y casi nadie lo pide.",
+  "Con seguro médico, te dicen cáncer, / y aun así pagas miles de tu bolsillo. / Al final te digo las dos preguntas / que le debes hacer a tu seguro.",
+  "Tu plan de regresarte a tu país / también tiene pago mensual: comida, luz y doctor. / Hay una cuenta que nadie hace antes de irse. / Al final te digo cuántos años te alcanza.",
+  "La universidad de tu hijo cuesta decenas de miles. / ¿Quién la paga si tú no estás? / El Seguro Social sí le paga a tu hijo, / pero ese cheque se corta antes de la universidad.",
+  "¿Quién paga la gasolina de ir al hospital / 30 veces? Ningún seguro médico. / Pero hay una frase para la recepción / que te puede bajar ese gasto.",
+  "Con mil dólares al mes allá, vives bien. / Puede ser. ¿Pero de dónde salen esos mil? / Es un sueldo que tú mismo te pagas. / Y casi nadie hace esa cuenta.",
+  "Tu hijo tiene hoy el seguro más barato / que va a tener en toda su vida. / Puedes asegurarlo desde chico, / y ese precio se le queda.",
+  "Una cirugía se paga una vez. / La diabetes se paga cada mes, de por vida. / Y hay un número de medicinas / donde la gente ya no alcanza a pagar."
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "titulo": "Los mil que tienen que salir de algún lado",
+ "angulo": "«Mil dólares al mes allá» suena a poco, pero es un sueldo que alguien tiene que pagar: $300,000 para 25 años, y casi nadie ha hecho esa cuenta.",
+ "explicacion": "Se dice que con mil dólares al mes allá se vive bien. Puede ser cierto, pero esos mil no caen del cielo. Para cobrarlos 25 años, de los 60 a los 85, necesitas juntar $300,000, sin contar la inflación. El Seguro Social sí se puede cobrar fuera del país si eres elegible, pero Medicare casi nunca paga el doctor allá. Entonces los mil hay que armarlos tú, y mientras más joven empiezas, menos te cuesta cada mes.",
+ "datos": [
+  {
+   "dato": "Hogares hispanos con cuenta de retiro (la tasa más baja de todos los grupos, 2022)",
+   "valor": 27.5,
+   "unidad": "%",
+   "fuente": "https://www.congress.gov/crs-product/R48143"
+  },
+  {
+   "dato": "Un ciudadano de EE. UU. puede recibir su Seguro Social viviendo fuera del país si es elegible (valor 1 = sí)",
+   "valor": 1,
+   "unidad": "sí/no",
+   "fuente": "https://www.ssa.gov/international/payments_outsideUS_page10.html"
+  },
+  {
+   "dato": "Medicare generalmente no cubre atención médica fuera de EE. UU. (valor 0 = no cubre)",
+   "valor": 0,
+   "unidad": "cobertura",
+   "fuente": "https://www.medicareinteractive.org/understanding-medicare/health-coverage-options/medicare-and-living-abroad/medicare-coverage-when-living-abroad"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Dinero que necesitas para cobrar $1,000 al mes durante 25 años (de los 60 a los 85), sin interés ni inflación",
+   "expresion": "1000*12*25",
+   "resultado": 300000
+  },
+  {
+   "descripcion": "Total que aportas empezando a los 30 con $300 al mes ($3,600 al año) hasta los 60",
+   "expresion": "3600*30",
+   "resultado": 108000
+  },
+  {
+   "descripcion": "Proyección a los 60 con $3,600 al inicio de cada año, 30 años, a 10% anual (máximo de un buen año, no garantizado, sin descontar costos)",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 651396.33
+  },
+  {
+   "descripcion": "Aporte anual para llegar a $300,000 a los 60 si empiezas a los 30, con 10% anual (proyección)",
+   "expresion": "round(300000/(((1.1**30-1)/0.1)*1.1),2)",
+   "resultado": 1657.98
+  },
+  {
+   "descripcion": "Ese aporte anual convertido a mes",
+   "expresion": "round(300000/(((1.1**30-1)/0.1)*1.1)/12,2)",
+   "resultado": 138.17
+  },
+  {
+   "descripcion": "Meses de $1,000 que cubre la proyección de $651,396.33 (sin interés después de los 60)",
+   "expresion": "round(651396.33/1000,1)",
+   "resultado": 651.4
+  },
+  {
+   "descripcion": "Años de $1,000 al mes que cubre esa proyección (sin interés después de los 60)",
+   "expresion": "round(651396.33/12000,1)",
+   "resultado": 54.3
+  }
+ ],
+ "consejo": "Antes de decir «allá me alcanza con mil», haz la cuenta al revés: mil al mes por 12 meses por 25 años son $300,000. Revisa en ssa.gov que tu trabajo esté reportado, porque eso decide si tendrás Seguro Social para cobrar allá. Con eso claro, empieza hoy tu ahorro para el retiro. Un IUL que crece hasta 10% al año, con piso cero, es una forma de armar ese dinero. Si empiezas a los 30 y llegas a los 60, la proyección pasa de $650,000 con $300 al mes, y solo necesitarías cerca de $138 al mes para llegar a los $300,000.",
+ "que_no_decir": [
+  "Que el IUL te va a dar 10% cada año: es el máximo de un buen año, no una tasa fija",
+  "Que $651,396 está garantizado: es una proyección sin descontar costos del seguro",
+  "Que Medicare te cubre en tu país o que el Seguro Social no se puede cobrar allá",
+  "Que con mil dólares allá siempre se vive bien: depende del país, la ciudad, la inflación y la salud",
+  "Que el IUL es una cuenta de retiro o que no tiene reglas ni costos",
+  "Repetir el dato de FF-187 de que el Seguro Social y Medicare no funcionan igual allá, sin matizar que el cheque sí se puede cobrar"
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "Con mil dólares al mes allá vives bien. Hay que tener de dónde salgan los mil.",
+ "gancho_pedido": "Con mil dólares al mes allá vives bien. Hay que tener de dónde salgan los mil.",
+ "ganchos_recientes": [
+  "Un terreno en el cementerio / puede costar más que el funeral. / En Estados Unidos, casi nadie lo sabe. / Al final te digo los cuatro renglones",
+  "El cáncer más caro no es el del hospital. / Es el de quien deja de cobrar. / Y ningún seguro médico te devuelve eso. / Al final te digo las tres preguntas",
+  "En Estados Unidos, casi la mitad de los jubilados / dejó de trabajar antes de lo planeado. / Y la razón más común es la salud. / Al final te digo la edad exacta",
+  "Te dijeron que cremar es barato. / Con velorio, son $6,280. / La ley te deja pedir un papel, / y casi nadie lo pide.",
+  "Con seguro médico, te dicen cáncer, / y aun así pagas miles de tu bolsillo. / Al final te digo las dos preguntas / que le debes hacer a tu seguro.",
+  "Tu plan de regresarte a tu país / también tiene pago mensual: comida, luz y doctor. / Hay una cuenta que nadie hace antes de irse. / Al final te digo cuántos años te alcanza.",
+  "La universidad de tu hijo cuesta decenas de miles. / ¿Quién la paga si tú no estás? / El Seguro Social sí le paga a tu hijo, / pero ese cheque se corta antes de la universidad.",
+  "¿Quién paga la gasolina de ir al hospital / 30 veces? Ningún seguro médico. / Pero hay una frase para la recepción / que te puede bajar ese gasto."
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "titulo": "La puerta del seguro de tu hijo",
+ "angulo": "Casi nadie piensa que un niño sano puede enfermarse sin culpa de nadie, y que el seguro de vida de adulto se le puede cerrar justo por eso; la póliza de niño es la forma de dejarle esa puerta abierta.",
+ "explicacion": "Casi todos creen que la diabetes en los niños es cosa de mala alimentación. Pero de los niños con diabetes diagnosticada en Estados Unidos, la gran mayoría tiene tipo 1, que no es culpa de lo que comen. Cada año se diagnostican más de 23,000 casos nuevos en menores de 20 años. Un niño con una enfermedad crónica diagnosticada puede pagar mucho más por un seguro de adulto, o que se lo nieguen. Una póliza permanente de niño, con el IUL, deja su protección asegurada desde hoy, sin importar lo que le pase a su salud después.",
+ "datos": [
+  {
+   "dato": "Niños y adolescentes menores de 20 años con diabetes diagnosticada en EE. UU.",
+   "valor": 352000,
+   "unidad": "personas",
+   "fuente": "https://stacks.cdc.gov/view/cdc/148231/cdc_148231_DS1.pdf"
+  },
+  {
+   "dato": "De esos, con diabetes tipo 1",
+   "valor": 304000,
+   "unidad": "personas",
+   "fuente": "https://stacks.cdc.gov/view/cdc/148231/cdc_148231_DS1.pdf"
+  },
+  {
+   "dato": "Tasa de diabetes diagnosticada en jóvenes (por cada 10,000)",
+   "valor": 35,
+   "unidad": "personas",
+   "fuente": "https://stacks.cdc.gov/view/cdc/148231/cdc_148231_DS1.pdf"
+  },
+  {
+   "dato": "Casos nuevos al año de diabetes tipo 1 en menores de 20 años",
+   "valor": 18169,
+   "unidad": "personas",
+   "fuente": "https://stacks.cdc.gov/view/cdc/148231/cdc_148231_DS1.pdf"
+  },
+  {
+   "dato": "Casos nuevos al año de diabetes tipo 2 en jóvenes de 10 a 19 años",
+   "valor": 5293,
+   "unidad": "personas",
+   "fuente": "https://stacks.cdc.gov/view/cdc/148231/cdc_148231_DS1.pdf"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Porcentaje de niños con diabetes que tiene tipo 1",
+   "expresion": "round(304000/352000*100,2)",
+   "resultado": 86.36
+  },
+  {
+   "descripcion": "Casos nuevos al año de diabetes en jóvenes (tipo 1 + tipo 2)",
+   "expresion": "18169+5293",
+   "resultado": 23462
+  },
+  {
+   "descripcion": "Casos nuevos por día",
+   "expresion": "round((18169+5293)/365,2)",
+   "resultado": 64.28
+  },
+  {
+   "descripcion": "Aproximadamente 1 de cada cuántos jóvenes tiene diabetes diagnosticada",
+   "expresion": "round(10000/35,2)",
+   "resultado": 285.71
+  }
+ ],
+ "consejo": "Si tienes hijos sanos, pide a un agente con licencia una póliza permanente de vida para ellos, como un IUL, mientras están sanos. Pregunta por escrito qué pasa con la cobertura si se enferman, cuánto puede crecer y qué costos y límites tiene. Compara con otra aseguradora antes de firmar. Esto no sustituye el seguro de vida para ti como papá o mamá, que sigue siendo lo primero.",
+ "que_no_decir": [
+  "No digas que tu hijo se va a enfermar: es un riesgo, no una certeza.",
+  "No digas que un seguro de niño es una inversión garantizada ni que se paga solo.",
+  "No uses el 10% como promesa: es el máximo de un buen año, no una tasa fija.",
+  "No afirmes cuánto más pagaría un adulto con diabetes, ni que lo rechazan siempre, hasta verificar con fuentes de las aseguradoras.",
+  "No digas que la diabetes tipo 1 es evitable, ni la culpes a la alimentación.",
+  "No presentes los datos del CDC como actuales sin revisar si hay una edición más reciente.",
+  "No prometas que el seguro de niño cubre todo lo que pase, porque depende de la póliza.",
+  "No digas que este seguro reemplaza el del papá o la mamá que trae el dinero."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "Un seguro para tu hijo le asegura que pueda tener seguro de adulto, aunque se enferme después.",
+ "gancho_pedido": "Un seguro para tu hijo le asegura que pueda tener seguro de adulto, aunque se enferme después.",
+ "ganchos_recientes": [
+  "Con seguro médico, te dicen cáncer, / y aun así pagas miles de tu bolsillo. / Al final te digo las dos preguntas / que le debes hacer a tu seguro.",
+  "Tu plan de regresarte a tu país / también tiene pago mensual: comida, luz y doctor. / Hay una cuenta que nadie hace antes de irse. / Al final te digo cuántos años te alcanza.",
+  "La universidad de tu hijo cuesta decenas de miles. / ¿Quién la paga si tú no estás? / El Seguro Social sí le paga a tu hijo, / pero ese cheque se corta antes de la universidad.",
+  "¿Quién paga la gasolina de ir al hospital / 30 veces? Ningún seguro médico. / Pero hay una frase para la recepción / que te puede bajar ese gasto.",
+  "Con mil dólares al mes allá, vives bien. / Puede ser. ¿Pero de dónde salen esos mil? / Es un sueldo que tú mismo te pagas. / Y casi nadie hace esa cuenta.",
+  "Tu hijo tiene hoy el seguro más barato / que va a tener en toda su vida. / Puedes asegurarlo desde chico, / y ese precio se le queda.",
+  "Una cirugía se paga una vez. / La diabetes se paga cada mes, de por vida. / Y hay un número de medicinas / donde la gente ya no alcanza a pagar.",
+  "Si tu retiro es tu troca / y tus herramientas, cada año tienes menos. / Y nadie te las compra como nuevas / el día que tu espalda ya no aguante."
+ ]
+}

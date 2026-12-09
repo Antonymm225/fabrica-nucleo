@@ -1,0 +1,67 @@
+{
+ "titulo": "El precio que se queda en tu hijo",
+ "angulo": "Casi todos creen que el seguro de vida es cosa de adultos, pero el precio de un niño sano es el más bajo de su vida, y una póliza permanente lo deja fijo mientras la salud de tu hijo cambie lo que cambie.",
+ "explicacion": "Tu hijo hoy está sano, y por eso el seguro le sale al precio más bajo que va a tener en su vida. Si abres una póliza permanente a su nombre, ese precio de entrada se le queda. Si más adelante le diagnostican algo, como diabetes, la póliza que ya tiene no cambia. Muchas pólizas juveniles traen una opción para comprar más cobertura de adulto sin examen médico. Tú sigues siendo el dueño de la póliza hasta que él crezca y decida. Los números de abajo son del problema y del ejemplo, no de ahorro ni de retiro.",
+ "datos": [
+  {
+   "dato": "Niños y jóvenes menores de 20 años con diabetes diagnosticada en EE. UU., según el reporte nacional de estadísticas de diabetes del CDC (cifra recordada, VERIFICAR antes de publicar)",
+   "valor": 352000,
+   "unidad": "personas",
+   "fuente": "https://www.cdc.gov/diabetes/php/data-research/index.html"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "SUPUESTO A REEMPLAZAR POR COTIZACIÓN REAL: pago mensual de una póliza juvenil de $100,000 a los 5 años, por 12 meses",
+   "expresion": "25*12",
+   "resultado": 300
+  },
+  {
+   "descripcion": "Lo que pagas de los 5 a los 18 años (13 años) con ese precio fijo supuesto",
+   "expresion": "25*12*13",
+   "resultado": 3900
+  },
+  {
+   "descripcion": "Lo que cuesta cada dólar de cobertura al año en el ejemplo supuesto (anual / $100,000)",
+   "expresion": "round(300/100000,4)",
+   "resultado": 0.003
+  }
+ ],
+ "consejo": "Pide una cotización de seguro de vida juvenil permanente para tu hijo y haz tres preguntas por escrito. Primero, ¿el precio es fijo de por vida? Segundo, ¿trae una opción para comprar más cobertura de adulto sin examen médico? Tercero, ¿quién es el dueño de la póliza y cuándo pasa a ser de tu hijo? Compara la cotización con tu seguro actual y primero asegura a quien trae el dinero a la casa. Después, si alcanza, asegura a los hijos.",
+ "que_no_decir": [
+  "No digas que es una inversión sin riesgo ni que 'se paga sola'.",
+  "No prometas ningún precio ni ningún rendimiento sin una cotización real.",
+  "No digas que tu hijo se va a enfermar ni uses el miedo a una enfermedad para vender.",
+  "No digas que el seguro de un niño sustituye al del papá o la mamá que trae el dinero.",
+  "No inventes que la opción de comprar más cobertura sin examen viene en todas las pólizas; depende de la póliza.",
+  "No incluyas proyecciones de crecimiento del dinero ni cifras de retiro en este video.",
+  "No presentes el 25 dólares al mes como precio real: es solo un número de ejemplo."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "comenta",
+ "idea": "Puedes asegurar a tus hijos desde chicos, y ese precio se les queda.",
+ "gancho_pedido": "Puedes asegurar a tus hijos desde chicos, y ese precio se les queda.",
+ "ganchos_recientes": [
+  "El cáncer más caro no es el del hospital. / Es el de quien deja de cobrar. / Y ningún seguro médico te devuelve eso. / Al final te digo las tres preguntas",
+  "En Estados Unidos, casi la mitad de los jubilados / dejó de trabajar antes de lo planeado. / Y la razón más común es la salud. / Al final te digo la edad exacta",
+  "Te dijeron que cremar es barato. / Con velorio, son $6,280. / La ley te deja pedir un papel, / y casi nadie lo pide.",
+  "Con seguro médico, te dicen cáncer, / y aun así pagas miles de tu bolsillo. / Al final te digo las dos preguntas / que le debes hacer a tu seguro.",
+  "Tu plan de regresarte a tu país / también tiene pago mensual: comida, luz y doctor. / Hay una cuenta que nadie hace antes de irse. / Al final te digo cuántos años te alcanza.",
+  "La universidad de tu hijo cuesta decenas de miles. / ¿Quién la paga si tú no estás? / El Seguro Social sí le paga a tu hijo, / pero ese cheque se corta antes de la universidad.",
+  "¿Quién paga la gasolina de ir al hospital / 30 veces? Ningún seguro médico. / Pero hay una frase para la recepción / que te puede bajar ese gasto.",
+  "Con mil dólares al mes allá, vives bien. / Puede ser. ¿Pero de dónde salen esos mil? / Es un sueldo que tú mismo te pagas. / Y casi nadie hace esa cuenta."
+ ]
+}

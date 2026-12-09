@@ -1,0 +1,682 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: $300 al año por una póliza juvenil; es un supuesto, no un precio real. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 5,
+  "fondo": "puntos",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu hijo",
+   "contador": "seguro |más barato",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "papa",
+     "que": "persona",
+     "x": 24,
+     "y": 95,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ"
+    },
+    {
+     "id": "hijo",
+     "que": "persona",
+     "x": 70,
+     "y": 95,
+     "tam": 24,
+     "cara": "feliz",
+     "gorro": "pelo",
+     "etiqueta": "TU HIJO",
+     "en": [
+      0,
+      "hijo"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "SEGURO MÁS BARATO",
+     "x": 50,
+     "y": 38,
+     "tam": 5,
+     "color": "principal",
+     "en": [
+      0,
+      "barato"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 47,
+     "y": 80,
+     "en": [
+      3,
+      "queda"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    4
+   ],
+   "capitulo": "la pregunta",
+   "contador": "antes de |firmar",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 72,
+     "y": 95,
+     "tam": 36,
+     "cara": "sorprendido",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué pregunta será?",
+     "piensa": true,
+     "cola": -1,
+     "x": 72,
+     "y": 22,
+     "en": [
+      4,
+      "pregunta"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "ANTES DE FIRMAR",
+     "x": 27,
+     "y": 55,
+     "tam": 4.5,
+     "color": "tinta",
+     "en": [
+      5,
+      "firmar"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    6
+   ],
+   "capitulo": "el nombre",
+   "filas": [
+    "PRECIO",
+    "FIJO"
+   ],
+   "en": [
+    6,
+    "precio"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "hoy",
+   "contador": "tu hijo |sano",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 95,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "pelo",
+     "piel": 1,
+     "etiqueta": "5 AÑOS"
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 72,
+     "y": 30,
+     "tam": 28,
+     "etiqueta": "SALUD",
+     "en": [
+      8,
+      "salud"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 72,
+     "y": 68,
+     "en": [
+      9,
+      "mejor"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "ejemplo |$300 al año",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 25,
+     "y": 22,
+     "tam": 28,
+     "etiqueta": "$300 AL AÑO",
+     "en": [
+      10,
+      "paga"
+     ]
+    },
+    {
+     "id": "f",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 48,
+     "tam": 34,
+     "etiqueta": "PÓLIZA",
+     "en": [
+      11,
+      "juvenil"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "c",
+     "a": "f",
+     "en": [
+      11,
+      "por"
+     ],
+     "hasta": [
+      11,
+      "juvenil"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "SOLO EJEMPLO",
+     "x": 27,
+     "y": 78,
+     "tam": 5,
+     "color": "gris",
+     "en": [
+      12,
+      "ejemplo"
+     ],
+     "sale": [
+      13,
+      "Si"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PÓLIZA PERMANENTE",
+     "x": 27,
+     "y": 78,
+     "tam": 4.5,
+     "color": "principal",
+     "en": [
+      13,
+      "permanente"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    14
+   ],
+   "capitulo": "lo que nadie dice",
+   "contador": "precio |fijo",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 6,
+     "tam": 82,
+     "titulo": "Póliza de tu hijo",
+     "en": [
+      14
+     ],
+     "renglones": [
+      {
+       "texto": "Precio de entrada",
+       "valor": "fijo",
+       "en": [
+        14,
+        "precio"
+       ]
+      },
+      {
+       "texto": "Si cambia su salud",
+       "valor": "diabetes",
+       "en": [
+        16,
+        "diabetes"
+       ]
+      }
+     ],
+     "total": {
+      "texto": "Tu póliza",
+      "valor": "igual",
+      "en": [
+       17,
+       "cambia"
+      ]
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 86,
+     "tam": 18,
+     "cara": "preocupado",
+     "gorro": "pelo",
+     "etiqueta": "TU HIJO",
+     "cambia": {
+      "en": [
+       17,
+       "cambia"
+      ],
+      "cara": "feliz"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    18
+   ],
+   "capitulo": "el precio",
+   "contador": "precio |fijo",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "$300",
+    "etiqueta": "al año, de ejemplo",
+    "en": [
+     18,
+     "pensar"
+    ]
+   },
+   "cae": {
+    "objeto": "calendario",
+    "letrero": "FIJO",
+    "en": [
+     19,
+     "amarrado"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "el dueño",
+   "contador": "póliza |tuya",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "papa",
+     "que": "persona",
+     "x": 24,
+     "y": 95,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       20,
+       "dueño"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "texto",
+     "texto": "EL DUEÑO ERES TÚ",
+     "x": 50,
+     "y": 40,
+     "tam": 4.5,
+     "color": "principal",
+     "en": [
+      20,
+      "dueño"
+     ]
+    },
+    {
+     "id": "hijo",
+     "que": "persona",
+     "x": 76,
+     "y": 95,
+     "tam": 26,
+     "cara": "neutro",
+     "gorro": "pelo",
+     "etiqueta": "TU HIJO",
+     "en": [
+      21,
+      "hijo"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "papa",
+     "a": "hijo",
+     "en": [
+      21,
+      "crezca"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    22
+   ],
+   "capitulo": "la salida",
+   "contador": "seguro |indexado",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 50,
+     "y": 66,
+     "tam": 40,
+     "etiqueta": "PROTEGIDA"
+    },
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "x": 50,
+     "y": 18,
+     "tam": 10,
+     "color": "principal",
+     "en": [
+      22,
+      "IUL"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "SEGURO DE VIDA INDEXADO",
+     "x": 50,
+     "y": 34,
+     "tam": 4,
+     "color": "tinta",
+     "en": [
+      23,
+      "indexado"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    24
+   ],
+   "capitulo": "piso cero",
+   "contador": "crece |hasta 10%",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "grafica",
+     "x": 50,
+     "y": 88,
+     "inicio": 10,
+     "final": 40,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CRECE",
+     "en": [
+      24,
+      "tuyo"
+     ],
+     "hasta": [
+      27,
+      "caída"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "HASTA 10% AL AÑO",
+     "x": 50,
+     "y": 15,
+     "tam": 5,
+     "color": "verde",
+     "en": [
+      25,
+      "hasta"
+     ],
+     "sale": [
+      26,
+      "Tiene"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "x": 50,
+     "y": 15,
+     "tam": 6,
+     "color": "principal",
+     "en": [
+      26,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    28
+   ],
+   "capitulo": "primero tú",
+   "contador": "primero |tú",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 95,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 22,
+     "y": 34,
+     "tam": 22,
+     "etiqueta": "TRAES EL SUELDO",
+     "en": [
+      28,
+      "dinero"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 38,
+     "tam": 30,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      29,
+      "faltas"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 78,
+     "y": 95,
+     "tam": 22,
+     "cara": "feliz",
+     "gorro": "pelo",
+     "etiqueta": "HIJOS",
+     "en": [
+      30,
+      "hijos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    31
+   ],
+   "capitulo": "la pregunta",
+   "contador": "pide |por escrito",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      31
+     ],
+     "items": [
+      {
+       "texto": "¿Quién es el dueño de la póliza?",
+       "en": [
+        32,
+        "dueño"
+       ]
+      },
+      {
+       "texto": "¿Cuándo pasa a tu hijo?",
+       "en": [
+        33,
+        "cuándo"
+       ]
+      },
+      {
+       "texto": "Pídelo por escrito",
+       "en": [
+        34,
+        "escrito"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 24,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "cambia": {
+      "en": [
+       34,
+       "escrito"
+      ],
+      "cara": "feliz"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    35
+   ],
+   "capitulo": "qué hacer",
+   "contador": "comenta |IUL",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "IUL",
+     "x": 28,
+     "y": 58,
+     "en": [
+      35,
+      "Comenta"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "IUL",
+     "piensa": false,
+     "cola": 1,
+     "x": 28,
+     "y": 18,
+     "en": [
+      35,
+      "IUL"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 60,
+     "tam": 34,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      38,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    39
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    39,
+    "Sígueme"
+   ],
+   "compartir": [
+    40,
+    "compártelo"
+   ]
+  }
+ ]
+}

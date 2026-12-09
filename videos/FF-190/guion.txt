@@ -1,0 +1,46 @@
+# FF-190 · Finanzas Familiares · EST-01 · Los mil que tienen que salir de algún lado
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Hogares hispanos con cuenta de retiro (la tasa más baja de todos los grupos, 2022) = 27.5 % · https://www.congress.gov/crs-product/R48143
+# Fuente: Un ciudadano de EE. UU. puede recibir su Seguro Social viviendo fuera del país si es elegible (valor 1 = sí) = 1 sí/no · https://www.ssa.gov/international/payments_outsideUS_page10.html
+# Fuente: Medicare generalmente no cubre atención médica fuera de EE. UU. (valor 0 = no cubre) = 0 cobertura · https://www.medicareinteractive.org/understanding-medicare/health-coverage-options/medicare-and-living-abroad/medicare-coverage-when-living-abroad
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Con mil dólares al mes allá, *vives bien*.
+Puede ser. ¿Pero de dónde salen esos *mil*?
+Es un *sueldo* que tú mismo te pagas.
+Y casi nadie hace esa *cuenta*.
+Al final te digo cuánto apartar al *mes*,
+si empiezas a los [30|treinta].
+Se llama la *cuenta al revés*.
+Mil dólares al mes, por [12|doce] *meses*,
+por [25|veinticinco] *años*,
+de los sesenta a los ochenta y cinco.
+Son [$300,000|trescientos mil dólares].
+Y eso, *sin contar* la inflación.
+Pero aquí viene lo que *nadie* te dice.
+El *Seguro Social* sí se cobra allá,
+si tu trabajo está *reportado*.
+Pero *Medicare* casi nunca paga el doctor allá.
+Entonces esos mil los armas *tú*.
+En Estados Unidos, menos de [28%|veintiocho por ciento]
+de hogares hispanos tiene *cuenta de retiro*.
+Mientras más *joven* empiezas,
+menos te cuesta cada *mes*.
+Una forma de armarlo es un [IUL|a yu el],
+un *seguro de vida indexado*.
+Es *tuyo*, y tu dinero puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierdes* por esa caída.
+Tiene *piso cero*.
+Ahora sí: empezando a los [30|treinta],
+necesitas unos [$138|ciento treinta y ocho] al *mes*.
+A los sesenta podrías llegar a [$300,000|trescientos mil dólares].
+Depende de *cuándo* empieces.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien sueña con *regresarse*.

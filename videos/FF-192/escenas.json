@@ -1,0 +1,711 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: tres medicinas que suman $150 al mes, sin contar aumentos. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 0,
+  "fondo": "rayas",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "una vez",
+   "contador": "cirugía |una vez",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 25,
+     "y": 38,
+     "tam": 32,
+     "etiqueta": "UNA VEZ",
+     "en": [
+      0,
+      "cirugía"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 73,
+     "y": 38,
+     "tam": 30,
+     "etiqueta": "CADA MES",
+     "en": [
+      1,
+      "mes"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "en": [
+      1,
+      "diabetes"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "el número",
+   "contador": "medicinas |¿cuántas?",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 26,
+     "y": 94,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "cambia": {
+      "en": [
+       3,
+       "pagar"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "¿Cuántas medicinas son muchas?",
+     "piensa": true,
+     "cola": -1,
+     "x": 36,
+     "y": 22,
+     "en": [
+      2,
+      "número"
+     ]
+    },
+    {
+     "id": "cartera",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 76,
+     "y": 62,
+     "tam": 30,
+     "etiqueta": "NO ALCANZA",
+     "en": [
+      3,
+      "alcanza"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "cartera",
+     "en": [
+      3,
+      "pagar"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "CUENTA",
+    "ETERNA"
+   ],
+   "en": [
+    5,
+    "cuenta"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "al mes |$150",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 24,
+     "cara": "neutro",
+     "gorro": "casco"
+    },
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Medicinas del mes",
+     "en": [
+      7,
+      "Toma"
+     ],
+     "renglones": [
+      {
+       "texto": "Medicina 1",
+       "valor": "copago",
+       "en": [
+        7,
+        "Toma"
+       ]
+      },
+      {
+       "texto": "Medicina 2",
+       "valor": "copago",
+       "en": [
+        7,
+        "medicinas"
+       ]
+      },
+      {
+       "texto": "Medicina 3",
+       "valor": "copago",
+       "en": [
+        7,
+        "copago"
+       ]
+      }
+     ],
+     "total": {
+      "texto": "Cada mes",
+      "valor": "$150",
+      "en": [
+       8,
+       "150"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "dos décadas",
+   "contador": "de por vida |$36,000",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 3,
+     "cambia": {
+      "en": [
+       10,
+       "aumentos"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "cifra",
+     "contar": true,
+     "valor": 36000,
+     "prefijo": "$",
+     "x": 50,
+     "y": 35,
+     "tam": 13,
+     "en": [
+      9,
+      "décadas"
+     ],
+     "hasta": [
+      9,
+      "36,000"
+     ],
+     "color": "principal"
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    11
+   ],
+   "capitulo": "lo que nadie dice",
+   "contador": "sin trabajar |cheque cero",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 24,
+     "y": 94,
+     "tam": 34,
+     "cara": "sorprendido",
+     "gorro": "casco",
+     "ropa": 1,
+     "cambia": {
+      "en": [
+       12,
+       "trabajar"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "id": "farm",
+     "que": "objeto",
+     "objeto": "tienda",
+     "x": 74,
+     "y": 28,
+     "tam": 26,
+     "etiqueta": "FARMACIA",
+     "en": [
+      13,
+      "medicina"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "farm",
+     "a": "yo",
+     "en": [
+      13,
+      "llegando"
+     ]
+    },
+    {
+     "id": "cheque",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 74,
+     "y": 68,
+     "tam": 26,
+     "etiqueta": "TU CHEQUE",
+     "en": [
+      14,
+      "cheque"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "cheque",
+     "en": [
+      14,
+      "no"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "preocupados",
+   "contador": "adultos |60%",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 95,
+     "tam": 26,
+     "cara": "preocupado",
+     "gorro": "casco"
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 26,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 2,
+     "en": [
+      15,
+      "adultos"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 78,
+     "y": 95,
+     "tam": 26,
+     "cara": "preocupado",
+     "gorro": "sombrero",
+     "ropa": 4,
+     "en": [
+      16,
+      "preocupa"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "60%",
+     "x": 50,
+     "y": 28,
+     "tam": 14,
+     "etiqueta": "se preocupa",
+     "en": [
+      15,
+      "60%"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "¡RÉCORD!",
+     "color": "principal",
+     "x": 50,
+     "y": 60,
+     "tam": 6,
+     "en": [
+      17,
+      "récord"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    18
+   ],
+   "capitulo": "tu salida",
+   "contador": "seguro |IUL",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 78,
+     "y": 94,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "ropa": 2
+    },
+    {
+     "que": "texto",
+     "texto": "A TIEMPO",
+     "color": "tinta",
+     "x": 34,
+     "y": 20,
+     "tam": 6,
+     "en": [
+      18,
+      "prepararte"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "IUL",
+     "x": 34,
+     "y": 45,
+     "tam": 13,
+     "color": "verde",
+     "etiqueta": "seguro indexado",
+     "en": [
+      19,
+      "IUL"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "en vida",
+   "contador": "beneficio |en vida",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "p",
+     "que": "persona",
+     "x": 74,
+     "y": 94,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "ropa": 1,
+     "cambia": {
+      "en": [
+       21,
+       "vida"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "id": "h",
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 26,
+     "y": 32,
+     "tam": 30,
+     "en": [
+      20,
+      "enfermedad"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "h",
+     "a": "p",
+     "en": [
+      21,
+      "dinero"
+     ],
+     "hasta": [
+      21,
+      "vida"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "según tu póliza",
+     "color": "tinta",
+     "x": 28,
+     "y": 72,
+     "tam": 5,
+     "en": [
+      22,
+      "póliza"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    23
+   ],
+   "capitulo": "tuyo",
+   "contador": "crece |hasta 10%",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "cifra",
+     "texto": "hasta 10%",
+     "x": 50,
+     "y": 14,
+     "tam": 9,
+     "color": "verde",
+     "etiqueta": "al año",
+     "en": [
+      24,
+      "hasta"
+     ]
+    },
+    {
+     "que": "grafica",
+     "inicio": 20,
+     "final": 100,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "piso cero",
+     "tam": 55,
+     "x": 50,
+     "y": 92,
+     "en": [
+      23,
+      "tuyo"
+     ],
+     "hasta": [
+      26,
+      "cero"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    27
+   ],
+   "capitulo": "el número",
+   "contador": "4 o más |37%",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "37%",
+    "etiqueta": "difícil pagar",
+    "en": [
+     29,
+     "37%"
+    ]
+   },
+   "cae": {
+    "objeto": "tienda",
+    "letrero": "FARMACIA",
+    "en": [
+     28,
+     "medicinas"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    31
+   ],
+   "capitulo": "el doble",
+   "contador": "más del |doble",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 15,
+     "y": 95,
+     "tam": 28,
+     "etiqueta": "4 O MÁS",
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 2
+    },
+    {
+     "que": "torre",
+     "x": 37,
+     "y": 95,
+     "tam": 50,
+     "valor": 37,
+     "max": 37,
+     "prefijo": "",
+     "color": "gris",
+     "etiqueta": "37%",
+     "en": [
+      31,
+      "más"
+     ],
+     "hasta": [
+      31,
+      "doble"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 62,
+     "y": 95,
+     "tam": 28,
+     "etiqueta": "3 O MENOS",
+     "cara": "neutro",
+     "gorro": "casco",
+     "en": [
+      31,
+      "más"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 86,
+     "y": 95,
+     "tam": 50,
+     "valor": 18,
+     "max": 37,
+     "prefijo": "",
+     "etiqueta": "18%",
+     "en": [
+      31,
+      "doble"
+     ],
+     "hasta": [
+      31,
+      "doble"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "tu paso",
+   "contador": "paso |aplicar",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aplica a tu IUL",
+     "x": 27,
+     "y": 52,
+     "en": [
+      32,
+      "Si"
+     ]
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "color": "principal",
+     "x": 74,
+     "y": 26,
+     "tam": 7,
+     "en": [
+      33,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      33,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 72,
+     "tam": 32,
+     "en": [
+      35,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    36
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    36,
+    "Sígueme"
+   ],
+   "compartir": [
+    37,
+    "compártelo"
+   ]
+  }
+ ]
+}

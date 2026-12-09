@@ -1,0 +1,46 @@
+# FF-192 · Finanzas Familiares · EST-01 · La cuenta eterna de las medicinas
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Adultos que toman 4 o más medicinas recetadas y tienen dificultad para pagarlas = 37 % · https://www.kff.org/health-costs/public-opinion-on-prescription-drugs-and-their-prices/
+# Fuente: Adultos que toman 3 o menos medicinas recetadas y tienen dificultad para pagarlas = 18 % · https://www.kff.org/health-costs/public-opinion-on-prescription-drugs-and-their-prices/
+# Fuente: Adultos preocupados por poder pagar el costo de sus medicinas recetadas (récord desde 2018) = 60 % · https://www.kff.org/health-costs/public-opinion-on-prescription-drugs-and-their-prices/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Una cirugía se paga *una vez*.
+La diabetes se paga *cada mes*, de por vida.
+Y hay un *número* de medicinas
+donde la gente ya no alcanza a pagar.
+Al final te digo *cuál* es.
+Se llama la *cuenta eterna*.
+Piensa en un roofer con la *presión alta*.
+Toma tres medicinas con *copago* cada una.
+Son [$150|ciento cincuenta dólares] cada *mes*.
+En *dos décadas*, son [$36,000|treinta y seis mil dólares].
+Y eso sin contar los *aumentos*.
+Pero aquí viene lo que *nadie te dice*.
+Si un día no puedes *trabajar*,
+la medicina sigue *llegando*,
+y el *cheque* no.
+En Estados Unidos, [60%|sesenta por ciento] de los adultos
+ya se preocupa por pagar sus *medicinas*.
+Y es un *récord*.
+Por eso existe una forma de *prepararte*.
+Es un [IUL|a yu el], un *seguro de vida indexado*.
+Si te da una enfermedad crónica, *crítica o terminal*,
+puede darte dinero *en vida*,
+según cómo lo defina tu *póliza*.
+Es tuyo, y puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde* por esa caída.
+Tiene *piso cero*.
+Ahora sí, el *número* que te dije:
+*cuatro medicinas* o más.
+Ahí, el [37%|treinta y siete por ciento] tiene dificultad para *pagarlas*.
+Con tres o menos, solo [18%|dieciocho por ciento].
+Es *más del doble*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien paga *medicinas cada mes*.

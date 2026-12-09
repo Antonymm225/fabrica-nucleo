@@ -1,0 +1,87 @@
+{
+ "titulo": "La cuenta que llega cada mes, de por vida",
+ "angulo": "Una enfermedad crónica no se cura y se acaba: las medicinas son una factura mensual sin fecha final, y entre más medicinas tomas, más del doble de gente dice que no puede pagarlas.",
+ "explicacion": "Una cirugía se paga una vez. Una enfermedad crónica como la diabetes o la presión alta se paga cada mes, años y años. KFF encontró que 37% de los adultos que toman 4 o más medicinas recetadas tienen dificultad para pagarlas, contra 18% de los que toman 3 o menos. Además, 6 de cada 10 adultos dicen que les preocupa poder pagar sus medicinas, un récord desde que KFF empezó a preguntar en 2018. Si además no puedes trabajar, la medicina sigue llegando y el cheque no.",
+ "datos": [
+  {
+   "dato": "Adultos que toman 4 o más medicinas recetadas y tienen dificultad para pagarlas",
+   "valor": 37,
+   "unidad": "%",
+   "fuente": "https://www.kff.org/health-costs/public-opinion-on-prescription-drugs-and-their-prices/"
+  },
+  {
+   "dato": "Adultos que toman 3 o menos medicinas recetadas y tienen dificultad para pagarlas",
+   "valor": 18,
+   "unidad": "%",
+   "fuente": "https://www.kff.org/health-costs/public-opinion-on-prescription-drugs-and-their-prices/"
+  },
+  {
+   "dato": "Adultos preocupados por poder pagar el costo de sus medicinas recetadas (récord desde 2018)",
+   "valor": 60,
+   "unidad": "%",
+   "fuente": "https://www.kff.org/health-costs/public-opinion-on-prescription-drugs-and-their-prices/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Cuántas veces más es la dificultad para pagar con 4+ medicinas vs 3 o menos (37% entre 18%)",
+   "expresion": "round(37/18,2)",
+   "resultado": 2.06
+  },
+  {
+   "descripcion": "EJEMPLO HIPOTÉTICO (no es dato de fuente): 3 medicinas a $50 de copago cada una = pago mensual",
+   "expresion": "3*50",
+   "resultado": 150
+  },
+  {
+   "descripcion": "EJEMPLO HIPOTÉTICO: mismo gasto en un año",
+   "expresion": "3*50*12",
+   "resultado": 1800
+  },
+  {
+   "descripcion": "EJEMPLO HIPOTÉTICO: mismo gasto en 20 años, sin contar aumentos",
+   "expresion": "3*50*12*20",
+   "resultado": 36000
+  },
+  {
+   "descripcion": "EJEMPLO HIPOTÉTICO: 20 años de medicinas vs una cirugía única de $5,000 de bolsillo (cuántas veces más)",
+   "expresion": "round(36000/5000,2)",
+   "resultado": 7.2
+  }
+ ],
+ "consejo": "Haz hoy la cuenta de tus medicinas (o las de tu familia): copago mensual por 12 por los años que vienen. Pregunta en la farmacia por genéricos y por programas de ayuda. Y pregunta cómo un seguro de vida con beneficios en vida (IUL, piso cero, crece hasta 10% anual) puede darte dinero si una enfermedad crónica, crítica o terminal te deja sin trabajar, para que las medicinas no compitan con la renta.",
+ "que_no_decir": [
+  "No decir que el IUL paga las medicinas ni que cubre todos los diagnósticos: depende de la póliza y de cómo define la enfermedad.",
+  "No presentar el ejemplo de $50 por medicina como dato oficial: es una ilustración.",
+  "No prometer rendimientos del IUL ni usarlo para proyecciones de ahorro.",
+  "No decir que dejes de tomar tus medicinas ni dar consejo médico.",
+  "No decir que el 10% es una tasa fija: es el máximo de un buen año."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "Las medicinas de una enfermedad crónica son una cuenta más cada mes, de por vida.",
+ "gancho_pedido": "Las medicinas de una enfermedad crónica son una cuenta más cada mes, de por vida.",
+ "ganchos_recientes": [
+  "En Estados Unidos, casi la mitad de los jubilados / dejó de trabajar antes de lo planeado. / Y la razón más común es la salud. / Al final te digo la edad exacta",
+  "Te dijeron que cremar es barato. / Con velorio, son $6,280. / La ley te deja pedir un papel, / y casi nadie lo pide.",
+  "Con seguro médico, te dicen cáncer, / y aun así pagas miles de tu bolsillo. / Al final te digo las dos preguntas / que le debes hacer a tu seguro.",
+  "Tu plan de regresarte a tu país / también tiene pago mensual: comida, luz y doctor. / Hay una cuenta que nadie hace antes de irse. / Al final te digo cuántos años te alcanza.",
+  "La universidad de tu hijo cuesta decenas de miles. / ¿Quién la paga si tú no estás? / El Seguro Social sí le paga a tu hijo, / pero ese cheque se corta antes de la universidad.",
+  "¿Quién paga la gasolina de ir al hospital / 30 veces? Ningún seguro médico. / Pero hay una frase para la recepción / que te puede bajar ese gasto.",
+  "Con mil dólares al mes allá, vives bien. / Puede ser. ¿Pero de dónde salen esos mil? / Es un sueldo que tú mismo te pagas. / Y casi nadie hace esa cuenta.",
+  "Tu hijo tiene hoy el seguro más barato / que va a tener en toda su vida. / Puedes asegurarlo desde chico, / y ese precio se le queda."
+ ]
+}

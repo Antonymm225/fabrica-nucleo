@@ -1,0 +1,744 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: cremación con velorio y servicio, mediana nacional de $6,280, frente a unos $2,645 sin ceremonia; varía por estado y funeraria. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 5,
+  "fondo": "cruces",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "cremar",
+   "contador": "cremar |¿barato?",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 92,
+     "tam": 36,
+     "cara": "feliz",
+     "gorro": "casco",
+     "cambia": {
+      "en": [
+       1,
+       "6,280"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "Cremar es lo barato",
+     "piensa": false,
+     "cola": -1,
+     "x": 32,
+     "y": 22,
+     "en": [
+      0,
+      "cremar"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "$6,280",
+     "x": 70,
+     "y": 60,
+     "tam": 9,
+     "en": [
+      1,
+      "6,280"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "el papel",
+   "contador": "ley |federal",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 94,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "gorra"
+    },
+    {
+     "que": "texto",
+     "texto": "UN PAPEL",
+     "color": "principal",
+     "x": 70,
+     "y": 55,
+     "tam": 6,
+     "en": [
+      2,
+      "papel"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Cuál será?",
+     "piensa": true,
+     "cola": -1,
+     "x": 30,
+     "y": 22,
+     "en": [
+      3,
+      "nadie"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "COBRO",
+    "EXTRAS"
+   ],
+   "en": [
+    5,
+    "cobro"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "dos precios",
+   "entrada": "corte",
+   "contador": [
+    {
+     "en": [
+      6
+     ],
+     "texto": "sin velorio |$2,645"
+    },
+    {
+     "en": [
+      8
+     ],
+     "texto": "con velorio |$6,280"
+    },
+    {
+     "en": [
+      9
+     ],
+     "texto": "diferencia |$3,635"
+    }
+   ],
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 16,
+     "y": 95,
+     "tam": 30,
+     "etiqueta": "SIN VELORIO",
+     "cara": "feliz",
+     "gorro": "casco",
+     "en": [
+      6,
+      "Cremar"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 40,
+     "y": 95,
+     "tam": 55,
+     "valor": 2645,
+     "max": 6280,
+     "prefijo": "$",
+     "en": [
+      7,
+      "cuesta"
+     ],
+     "hasta": [
+      7,
+      "2,645"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 63,
+     "y": 95,
+     "tam": 30,
+     "etiqueta": "CON VELORIO",
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "en": [
+      8,
+      "Con"
+     ],
+     "cambia": {
+      "en": [
+       9,
+       "3,635"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "torre",
+     "x": 87,
+     "y": 95,
+     "tam": 55,
+     "valor": 6280,
+     "max": 6280,
+     "prefijo": "$",
+     "color": "gris",
+     "en": [
+      8,
+      "velorio"
+     ],
+     "hasta": [
+      8,
+      "6,280"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "los extras",
+   "contador": "cobran |extras",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Cuenta de la funeraria",
+     "en": [
+      10
+     ],
+     "renglones": [
+      {
+       "texto": "La cremación",
+       "valor": "base",
+       "en": [
+        10,
+        "fuego"
+       ]
+      },
+      {
+       "texto": "Sala",
+       "valor": "extra",
+       "en": [
+        12,
+        "sala"
+       ]
+      },
+      {
+       "texto": "Preparación",
+       "valor": "extra",
+       "en": [
+        12,
+        "preparación"
+       ]
+      },
+      {
+       "texto": "Urna",
+       "valor": "extra",
+       "en": [
+        12,
+        "urna"
+       ]
+      },
+      {
+       "texto": "Papeles",
+       "valor": "extra",
+       "en": [
+        12,
+        "papeles"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       12,
+       "papeles"
+      ],
+      "texto": "¡EXTRAS!"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "tu derecho",
+   "contador": "urna |$295",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 20,
+     "y": 94,
+     "tam": 30,
+     "cara": "sorprendido",
+     "gorro": "sombrero",
+     "en": [
+      13
+     ],
+     "cambia": {
+      "en": [
+       15,
+       "traer"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "Traigo mi urna",
+     "piensa": false,
+     "cola": -1,
+     "x": 24,
+     "y": 14,
+     "en": [
+      15,
+      "traer"
+     ]
+    },
+    {
+     "id": "t",
+     "que": "objeto",
+     "objeto": "tienda",
+     "x": 76,
+     "y": 58,
+     "tam": 26,
+     "etiqueta": "FUNERARIA",
+     "en": [
+      14,
+      "urna"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "$295",
+     "x": 76,
+     "y": 88,
+     "tam": 8,
+     "en": [
+      14,
+      "295"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "NO TE OBLIGAN",
+     "color": "verde",
+     "x": 76,
+     "y": 58,
+     "en": [
+      16,
+      "obligar"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    17
+   ],
+   "capitulo": "qué hacer",
+   "entrada": "corte",
+   "contador": [
+    {
+     "en": [
+      17
+     ],
+     "texto": "paso |1 de 3"
+    },
+    {
+     "en": [
+      19
+     ],
+     "texto": "paso |2 de 3"
+    },
+    {
+     "en": [
+      20
+     ],
+     "texto": "paso |3 de 3"
+    }
+   ],
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 6,
+     "en": [
+      17
+     ],
+     "items": [
+      {
+       "texto": "Pide la lista general de precios",
+       "en": [
+        18,
+        "lista"
+       ]
+      },
+      {
+       "texto": "Que sea por escrito",
+       "en": [
+        19,
+        "escrito"
+       ]
+      },
+      {
+       "texto": "Compara en tres funerarias",
+       "en": [
+        20,
+        "tres"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "en": [
+      17
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "otro problema",
+   "contador": "cremación |63%",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 28,
+     "y": 78,
+     "tam": 26,
+     "en": [
+      21
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "63%",
+     "x": 50,
+     "y": 38,
+     "tam": 12,
+     "etiqueta": "de las familias",
+     "color": "principal",
+     "en": [
+      22,
+      "63%"
+     ]
+    },
+    {
+     "id": "w",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 78,
+     "tam": 22,
+     "etiqueta": "SIN FONDO",
+     "en": [
+      23,
+      "dinero"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "w",
+     "en": [
+      23,
+      "listo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    24
+   ],
+   "capitulo": "si faltas",
+   "contador": "plazo |pocos días",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 50,
+     "tam": 34,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      24
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 28,
+     "y": 48,
+     "tam": 30,
+     "etiqueta": "POCOS DÍAS",
+     "en": [
+      25,
+      "pocos"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "LLEGA LA CUENTA",
+     "color": "principal",
+     "x": 50,
+     "y": 86,
+     "tam": 4.5,
+     "en": [
+      24,
+      "cuenta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    26
+   ],
+   "capitulo": "la salida",
+   "contador": "protección |familiar",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "seg",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 26,
+     "y": 36,
+     "tam": 30,
+     "etiqueta": "IUL",
+     "en": [
+      26
+     ]
+    },
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 66,
+     "tam": 32,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      27,
+      "seguro"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "seg",
+     "a": "fam",
+     "en": [
+      28,
+      "llega"
+     ],
+     "hasta": [
+      29,
+      "usarlo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "cómo funciona",
+   "contador": "crece |hasta 10%",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 94,
+     "tam": 30,
+     "etiqueta": "TÚ",
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 1
+    },
+    {
+     "que": "cifra",
+     "texto": "hasta 10%",
+     "x": 50,
+     "y": 38,
+     "tam": 11,
+     "etiqueta": "al año",
+     "color": "principal",
+     "en": [
+      30,
+      "hasta"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "NO PIERDE",
+     "color": "verde",
+     "x": 72,
+     "y": 60,
+     "tam": 5,
+     "en": [
+      31,
+      "pierde"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 74,
+     "y": 82,
+     "en": [
+      31,
+      "pierde"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    32
+   ],
+   "capitulo": "tu familia",
+   "contador": "piso |cero",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "0%",
+    "etiqueta": "piso cero",
+    "en": [
+     32,
+     "cero"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "FAMILIA",
+    "en": [
+     33,
+     "familia"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    34
+   ],
+   "capitulo": "da el paso",
+   "contador": "asesor |certificado",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí está tu link",
+     "x": 28,
+     "y": 42,
+     "en": [
+      34
+     ]
+    },
+    {
+     "id": "fam2",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 58,
+     "tam": 30,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      34,
+      "aplicar"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "fam2",
+     "en": [
+      35,
+      "link"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "ASESOR CERTIFICADO",
+     "color": "principal",
+     "x": 50,
+     "y": 90,
+     "tam": 4.5,
+     "en": [
+      36,
+      "asesor"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    38
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    38,
+    "Sígueme"
+   ],
+   "compartir": [
+    39,
+    "compártelo"
+   ]
+  }
+ ]
+}

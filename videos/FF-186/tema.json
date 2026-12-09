@@ -1,0 +1,80 @@
+{
+ "titulo": "Cáncer con seguro: la cuenta de tu bolsillo",
+ "angulo": "Casi todos creen que con seguro médico el cáncer ya está pagado, pero en un estudio de más de 46,000 personas con seguro privado, el gasto de bolsillo subió unos $593 cada mes desde el diagnóstico.",
+ "explicacion": "Tener seguro no significa que no pagues. Es la parte que te toca: deducible, copagos y coseguro. En un estudio con más de 46,000 personas con seguro privado, el cáncer de mama, colon o pulmón subió el gasto de bolsillo unos $592.53 al mes durante los primeros 6 meses. Eso suma cerca de $3,555 en medio año, y otros estudios ubican el primer año entre $3,600 y $5,500. Ese dinero sale de tu cuenta, y el seguro médico no te paga el sueldo que dejas de ganar mientras te tratas.",
+ "datos": [
+  {
+   "dato": "Aumento del gasto de bolsillo por mes en los 6 meses después del diagnóstico de cáncer de mama, colon o pulmón, personas menores de 65 con seguro privado (46,158 personas)",
+   "valor": 592.53,
+   "unidad": "$",
+   "fuente": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12281234/"
+  },
+  {
+   "dato": "Gasto de bolsillo promedio mínimo en el primer año de cáncer de mama, pulmón o colon con seguro del empleador (excluye primas)",
+   "valor": 3600,
+   "unidad": "$",
+   "fuente": "https://www.tandfonline.com/doi/full/10.1080/13696998.2023.2254649"
+  },
+  {
+   "dato": "Gasto de bolsillo promedio máximo en el primer año de cáncer de mama, pulmón o colon con seguro del empleador (excluye primas)",
+   "valor": 5500,
+   "unidad": "$",
+   "fuente": "https://www.tandfonline.com/doi/full/10.1080/13696998.2023.2254649"
+  },
+  {
+   "dato": "Gasto de bolsillo en 2016 para pacientes con cáncer de mama, colon o pulmón con seguro privado (más de esa cifra, según la American Cancer Society)",
+   "valor": 6000,
+   "unidad": "$",
+   "fuente": "https://pressroom.cancer.org/OutofPocketCosts"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Gasto de bolsillo adicional en los primeros 6 meses después del diagnóstico",
+   "expresion": "round(592.53*6,2)",
+   "resultado": 3555.18
+  },
+  {
+   "descripcion": "Diferencia entre el extremo alto y el bajo del rango del primer año",
+   "expresion": "5500-3600",
+   "resultado": 1900
+  }
+ ],
+ "consejo": "Antes de que algo pase, revisa en tu seguro médico el deducible y el tope de gasto de bolsillo, y pregunta cuánto te toca pagar tú. Aparta un colchón para esa parte. Luego pregunta por un seguro de vida con beneficios en vida (IUL). Si te diagnostican una enfermedad crítica, crónica o terminal y no puedes trabajar, puedes usar parte del beneficio en vida mientras estás vivo. Ese dinero te llega a ti, y la póliza que elijas define qué enfermedades cubre. Esas condiciones las defines con un agente con licencia.",
+ "que_no_decir": [
+  "Que el seguro médico no sirve o no cubre nada",
+  "Que todos los pacientes con cáncer gastan exactamente $3,555 o $6,000: son promedios y varían por tipo, etapa y plan",
+  "Que el IUL paga automáticamente con cualquier diagnóstico de cáncer",
+  "Que el beneficio en vida cubre todo el sueldo que pierdes",
+  "Cifras de ahorro, retiro o cuánto se junta en el IUL",
+  "Que el cáncer es sentencia de muerte (la mayoría lo sobrevive)",
+  "Que los $592.53 al mes siguen para siempre: el estudio mide los primeros 6 meses"
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "comenta",
+ "idea": "La gente con cáncer gasta miles de su bolsa aunque tenga seguro.",
+ "gancho_pedido": "La gente con cáncer gasta miles de su bolsa aunque tenga seguro.",
+ "ganchos_recientes": [
+  "Nadie contrata a un rufero de sesenta y cinco. / Y tu retiro es a los sesenta y siete. / Al final te digo la edad que sí cuenta, / y cuánto apartar al mes para llegar.",
+  "El que gana menos en tu casa / también necesita seguro. / Ese sueldo no es extra: / es el que cierra las cuentas.",
+  "La diálisis son tres días a la semana, / conectado a una máquina. ¿Qué trabajo aguanta eso? / Y no puedes cambiar el día / cuando hay una obra grande.",
+  "El plan de trabajar hasta que el cuerpo aguante / tiene un problema: el cuerpo avisa antes. / Hay una cuenta que no depende de tu espalda. / Al final te digo el número exacto",
+  "Un terreno en el cementerio / puede costar más que el funeral. / En Estados Unidos, casi nadie lo sabe. / Al final te digo los cuatro renglones",
+  "El cáncer más caro no es el del hospital. / Es el de quien deja de cobrar. / Y ningún seguro médico te devuelve eso. / Al final te digo las tres preguntas",
+  "En Estados Unidos, casi la mitad de los jubilados / dejó de trabajar antes de lo planeado. / Y la razón más común es la salud. / Al final te digo la edad exacta",
+  "Te dijeron que cremar es barato. / Con velorio, son $6,280. / La ley te deja pedir un papel, / y casi nadie lo pide."
+ ]
+}

@@ -1,0 +1,779 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: radiación cinco días a la semana por 6 semanas, viaje de 40 millas ida y vuelta y estacionamiento de $8 al día. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 3,
+  "fondo": "liso",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "el hospital",
+   "contador": "gasolina |de tu bolsillo",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       1,
+       "Ningún"
+      ],
+      "cara": "enojado"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "¿Quién paga la gasolina?",
+     "piensa": true,
+     "cola": 1,
+     "x": 25,
+     "y": 22,
+     "en": [
+      0,
+      "gasolina"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 74,
+     "y": 48,
+     "tam": 34,
+     "en": [
+      0,
+      "hospital"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "NADIE LO PAGA",
+     "color": "rojo",
+     "x": 74,
+     "y": 48,
+     "en": [
+      1,
+      "seguro"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "la frase",
+   "contador": "una frase |en recepción",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 93,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       3,
+       "bajar"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 75,
+     "y": 93,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 2,
+     "etiqueta": "RECEPCIÓN",
+     "en": [
+      2,
+      "recepción"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué le digo?",
+     "piensa": true,
+     "cola": 1,
+     "x": 25,
+     "y": 24,
+     "en": [
+      2,
+      "hay"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "LA FRASE EXACTA",
+     "x": 50,
+     "y": 48,
+     "tam": 5,
+     "color": "principal",
+     "en": [
+      4,
+      "frase"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "el problema",
+   "filas": [
+    "COSTO",
+    "OCULTO"
+   ],
+   "en": [
+    5,
+    "oculto"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "radiación |6 semanas",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "texto",
+     "texto": "RADIACIÓN",
+     "x": 28,
+     "y": 28,
+     "tam": 5,
+     "color": "tinta",
+     "en": [
+      6,
+      "radiación"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 40,
+     "tam": 32,
+     "etiqueta": "5 DÍAS",
+     "en": [
+      7,
+      "días"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "6 SEMANAS",
+     "x": 72,
+     "y": 76,
+     "tam": 5,
+     "color": "principal",
+     "en": [
+      8,
+      "semanas"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "los viajes",
+   "contador": "viajes |30",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "t",
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 20,
+     "y": 36,
+     "tam": 26,
+     "etiqueta": "GASOLINA",
+     "en": [
+      9
+     ]
+    },
+    {
+     "id": "h",
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 80,
+     "y": 36,
+     "tam": 26,
+     "en": [
+      9,
+      "hospital"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "t",
+     "a": "h",
+     "en": [
+      9,
+      "viajes"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "40 MILLAS",
+     "x": 50,
+     "y": 14,
+     "tam": 5,
+     "color": "tinta",
+     "en": [
+      10,
+      "40"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "30 VIAJES",
+     "x": 50,
+     "y": 62,
+     "tam": 6,
+     "color": "principal",
+     "en": [
+      9,
+      "30"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 50,
+     "y": 85,
+     "tam": 16,
+     "etiqueta": "ESTACIONAR",
+     "en": [
+      11,
+      "estacionamiento"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    12
+   ],
+   "capitulo": "lo que pagas",
+   "contador": "pagas |casi $500",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "+$500",
+    "etiqueta": "nadie te lo paga",
+    "en": [
+     12,
+     "500"
+    ]
+   },
+   "cae": {
+    "objeto": "cartera",
+    "letrero": "BOLSILLO",
+    "en": [
+     12,
+     "bolsillo"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    14
+   ],
+   "capitulo": "el IRS",
+   "contador": "gastos médicos |más de 7.5%",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Gastos médicos y el IRS",
+     "en": [
+      14
+     ],
+     "renglones": [
+      {
+       "texto": "Viaje y estacionamiento",
+       "valor": "$500",
+       "en": [
+        15,
+        "IRS"
+       ]
+      },
+      {
+       "texto": "Deduces después de",
+       "valor": "7.5%",
+       "en": [
+        17,
+        "7.5%"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       17,
+       "7.5%"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "sorprendido",
+     "gorro": "sombrero",
+     "en": [
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    18
+   ],
+   "capitulo": "la frase",
+   "contador": "dices |en recepción",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 93,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      18
+     ],
+     "cambia": {
+      "en": [
+       20,
+       "reducida"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 75,
+     "y": 93,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 2,
+     "etiqueta": "RECEPCIÓN",
+     "en": [
+      18,
+      "recepción"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "Voy a venir 30 veces.",
+     "cola": 1,
+     "x": 27,
+     "y": 20,
+     "en": [
+      19
+     ],
+     "sale": [
+      20,
+      "Tienen"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Tienen pase o tarifa reducida?",
+     "cola": 1,
+     "x": 27,
+     "y": 20,
+     "en": [
+      20,
+      "Tienen"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 75,
+     "y": 52,
+     "en": [
+      20,
+      "reducida"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "qué hacer",
+   "contador": [
+    {
+     "en": [
+      21
+     ],
+     "texto": "paso |1 de 2"
+    },
+    {
+     "en": [
+      22
+     ],
+     "texto": "paso |2 de 2"
+    }
+   ],
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      21
+     ],
+     "items": [
+      {
+       "texto": "Pregunta por programas de transporte",
+       "en": [
+        21,
+        "programas"
+       ]
+      },
+      {
+       "texto": "Guarda recibos y anota las millas",
+       "en": [
+        22,
+        "recibos"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 26,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "en": [
+      21
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    23
+   ],
+   "capitulo": "el IUL",
+   "contador": "seguro |de vida indexado",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 25,
+     "y": 35,
+     "tam": 30,
+     "etiqueta": "EL HOSPITAL",
+     "en": [
+      23,
+      "seguro"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "x": 75,
+     "y": 33,
+     "tam": 9,
+     "color": "principal",
+     "en": [
+      24,
+      "IUL"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 93,
+     "tam": 28,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "en": [
+      25,
+      "seguro"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 75,
+     "y": 70,
+     "tam": 26,
+     "etiqueta": "EN VIDA",
+     "en": [
+      26,
+      "beneficios"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "en vida",
+   "contador": "beneficio |en vida",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 50,
+     "y": 93,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "en": [
+      27
+     ],
+     "cambia": {
+      "en": [
+       28,
+       "llega"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "id": "h",
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 78,
+     "y": 36,
+     "tam": 26,
+     "etiqueta": "EL HOSPITAL",
+     "en": [
+      27,
+      "enfermedad"
+     ]
+    },
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 22,
+     "y": 36,
+     "tam": 26,
+     "etiqueta": "BENEFICIO",
+     "en": [
+      28,
+      "dinero"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "c",
+     "a": "yo",
+     "en": [
+      28,
+      "llega"
+     ],
+     "hasta": [
+      29,
+      "usarlo"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "h",
+     "en": [
+      29,
+      "hospital"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    31
+   ],
+   "capitulo": "piso cero",
+   "contador": "crece |hasta 10%",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 100,
+     "final": 110,
+     "barras": 6,
+     "desdeTexto": "HOY",
+     "hastaTexto": "1 AÑO",
+     "etiqueta": "hasta 10%",
+     "x": 50,
+     "y": 85,
+     "en": [
+      31
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "ES TUYO",
+     "x": 50,
+     "y": 12,
+     "tam": 6,
+     "color": "verde",
+     "en": [
+      31,
+      "tuyo"
+     ],
+     "sale": [
+      32,
+      "Tiene"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "x": 50,
+     "y": 12,
+     "tam": 6,
+     "color": "verde",
+     "en": [
+      32,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    34
+   ],
+   "capitulo": "tu familia",
+   "contador": "aplica |en mi biografía",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "ph",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aplica aquí",
+     "x": 28,
+     "y": 45,
+     "en": [
+      34
+     ]
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "x": 72,
+     "y": 22,
+     "tam": 7,
+     "color": "principal",
+     "en": [
+      35,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "ph",
+     "a": "lk",
+     "en": [
+      35,
+      "biografía"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 68,
+     "tam": 30,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      37,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    38
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    38,
+    "Sígueme"
+   ],
+   "compartir": [
+    39,
+    "compártelo"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,732 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: gasto de bolsillo promedio en un estudio con miles de personas con seguro privado; varía por tipo de cáncer, etapa y plan. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 0,
+  "fondo": "puntos",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu seguro",
+   "contador": "seguro |médico",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       0,
+       "cáncer"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "Ya estoy cubierto",
+     "piensa": true,
+     "cola": -1,
+     "x": 28,
+     "y": 16,
+     "en": [
+      0,
+      "seguro"
+     ]
+    },
+    {
+     "id": "h",
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 78,
+     "y": 34,
+     "tam": 22,
+     "en": [
+      0,
+      "cáncer"
+     ]
+    },
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 76,
+     "y": 70,
+     "tam": 24,
+     "etiqueta": "tu bolsillo",
+     "en": [
+      1,
+      "pagas"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "c",
+     "a": "h",
+     "en": [
+      1,
+      "miles"
+     ],
+     "hasta": [
+      1,
+      "bolsillo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "dos preguntas",
+   "contador": "preguntas |2",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué le pregunto a mi seguro?",
+     "piensa": true,
+     "cola": -1,
+     "x": 28,
+     "y": 20,
+     "en": [
+      3,
+      "hacer"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "DOS PREGUNTAS",
+     "color": "principal",
+     "x": 72,
+     "y": 45,
+     "tam": 5,
+     "en": [
+      2,
+      "dos"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "tarjeta",
+     "x": 74,
+     "y": 74,
+     "tam": 26,
+     "etiqueta": "tu seguro",
+     "en": [
+      3,
+      "seguro"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    4
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "GASTO",
+    "BOLSA"
+   ],
+   "en": [
+    4,
+    "bolsillo"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    5
+   ],
+   "capitulo": "tu parte",
+   "contador": "tú pagas |tu parte",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Tu seguro médico",
+     "en": [
+      5
+     ],
+     "renglones": [
+      {
+       "texto": "Deducible",
+       "valor": "te toca",
+       "en": [
+        6,
+        "deducible"
+       ]
+      },
+      {
+       "texto": "Copagos",
+       "valor": "te toca",
+       "en": [
+        7,
+        "copagos"
+       ]
+      },
+      {
+       "texto": "Coseguro",
+       "valor": "te toca",
+       "en": [
+        7,
+        "coseguro"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 2,
+      "en": [
+       7,
+       "coseguro"
+      ],
+      "texto": "¡OJO!"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    8
+   ],
+   "capitulo": "el estudio",
+   "contador": "cada mes |+$593",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "piel": 2,
+     "cambia": {
+      "en": [
+       10,
+       "593"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "texto",
+     "texto": "MILES DE PERSONAS",
+     "color": "tinta",
+     "x": 50,
+     "y": 28,
+     "tam": 5,
+     "en": [
+      8,
+      "miles"
+     ],
+     "sale": [
+      10,
+      "gasto"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "+$593",
+     "x": 50,
+     "y": 28,
+     "tam": 11,
+     "etiqueta": "cada mes",
+     "color": "principal",
+     "en": [
+      10,
+      "593"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 76,
+     "y": 76,
+     "tam": 24,
+     "en": [
+      11,
+      "mes"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    12
+   ],
+   "capitulo": "medio año",
+   "contador": "gasto |$3,555",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "+$3,555",
+    "etiqueta": "en seis meses",
+    "en": [
+     12,
+     "3,555"
+    ]
+   },
+   "cae": {
+    "objeto": "hospital",
+    "letrero": "TU PARTE",
+    "en": [
+     13,
+     "meses"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    14
+   ],
+   "capitulo": "lo que nadie dice",
+   "contador": "primer año |$3,600 a $5,500",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 3600,
+     "final": 5500,
+     "barras": 12,
+     "desdeTexto": "$3,600",
+     "hastaTexto": "$5,500",
+     "etiqueta": "primer año",
+     "x": 50,
+     "y": 86,
+     "en": [
+      14
+     ],
+     "hasta": [
+      16,
+      "5,500"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    17
+   ],
+   "capitulo": "tu sueldo",
+   "contador": "sueldo |en pausa",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      17
+     ]
+    },
+    {
+     "id": "s",
+     "que": "objeto",
+     "objeto": "tarjeta",
+     "x": 74,
+     "y": 28,
+     "tam": 24,
+     "etiqueta": "tu seguro",
+     "en": [
+      17,
+      "seguro"
+     ]
+    },
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 74,
+     "y": 68,
+     "tam": 24,
+     "etiqueta": "tu sueldo",
+     "en": [
+      18,
+      "sueldo"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "c",
+     "en": [
+      18,
+      "ganar"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 28,
+     "y": 34,
+     "tam": 22,
+     "etiqueta": "renta octubre",
+     "en": [
+      19,
+      "renta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "qué hacer",
+   "contador": [
+    {
+     "en": [
+      20
+     ],
+     "texto": "las dos |preguntas"
+    },
+    {
+     "en": [
+      21
+     ],
+     "texto": "pregunta |1 de 2"
+    },
+    {
+     "en": [
+      22
+     ],
+     "texto": "pregunta |2 de 2"
+    },
+    {
+     "en": [
+      23
+     ],
+     "texto": "paso |colchón"
+    }
+   ],
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 12,
+     "en": [
+      20
+     ],
+     "items": [
+      {
+       "texto": "¿Cuál es mi deducible?",
+       "en": [
+        21,
+        "deducible"
+       ]
+      },
+      {
+       "texto": "¿Hasta cuánto pago yo en un año?",
+       "en": [
+        22,
+        "cuánto"
+       ]
+      },
+      {
+       "texto": "Aparta un colchón para tu parte",
+       "en": [
+        23,
+        "colchón"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "en": [
+      20,
+      "Ahora"
+     ],
+     "cambia": {
+      "en": [
+       23,
+       "colchón"
+      ],
+      "cara": "feliz"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    24
+   ],
+   "capitulo": "el seguro",
+   "contador": "seguro |de vida",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 4,
+     "etiqueta": "TÚ",
+     "en": [
+      24,
+      "Pregunta"
+     ],
+     "cambia": {
+      "en": [
+       26,
+       "diagnostican"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "texto",
+     "texto": "IUL: seguro de vida",
+     "color": "principal",
+     "x": 70,
+     "y": 20,
+     "tam": 4.5,
+     "en": [
+      24,
+      "IUL"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 74,
+     "y": 58,
+     "tam": 28,
+     "en": [
+      26,
+      "enfermedad"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    28
+   ],
+   "capitulo": "en vida",
+   "contador": "beneficio |en vida",
+   "elementos": [
+    {
+     "id": "s",
+     "que": "objeto",
+     "objeto": "tarjeta",
+     "x": 26,
+     "y": 30,
+     "tam": 26,
+     "etiqueta": "tu póliza",
+     "en": [
+      28
+     ]
+    },
+    {
+     "id": "p",
+     "que": "persona",
+     "x": 72,
+     "y": 93,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "en": [
+      28,
+      "puedes"
+     ],
+     "cambia": {
+      "en": [
+       30,
+       "tuyo"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "dinero",
+     "de": "s",
+     "a": "p",
+     "en": [
+      28,
+      "usar"
+     ],
+     "hasta": [
+      30,
+      "llega"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 90,
+     "y": 45,
+     "en": [
+      30,
+      "tuyo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    31
+   ],
+   "capitulo": "piso cero",
+   "contador": "hasta |10% al año",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 2,
+     "final": 6,
+     "barras": 10,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "hasta 10% al año",
+     "x": 50,
+     "y": 86,
+     "en": [
+      31,
+      "crecer"
+     ],
+     "hasta": [
+      31,
+      "año"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "color": "verde",
+     "x": 50,
+     "y": 18,
+     "tam": 6,
+     "en": [
+      32,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    33
+   ],
+   "capitulo": "da el paso",
+   "contador": "comenta |IUL",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "IUL",
+     "x": 24,
+     "y": 62,
+     "en": [
+      33
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "IUL",
+     "piensa": false,
+     "cola": 1,
+     "x": 24,
+     "y": 14,
+     "en": [
+      33,
+      "palabra"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 76,
+     "y": 72,
+     "tam": 30,
+     "etiqueta": "tu familia",
+     "en": [
+      35,
+      "caso"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 82,
+     "y": 34,
+     "tam": 12,
+     "en": [
+      36,
+      "opción"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    37
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    37,
+    "Sígueme"
+   ],
+   "compartir": [
+    38,
+    "compártelo"
+   ]
+  }
+ ]
+}

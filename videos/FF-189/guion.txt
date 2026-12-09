@@ -1,0 +1,54 @@
+# FF-189 · Finanzas Familiares · EST-01 · La gasolina del hospital
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Tarifa del IRS 2025 para millas por razones médicas (centavos por milla, expresada en dólares) = 0.21 $ · https://www.everlance.com/blog/medical-mileage-rate
+# Fuente: Solo puedes deducir gastos médicos (incluido el viaje) si pasan de este porcentaje de tu ingreso bruto ajustado (AGI) = 7.5 % · https://www.everlance.com/blog/medical-mileage-rate
+# Fuente: Estacionamiento y peajes se pueden sumar a los gastos médicos deducibles (IRS Pub. 502), pero solo cuentan después del umbral del 7.5% del AGI = 7.5 % · https://www.irs.gov/pub/irs-prior/p502--2023.pdf
+# Fuente: Costo total de estacionamiento durante el tratamiento en centros de cáncer del NCI: cáncer de cabeza y cuello = 655 $ · https://www.cancerhealth.com/article/cost-parking-cancer-centers-can-contribute-financial-toxicity
+# Fuente: Costo total de estacionamiento durante el tratamiento: cáncer de mama = 800 $ · https://www.cancerhealth.com/article/cost-parking-cancer-centers-can-contribute-financial-toxicity
+# Fuente: Costo total de estacionamiento durante el tratamiento: leucemia mieloide aguda = 1680 $ · https://www.cancerhealth.com/article/cost-parking-cancer-centers-can-contribute-financial-toxicity
+# Fuente: Tarifa máxima de estacionamiento por día en centros de cáncer que cobran (rango $5 a $10 por día) = 10 $ · https://www.cancerhealth.com/article/cost-parking-cancer-centers-can-contribute-financial-toxicity
+# Fuente: Pacientes en ensayos clínicos de cáncer gastaron al menos esta cantidad al mes en gastos no médicos (viaje, estacionamiento, hospedaje, comida) = 600 $ · https://dx.doi.org/10.1002/onco.13767
+# Fuente: La radiación se da normalmente 5 días a la semana durante 6 a 7 semanas (se usa el mínimo, 6 semanas) = 6 semanas · https://uihc.org/educational-resources/radiation-therapy-what-expect
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+¿Quién paga la *gasolina* de ir al hospital
+[30|treinta] veces? Ningún *seguro médico*.
+Pero hay una frase para la *recepción*
+que te puede bajar ese gasto.
+Al final te digo la *frase exacta*.
+Se llama el *costo oculto*.
+Digamos que te toca *radiación*.
+Son cinco días a la *semana*,
+durante [6|seis] *semanas* seguidas.
+Son [30|treinta] viajes al *hospital*.
+Cada viaje, ida y vuelta, son [40|cuarenta] *millas*.
+Entre gasolina y *estacionamiento*,
+pagas casi [$500|quinientos dólares] de tu *bolsillo*.
+Y eso, sin contar lo que *no cobras*.
+Pero aquí viene lo que nadie te dice:
+En Estados Unidos, el *IRS* casi no ayuda.
+Solo deduces el viaje si tus *gastos médicos*
+pasan del [7.5%|siete punto cinco por ciento] de tu *ingreso*.
+Ahora sí, la *frase exacta* para la recepción:
+«Voy a venir [30|treinta] veces.
+¿Tienen *pase* o tarifa reducida de estacionamiento?»
+Y pregunta por programas de *transporte*.
+Guarda tus *recibos* y anota las millas.
+Y el seguro médico le paga *al hospital*.
+Para eso existe el [IUL|a yu el],
+un *seguro de vida indexado*.
+Algunos traen *beneficios en vida*.
+Si te da una enfermedad *crónica, crítica o terminal*,
+y calificas, ese dinero te llega *a ti*.
+No al hospital. Tú decides en qué *usarlo*.
+Depende de que tu póliza lo *incluya*.
+Es tuyo y crece *hasta un* [10%|diez por ciento] al año.
+Tiene *piso cero*: si el mercado cae,
+no pierde por esa caída.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien va seguido al *hospital*.

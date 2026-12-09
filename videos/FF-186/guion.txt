@@ -1,0 +1,48 @@
+# FF-186 · Finanzas Familiares · EST-01 · Cáncer con seguro: tu parte de la cuenta
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Aumento del gasto de bolsillo por mes en los 6 meses después del diagnóstico de cáncer de mama, colon o pulmón, personas menores de 65 con seguro privado (46,158 personas) = 592.53 $ · https://www.ncbi.nlm.nih.gov/pmc/articles/PMC12281234/
+# Fuente: Gasto de bolsillo promedio mínimo en el primer año de cáncer de mama, pulmón o colon con seguro del empleador (excluye primas) = 3600 $ · https://www.tandfonline.com/doi/full/10.1080/13696998.2023.2254649
+# Fuente: Gasto de bolsillo promedio máximo en el primer año de cáncer de mama, pulmón o colon con seguro del empleador (excluye primas) = 5500 $ · https://www.tandfonline.com/doi/full/10.1080/13696998.2023.2254649
+# Fuente: Gasto de bolsillo en 2016 para pacientes con cáncer de mama, colon o pulmón con seguro privado (más de esa cifra, según la American Cancer Society) = 6000 $ · https://pressroom.cancer.org/OutofPocketCosts
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Con *seguro médico*, te dicen *cáncer*,
+y aun así pagas miles de *tu bolsillo*.
+Al final te digo las *dos preguntas*
+que le debes hacer a tu *seguro*.
+Se llama el *gasto de bolsillo*.
+Tener seguro no es *no pagar*.
+Te toca el *deducible*,
+los *copagos* y el *coseguro*.
+En un estudio de *miles de personas*
+con *seguro privado*,
+el gasto subió unos [$593|quinientos noventa y tres]
+cada *mes* después del diagnóstico.
+Son cerca de [$3,555|tres mil quinientos cincuenta y cinco]
+en solo [6|seis] *meses*.
+Pero aquí viene lo que *nadie* te dice.
+En el *primer año*, otros estudios hablan
+de entre [$3,600|tres mil seiscientos] y [$5,500|cinco mil quinientos].
+Y el seguro médico no te paga
+el *sueldo* que dejas de ganar.
+Ahí se va la *renta* de octubre.
+Ahora sí, las *dos preguntas*:
+Primera: ¿cuál es mi *deducible*?
+Segunda: ¿hasta cuánto pago *yo* en un año?
+Con eso, aparta un *colchón* para tu parte.
+Pregunta también por un [IUL|a yu el],
+un *seguro de vida indexado*.
+Si te diagnostican una enfermedad *crítica*,
+*crónica* o *terminal*,
+puedes usar parte del beneficio *en vida*.
+La póliza define qué *enfermedades* cubre.
+Ese dinero es *tuyo*, te llega a ti.
+Y puede crecer *hasta un* [10%|diez por ciento] al año,
+con *piso cero*, no pierde si el mercado cae.
+Comenta la palabra [IUL|a yu el]
+y te mando el *link*.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien dice tengo *seguro*.

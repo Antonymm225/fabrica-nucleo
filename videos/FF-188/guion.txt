@@ -1,0 +1,49 @@
+# FF-188 · Finanzas Familiares · EST-01 · La beca que se acaba
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Costo promedio de un año en universidad pública de 4 años (estudiante del mismo estado), con matrícula, cuarto y comida, 2024-25 = 24920 $ · https://research.collegeboard.org/media/pdf/Trends-in-College-Pricing-and-Student-Aid-2024-ADA.pdf
+# Fuente: Costo promedio de un año en universidad privada sin fines de lucro de 4 años, con matrícula, cuarto y comida, 2024-25 = 58600 $ · https://research.collegeboard.org/media/pdf/Trends-in-College-Pricing-and-Student-Aid-2024-ADA.pdf
+# Fuente: Solo la matrícula y cuotas de un año en universidad pública de 4 años (estudiante del mismo estado), 2024-25 = 11610 $ · https://research.collegeboard.org/media/pdf/Trends-in-College-Pricing-and-Student-Aid-2024-ADA.pdf
+# Fuente: Edad a la que se corta el cheque de sobreviviente del Seguro Social para un hijo (19 si sigue en la high school de tiempo completo; no sigue durante la universidad) = 18 años · https://www.thrivent.com/insights/social-security/social-security-benefits-for-the-child-of-a-deceased-parent
+# Fuente: Beneficio mensual promedio que el Seguro Social paga a un hijo sobreviviente (agosto 2025) = 1138 $ · https://www.thrivent.com/insights/social-security/social-security-benefits-for-the-child-of-a-deceased-parent
+# Fuente: Porcentaje máximo del beneficio del padre fallecido que puede recibir un hijo = 75 % · https://www.thrivent.com/insights/social-security/social-security-benefits-for-the-child-of-a-deceased-parent
+# Fuente: Un préstamo federal Parent PLUS se cancela si muere el padre que lo firmó solo, pero si lo firmaron los dos padres, el que queda lo sigue pagando. Los préstamos privados pueden pasar al cosignatario. = 1 regla · https://blog.massmutual.com/planning/what-happens-to-student-loans-if-you-die
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+La universidad de tu hijo cuesta *decenas de miles*.
+¿Quién la paga si *tú no estás*?
+El *Seguro Social* sí le paga a tu hijo,
+pero ese cheque se corta *antes* de la universidad.
+Al final te digo el *papel*
+que decide a quién le llega el dinero.
+Se llama el *cheque cortado*.
+En Estados Unidos, tu hijo cobra hasta los [18|dieciocho],
+o [19|diecinueve] si sigue en la *high school*.
+Después empieza la universidad, y el cheque *se acaba*.
+Y aquí viene lo que *nadie* te dice:
+un año en universidad *pública* cuesta
+en promedio [$24,920|veinticuatro mil novecientos veinte], con *cuarto y comida*.
+Son cuatro años: casi [$100,000|cien mil dólares].
+Es un promedio, y las *becas* lo pueden bajar.
+Pero el cheque del Seguro Social ya *no llega*.
+Entonces la familia paga con *un solo ingreso*,
+tu pareja haciendo *doble turno*,
+y tu hijo pidiendo *préstamos*.
+Ahora sí, el *papel* del que te hablé:
+el *beneficiario*, el nombre que escribes
+en tu *seguro de vida*.
+Con un [IUL|a yu el], un *seguro de vida indexado*,
+ese dinero le llega a tu familia en *semanas*,
+sin pasar por la *corte*,
+y no se corta a los [18|dieciocho].
+Es tuyo, crece *hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde* por esa caída.
+Tiene *piso cero*.
+Hoy cuenta cuántos años le faltan a tu hijo
+para los [18|dieciocho], y suma *la universidad*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien tiene hijos *por graduarse*.

@@ -1,0 +1,127 @@
+{
+ "titulo": "La beca que se acaba cuando empieza la universidad",
+ "angulo": "Si faltas, el Seguro Social sí le paga a tu hijo, pero ese cheque se corta a los 18 (19 si sigue en la high school), justo cuando empieza la universidad. Ahí la cuenta sube a $24,920 al año o más y no queda ningún apoyo del gobierno.",
+ "explicacion": "Mucha gente cree que si el papá falta, el Seguro Social le paga los estudios al hijo. No es así. El cheque para hijos solo llega hasta los 18, o hasta los 19 si todavía está en la high school. Eso es antes de la universidad, no durante. Un año en una universidad pública estatal cuesta en promedio $24,920 con cuarto y comida. En una privada son $58,600. Si el papá no dejó nada aparte, la familia paga esos años con un solo ingreso o con deuda.",
+ "datos": [
+  {
+   "dato": "Costo promedio de un año en universidad pública de 4 años (estudiante del mismo estado), con matrícula, cuarto y comida, 2024-25",
+   "valor": 24920,
+   "unidad": "$",
+   "fuente": "https://research.collegeboard.org/media/pdf/Trends-in-College-Pricing-and-Student-Aid-2024-ADA.pdf"
+  },
+  {
+   "dato": "Costo promedio de un año en universidad privada sin fines de lucro de 4 años, con matrícula, cuarto y comida, 2024-25",
+   "valor": 58600,
+   "unidad": "$",
+   "fuente": "https://research.collegeboard.org/media/pdf/Trends-in-College-Pricing-and-Student-Aid-2024-ADA.pdf"
+  },
+  {
+   "dato": "Solo la matrícula y cuotas de un año en universidad pública de 4 años (estudiante del mismo estado), 2024-25",
+   "valor": 11610,
+   "unidad": "$",
+   "fuente": "https://research.collegeboard.org/media/pdf/Trends-in-College-Pricing-and-Student-Aid-2024-ADA.pdf"
+  },
+  {
+   "dato": "Edad a la que se corta el cheque de sobreviviente del Seguro Social para un hijo (19 si sigue en la high school de tiempo completo; no sigue durante la universidad)",
+   "valor": 18,
+   "unidad": "años",
+   "fuente": "https://www.thrivent.com/insights/social-security/social-security-benefits-for-the-child-of-a-deceased-parent"
+  },
+  {
+   "dato": "Beneficio mensual promedio que el Seguro Social paga a un hijo sobreviviente (agosto 2025)",
+   "valor": 1138,
+   "unidad": "$",
+   "fuente": "https://www.thrivent.com/insights/social-security/social-security-benefits-for-the-child-of-a-deceased-parent"
+  },
+  {
+   "dato": "Porcentaje máximo del beneficio del padre fallecido que puede recibir un hijo",
+   "valor": 75,
+   "unidad": "%",
+   "fuente": "https://www.thrivent.com/insights/social-security/social-security-benefits-for-the-child-of-a-deceased-parent"
+  },
+  {
+   "dato": "Un préstamo federal Parent PLUS se cancela si muere el padre que lo firmó solo, pero si lo firmaron los dos padres, el que queda lo sigue pagando. Los préstamos privados pueden pasar al cosignatario.",
+   "valor": 1,
+   "unidad": "regla",
+   "fuente": "https://blog.massmutual.com/planning/what-happens-to-student-loans-if-you-die"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "4 años de universidad pública estatal (cuarto y comida incluidos)",
+   "expresion": "24920*4",
+   "resultado": 99680
+  },
+  {
+   "descripcion": "4 años de universidad privada sin fines de lucro (cuarto y comida incluidos)",
+   "expresion": "58600*4",
+   "resultado": 234400
+  },
+  {
+   "descripcion": "Diferencia entre 4 años de privada y de pública",
+   "expresion": "58600*4-24920*4",
+   "resultado": 134720
+  },
+  {
+   "descripcion": "Cheque anual promedio de sobreviviente a un hijo (mientras es menor)",
+   "expresion": "1138*12",
+   "resultado": 13656
+  },
+  {
+   "descripcion": "Lo que cubriría ese cheque de un año de pública, si siguiera durante la universidad (que no sigue), en %",
+   "expresion": "round(1138*12/24920*100,2)",
+   "resultado": 54.8
+  },
+  {
+   "descripcion": "Cheque que recibe el hijo durante los 4 años de universidad pública",
+   "expresion": "0*12*4",
+   "resultado": 0
+  },
+  {
+   "descripcion": "Lo que falta en 4 años de pública, sin ningún cheque del Seguro Social",
+   "expresion": "24920*4-0",
+   "resultado": 99680
+  },
+  {
+   "descripcion": "Ejemplo: hijo de 14 años, cheques hasta los 18 (48 meses) al promedio",
+   "expresion": "1138*48",
+   "resultado": 54624
+  }
+ ],
+ "consejo": "Haz la cuenta tú: a tu hijo le faltan X años para los 18, y la universidad cuesta unos $25,000 al año como mínimo. Separa esa cifra como una meta aparte de la renta y la troca. Un seguro de vida con beneficiario nombrado (el IUL) le deja a tu familia un dinero que llega en semanas, sin pasar por la corte, y no se corta a los 18. Pregunta cuánto cuesta cubrir la renta, el pago de la casa y los años de universidad de tus hijos, y compara. Si ya tienes un seguro del trabajo, revisa de cuánto es y qué pasa si cambias de patrón.",
+ "que_no_decir": [
+  "No decir que el Seguro Social paga la universidad de tus hijos si faltas: el cheque se corta a los 18 o 19.",
+  "No prometer que con el IUL la universidad queda pagada ni que cubre cualquier costo.",
+  "No presentar $24,920 o $58,600 como precio final: son promedios publicados, y la ayuda financiera y las becas los bajan.",
+  "No decir que las deudas de la universidad se heredan a los hijos ni asustar con que la familia pierde la casa.",
+  "No hablar del IUL como cuenta para ahorrar para la universidad ni dar proyecciones de cuánto se junta.",
+  "No dar el cheque de $1,138 como cantidad segura: es un promedio, y depende de lo que trabajó el padre."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "La universidad de tu hijo cuesta decenas de miles. ¿Quién la paga si no estás?",
+ "gancho_pedido": "La universidad de tu hijo cuesta decenas de miles. ¿Quién la paga si no estás?",
+ "ganchos_recientes": [
+  "La diálisis son tres días a la semana, / conectado a una máquina. ¿Qué trabajo aguanta eso? / Y no puedes cambiar el día / cuando hay una obra grande.",
+  "El plan de trabajar hasta que el cuerpo aguante / tiene un problema: el cuerpo avisa antes. / Hay una cuenta que no depende de tu espalda. / Al final te digo el número exacto",
+  "Un terreno en el cementerio / puede costar más que el funeral. / En Estados Unidos, casi nadie lo sabe. / Al final te digo los cuatro renglones",
+  "El cáncer más caro no es el del hospital. / Es el de quien deja de cobrar. / Y ningún seguro médico te devuelve eso. / Al final te digo las tres preguntas",
+  "En Estados Unidos, casi la mitad de los jubilados / dejó de trabajar antes de lo planeado. / Y la razón más común es la salud. / Al final te digo la edad exacta",
+  "Te dijeron que cremar es barato. / Con velorio, son $6,280. / La ley te deja pedir un papel, / y casi nadie lo pide.",
+  "Con seguro médico, te dicen cáncer, / y aun así pagas miles de tu bolsillo. / Al final te digo las dos preguntas / que le debes hacer a tu seguro.",
+  "Tu plan de regresarte a tu país / también tiene pago mensual: comida, luz y doctor. / Hay una cuenta que nadie hace antes de irse. / Al final te digo cuántos años te alcanza."
+ ]
+}

@@ -1,0 +1,95 @@
+{
+ "titulo": "El regreso también tiene pago mensual",
+ "angulo": "Te vas a tu país a «vivir tranquilo», pero comer, la luz y el doctor se pagan cada mes, y el Seguro Social y Medicare no funcionan igual allá.",
+ "explicacion": "Mucha gente piensa en el regreso como una meta: la casa, el terreno, el pueblo. Pero allá también hay gastos todos los meses y alguien tiene que ponerlos. El Seguro Social puede seguir llegando si calificas y si tu país está en la lista de pagos. Sin embargo, no sale igual para todos. Medicare normalmente no cubre la atención médica fuera de Estados Unidos. Por eso el regreso necesita un ahorro propio que produzca dinero cada mes, y entre más temprano empiezas, menos te cuesta cada mes.",
+ "datos": [
+  {
+   "dato": "Meses fuera de EE. UU. después de los cuales, en general, se suspenden los pagos del Seguro Social a un residente permanente (green card), salvo que cumpla una excepción",
+   "valor": 6,
+   "unidad": "meses",
+   "fuente": "https://www.taxesforexpats.com/articles/retirement/social-security-benefits-as-an-american-living-abroad-everything-you-need-to-know.html"
+  },
+  {
+   "dato": "Porcentaje máximo del cheque del Seguro Social que puede pagar impuestos federales de EE. UU., aunque vivas fuera",
+   "valor": 85,
+   "unidad": "%",
+   "fuente": "https://www.taxesforexpats.com/articles/retirement/social-security-benefits-as-an-american-living-abroad-everything-you-need-to-know.html"
+  },
+  {
+   "dato": "Medicare, en general, no cubre la atención médica fuera de Estados Unidos, y el SSA restringe o bloquea pagos a ciertos países (hay que verificar el país en ssa.gov)",
+   "valor": 0,
+   "unidad": "cobertura de Medicare fuera de EE. UU.",
+   "fuente": "https://www.taxesforexpats.com/articles/retirement/social-security-benefits-as-an-american-living-abroad-everything-you-need-to-know.html"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Ejemplo: empiezas a los 35 y llegas a los 60. Aportas $250 al mes ($3,000 al año, al inicio de cada año) por 25 años, con el 10% anual (que es el máximo de un buen año, no una tasa fija). Dinero acumulado a los 60.",
+   "expresion": "round(3000*((1.1**25-1)/0.1)*1.1, 2)",
+   "resultado": 324545.3
+  },
+  {
+   "descripcion": "Total que tú pusiste en 25 años",
+   "expresion": "3000*25",
+   "resultado": 75000
+  },
+  {
+   "descripcion": "Parte que vino del interés compuesto, no de tu bolsillo",
+   "expresion": "round(3000*((1.1**25-1)/0.1)*1.1 - 75000, 2)",
+   "resultado": 249545.3
+  },
+  {
+   "descripcion": "Gasto mensual del ejemplo en tu país: $1,500 al mes, es decir $18,000 al año (cifra ilustrativa, no dato oficial)",
+   "expresion": "1500*12",
+   "resultado": 18000
+  },
+  {
+   "descripcion": "Años que alcanzaría ese dinero a $1,500 al mes, sin contar más crecimiento (cálculo simple, sin ajustar por inflación)",
+   "expresion": "round(3000*((1.1**25-1)/0.1)*1.1/(1500*12), 2)",
+   "resultado": 18.03
+  }
+ ],
+ "consejo": "Antes de comprar el terreno o el material, escribe cuánto dinero necesitas cada mes allá (comida, luz, doctor). Revisa en ssa.gov si tu país recibe pagos del Seguro Social y si tu estatus migratorio te deja cobrar fuera. Mientras tanto, empieza un ahorro mensual propio para el retiro, como un IUL, que crece hasta 10% al año con piso cero, y no dependas solo de una casa o del cheque del gobierno.",
+ "que_no_decir": [
+  "No decir que el IUL rinde 10% garantizado: 10% es el máximo de un buen año y un mal año vale 0%.",
+  "No prometer que el Seguro Social se pierde al irte: depende de tu estatus, tus créditos y el país.",
+  "No dar $324,545 como promesa: es una proyección al 10% cada año del ejemplo.",
+  "No presentarlo como cifra oficial: el gasto de $1,500 al mes es un ejemplo, no un dato de fuente.",
+  "No repetir el ángulo de que «la casa no te paga cada mes» ni el de «tus hijos no son tu plan»: aquí el foco es el gasto mensual allá.",
+  "No decir que Medicare nunca sirve fuera: decir «en general no cubre».",
+  "No decir que el dinero del IUL no tiene reglas: hay límites de retiro y costos de la póliza."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "El plan de \"me regreso a mi país\" también necesita dinero cada mes.",
+ "gancho_pedido": "El plan de \"me regreso a mi país\" también necesita dinero cada mes.",
+ "ganchos_recientes": [
+  "El que gana menos en tu casa / también necesita seguro. / Ese sueldo no es extra: / es el que cierra las cuentas.",
+  "La diálisis son tres días a la semana, / conectado a una máquina. ¿Qué trabajo aguanta eso? / Y no puedes cambiar el día / cuando hay una obra grande.",
+  "El plan de trabajar hasta que el cuerpo aguante / tiene un problema: el cuerpo avisa antes. / Hay una cuenta que no depende de tu espalda. / Al final te digo el número exacto",
+  "Un terreno en el cementerio / puede costar más que el funeral. / En Estados Unidos, casi nadie lo sabe. / Al final te digo los cuatro renglones",
+  "El cáncer más caro no es el del hospital. / Es el de quien deja de cobrar. / Y ningún seguro médico te devuelve eso. / Al final te digo las tres preguntas",
+  "En Estados Unidos, casi la mitad de los jubilados / dejó de trabajar antes de lo planeado. / Y la razón más común es la salud. / Al final te digo la edad exacta",
+  "Te dijeron que cremar es barato. / Con velorio, son $6,280. / La ley te deja pedir un papel, / y casi nadie lo pide.",
+  "Con seguro médico, te dicen cáncer, / y aun así pagas miles de tu bolsillo. / Al final te digo las dos preguntas / que le debes hacer a tu seguro."
+ ]
+}

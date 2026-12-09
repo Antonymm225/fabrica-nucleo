@@ -1,0 +1,124 @@
+{
+ "titulo": "La cremación tampoco es gratis",
+ "angulo": "Mucha gente cree que cremar es la opción barata y sin gastos, pero con velorio y servicio la mediana nacional es $6,280, y la misma cremación sin ceremonia ronda $2,645: lo que cobran no es el fuego, es todo lo que le agregan.",
+ "explicacion": "La cremación sí suele costar menos que un entierro, pero no es gratis ni es un solo precio. La mediana nacional de un funeral con velorio y cremación fue de $6,280 en 2023. La cremación directa, sin velorio ni ceremonia, tiene una mediana cercana a $2,645 y un rango típico de $1,000 a $3,500. La diferencia está en los extras: preparación del cuerpo, sala, servicio, urna y papeles. La ley federal (Regla Funeraria de la FTC) te da derechos: puedes pedir la lista de precios, usar un contenedor sencillo y traer tu propia urna sin que te cobren por eso. La mayoría de las familias elige cremación (63.4% en 2025), pero casi nadie deja el dinero listo para pagarla. Ahí entra el seguro de vida: llega a la familia en efectivo y ella decide cómo usarlo.",
+ "datos": [
+  {
+   "dato": "Mediana nacional de un funeral con velorio y cremación (NFDA 2023)",
+   "valor": 6280,
+   "unidad": "$",
+   "fuente": "https://www.kiplinger.com/retirement/estate-planning/the-cost-of-dying-burial-and-cremation-prices-by-state"
+  },
+  {
+   "dato": "Mediana de cremación directa cuando la familia trae el contenedor (NFDA 2023, citada por fuente secundaria)",
+   "valor": 2645,
+   "unidad": "$",
+   "fuente": "https://vendbuddy.io/blog/crematory-business-startup-costs-and-margins"
+  },
+  {
+   "dato": "Mediana de cremación directa cuando la funeraria pone el contenedor (NFDA 2023, citada por fuente secundaria)",
+   "valor": 2750,
+   "unidad": "$",
+   "fuente": "https://vendbuddy.io/blog/crematory-business-startup-costs-and-margins"
+  },
+  {
+   "dato": "Extremo bajo del rango típico nacional de cremación directa",
+   "valor": 1000,
+   "unidad": "$",
+   "fuente": "https://www.kiplinger.com/retirement/estate-planning/the-cost-of-dying-burial-and-cremation-prices-by-state"
+  },
+  {
+   "dato": "Extremo alto del rango típico nacional de cremación directa",
+   "valor": 3500,
+   "unidad": "$",
+   "fuente": "https://www.kiplinger.com/retirement/estate-planning/the-cost-of-dying-burial-and-cremation-prices-by-state"
+  },
+  {
+   "dato": "Porcentaje de cremación en Estados Unidos (reporte NFDA 2025)",
+   "valor": 63.4,
+   "unidad": "%",
+   "fuente": "https://www.kiplinger.com/retirement/estate-planning/the-cost-of-dying-burial-and-cremation-prices-by-state"
+  },
+  {
+   "dato": "Mediana de una urna básica (NFDA)",
+   "valor": 295,
+   "unidad": "$",
+   "fuente": "https://blog.partingstone.com/how-much-does-cremation-cost/"
+  },
+  {
+   "dato": "Mediana de un contenedor alternativo para cremación (NFDA)",
+   "valor": 160,
+   "unidad": "$",
+   "fuente": "https://blog.partingstone.com/how-much-does-cremation-cost/"
+  },
+  {
+   "dato": "Derecho FTC: no pueden obligarte a comprar la urna a la funeraria; puedes traer la tuya",
+   "valor": 1,
+   "unidad": "regla",
+   "fuente": "https://www.funerals.org/your-rights/ftc-funeral-rule/your-funeral-rights/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Diferencia entre cremación con velorio/servicio y cremación directa (mediana)",
+   "expresion": "6280-2645",
+   "resultado": 3635
+  },
+  {
+   "descripcion": "Cuántas veces cuesta más la cremación con servicio que la directa",
+   "expresion": "round(6280/2645,2)",
+   "resultado": 2.37
+  },
+  {
+   "descripcion": "Rango entre el extremo alto y bajo de la cremación directa",
+   "expresion": "3500-1000",
+   "resultado": 2500
+  },
+  {
+   "descripcion": "Diferencia por dejar que la funeraria ponga el contenedor (directa)",
+   "expresion": "2750-2645",
+   "resultado": 105
+  },
+  {
+   "descripcion": "Cuánto cuesta la cremación con servicio si el seguro deja $10,000: lo que sobra para la familia",
+   "expresion": "10000-6280",
+   "resultado": 3720
+  }
+ ],
+ "consejo": "Pide por escrito la lista general de precios de la funeraria (tienes derecho) y compara al menos tres. Usa el seguro de vida con beneficiario nombrado para que tu familia reciba dinero en efectivo y no tenga que juntar la cuenta en pocos días. Un IUL, con su piso cero y crecimiento de hasta 10% al año en años buenos, cubre la cremación y deja el resto para la casa.",
+ "que_no_decir": [
+  "No digas que la cremación es gratis ni que siempre es barata.",
+  "No digas que $2,645 es el precio fijo: es una mediana y varía por estado y funeraria (el dato de $2,645 viene de una fuente secundaria que cita NFDA 2023).",
+  "No uses los $8,300 del entierro ni el costo del terreno como cifra central: ya salieron en otros videos.",
+  "No prometas que el IUL pague todo ni que sea la única solución.",
+  "No des consejo legal sobre qué hacer con las cenizas; las reglas cambian por estado.",
+  "No calcules ni muestres proyecciones de lo que se junta en el IUL."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "La cremación tampoco es gratis: también son miles de dólares.",
+ "gancho_pedido": "La cremación tampoco es gratis: también son miles de dólares.",
+ "ganchos_recientes": [
+  "Te operan la espalda y el doctor dice: / 6 meses sin cargar. Haz la cuenta. / La operación la paga el seguro médico. / Al final te digo la pregunta exacta",
+  "Nadie contrata a un rufero de sesenta y cinco. / Y tu retiro es a los sesenta y siete. / Al final te digo la edad que sí cuenta, / y cuánto apartar al mes para llegar.",
+  "El que gana menos en tu casa / también necesita seguro. / Ese sueldo no es extra: / es el que cierra las cuentas.",
+  "La diálisis son tres días a la semana, / conectado a una máquina. ¿Qué trabajo aguanta eso? / Y no puedes cambiar el día / cuando hay una obra grande.",
+  "El plan de trabajar hasta que el cuerpo aguante / tiene un problema: el cuerpo avisa antes. / Hay una cuenta que no depende de tu espalda. / Al final te digo el número exacto",
+  "Un terreno en el cementerio / puede costar más que el funeral. / En Estados Unidos, casi nadie lo sabe. / Al final te digo los cuatro renglones",
+  "El cáncer más caro no es el del hospital. / Es el de quien deja de cobrar. / Y ningún seguro médico te devuelve eso. / Al final te digo las tres preguntas",
+  "En Estados Unidos, casi la mitad de los jubilados / dejó de trabajar antes de lo planeado. / Y la razón más común es la salud. / Al final te digo la edad exacta"
+ ]
+}

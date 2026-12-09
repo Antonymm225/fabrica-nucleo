@@ -1,0 +1,648 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: empiezas temprano y aportas cada mes durante 25 años, con crecimiento de hasta 10% anual (el máximo de un buen año, no una tasa fija); el gasto de $18,000 al año allá es ilustrativo. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 1,
+  "fondo": "rayas",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu plan",
+   "contador": "el regreso |a tu país",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 92,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       1,
+       "pago"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 72,
+     "y": 55,
+     "tam": 34,
+     "etiqueta": "TU PAÍS",
+     "en": [
+      0,
+      "país"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Cuántos años me alcanza?",
+     "piensa": true,
+     "cola": -1,
+     "x": 28,
+     "y": 22,
+     "en": [
+      3,
+      "años"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    4
+   ],
+   "capitulo": "el nombre",
+   "filas": [
+    "PAGO",
+    "MENSUAL"
+   ],
+   "en": [
+    4,
+    "mensual"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    5
+   ],
+   "capitulo": "gastos",
+   "contador": "gastos |cada mes",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 93,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "sombrero",
+     "ropa": 1,
+     "en": [
+      5
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "tienda",
+     "x": 22,
+     "y": 35,
+     "tam": 28,
+     "etiqueta": "COMIDA",
+     "en": [
+      5,
+      "come"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "LA LUZ",
+     "color": "principal",
+     "x": 50,
+     "y": 35,
+     "en": [
+      6,
+      "luz"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 78,
+     "y": 35,
+     "tam": 28,
+     "etiqueta": "EL DOCTOR",
+     "en": [
+      6,
+      "doctor"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "gasto |$18,000 al año",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "cifra",
+     "contar": true,
+     "valor": 18000,
+     "prefijo": "$",
+     "etiqueta": "al año allá",
+     "x": 50,
+     "y": 30,
+     "tam": 11,
+     "color": "principal",
+     "en": [
+      7,
+      "Digamos"
+     ],
+     "hasta": [
+      7,
+      "18,000"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "VIVIR TRANQUILO",
+     "color": "tinta",
+     "x": 50,
+     "y": 72,
+     "en": [
+      8,
+      "tranquilo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "lo que no dicen",
+   "contador": "Medicare |no cubre",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 92,
+     "tam": 34,
+     "cara": "sorprendido",
+     "gorro": "casco",
+     "ropa": 3,
+     "en": [
+      9
+     ]
+    },
+    {
+     "id": "h",
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 72,
+     "y": 50,
+     "tam": 36,
+     "etiqueta": "MEDICARE",
+     "en": [
+      10,
+      "Medicare"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "h",
+     "en": [
+      10,
+      "cubre"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Y si me enfermo allá?",
+     "piensa": true,
+     "cola": -1,
+     "x": 26,
+     "y": 22,
+     "en": [
+      10,
+      "fuera"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    11
+   ],
+   "capitulo": "seguro social",
+   "contador": "Seguro Social |depende",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 42,
+     "tam": 32,
+     "etiqueta": "SEGURO SOCIAL",
+     "en": [
+      11,
+      "Seguro"
+     ]
+    },
+    {
+     "id": "k",
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 28,
+     "y": 42,
+     "tam": 32,
+     "etiqueta": "SEIS MESES",
+     "en": [
+      12,
+      "meses"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "k",
+     "a": "c",
+     "en": [
+      13,
+      "suspenden"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "PUEDE PAUSAR",
+     "color": "rojo",
+     "x": 72,
+     "y": 44,
+     "en": [
+      13,
+      "suspenden"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    14
+   ],
+   "capitulo": "qué hacer",
+   "contador": [
+    {
+     "en": [
+      14
+     ],
+     "texto": "paso |1 de 2"
+    },
+    {
+     "en": [
+      16
+     ],
+     "texto": "paso |2 de 2"
+    }
+   ],
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 10,
+     "en": [
+      14
+     ],
+     "items": [
+      {
+       "texto": "Cuánto necesitas cada mes allá",
+       "en": [
+        15,
+        "necesitas"
+       ]
+      },
+      {
+       "texto": "Si tu país recibe Seguro Social",
+       "en": [
+        16,
+        "país"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 26,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "en": [
+      14,
+      "Antes"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    17
+   ],
+   "capitulo": "tu ahorro",
+   "contador": "tu retiro |con ahorro",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 24,
+     "y": 92,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 2,
+     "etiqueta": "TÚ",
+     "en": [
+      17
+     ]
+    },
+    {
+     "id": "a",
+     "que": "objeto",
+     "objeto": "alcancia",
+     "x": 72,
+     "y": 36,
+     "tam": 30,
+     "etiqueta": "TU AHORRO",
+     "en": [
+      17,
+      "ahorro"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "yo",
+     "a": "a",
+     "en": [
+      17,
+      "ahorro"
+     ],
+     "hasta": [
+      19,
+      "indexado"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "color": "principal",
+     "tam": 8,
+     "x": 72,
+     "y": 72,
+     "en": [
+      18,
+      "IUL"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "cómo crece",
+   "contador": "crece |hasta 10%",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "cifra",
+     "texto": "10%",
+     "etiqueta": "hasta, al año",
+     "x": 50,
+     "y": 18,
+     "tam": 10,
+     "color": "verde",
+     "en": [
+      20,
+      "10%"
+     ]
+    },
+    {
+     "que": "grafica",
+     "inicio": 1,
+     "final": 10,
+     "barras": 10,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "piso cero",
+     "x": 50,
+     "y": 90,
+     "en": [
+      20
+     ],
+     "hasta": [
+      22,
+      "cero"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    23
+   ],
+   "capitulo": "tu aporte",
+   "contador": "tú pones |$75,000",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 94,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "ropa": 4,
+     "etiqueta": "TÚ",
+     "en": [
+      23
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "$75,000",
+     "etiqueta": "lo que tú pones",
+     "x": 66,
+     "y": 50,
+     "tam": 10,
+     "color": "principal",
+     "en": [
+      24,
+      "75,000"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    25
+   ],
+   "capitulo": "el número",
+   "contador": "podrías llegar |$324,000",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "+$324,000",
+    "etiqueta": "para tu retiro",
+    "en": [
+     25,
+     "324,000"
+    ]
+   },
+   "cae": {
+    "objeto": "alcancia",
+    "letrero": "RETIRO",
+    "en": [
+     25,
+     "llegar"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    26
+   ],
+   "capitulo": "te alcanza",
+   "contador": "te alcanza |casi 18 años",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 92,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "sombrero",
+     "ropa": 1,
+     "etiqueta": "TÚ",
+     "en": [
+      26
+     ]
+    },
+    {
+     "que": "cifra",
+     "contar": true,
+     "valor": 18,
+     "etiqueta": "años de gasto",
+     "x": 68,
+     "y": 55,
+     "tam": 13,
+     "color": "verde",
+     "en": [
+      27,
+      "casi"
+     ],
+     "hasta": [
+      27,
+      "años"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Y si empiezo hoy?",
+     "piensa": true,
+     "cola": -1,
+     "x": 24,
+     "y": 22,
+     "en": [
+      29,
+      "temprano"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "tu paso",
+   "contador": "tu familia |primero",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí está tu link",
+     "x": 28,
+     "y": 48,
+     "en": [
+      30
+     ]
+    },
+    {
+     "id": "tl",
+     "que": "texto",
+     "texto": "EL LINK",
+     "color": "principal",
+     "x": 72,
+     "y": 28,
+     "en": [
+      31,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "tl",
+     "a": "cel",
+     "en": [
+      31,
+      "link"
+     ]
+    },
+    {
+     "id": "f",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 68,
+     "tam": 30,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      33,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    34
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    34,
+    "Sígueme"
+   ],
+   "compartir": [
+    35,
+    "compártelo"
+   ]
+  }
+ ]
+}

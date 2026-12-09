@@ -1,0 +1,141 @@
+{
+ "titulo": "La gasolina del hospital",
+ "angulo": "Tu seguro médico paga el tratamiento, pero no el viaje: la gasolina y el estacionamiento de ir al hospital cada día los pagas tú, de tu bolsillo.",
+ "explicacion": "Algunos tratamientos no son una sola cita. La radiación, por ejemplo, se da por lo general cinco días a la semana durante seis o siete semanas. Cada día es un viaje de ida y vuelta y un estacionamiento. Un estudio en JAMA Oncology dice que los gastos de viaje casi nunca los reembolsa el seguro. En centros de cáncer de EE.UU. que cobran estacionamiento, el total durante el tratamiento fue de $655 a $1,680 según el tipo de cáncer. Y la ayuda del IRS es muy chica, porque solo deduces estos gastos si todos tus gastos médicos pasan del 7.5% de tu ingreso. Un beneficio en vida del seguro de vida (si tu póliza lo incluye y calificas por una enfermedad crónica, crítica o terminal) te llega a ti, no al hospital, y de ahí puedes cubrir estos gastos que nadie más paga.",
+ "datos": [
+  {
+   "dato": "Tarifa del IRS 2025 para millas por razones médicas (centavos por milla, expresada en dólares)",
+   "valor": 0.21,
+   "unidad": "$",
+   "fuente": "https://www.everlance.com/blog/medical-mileage-rate"
+  },
+  {
+   "dato": "Solo puedes deducir gastos médicos (incluido el viaje) si pasan de este porcentaje de tu ingreso bruto ajustado (AGI)",
+   "valor": 7.5,
+   "unidad": "%",
+   "fuente": "https://www.everlance.com/blog/medical-mileage-rate"
+  },
+  {
+   "dato": "Estacionamiento y peajes se pueden sumar a los gastos médicos deducibles (IRS Pub. 502), pero solo cuentan después del umbral del 7.5% del AGI",
+   "valor": 7.5,
+   "unidad": "%",
+   "fuente": "https://www.irs.gov/pub/irs-prior/p502--2023.pdf"
+  },
+  {
+   "dato": "Costo total de estacionamiento durante el tratamiento en centros de cáncer del NCI: cáncer de cabeza y cuello",
+   "valor": 655,
+   "unidad": "$",
+   "fuente": "https://www.cancerhealth.com/article/cost-parking-cancer-centers-can-contribute-financial-toxicity"
+  },
+  {
+   "dato": "Costo total de estacionamiento durante el tratamiento: cáncer de mama",
+   "valor": 800,
+   "unidad": "$",
+   "fuente": "https://www.cancerhealth.com/article/cost-parking-cancer-centers-can-contribute-financial-toxicity"
+  },
+  {
+   "dato": "Costo total de estacionamiento durante el tratamiento: leucemia mieloide aguda",
+   "valor": 1680,
+   "unidad": "$",
+   "fuente": "https://www.cancerhealth.com/article/cost-parking-cancer-centers-can-contribute-financial-toxicity"
+  },
+  {
+   "dato": "Tarifa máxima de estacionamiento por día en centros de cáncer que cobran (rango $5 a $10 por día)",
+   "valor": 10,
+   "unidad": "$",
+   "fuente": "https://www.cancerhealth.com/article/cost-parking-cancer-centers-can-contribute-financial-toxicity"
+  },
+  {
+   "dato": "Pacientes en ensayos clínicos de cáncer gastaron al menos esta cantidad al mes en gastos no médicos (viaje, estacionamiento, hospedaje, comida)",
+   "valor": 600,
+   "unidad": "$",
+   "fuente": "https://dx.doi.org/10.1002/onco.13767"
+  },
+  {
+   "dato": "La radiación se da normalmente 5 días a la semana durante 6 a 7 semanas (se usa el mínimo, 6 semanas)",
+   "valor": 6,
+   "unidad": "semanas",
+   "fuente": "https://uihc.org/educational-resources/radiation-therapy-what-expect"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Visitas en 6 semanas de radiación, 5 días a la semana",
+   "expresion": "5*6",
+   "resultado": 30
+  },
+  {
+   "descripcion": "Millas de ida y vuelta por visita si el hospital queda a 20 millas (ejemplo)",
+   "expresion": "20*2",
+   "resultado": 40
+  },
+  {
+   "descripcion": "Millas totales del tratamiento (30 visitas x 40 millas)",
+   "expresion": "30*40",
+   "resultado": 1200
+  },
+  {
+   "descripcion": "Costo de gasolina y uso del carro a tarifa IRS de 21 centavos por milla (referencia, no es el precio exacto de la gasolina)",
+   "expresion": "round(1200*0.21, 2)",
+   "resultado": 252.0
+  },
+  {
+   "descripcion": "Estacionamiento: 30 visitas a $8 por día (dentro del rango de $5 a $10)",
+   "expresion": "30*8",
+   "resultado": 240
+  },
+  {
+   "descripcion": "Total de viaje y estacionamiento que no paga el seguro médico en este ejemplo",
+   "expresion": "round(1200*0.21 + 30*8, 2)",
+   "resultado": 492.0
+  },
+  {
+   "descripcion": "Umbral de deducción con ingreso (AGI) de $60,000: 7.5%",
+   "expresion": "round(60000*0.075, 2)",
+   "resultado": 4500.0
+  },
+  {
+   "descripcion": "Cuánto tendrían que pasar tus otros gastos médicos antes de que el viaje del ejemplo te ayude en impuestos (4,500 menos 492)",
+   "expresion": "round(60000*0.075 - 492, 2)",
+   "resultado": 4008.0
+  }
+ ],
+ "consejo": "Antes de que pase, haz la cuenta del viaje: millas de ida y vuelta por la cantidad de visitas, más el estacionamiento. Pregunta en el hospital por pases o tarifas reducidas de estacionamiento y por programas de transporte. Guarda recibos y anota las millas por si tus gastos médicos pasan del 7.5% de tu ingreso. Pregunta a tu agente si tu seguro de vida tiene beneficios en vida por enfermedad crónica, crítica o terminal. Ese dinero te llega a ti, no al hospital, y ahí puedes cubrir lo que el seguro médico no paga, como el viaje, el estacionamiento y los días sin cobrar.",
+ "que_no_decir": [
+  "Que el beneficio en vida del IUL paga gasolina o estacionamiento específicamente",
+  "Que todas las pólizas de IUL traen beneficios en vida: depende de la póliza, de la definición de la enfermedad y de que califiques",
+  "Que el IRS te devuelve estos gastos: solo se deducen si todos tus gastos médicos pasan del 7.5% del ingreso",
+  "Que todos los hospitales cobran estacionamiento o que $8 al día es la tarifa de todos: en ciudades caras puede pasar de $30",
+  "Que el ejemplo de 20 millas y 30 visitas es el caso de todos: es solo un ejemplo",
+  "Que 21 centavos por milla es lo que cuesta la gasolina exacta: es la tarifa de referencia del IRS",
+  "Prometer rendimientos, cifras de ahorro o proyecciones del IUL",
+  "Dar consejo médico o legal"
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "La gasolina y el estacionamiento del hospital no los paga ningún seguro médico.",
+ "gancho_pedido": "La gasolina y el estacionamiento del hospital no los paga ningún seguro médico.",
+ "ganchos_recientes": [
+  "El plan de trabajar hasta que el cuerpo aguante / tiene un problema: el cuerpo avisa antes. / Hay una cuenta que no depende de tu espalda. / Al final te digo el número exacto",
+  "Un terreno en el cementerio / puede costar más que el funeral. / En Estados Unidos, casi nadie lo sabe. / Al final te digo los cuatro renglones",
+  "El cáncer más caro no es el del hospital. / Es el de quien deja de cobrar. / Y ningún seguro médico te devuelve eso. / Al final te digo las tres preguntas",
+  "En Estados Unidos, casi la mitad de los jubilados / dejó de trabajar antes de lo planeado. / Y la razón más común es la salud. / Al final te digo la edad exacta",
+  "Te dijeron que cremar es barato. / Con velorio, son $6,280. / La ley te deja pedir un papel, / y casi nadie lo pide.",
+  "Con seguro médico, te dicen cáncer, / y aun así pagas miles de tu bolsillo. / Al final te digo las dos preguntas / que le debes hacer a tu seguro.",
+  "Tu plan de regresarte a tu país / también tiene pago mensual: comida, luz y doctor. / Hay una cuenta que nadie hace antes de irse. / Al final te digo cuántos años te alcanza.",
+  "La universidad de tu hijo cuesta decenas de miles. / ¿Quién la paga si tú no estás? / El Seguro Social sí le paga a tu hijo, / pero ese cheque se corta antes de la universidad."
+ ]
+}

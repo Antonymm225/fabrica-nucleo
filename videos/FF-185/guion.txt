@@ -1,0 +1,54 @@
+# FF-185 · Finanzas Familiares · EST-01 · La cremación tampoco es gratis
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Mediana nacional de un funeral con velorio y cremación (NFDA 2023) = 6280 $ · https://www.kiplinger.com/retirement/estate-planning/the-cost-of-dying-burial-and-cremation-prices-by-state
+# Fuente: Mediana de cremación directa cuando la familia trae el contenedor (NFDA 2023, citada por fuente secundaria) = 2645 $ · https://vendbuddy.io/blog/crematory-business-startup-costs-and-margins
+# Fuente: Mediana de cremación directa cuando la funeraria pone el contenedor (NFDA 2023, citada por fuente secundaria) = 2750 $ · https://vendbuddy.io/blog/crematory-business-startup-costs-and-margins
+# Fuente: Extremo bajo del rango típico nacional de cremación directa = 1000 $ · https://www.kiplinger.com/retirement/estate-planning/the-cost-of-dying-burial-and-cremation-prices-by-state
+# Fuente: Extremo alto del rango típico nacional de cremación directa = 3500 $ · https://www.kiplinger.com/retirement/estate-planning/the-cost-of-dying-burial-and-cremation-prices-by-state
+# Fuente: Porcentaje de cremación en Estados Unidos (reporte NFDA 2025) = 63.4 % · https://www.kiplinger.com/retirement/estate-planning/the-cost-of-dying-burial-and-cremation-prices-by-state
+# Fuente: Mediana de una urna básica (NFDA) = 295 $ · https://blog.partingstone.com/how-much-does-cremation-cost/
+# Fuente: Mediana de un contenedor alternativo para cremación (NFDA) = 160 $ · https://blog.partingstone.com/how-much-does-cremation-cost/
+# Fuente: Derecho FTC: no pueden obligarte a comprar la urna a la funeraria; puedes traer la tuya = 1 regla · https://www.funerals.org/your-rights/ftc-funeral-rule/your-funeral-rights/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Te dijeron que cremar es *barato*.
+Con velorio, son [$6,280|seis mil doscientos ochenta dólares].
+La ley te deja pedir un *papel*,
+y casi nadie lo pide.
+Al final te digo cuál es.
+Se llama el *cobro por extras*.
+Cremar sin velorio ni ceremonia
+cuesta cerca de [$2,645|dos mil seiscientos cuarenta y cinco].
+Con velorio y servicio, [$6,280|seis mil doscientos ochenta].
+Son [$3,635|tres mil seiscientos treinta y cinco] de *diferencia*.
+No te cobran el *fuego*.
+Te cobran lo que le *agregan*:
+la sala, la preparación, la *urna*, los papeles.
+Y aquí viene lo que *nadie* te dice.
+Una urna básica sale en unos [$295|doscientos noventa y cinco].
+Y la ley dice que puedes traer *la tuya*.
+Nadie te puede *obligar* a comprarla ahí.
+Ahora sí, el papel:
+la *lista general de precios*,
+por escrito, *antes* de decidir.
+Pídela en tres funerarias y *compara*.
+Pero hay otro problema.
+Más de [63%|sesenta y tres por ciento] de las familias en Estados Unidos
+elige *cremar*, y casi nadie deja el dinero listo.
+Si faltas, la cuenta le llega a *tu familia*.
+Y tienen pocos días para *pagarla*.
+Para eso sirve el [IUL|a yu el],
+un *seguro de vida indexado*.
+Si faltas, llega dinero *en efectivo* a tu familia.
+Y ella decide cómo *usarlo*.
+Es tuyo, y crece *hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde* por esa caída.
+Tiene *piso cero*.
+Así tu familia se despide, y no *se endeuda*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien cree que cremar es *gratis*.

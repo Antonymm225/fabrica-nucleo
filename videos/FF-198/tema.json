@@ -1,0 +1,103 @@
+{
+ "titulo": "La presión alta no avisa",
+ "angulo": "La presión alta casi no duele, así que la mayoría cree que no tiene problema, y solo 1 de cada 4 adultos con presión alta la tiene controlada.",
+ "explicacion": "Casi la mitad de los adultos en Estados Unidos tiene presión alta. Como no duele, mucha gente no la revisa ni se la trata. Según el CDC, solo 1 de cada 4 la tiene bajo control. La presión alta aumenta el riesgo de infarto y derrame, y un derrame puede dejarte meses sin trabajar con la casa gastando igual. Un seguro de vida indexado (IUL) con beneficios en vida permite usar parte del dinero si te diagnostican una enfermedad crítica, crónica o terminal y no puedes trabajar.",
+ "datos": [
+  {
+   "dato": "Adultos en EE. UU. con presión alta (porcentaje)",
+   "valor": 48.1,
+   "unidad": "%",
+   "fuente": "https://www.cdc.gov/high-blood-pressure/data-research/facts-stats/index.html"
+  },
+  {
+   "dato": "Adultos en EE. UU. con presión alta (millones)",
+   "valor": 119.9,
+   "unidad": "millones de personas",
+   "fuente": "https://www.cdc.gov/high-blood-pressure/data-research/facts-stats/index.html"
+  },
+  {
+   "dato": "Adultos con presión alta que la tienen bajo control",
+   "valor": 22.5,
+   "unidad": "%",
+   "fuente": "https://www.cdc.gov/high-blood-pressure/data-research/facts-stats/index.html"
+  },
+  {
+   "dato": "Adultos con presión alta bajo control (millones)",
+   "valor": 27.0,
+   "unidad": "millones de personas",
+   "fuente": "https://www.cdc.gov/high-blood-pressure/data-research/facts-stats/index.html"
+  },
+  {
+   "dato": "Adultos que podrían necesitar medicina para la presión según las guías y no la toman",
+   "valor": 34,
+   "unidad": "millones de personas",
+   "fuente": "https://www.cdc.gov/high-blood-pressure/data-research/facts-stats/index.html"
+  },
+  {
+   "dato": "Muertes en 2024 con presión alta como causa principal o contribuyente",
+   "valor": 680179,
+   "unidad": "muertes",
+   "fuente": "https://www.cdc.gov/high-blood-pressure/data-research/facts-stats/index.html"
+  },
+  {
+   "dato": "Costo anual asociado a la presión alta en 2019",
+   "valor": 219,
+   "unidad": "miles de millones de $",
+   "fuente": "https://www.cdc.gov/high-blood-pressure/data-research/facts-stats/index.html"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Porcentaje de adultos con presión alta que NO la tiene bajo control",
+   "expresion": "round(100-22.5, 2)",
+   "resultado": 77.5
+  },
+  {
+   "descripcion": "Millones de adultos con presión alta sin control (119.9 menos 27.0)",
+   "expresion": "round(119.9-27.0, 2)",
+   "resultado": 92.9
+  },
+  {
+   "descripcion": "Cuántos de cada 10 adultos con presión alta sí la tienen controlada",
+   "expresion": "round(27.0/119.9*10, 2)",
+   "resultado": 2.25
+  }
+ ],
+ "consejo": "Revisa tu presión este mes. Es gratis o muy barata en farmacias, clínicas comunitarias y centros de salud. Si sale alta, ve al doctor y toma la medicina como te la receten. Y revisa cómo cubrirías a tu familia si un derrame te deja meses sin cobrar: pregunta por un seguro de vida con beneficios en vida si te enfermas.",
+ "que_no_decir": [
+  "No decir que el IUL cura, previene o baja la presión alta.",
+  "No decir que todos los derrames vienen de la presión alta. Es el factor de riesgo principal, pero no el único.",
+  "No dar cifras de derrames al año ni de riesgo en hispanos hasta verificarlas en CDC o AHA.",
+  "No decir que 'la presión alta nunca da síntomas'. Decir 'muchas veces no da señales' hasta confirmarlo con el CDC.",
+  "No prometer que el beneficio en vida lo trae toda póliza: depende de la póliza y de cómo defina la enfermedad.",
+  "No usar cifras de ahorro, retiro ni de cuánto se junta en el IUL.",
+  "No repetir las cuentas de otros videos: el hueco del Seguro Social, los 5 meses de espera ni el tope médico."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "La presión alta no duele, y es la que provoca los derrames.",
+ "gancho_pedido": "La presión alta no duele, y es la que provoca los derrames.",
+ "ganchos_recientes": [
+  "Con mil dólares al mes allá, vives bien. / Puede ser. ¿Pero de dónde salen esos mil? / Es un sueldo que tú mismo te pagas. / Y casi nadie hace esa cuenta.",
+  "Tu hijo tiene hoy el seguro más barato / que va a tener en toda su vida. / Puedes asegurarlo desde chico, / y ese precio se le queda.",
+  "Una cirugía se paga una vez. / La diabetes se paga cada mes, de por vida. / Y hay un número de medicinas / donde la gente ya no alcanza a pagar.",
+  "Si tu retiro es tu troca / y tus herramientas, cada año tienes menos. / Y nadie te las compra como nuevas / el día que tu espalda ya no aguante.",
+  "Tu hijo está sano hoy, / pero hay una puerta que se le puede cerrar. / Sin que nadie tenga culpa. / Al final te digo la pregunta",
+  "Todos culpan a la insulina / del gasto de la diabetes. / Pero en un estudio fue solo 18% / de lo que la gente pagó de bolsillo.",
+  "La casa pagada es un techo, / no es un sueldo. / Mucha gente de oficio sueña con terminar de pagarla. / Cree que ya puede retirarse.",
+  "Tu esposa y tu mamá / pueden cobrar el mismo seguro. / Tú decides cuánto le toca a cada quien. / Y hay un segundo nombre en el formulario"
+ ]
+}

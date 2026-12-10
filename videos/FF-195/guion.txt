@@ -1,0 +1,55 @@
+# FF-195 · Finanzas Familiares · EST-01 · Lo que cuesta un año de diabetes
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Gasto médico anual promedio de una persona con diabetes en EE. UU. (2022) = 19736 $ · https://professional.diabetes.org/sites/default/files/media/cost_of_diabetes_2022.pdf
+# Fuente: Parte de ese gasto atribuible a la diabetes, por persona al año = 12022 $ · https://professional.diabetes.org/sites/default/files/media/cost_of_diabetes_2022.pdf
+# Fuente: Costo total de la diabetes en EE. UU. en 2022 (miles de millones) = 412.9 $ miles de millones · https://diabetesjournals.org/care/article/47/1/26/153797/Economic-Costs-of-Diabetes-in-the-U-S-in-2022
+# Fuente: Parte del costo total que es productividad perdida (ausencias, menor rendimiento, discapacidad, muerte prematura) (miles de millones) = 106.3 $ miles de millones · https://doi.org/10.2337/DCI23-0085
+# Fuente: Gasto de bolsillo anual promedio en insulina (tipo 1, seguro privado) = 435 $ · https://jamanetwork.com/journals/jamainternal medicine/fullarticle/2766588
+# Fuente: Gasto de bolsillo anual promedio en insumos de diabetes (tipo 1, seguro privado) = 490 $ · https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2766588
+# Fuente: Porcentaje del gasto de bolsillo total que fue insulina en ese estudio = 18 % · https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2766588
+# Fuente: Gasto de bolsillo anual promedio total en diabetes tipo 1 con seguro privado (aprox.) = 2500 $ · https://www.medscape.com/viewarticle/931631
+# Fuente: Tope mensual de insulina en Medicare por la Ley de Reducción de la Inflación = 35 $ · https://pmc.ncbi.nlm.nih.gov/articles/PMC11372709/
+# Fuente: Estados con tope de copago de insulina en seguros comerciales según la ADA (entre $25 y $100 al mes) = 29 estados · https://www.singlecare.com/blog/insulin-prices/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Todos culpan a la *insulina*
+del gasto de la *diabetes*.
+Pero en un estudio fue solo [18%|dieciocho por ciento]
+de lo que la gente pagó de *bolsillo*.
+Al final te digo las *dos preguntas*
+que hay que hacer antes de enfermarte.
+Se llama el *gasto oculto*.
+Un año con diabetes no es solo *insulina*.
+Son tiras, sensores, agujas y *citas*.
+En ese estudio, los *insumos* costaron [$490|cuatrocientos noventa],
+y la insulina, solo [$435|cuatrocientos treinta y cinco].
+Pero hay algo que nadie te dice.
+Según la ADA, la diabetes suma [$12,022|doce mil veintidós dólares]
+al año en gasto *médico*.
+Casi todo lo paga el seguro o el gobierno.
+Pero lo que sale de tu *bolsillo* pesa.
+Y lo peor no sale en *factura*:
+los *días de trabajo* que pierdes.
+Si cobras por contrato, un día sin trabajo
+es un día sin *cheque*.
+Si ya tienes diabetes, pregunta si tu *insulina*
+puede costar solo [$35|treinta y cinco dólares] al *mes*.
+Medicare lo tiene, y varios estados también.
+Pide el precio de tiras y sensores aparte.
+Si todavía estás sano, hay otra opción:
+un [IUL|a yu el], un *seguro de vida indexado*.
+Su *beneficio en vida* funciona así:
+si te da una enfermedad *crónica*, *crítica* o *terminal*,
+puedes usar parte *en vida*, según la póliza.
+Pero solo si lo contratas *antes* de enfermarte.
+Ahora sí, las *dos preguntas*:
+¿Qué enfermedades *activan* el adelanto?
+¿Cuánto del beneficio puedo *usar en vida*?
+Con diagnóstico ya hecho, la aprobación puede *cambiar*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien vive con *diabetes*.

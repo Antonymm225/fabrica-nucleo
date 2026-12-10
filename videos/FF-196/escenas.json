@@ -1,0 +1,705 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: ahorro mensual constante durante muchos años, con crecimiento de hasta 10% al año. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 4,
+  "fondo": "puntos",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu casa",
+   "contador": "casa |pagada",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 28,
+     "y": 34,
+     "tam": 36,
+     "etiqueta": "TECHO",
+     "en": [
+      0,
+      "casa"
+     ]
+    },
+    {
+     "id": "b",
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 72,
+     "y": 34,
+     "tam": 28,
+     "etiqueta": "SUELDO",
+     "en": [
+      1,
+      "no"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "b",
+     "en": [
+      1,
+      "sueldo"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "casco",
+     "en": [
+      2,
+      "sueña"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "el sueño",
+   "contador": "quieres |retirarte",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 93,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "sombrero",
+     "cambia": {
+      "en": [
+       5,
+       "más"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "Ya me puedo retirar",
+     "piensa": true,
+     "cola": 1,
+     "x": 28,
+     "y": 22,
+     "en": [
+      3,
+      "puede"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "LA PREGUNTA",
+     "color": "principal",
+     "tam": 6,
+     "x": 72,
+     "y": 40,
+     "en": [
+      4,
+      "pregunta"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 72,
+     "y": 70,
+     "tam": 26,
+     "en": [
+      5,
+      "pagarla"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    6
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "CASA",
+    "PAGADA"
+   ],
+   "en": [
+    6,
+    "casa"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "sin hipoteca",
+   "contador": "hipoteca |$0",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Casa sin hipoteca",
+     "en": [
+      7
+     ],
+     "renglones": [
+      {
+       "texto": "Hipoteca",
+       "valor": "$0",
+       "en": [
+        7,
+        "hipoteca"
+       ]
+      },
+      {
+       "texto": "Impuesto al año",
+       "valor": "$4,112",
+       "en": [
+        8,
+        "sigue"
+       ]
+      },
+      {
+       "texto": "Seguro al año",
+       "valor": "$2,470",
+       "en": [
+        9,
+        "seguro"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       9,
+       "Impuestos"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "enojado",
+     "gorro": "gorra",
+     "en": [
+      8,
+      "Pero"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "lo que cuesta",
+   "contador": "cuesta |$629 al mes",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "SIN HIPOTECA"
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 20,
+     "tam": 24,
+     "en": [
+      11,
+      "paga"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "$629",
+     "x": 72,
+     "y": 47,
+     "tam": 11,
+     "etiqueta": "al mes",
+     "en": [
+      11,
+      "629"
+     ],
+     "sale": [
+      12,
+      "Eso"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "$7,548",
+     "x": 72,
+     "y": 47,
+     "tam": 11,
+     "etiqueta": "al año",
+     "color": "tinta",
+     "en": [
+      12,
+      "7,548"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "tres décadas",
+   "contador": "casa |pagada",
+   "elementos": [
+    {
+     "que": "torre",
+     "x": 27,
+     "y": 95,
+     "tam": 55,
+     "valor": 226440,
+     "max": 226440,
+     "prefijo": "$",
+     "color": "gris",
+     "etiqueta": "TREINTA AÑOS",
+     "en": [
+      13,
+      "treinta"
+     ],
+     "hasta": [
+      13,
+      "226,000"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 72,
+     "y": 33,
+     "tam": 26,
+     "en": [
+      14,
+      "deposita"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "NO DEPOSITA",
+     "color": "rojo",
+     "x": 72,
+     "y": 33,
+     "en": [
+      14,
+      "dólar"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 74,
+     "y": 93,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "cambia": {
+      "en": [
+       15,
+       "nadie"
+      ],
+      "cara": "sorprendido"
+     },
+     "en": [
+      15,
+      "Pero"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    16
+   ],
+   "capitulo": "mayores de 65",
+   "contador": "mayores |de 65",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 2,
+     "etiqueta": "MAYOR DE 65",
+     "cambia": {
+      "en": [
+       19,
+       "pedir"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 70,
+     "y": 28,
+     "tam": 36,
+     "en": [
+      16,
+      "casa"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "60% a 80%",
+     "color": "principal",
+     "tam": 6,
+     "x": 70,
+     "y": 55,
+     "en": [
+      17,
+      "60%"
+     ]
+    },
+    {
+     "id": "d",
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 70,
+     "y": 80,
+     "tam": 18,
+     "en": [
+      19,
+      "gastas"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "d",
+     "en": [
+      19,
+      "vender"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "qué sigue",
+   "contador": "tu casa |techo",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 24,
+     "y": 62,
+     "tam": 28,
+     "en": [
+      20,
+      "casa"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "BUENA IDEA",
+     "color": "verde",
+     "x": 24,
+     "y": 62,
+     "en": [
+      20,
+      "buena"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 76,
+     "y": 95,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "en": [
+      21,
+      "Solo"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué dinero entra cada mes?",
+     "piensa": true,
+     "cola": -1,
+     "x": 68,
+     "y": 20,
+     "en": [
+      22,
+      "pregunta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    24
+   ],
+   "capitulo": "qué hacer",
+   "contador": "aparta |cada mes",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 70,
+     "y": 25,
+     "tam": 28,
+     "etiqueta": "CADA MES",
+     "en": [
+      24,
+      "aparta"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "color": "principal",
+     "tam": 9,
+     "x": 70,
+     "y": 58,
+     "en": [
+      26,
+      "IUL"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "seguro de vida indexado",
+     "color": "tinta",
+     "tam": 4,
+     "x": 70,
+     "y": 72,
+     "en": [
+      27,
+      "seguro"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    28
+   ],
+   "capitulo": "el IUL",
+   "contador": "IUL |hasta 10%",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 28,
+     "y": 60,
+     "tam": 24,
+     "etiqueta": "TUYO",
+     "en": [
+      28,
+      "tuyo"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "10%",
+     "x": 50,
+     "y": 22,
+     "tam": 10,
+     "etiqueta": "HASTA, AL AÑO",
+     "color": "verde",
+     "en": [
+      29,
+      "hasta"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 78,
+     "y": 95,
+     "tam": 28,
+     "cara": "feliz",
+     "gorro": "casco",
+     "en": [
+      30,
+      "Si"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "PISO CERO",
+     "color": "verde",
+     "x": 28,
+     "y": 60,
+     "en": [
+      31,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "tu retiro",
+   "contador": "aportas |cada mes",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 3600,
+     "final": 500000,
+     "barras": 10,
+     "desdeTexto": "HOY",
+     "hastaTexto": "TU RETIRO",
+     "etiqueta": "con piso cero",
+     "x": 50,
+     "y": 88,
+     "en": [
+      32,
+      "Si"
+     ],
+     "hasta": [
+      32,
+      "mes"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    33
+   ],
+   "capitulo": "el retiro",
+   "contador": "retiro |medio millón",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "+$500,000",
+    "etiqueta": "podrías llegar hasta",
+    "en": [
+     33,
+     "medio"
+    ]
+   },
+   "cae": {
+    "objeto": "alcancia",
+    "letrero": "RETIRO",
+    "en": [
+     34,
+     "Depende"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    35
+   ],
+   "capitulo": "da el paso",
+   "contador": "comenta |IUL",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "IUL",
+     "x": 28,
+     "y": 60,
+     "en": [
+      35,
+      "Comenta"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "IUL",
+     "piensa": false,
+     "cola": -1,
+     "x": 28,
+     "y": 18,
+     "en": [
+      35,
+      "palabra"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 60,
+     "tam": 34,
+     "en": [
+      38,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    39
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    39,
+    "Sígueme"
+   ],
+   "compartir": [
+    40,
+    "compártelo"
+   ]
+  }
+ ]
+}

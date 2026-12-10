@@ -1,0 +1,124 @@
+{
+ "titulo": "El cuarto rentado no es un retiro",
+ "angulo": "Rentar un cuarto suena a sueldo extra de por vida, pero $800 al mes cubren solo 16% de lo que gasta un jubilado al año, y desaparecen el día que ya no puedes o no quieres tener un inquilino.",
+ "explicacion": "Mucha gente piensa en rentar un cuarto de la casa como su plan de retiro. Un cuarto a $800 al mes deja $9,600 al año. Un jubilado promedio gasta unos $60,087 al año, así que el cuarto cubre solo 16%. Aun sumando el Seguro Social promedio, todavía faltan unos $26,775 al año. Ese ingreso también depende de que tengas inquilino, salud para atenderlo y la casa en buen estado. Una opción más segura es apartar desde joven, y con ese mismo dinero en un ahorro con crecimiento de hasta 10% al año el resultado cambia mucho.",
+ "datos": [
+  {
+   "dato": "Renta promedio de apartamentos en EE.UU. (agosto 2025), referencia para ubicar el precio de un cuarto",
+   "valor": 1638,
+   "unidad": "$ al mes",
+   "fuente": "https://www.apartments.com/rent-market-trends/us/"
+  },
+  {
+   "dato": "Gasto anual promedio de hogares de 65 años o más (BLS, 2023) - CONFIRMAR antes de grabar",
+   "valor": 60087,
+   "unidad": "$ al año",
+   "fuente": "https://www.bls.gov/news.release/cesan.nr0.htm"
+  },
+  {
+   "dato": "Cheque promedio de Seguro Social de jubilado (SSA, 2025) - CONFIRMAR antes de grabar",
+   "valor": 1976,
+   "unidad": "$ al mes",
+   "fuente": "https://www.ssa.gov/oact/STATS/monthlyBenefits.html"
+  },
+  {
+   "dato": "Supuesto del ejemplo: renta de un cuarto",
+   "valor": 800,
+   "unidad": "$ al mes",
+   "fuente": "https://www.apartments.com/rent-market-trends/us/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Renta anual del cuarto",
+   "expresion": "800*12",
+   "resultado": 9600
+  },
+  {
+   "descripcion": "Gasto mensual promedio de un jubilado",
+   "expresion": "round(60087/12,2)",
+   "resultado": 5007.25
+  },
+  {
+   "descripcion": "Porcentaje del gasto anual que cubre el cuarto",
+   "expresion": "round(9600/60087*100,2)",
+   "resultado": 15.98
+  },
+  {
+   "descripcion": "Lo que falta al año después del cuarto",
+   "expresion": "60087-9600",
+   "resultado": 50487
+  },
+  {
+   "descripcion": "Seguro Social anual promedio",
+   "expresion": "1976*12",
+   "resultado": 23712
+  },
+  {
+   "descripcion": "Seguro Social más cuarto al año",
+   "expresion": "23712+9600",
+   "resultado": 33312
+  },
+  {
+   "descripcion": "Lo que sigue faltando al año con Seguro Social y cuarto",
+   "expresion": "60087-23712-9600",
+   "resultado": 26775
+  },
+  {
+   "descripcion": "Proyección: aportar $300 al mes ($3,600 al año) desde los 30 hasta los 60, al 10% anual, aporte al inicio de cada año (máximo de un buen año, no garantizado)",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 651396.33
+  },
+  {
+   "descripcion": "Total aportado en esos 30 años",
+   "expresion": "3600*30",
+   "resultado": 108000
+  },
+  {
+   "descripcion": "Interés ganado en esos 30 años",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1-3600*30,2)",
+   "resultado": 543396.33
+  }
+ ],
+ "consejo": "Si rentas un cuarto, úsalo como ayuda, no como plan. Toma una parte de esa renta, por ejemplo $300 al mes, y ponla a ahorrar desde hoy en un seguro de vida indexado (IUL) que crece hasta 10% al año con piso cero. Pide a un agente con licencia que te muestre los números reales de tu póliza.",
+ "que_no_decir": [
+  "No prometas que el IUL siempre rinde 10%: es el máximo de un buen año, y un año malo vale 0%.",
+  "No digas que rentar un cuarto es mala idea: solo que no alcanza como único plan.",
+  "No des el cuarto de $800 como dato real del mercado: es un ejemplo.",
+  "No digas que $651,396 está garantizado.",
+  "No des consejo de impuestos sobre la renta del cuarto: pide que lo revise un preparador de impuestos."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "Rentar un cuarto de tu casa no alcanza para vivir retirado.",
+ "gancho_pedido": "Rentar un cuarto de tu casa no alcanza para vivir retirado.",
+ "ganchos_recientes": [
+  "Tu hijo tiene hoy el seguro más barato / que va a tener en toda su vida. / Puedes asegurarlo desde chico, / y ese precio se le queda.",
+  "Una cirugía se paga una vez. / La diabetes se paga cada mes, de por vida. / Y hay un número de medicinas / donde la gente ya no alcanza a pagar.",
+  "Si tu retiro es tu troca / y tus herramientas, cada año tienes menos. / Y nadie te las compra como nuevas / el día que tu espalda ya no aguante.",
+  "Tu hijo está sano hoy, / pero hay una puerta que se le puede cerrar. / Sin que nadie tenga culpa. / Al final te digo la pregunta",
+  "Todos culpan a la insulina / del gasto de la diabetes. / Pero en un estudio fue solo 18% / de lo que la gente pagó de bolsillo.",
+  "La casa pagada es un techo, / no es un sueldo. / Mucha gente de oficio sueña con terminar de pagarla. / Cree que ya puede retirarse.",
+  "Tu esposa y tu mamá / pueden cobrar el mismo seguro. / Tú decides cuánto le toca a cada quien. / Y hay un segundo nombre en el formulario",
+  "La presión alta no duele, / y es lo que más provoca derrames. / Un derrame te puede dejar meses sin trabajar. / Y la renta de octubre llega igual."
+ ]
+}

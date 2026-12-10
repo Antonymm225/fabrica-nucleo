@@ -1,0 +1,670 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: gastos de un estudio de diabetes tipo 1 con seguro privado y cifras de la ADA. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 3,
+  "fondo": "cruces",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "la culpa",
+   "contador": "gasto |diabetes",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 24,
+     "y": 92,
+     "tam": 34,
+     "cara": "enojado",
+     "gorro": "gorra",
+     "cambia": {
+      "en": [
+       2,
+       "estudio"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "¡Es la insulina!",
+     "piensa": false,
+     "cola": -1,
+     "x": 28,
+     "y": 22,
+     "en": [
+      0,
+      "insulina"
+     ],
+     "sale": [
+      2,
+      "Pero"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "18%",
+     "x": 70,
+     "y": 45,
+     "tam": 13,
+     "etiqueta": "de lo que pagas",
+     "en": [
+      2,
+      "18%"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    4
+   ],
+   "capitulo": "la promesa",
+   "contador": "dos |preguntas",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "sombrero",
+     "piel": 2
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué pregunto?",
+     "piensa": true,
+     "cola": -1,
+     "x": 28,
+     "y": 18,
+     "en": [
+      4,
+      "dos"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "DOS PREGUNTAS",
+     "color": "principal",
+     "tam": 4.5,
+     "x": 72,
+     "y": 44,
+     "en": [
+      4,
+      "preguntas"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 74,
+     "y": 74,
+     "tam": 24,
+     "en": [
+      5,
+      "enfermarte"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    6
+   ],
+   "capitulo": "el nombre",
+   "filas": [
+    "GASTO",
+    "OCULTO"
+   ],
+   "en": [
+    6,
+    "oculto"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "un año",
+   "contador": "un año |con diabetes",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Un año con diabetes",
+     "en": [
+      7
+     ],
+     "renglones": [
+      {
+       "texto": "Insulina",
+       "valor": "?",
+       "en": [
+        7,
+        "insulina"
+       ]
+      },
+      {
+       "texto": "Tiras y sensores",
+       "valor": "?",
+       "en": [
+        8,
+        "tiras"
+       ]
+      },
+      {
+       "texto": "Agujas",
+       "valor": "?",
+       "en": [
+        8,
+        "agujas"
+       ]
+      },
+      {
+       "texto": "Citas",
+       "valor": "?",
+       "en": [
+        8,
+        "citas"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       8,
+       "sensores"
+      ],
+      "texto": "¡OJO!"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "el estudio",
+   "contador": "insumos |$490",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "torre",
+     "x": 28,
+     "y": 95,
+     "tam": 55,
+     "valor": 490,
+     "max": 490,
+     "prefijo": "$",
+     "etiqueta": "insumos",
+     "en": [
+      9,
+      "estudio"
+     ],
+     "hasta": [
+      9,
+      "490"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 72,
+     "y": 95,
+     "tam": 55,
+     "valor": 435,
+     "max": 490,
+     "prefijo": "$",
+     "color": "gris",
+     "etiqueta": "insulina",
+     "en": [
+      10,
+      "insulina"
+     ],
+     "hasta": [
+      10,
+      "435"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    11
+   ],
+   "capitulo": "la vuelta",
+   "contador": "gasto |$12,022",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 28,
+     "cara": "sorprendido",
+     "gorro": "casco",
+     "ropa": 3
+    },
+    {
+     "que": "cifra",
+     "texto": "+$12,022",
+     "x": 50,
+     "y": 38,
+     "tam": 12,
+     "etiqueta": "extra al año",
+     "color": "principal",
+     "en": [
+      12,
+      "12,022"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    14
+   ],
+   "capitulo": "quién paga",
+   "contador": "tu |bolsillo",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "h",
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 22,
+     "y": 32,
+     "tam": 28,
+     "etiqueta": "gasto médico"
+    },
+    {
+     "id": "b",
+     "que": "objeto",
+     "objeto": "banco",
+     "x": 78,
+     "y": 32,
+     "tam": 28,
+     "etiqueta": "el seguro",
+     "en": [
+      14,
+      "seguro"
+     ]
+    },
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 50,
+     "y": 78,
+     "tam": 26,
+     "etiqueta": "tu bolsillo",
+     "en": [
+      15,
+      "bolsillo"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "b",
+     "a": "h",
+     "en": [
+      14,
+      "paga"
+     ],
+     "hasta": [
+      14,
+      "gobierno"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "c",
+     "a": "h",
+     "en": [
+      15,
+      "sale"
+     ],
+     "hasta": [
+      15,
+      "pesa"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    16
+   ],
+   "capitulo": "lo que no ves",
+   "contador": "días |sin cheque",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 78,
+     "y": 93,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "casco"
+    },
+    {
+     "id": "k",
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 22,
+     "y": 62,
+     "tam": 26,
+     "etiqueta": "días sin trabajo",
+     "en": [
+      17,
+      "días"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Y mi cheque?",
+     "piensa": true,
+     "cola": 1,
+     "x": 70,
+     "y": 22,
+     "en": [
+      18,
+      "contrato"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "SIN CHEQUE",
+     "color": "rojo",
+     "x": 22,
+     "y": 62,
+     "en": [
+      19,
+      "cheque"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "si ya tienes",
+   "contador": "insulina |$35 al mes",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      20
+     ],
+     "items": [
+      {
+       "texto": "Pregunta por $35 al mes en insulina",
+       "en": [
+        20,
+        "insulina"
+       ]
+      },
+      {
+       "texto": "Medicare y varios estados lo tienen",
+       "en": [
+        22,
+        "Medicare"
+       ]
+      },
+      {
+       "texto": "Tiras y sensores: precio aparte",
+       "en": [
+        23,
+        "tiras"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "en": [
+      21,
+      "mes"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    24
+   ],
+   "capitulo": "si estás sano",
+   "contador": "seguro |de vida",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 74,
+     "y": 93,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ, SANO"
+    },
+    {
+     "que": "globo",
+     "texto": "Todavía estoy sano",
+     "piensa": true,
+     "cola": 1,
+     "x": 72,
+     "y": 22,
+     "en": [
+      24,
+      "sano"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "color": "principal",
+     "tam": 12,
+     "x": 26,
+     "y": 45,
+     "en": [
+      25,
+      "IUL"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "en vida",
+   "contador": "beneficio |en vida",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       28,
+       "usar"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "id": "h",
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 76,
+     "y": 28,
+     "tam": 28,
+     "en": [
+      27,
+      "enfermedad"
+     ]
+    },
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 76,
+     "y": 68,
+     "tam": 26,
+     "etiqueta": "tu beneficio",
+     "en": [
+      28,
+      "parte"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "c",
+     "a": "yo",
+     "en": [
+      28,
+      "vida"
+     ],
+     "hasta": [
+      28,
+      "póliza"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    30
+   ],
+   "capitulo": "las preguntas",
+   "contador": "dos |preguntas",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "2",
+    "etiqueta": "preguntas clave",
+    "en": [
+     30,
+     "dos"
+    ]
+   },
+   "cae": {
+    "objeto": "hospital",
+    "letrero": "EN VIDA",
+    "en": [
+     32,
+     "vida"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    34
+   ],
+   "capitulo": "el link",
+   "contador": "asesor |certificado",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Link para aplicar",
+     "x": 26,
+     "y": 45
+    },
+    {
+     "id": "l",
+     "que": "texto",
+     "texto": "LINK",
+     "color": "principal",
+     "tam": 8,
+     "x": 72,
+     "y": 25,
+     "en": [
+      35,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "l",
+     "en": [
+      35,
+      "biografía"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 72,
+     "tam": 28,
+     "etiqueta": "tu familia",
+     "en": [
+      37,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    38
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    38,
+    "Sígueme"
+   ],
+   "compartir": [
+    39,
+    "compártelo"
+   ]
+  }
+ ]
+}

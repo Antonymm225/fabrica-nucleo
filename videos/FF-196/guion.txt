@@ -1,0 +1,52 @@
+# FF-196 · Finanzas Familiares · EST-01 · La casa pagada no es un sueldo
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Mediana de costo mensual de vivienda de dueños SIN hipoteca (2023) = 629 $ · https://www2.census.gov/library/publications/2025/demo/acs-61.pdf
+# Fuente: Impuesto promedio anual a la propiedad en casas de dueños en EE. UU. (2023) = 4112 $ · https://eyeonhousing.org/2024/10/property-taxes-by-state-2023/
+# Fuente: Prima promedio anual del seguro de casa = 2470 $ · https://www.bankrate.com/press-releases/national-average-cost-of-home-insurance-in-the-united-states-is-2470/
+# Fuente: Mínimo del porcentaje del patrimonio de mayores de 65 dueños de casa que es equity de la casa (rango 60% a 80%) = 60 % · https://assets.ncoa.org/ffacfe7d-10b6-0083-2632-604077fd4eca/c9ce58dd-3f38-4e1c-bc07-e46d846a357b/2017-Home-Equity-and-Enhanced-Retirement-Security.pdf
+# Fuente: Máximo de ese rango = 80 % · https://assets.ncoa.org/ffacfe7d-10b6-0083-2632-604077fd4eca/c9ce58dd-3f38-4e1c-bc07-e46d846a357b/2017-Home-Equity-and-Enhanced-Retirement-Security.pdf
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+La casa pagada es un *techo*,
+no es un *sueldo*.
+Mucha gente de oficio sueña con *terminar de pagarla*.
+Cree que ya puede *retirarse*.
+Al final te digo la *pregunta*
+que tienes que hacerte antes de pagarla *de más*.
+Se llama la trampa de la *casa pagada*.
+Sin hipoteca, ya no le pagas al banco.
+Pero la casa te sigue *cobrando*.
+Impuestos, seguro, luz, agua y *arreglos*.
+En Estados Unidos, el dueño sin hipoteca
+paga una mediana de [$629|seiscientos veintinueve] al *mes*.
+Eso son [$7,548|siete mil quinientos cuarenta y ocho] al *año*.
+Y en treinta años, más de [$226,000|doscientos veintiséis mil],
+y no te deposita ni un *dólar*.
+Pero aquí viene lo que *nadie* te dice.
+En mayores de [65|sesenta y cinco] con casa,
+entre [60%|sesenta por ciento] y [80%|ochenta por ciento] de lo que tienen
+está metido en las *paredes*.
+No lo gastas sin vender o *pedir prestado*.
+Pagar tu casa es *buena idea*.
+Solo que no es un *plan de ingresos*.
+Ahora sí, la *pregunta* que te prometí:
+¿Qué dinero entra cada mes cuando dejes de *trabajar*?
+Mientras pagas la casa, aparta
+una cantidad *fija* en algo que *crezca*.
+Una opción es el [IUL|a yu el],
+un *seguro de vida indexado*.
+Es tuyo, y tu dinero puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde*
+por esa caída. Tiene *piso cero*.
+Si empiezas joven y aportas cada *mes*,
+podrías llegar hasta *medio millón* para tu retiro.
+Depende de cuánto aportas y *desde cuándo*.
+Comenta la palabra [IUL|a yu el]
+y te mando el *link*.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien quiere su casa *pagada*.

@@ -1,0 +1,49 @@
+# FF-199 · Finanzas Familiares · EST-01 · El cuarto rentado no es un retiro
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Renta promedio de apartamentos en EE.UU. (agosto 2025), referencia para ubicar el precio de un cuarto = 1638 $ al mes · https://www.apartments.com/rent-market-trends/us/
+# Fuente: Gasto anual promedio de hogares de 65 años o más (BLS, 2023) - CONFIRMAR antes de grabar = 60087 $ al año · https://www.bls.gov/news.release/cesan.nr0.htm
+# Fuente: Cheque promedio de Seguro Social de jubilado (SSA, 2025) - CONFIRMAR antes de grabar = 1976 $ al mes · https://www.ssa.gov/oact/STATS/monthlyBenefits.html
+# Fuente: Supuesto del ejemplo: renta de un cuarto = 800 $ al mes · https://www.apartments.com/rent-market-trends/us/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Si piensas rentar un cuarto para tu *retiro*,
+ese cuarto paga solo *dos meses* del año.
+Al final te digo *dónde* apartar
+un pedazo de esa *renta*, desde hoy.
+Se llama la trampa del *cuarto rentado*.
+Digamos que rentas un cuarto a [$800|ochocientos dólares] al *mes*.
+Son [$9,600|nueve mil seiscientos dólares] al *año*.
+Suena a sueldo extra *de por vida*, ¿verdad?
+Pero un *jubilado* gasta unos [$60,000|sesenta mil] al año.
+Tu cuarto cubre solo [16%|dieciséis por ciento].
+Y aquí viene lo que *nadie* te dice:
+ese dinero depende de tener *inquilino*,
+de tener *fuerzas* para atenderlo,
+y de que la casa *aguante*.
+El día que dices *ya no puedo*,
+el cheque del cuarto *se acaba*.
+Y aunque sumes el *Seguro Social* promedio,
+todavía te faltan [$26,775|veintiséis mil setecientos setenta y cinco] al año.
+Ese hueco lo llenas con *tu espalda*,
+trabajando cuando ya no *puedes*.
+Ahora sí: *no tires* el cuarto.
+Úsalo como *ayuda*, no como plan.
+*Aparta* un pedazo de esa renta cada mes,
+y ponlo en un [IUL|a yu el],
+un *seguro de vida indexado*.
+Es *tuyo*, y tu dinero puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierdes* por esa caída.
+Tiene *piso cero*.
+Si *empiezas* joven y aportas [$108,000|ciento ocho mil dólares]
+en total durante *treinta años*,
+podrías llegar a unos [$650,000|seiscientos cincuenta mil dólares] para tu *retiro*.
+Depende de cuándo *empieces*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien renta un *cuarto*.

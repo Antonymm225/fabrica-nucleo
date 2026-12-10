@@ -1,0 +1,81 @@
+{
+ "titulo": "Un seguro, varios beneficiarios en porcentajes",
+ "angulo": "Mucha gente cree que el seguro de vida es para una sola persona, pero tú decides cuánto le toca a cada quien, en porcentajes, y también quién sigue si alguno falta.",
+ "explicacion": "En la mayoría de los seguros puedes nombrar a varios beneficiarios. A cada uno le pones un porcentaje, y los de cada grupo tienen que sumar 100%. Hay beneficiarios principales y contingentes: el contingente cobra solo si el principal no puede. Así, tu esposa puede recibir una parte y tu mamá, que depende de tu envío, otra parte, sin pelear ni depender de que alguien reparta. Es un formulario que llenas tú, no un testamento. Lo revisas cuando cambia tu familia.",
+ "datos": [
+  {
+   "dato": "Los porcentajes de todos los beneficiarios principales deben sumar 100%. Los contingentes también deben sumar 100%, cada grupo por separado.",
+   "valor": 100,
+   "unidad": "%",
+   "fuente": "https://www.hvilletn.org/DocumentCenter/View/307/Understanding-Beneficiaries-PDF"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Ejemplo: seguro de $500,000, 60% para la esposa",
+   "expresion": "500000*0.60",
+   "resultado": 300000.0
+  },
+  {
+   "descripcion": "Ejemplo: seguro de $500,000, 40% para la mamá",
+   "expresion": "500000*0.40",
+   "resultado": 200000.0
+  },
+  {
+   "descripcion": "Comprobación: los porcentajes suman 100%",
+   "expresion": "60+40",
+   "resultado": 100
+  },
+  {
+   "descripcion": "Lo que manda el hijo a su mamá al año ($400 al mes)",
+   "expresion": "400*12",
+   "resultado": 4800
+  },
+  {
+   "descripcion": "Años de envío que cubren los $200,000 de la mamá, sin contar intereses",
+   "expresion": "round(200000/4800,2)",
+   "resultado": 41.67
+  },
+  {
+   "descripcion": "Si solo nombras a la esposa al 100%, lo que le toca a la mamá por escrito",
+   "expresion": "500000*0",
+   "resultado": 0
+  }
+ ],
+ "consejo": "Abre el formulario de beneficiarios de tu seguro y escribe a cada persona con su nombre completo y su porcentaje. Revisa que los principales sumen 100%. Nombra también a un contingente por si alguien no puede cobrar. Si tu mamá o alguien vive en otro país, pregunta a tu agente o a la aseguradora cómo se hace el pago. Revisa el formulario cada vez que cambie tu familia: matrimonio, hijos, divorcio.",
+ "que_no_decir": [
+  "No prometas que el beneficiario siempre cobra sin problemas. Depende de la póliza y de la compañía.",
+  "No digas que se puede repartir como sea. Cada grupo debe sumar 100%.",
+  "No des consejos legales sobre menores de edad, divorcios ni beneficiarios en otro país. Remite a un agente licenciado o abogado.",
+  "No menciones cifras de crecimiento, retiro ni cuánto junta el IUL.",
+  "No presentes el ejemplo de $500,000 como el monto que le corresponde a nadie. Es solo un ejemplo.",
+  "No digas que el porcentaje reemplaza un testamento."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "Puedes repartir el seguro en porcentajes: tanto para tu esposa, tanto para tu mamá.",
+ "gancho_pedido": "Puedes repartir el seguro en porcentajes: tanto para tu esposa, tanto para tu mamá.",
+ "ganchos_recientes": [
+  "¿Quién paga la gasolina de ir al hospital / 30 veces? Ningún seguro médico. / Pero hay una frase para la recepción / que te puede bajar ese gasto.",
+  "Con mil dólares al mes allá, vives bien. / Puede ser. ¿Pero de dónde salen esos mil? / Es un sueldo que tú mismo te pagas. / Y casi nadie hace esa cuenta.",
+  "Tu hijo tiene hoy el seguro más barato / que va a tener en toda su vida. / Puedes asegurarlo desde chico, / y ese precio se le queda.",
+  "Una cirugía se paga una vez. / La diabetes se paga cada mes, de por vida. / Y hay un número de medicinas / donde la gente ya no alcanza a pagar.",
+  "Si tu retiro es tu troca / y tus herramientas, cada año tienes menos. / Y nadie te las compra como nuevas / el día que tu espalda ya no aguante.",
+  "Tu hijo está sano hoy, / pero hay una puerta que se le puede cerrar. / Sin que nadie tenga culpa. / Al final te digo la pregunta",
+  "Todos culpan a la insulina / del gasto de la diabetes. / Pero en un estudio fue solo 18% / de lo que la gente pagó de bolsillo.",
+  "La casa pagada es un techo, / no es un sueldo. / Mucha gente de oficio sueña con terminar de pagarla. / Cree que ya puede retirarse."
+ ]
+}

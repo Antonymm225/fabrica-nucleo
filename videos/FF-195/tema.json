@@ -1,0 +1,145 @@
+{
+ "titulo": "Lo que cuesta un año de diabetes",
+ "angulo": "Todos culpan a la insulina, pero en un estudio con seguro privado la insulina fue solo 18% del gasto de bolsillo; las tiras, sensores y demás insumos costaron más que la insulina, y el gasto médico total de un año con diabetes es de unos $12,022 extra.",
+ "explicacion": "Se habla mucho del precio de la insulina, pero la cuenta de un año con diabetes es más grande y está repartida. Según la ADA, una persona con diabetes gasta en promedio $19,736 al año en atención médica, y unos $12,022 de eso se deben a la diabetes. Casi todo eso lo paga el seguro o el gobierno, pero lo que sí sale de tu bolsillo también pesa. En un estudio de adultos con diabetes tipo 1 y seguro privado, el gasto de bolsillo en insumos (tiras, sensores, agujas) fue mayor que el de la insulina, y entre todo sumó unos $2,400 al año. Además, la diabetes quita días de trabajo y productividad, y esa parte no viene en ninguna factura. Un beneficio en vida de un seguro de vida (IUL) puede ayudar con el sueldo que se pierde, pero solo si lo contratas antes de enfermarte y según lo que diga la póliza.",
+ "datos": [
+  {
+   "dato": "Gasto médico anual promedio de una persona con diabetes en EE. UU. (2022)",
+   "valor": 19736,
+   "unidad": "$",
+   "fuente": "https://professional.diabetes.org/sites/default/files/media/cost_of_diabetes_2022.pdf"
+  },
+  {
+   "dato": "Parte de ese gasto atribuible a la diabetes, por persona al año",
+   "valor": 12022,
+   "unidad": "$",
+   "fuente": "https://professional.diabetes.org/sites/default/files/media/cost_of_diabetes_2022.pdf"
+  },
+  {
+   "dato": "Costo total de la diabetes en EE. UU. en 2022 (miles de millones)",
+   "valor": 412.9,
+   "unidad": "$ miles de millones",
+   "fuente": "https://diabetesjournals.org/care/article/47/1/26/153797/Economic-Costs-of-Diabetes-in-the-U-S-in-2022"
+  },
+  {
+   "dato": "Parte del costo total que es productividad perdida (ausencias, menor rendimiento, discapacidad, muerte prematura) (miles de millones)",
+   "valor": 106.3,
+   "unidad": "$ miles de millones",
+   "fuente": "https://doi.org/10.2337/DCI23-0085"
+  },
+  {
+   "dato": "Gasto de bolsillo anual promedio en insulina (tipo 1, seguro privado)",
+   "valor": 435,
+   "unidad": "$",
+   "fuente": "https://jamanetwork.com/journals/jamainternal medicine/fullarticle/2766588"
+  },
+  {
+   "dato": "Gasto de bolsillo anual promedio en insumos de diabetes (tipo 1, seguro privado)",
+   "valor": 490,
+   "unidad": "$",
+   "fuente": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2766588"
+  },
+  {
+   "dato": "Porcentaje del gasto de bolsillo total que fue insulina en ese estudio",
+   "valor": 18,
+   "unidad": "%",
+   "fuente": "https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2766588"
+  },
+  {
+   "dato": "Gasto de bolsillo anual promedio total en diabetes tipo 1 con seguro privado (aprox.)",
+   "valor": 2500,
+   "unidad": "$",
+   "fuente": "https://www.medscape.com/viewarticle/931631"
+  },
+  {
+   "dato": "Tope mensual de insulina en Medicare por la Ley de Reducción de la Inflación",
+   "valor": 35,
+   "unidad": "$",
+   "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11372709/"
+  },
+  {
+   "dato": "Estados con tope de copago de insulina en seguros comerciales según la ADA (entre $25 y $100 al mes)",
+   "valor": 29,
+   "unidad": "estados",
+   "fuente": "https://www.singlecare.com/blog/insulin-prices/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Gasto médico extra por diabetes al mes",
+   "expresion": "round(12022/12,2)",
+   "resultado": 1001.83
+  },
+  {
+   "descripcion": "Gasto médico extra por diabetes por semana",
+   "expresion": "round(12022/52,2)",
+   "resultado": 231.19
+  },
+  {
+   "descripcion": "Gasto médico anual de alguien sin diabetes (19,736 menos 12,022)",
+   "expresion": "19736-12022",
+   "resultado": 7714
+  },
+  {
+   "descripcion": "Cuántas veces más gasta una persona con diabetes",
+   "expresion": "round(19736/7714,2)",
+   "resultado": 2.56
+  },
+  {
+   "descripcion": "Insulina más insumos de bolsillo al año",
+   "expresion": "435+490",
+   "resultado": 925
+  },
+  {
+   "descripcion": "Cuánto más cuestan los insumos que la insulina al año",
+   "expresion": "490-435",
+   "resultado": 55
+  },
+  {
+   "descripcion": "Insulina con tope de $35 al mes durante un año",
+   "expresion": "35*12",
+   "resultado": 420
+  },
+  {
+   "descripcion": "Gasto de bolsillo aproximado al mes (2,500 al año)",
+   "expresion": "round(2500/12,2)",
+   "resultado": 208.33
+  }
+ ],
+ "consejo": "Si ya tienes diabetes: pregunta a tu seguro o farmacia por el tope de $35 al mes en insulina (Medicare lo tiene; muchos seguros comerciales y varios estados también). Pide también los precios de tiras, sensores y agujas por separado, y suma el año completo. Si todavía estás sano, cotiza un seguro de vida con beneficios en vida (IUL) antes de un diagnóstico y pregunta qué enfermedades crónicas, críticas o terminales activan el adelanto. Pregunta además cuánto del beneficio puedes usar en vida. Con un diagnóstico ya hecho, la aprobación puede cambiar o negarse.",
+ "que_no_decir": [
+  "No decir que los $12,022 salen todos de tu bolsillo: es gasto médico total atribuible a la diabetes, y casi todo lo paga el seguro u otros.",
+  "No decir que la insulina cuesta siempre más de $35: hay tope en Medicare, en muchos estados y en varios seguros comerciales.",
+  "No generalizar los $2,400 a $2,500 de bolsillo: viene de adultos y niños con diabetes tipo 1 y seguro privado, y varía mucho (desviación alta).",
+  "No prometer que un IUL pague la diabetes ni que cubra a quien ya la tiene: la aprobación depende de la salud y de la póliza.",
+  "No prometer que un IUL pague por ‘tener diabetes’: el adelanto depende de lo que defina la póliza (enfermedad crónica, crítica o terminal).",
+  "No dar números de ahorro, retiro ni crecimiento del IUL en este video."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "La insulina, las tiras, las citas: lo que cuesta al año tener diabetes.",
+ "gancho_pedido": "La insulina, las tiras, las citas: lo que cuesta al año tener diabetes.",
+ "ganchos_recientes": [
+  "Tu plan de regresarte a tu país / también tiene pago mensual: comida, luz y doctor. / Hay una cuenta que nadie hace antes de irse. / Al final te digo cuántos años te alcanza.",
+  "La universidad de tu hijo cuesta decenas de miles. / ¿Quién la paga si tú no estás? / El Seguro Social sí le paga a tu hijo, / pero ese cheque se corta antes de la universidad.",
+  "¿Quién paga la gasolina de ir al hospital / 30 veces? Ningún seguro médico. / Pero hay una frase para la recepción / que te puede bajar ese gasto.",
+  "Con mil dólares al mes allá, vives bien. / Puede ser. ¿Pero de dónde salen esos mil? / Es un sueldo que tú mismo te pagas. / Y casi nadie hace esa cuenta.",
+  "Tu hijo tiene hoy el seguro más barato / que va a tener en toda su vida. / Puedes asegurarlo desde chico, / y ese precio se le queda.",
+  "Una cirugía se paga una vez. / La diabetes se paga cada mes, de por vida. / Y hay un número de medicinas / donde la gente ya no alcanza a pagar.",
+  "Si tu retiro es tu troca / y tus herramientas, cada año tienes menos. / Y nadie te las compra como nuevas / el día que tu espalda ya no aguante.",
+  "Tu hijo está sano hoy, / pero hay una puerta que se le puede cerrar. / Sin que nadie tenga culpa. / Al final te digo la pregunta"
+ ]
+}

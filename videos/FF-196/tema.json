@@ -1,0 +1,111 @@
+{
+ "titulo": "La casa pagada no cobra renta",
+ "angulo": "Pagar la casa completa te quita la hipoteca, pero no te quita el gasto: la casa pagada te cuesta cada mes y no te deposita ni un dólar.",
+ "explicacion": "Mucha gente de oficio sueña con terminar de pagar la casa y 'ya estar retirado'. Pero los dueños sin hipoteca todavía pagan una mediana de $629 al mes en impuestos, seguro, luz, agua y mantenimiento. Además, en los mayores de 65 que tienen casa, el valor de la casa suele ser entre 60% y 80% de todo lo que tienen. Ese dinero está atrapado en las paredes: no lo puedes gastar sin vender o pedir prestado. Un techo te protege, pero lo que necesitas para vivir es un ingreso, y para eso hay que ahorrar aparte, en algo que crezca.",
+ "datos": [
+  {
+   "dato": "Mediana de costo mensual de vivienda de dueños SIN hipoteca (2023)",
+   "valor": 629,
+   "unidad": "$",
+   "fuente": "https://www2.census.gov/library/publications/2025/demo/acs-61.pdf"
+  },
+  {
+   "dato": "Impuesto promedio anual a la propiedad en casas de dueños en EE. UU. (2023)",
+   "valor": 4112,
+   "unidad": "$",
+   "fuente": "https://eyeonhousing.org/2024/10/property-taxes-by-state-2023/"
+  },
+  {
+   "dato": "Prima promedio anual del seguro de casa",
+   "valor": 2470,
+   "unidad": "$",
+   "fuente": "https://www.bankrate.com/press-releases/national-average-cost-of-home-insurance-in-the-united-states-is-2470/"
+  },
+  {
+   "dato": "Mínimo del porcentaje del patrimonio de mayores de 65 dueños de casa que es equity de la casa (rango 60% a 80%)",
+   "valor": 60,
+   "unidad": "%",
+   "fuente": "https://assets.ncoa.org/ffacfe7d-10b6-0083-2632-604077fd4eca/c9ce58dd-3f38-4e1c-bc07-e46d846a357b/2017-Home-Equity-and-Enhanced-Retirement-Security.pdf"
+  },
+  {
+   "dato": "Máximo de ese rango",
+   "valor": 80,
+   "unidad": "%",
+   "fuente": "https://assets.ncoa.org/ffacfe7d-10b6-0083-2632-604077fd4eca/c9ce58dd-3f38-4e1c-bc07-e46d846a357b/2017-Home-Equity-and-Enhanced-Retirement-Security.pdf"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Lo que cuesta al año tener la casa ya pagada (mediana $629 x 12)",
+   "expresion": "629*12",
+   "resultado": 7548
+  },
+  {
+   "descripcion": "Lo que cuesta en 30 años de casa pagada, sin contar aumentos (mediana $629 x 12 x 30)",
+   "expresion": "629*12*30",
+   "resultado": 226440
+  },
+  {
+   "descripcion": "Impuesto promedio + seguro promedio al año (4,112 + 2,470)",
+   "expresion": "4112+2470",
+   "resultado": 6582
+  },
+  {
+   "descripcion": "Aportes de $300 al mes ($3,600 al año) de los 30 a los 60 años (30 años)",
+   "expresion": "3600*30",
+   "resultado": 108000
+  },
+  {
+   "descripcion": "Proyección al 10% anual, aporte de $3,600 al inicio de cada año, de los 30 a los 60 años (solo un año bueno máximo, no garantizado)",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 651396.33
+  },
+  {
+   "descripcion": "Crecimiento sobre lo aportado en esa proyección",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1-3600*30,2)",
+   "resultado": 543396.33
+  }
+ ],
+ "consejo": "Antes de apurarte a pagar la casa de más, haz tu cuenta: suma impuesto, seguro, luz, agua y arreglos de lo que cuesta tenerla pagada (en promedio unos $629 al mes). Pregúntate qué dinero va a entrar cada mes cuando dejes de trabajar. Mientras pagas la casa, aparta una cantidad fija cada mes (aunque sean $300) en un ahorro aparte que crezca con interés compuesto, como un seguro de vida indexado, con piso en cero. Pídele a un agente con licencia que te muestre los costos y cómo funciona.",
+ "que_no_decir": [
+  "No digas que pagar la casa es mala idea: es buena, solo no es un plan de ingresos.",
+  "No prometas que el IUL da 10% todos los años: 10% es el máximo de un año bueno y el piso es 0%; el promedio real queda por debajo.",
+  "No digas que $651,396 está garantizado: es una proyección con 10% todos los años.",
+  "No ignores que el IUL tiene costos de seguro y que si lo cancelas pronto puedes perder.",
+  "No digas que la casa 'no vale nada' ni que no sirve para el retiro: ayuda a no pagar renta.",
+  "No uses el rango 60%-80% como promedio de todos los hogares: aplica a mayores de 65 que tienen casa (dato de 2017)."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "comenta",
+ "idea": "La casa pagada es un techo, no un sueldo.",
+ "gancho_pedido": "La casa pagada es un techo, no un sueldo.",
+ "ganchos_recientes": [
+  "La universidad de tu hijo cuesta decenas de miles. / ¿Quién la paga si tú no estás? / El Seguro Social sí le paga a tu hijo, / pero ese cheque se corta antes de la universidad.",
+  "¿Quién paga la gasolina de ir al hospital / 30 veces? Ningún seguro médico. / Pero hay una frase para la recepción / que te puede bajar ese gasto.",
+  "Con mil dólares al mes allá, vives bien. / Puede ser. ¿Pero de dónde salen esos mil? / Es un sueldo que tú mismo te pagas. / Y casi nadie hace esa cuenta.",
+  "Tu hijo tiene hoy el seguro más barato / que va a tener en toda su vida. / Puedes asegurarlo desde chico, / y ese precio se le queda.",
+  "Una cirugía se paga una vez. / La diabetes se paga cada mes, de por vida. / Y hay un número de medicinas / donde la gente ya no alcanza a pagar.",
+  "Si tu retiro es tu troca / y tus herramientas, cada año tienes menos. / Y nadie te las compra como nuevas / el día que tu espalda ya no aguante.",
+  "Tu hijo está sano hoy, / pero hay una puerta que se le puede cerrar. / Sin que nadie tenga culpa. / Al final te digo la pregunta",
+  "Todos culpan a la insulina / del gasto de la diabetes. / Pero en un estudio fue solo 18% / de lo que la gente pagó de bolsillo."
+ ]
+}

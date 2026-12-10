@@ -1,0 +1,716 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: un roofer que cobra por contrato y pasa meses sin trabajar tras un derrame. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 0,
+  "fondo": "cuadricula",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu presión",
+   "contador": "te sientes |bien",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 92,
+     "tam": 36,
+     "cara": "feliz",
+     "gorro": "casco",
+     "cambia": {
+      "en": [
+       1,
+       "derrames"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "texto",
+     "texto": "NO DUELE",
+     "x": 72,
+     "y": 30,
+     "tam": 6,
+     "color": "principal",
+     "en": [
+      0,
+      "duele"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "DERRAMES",
+     "x": 72,
+     "y": 52,
+     "tam": 6,
+     "color": "tinta",
+     "en": [
+      1,
+      "derrames"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "la renta",
+   "contador": "renta |de octubre",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 26,
+     "y": 28,
+     "tam": 30,
+     "etiqueta": "OCTUBRE",
+     "en": [
+      3,
+      "renta"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 74,
+     "y": 28,
+     "tam": 30,
+     "etiqueta": "LA RENTA",
+     "en": [
+      3,
+      "octubre"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "TRES PALABRAS",
+     "x": 50,
+     "y": 66,
+     "tam": 6,
+     "color": "principal",
+     "en": [
+      4,
+      "tres"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "EN TU PÓLIZA",
+     "x": 50,
+     "y": 80,
+     "tam": 5,
+     "color": "tinta",
+     "en": [
+      5,
+      "póliza"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    6
+   ],
+   "capitulo": "el problema",
+   "filas": [
+    "ENEMIGO",
+    "CALLADO"
+   ],
+   "en": [
+    6,
+    "enemigo"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "en Estados Unidos",
+   "contador": "presión alta |casi la mitad",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 92,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       9,
+       "revisa"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "Yo me siento bien.",
+     "piensa": true,
+     "cola": -1,
+     "x": 28,
+     "y": 24,
+     "en": [
+      8,
+      "señales"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "CASI LA MITAD",
+     "x": 70,
+     "y": 52,
+     "tam": 6,
+     "color": "principal",
+     "en": [
+      7,
+      "mitad"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "el control",
+   "contador": "solo |1 de 4",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 14,
+     "y": 93,
+     "tam": 22,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 1,
+     "en": [
+      10,
+      "Según"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 38,
+     "y": 93,
+     "tam": 22,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "ropa": 2,
+     "piel": 1,
+     "en": [
+      10,
+      "solo"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 62,
+     "y": 93,
+     "tam": 22,
+     "cara": "preocupado",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "piel": 2,
+     "en": [
+      10,
+      "de"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 86,
+     "y": 93,
+     "tam": 22,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 4,
+     "etiqueta": "CONTROL",
+     "en": [
+      10,
+      "cada"
+     ]
+    },
+    {
+     "que": "cifra",
+     "contar": true,
+     "valor": 93,
+     "prefijo": "",
+     "x": 50,
+     "y": 40,
+     "tam": 11,
+     "color": "principal",
+     "etiqueta": "sin control",
+     "en": [
+      12,
+      "Son"
+     ],
+     "hasta": [
+      12,
+      "millones"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "sin medicina",
+   "contador": "millones |sin medicina",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 6,
+     "tam": 82,
+     "titulo": "Medicina de la presión",
+     "en": [
+      13
+     ],
+     "renglones": [
+      {
+       "texto": "Podrían necesitarla",
+       "valor": "34 mill",
+       "en": [
+        14,
+        "Otros"
+       ]
+      },
+      {
+       "texto": "La toman",
+       "valor": "NO",
+       "en": [
+        15,
+        "toman"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       15,
+       "toman"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "preocupado",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "en": [
+      13,
+      "Pero"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    16
+   ],
+   "capitulo": "un roofer",
+   "contador": "un día |de pronto",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 92,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 1,
+     "cambia": {
+      "en": [
+       17,
+       "derrame"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "Me siento bien.",
+     "piensa": false,
+     "cola": -1,
+     "x": 28,
+     "y": 22,
+     "en": [
+      16,
+      "roofer"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 74,
+     "y": 55,
+     "tam": 32,
+     "etiqueta": "DERRAME",
+     "en": [
+      17,
+      "derrame"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    18
+   ],
+   "capitulo": "sin cheque",
+   "contador": "meses |sin cobrar",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 25,
+     "y": 30,
+     "tam": 30,
+     "etiqueta": "TU CHEQUE",
+     "en": [
+      18,
+      "cobras"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "c",
+     "en": [
+      18,
+      "nadie"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 75,
+     "y": 30,
+     "tam": 30,
+     "etiqueta": "MESES",
+     "en": [
+      19,
+      "Meses"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 50,
+     "y": 72,
+     "tam": 30,
+     "etiqueta": "LOS BILES",
+     "en": [
+      20,
+      "biles"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "qué hacer",
+   "contador": [
+    {
+     "en": [
+      21
+     ],
+     "texto": "paso |1 de 3"
+    },
+    {
+     "en": [
+      22
+     ],
+     "texto": "paso |2 de 3"
+    },
+    {
+     "en": [
+      23
+     ],
+     "texto": "paso |3 de 3"
+    }
+   ],
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      21
+     ],
+     "items": [
+      {
+       "texto": "Revisa tu presión este mes",
+       "en": [
+        21,
+        "presión"
+       ]
+      },
+      {
+       "texto": "Es gratis en farmacias",
+       "en": [
+        22,
+        "farmacias"
+       ]
+      },
+      {
+       "texto": "Alta: doctor y medicina",
+       "en": [
+        23,
+        "doctor"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "ropa": 2,
+     "en": [
+      21,
+      "Primero"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    25
+   ],
+   "capitulo": "tu familia",
+   "contador": "seguro |de vida",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 26,
+     "y": 55,
+     "tam": 34,
+     "etiqueta": "TU FAMILIA"
+    },
+    {
+     "que": "texto",
+     "texto": "SIN TU CHEQUE",
+     "x": 74,
+     "y": 40,
+     "tam": 5,
+     "color": "principal",
+     "en": [
+      25,
+      "meses"
+     ],
+     "sale": [
+      26,
+      "IUL"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "x": 74,
+     "y": 40,
+     "tam": 9,
+     "color": "principal",
+     "en": [
+      26,
+      "IUL"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "SEGURO DE VIDA",
+     "x": 74,
+     "y": 58,
+     "tam": 4.5,
+     "color": "tinta",
+     "en": [
+      26,
+      "seguro"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    28
+   ],
+   "capitulo": "piso cero",
+   "contador": "hasta |10% al año",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 2,
+     "final": 8,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON EL TIEMPO",
+     "etiqueta": "hasta 10% al año",
+     "x": 50,
+     "y": 86,
+     "en": [
+      28,
+      "hasta"
+     ],
+     "hasta": [
+      29,
+      "cero"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "x": 50,
+     "y": 12,
+     "tam": 6,
+     "color": "verde",
+     "en": [
+      29,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    30
+   ],
+   "capitulo": "en vida",
+   "contador": "beneficios |en vida",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "EN VIDA",
+    "etiqueta": "parte del dinero",
+    "en": [
+     32,
+     "vida"
+    ]
+   },
+   "cae": {
+    "objeto": "hospital",
+    "letrero": "AYUDA",
+    "en": [
+     33,
+     "beneficios"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    34
+   ],
+   "capitulo": "da el paso",
+   "contador": "link |en biografía",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Link en mi biografía",
+     "x": 22,
+     "y": 50,
+     "en": [
+      34,
+      "Si"
+     ]
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "x": 52,
+     "y": 50,
+     "tam": 6,
+     "color": "principal",
+     "en": [
+      35,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      35,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 80,
+     "y": 50,
+     "tam": 26,
+     "en": [
+      36,
+      "asesor"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    38
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    38,
+    "Sígueme"
+   ],
+   "compartir": [
+    39,
+    "compártelo"
+   ]
+  }
+ ]
+}

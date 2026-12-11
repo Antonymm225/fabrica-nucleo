@@ -1,0 +1,134 @@
+{
+ "titulo": "Ayudas a tu hijo, ¿y tu retiro?",
+ "angulo": "Los papás que ayudan a sus hijos adultos les dan más cada mes que lo que ahorran para su propio retiro, y nadie lo ve como una decisión.",
+ "explicacion": "Los hijos de ahora sí batallan: casi 1 de cada 3 jóvenes de 18 a 34 años vive con sus papás, y la mitad de los inquilinos paga más del 30% de su ingreso en renta. Por eso muchos papás ayudan. Pero esa ayuda sale del mismo bolsillo que el retiro. Según un estudio, los papás que ayudan dan en promedio $1,384 al mes, más del doble de lo que aportan a su retiro ($609). Mover una parte chica, como $200 al mes, a un ahorro que crece con interés compuesto puede cambiar mucho tu retiro. Sigues ayudando a tu hijo, pero con un tope que tú decides.",
+ "datos": [
+  {
+   "dato": "Jóvenes de 18 a 34 años que viven con sus papás en 2024 (American Community Survey)",
+   "valor": 32.5,
+   "unidad": "%",
+   "fuente": "https://eyeonhousing.org/2025/11/affordability-impacts-young-adults-are-once-again-moving-back-home/"
+  },
+  {
+   "dato": "Tasa de inquilinos con carga de costo (más del 30% del ingreso en renta y servicios) en 2024",
+   "valor": 49,
+   "unidad": "%",
+   "fuente": "https://www.jchs.harvard.edu/sites/default/files/reports/files/Harvard_JCHS_Americas_Rental_Housing_2026.pdf"
+  },
+  {
+   "dato": "Inquilinos con ingreso de $30,000 a $44,999 que pagan más del 30% de su ingreso en renta (2024)",
+   "valor": 72,
+   "unidad": "%",
+   "fuente": "https://www.jchs.harvard.edu/sites/default/files/interactive-item/files/Harvard_JCHS_Americas_Rental_Housing_2026_Key-Facts.pdf"
+  },
+  {
+   "dato": "Papás con hijos de 18 a 34 años que dieron ayuda económica a un hijo en el último año (Pew, 2024)",
+   "valor": 59,
+   "unidad": "%",
+   "fuente": "https://www.pewresearch.org/social-trends/2024/01/25/financial-help-and-independence-in-young-adulthood/"
+  },
+  {
+   "dato": "De los papás que ayudaron, los que dicen que eso afectó al menos un poco sus finanzas personales (Pew, 2024)",
+   "valor": 36,
+   "unidad": "%",
+   "fuente": "https://www.pewresearch.org/social-trends/2024/01/25/financial-help-and-independence-in-young-adulthood/"
+  },
+  {
+   "dato": "Promedio mensual que dan los papás que apoyan a hijos adultos (Savings.com, 2024)",
+   "valor": 1384,
+   "unidad": "$",
+   "fuente": "https://finance.yahoo.com/news/47-parents-still-support-adult-154846793.html"
+  },
+  {
+   "dato": "Promedio mensual que aporta a su retiro el padre o madre trabajador del mismo estudio (Savings.com, 2024)",
+   "valor": 609,
+   "unidad": "$",
+   "fuente": "https://finance.yahoo.com/news/47-parents-still-support-adult-154846793.html"
+  },
+  {
+   "dato": "Papás que apoyan económicamente al menos a un hijo adulto en 2024 (Savings.com)",
+   "valor": 47,
+   "unidad": "%",
+   "fuente": "https://finance.yahoo.com/news/47-parents-still-support-adult-154846793.html"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Ayuda promedio a hijos adultos al año",
+   "expresion": "1384*12",
+   "resultado": 16608
+  },
+  {
+   "descripcion": "Aporte promedio al retiro al año",
+   "expresion": "609*12",
+   "resultado": 7308
+  },
+  {
+   "descripcion": "Cuántas veces es mayor la ayuda a hijos que el aporte al retiro",
+   "expresion": "round(1384/609,2)",
+   "resultado": 2.27
+  },
+  {
+   "descripcion": "Aporte propuesto al año ($200 al mes)",
+   "expresion": "200*12",
+   "resultado": 2400
+  },
+  {
+   "descripcion": "Total aportado de los 40 a los 65 (25 años)",
+   "expresion": "2400*25",
+   "resultado": 60000
+  },
+  {
+   "descripcion": "Valor a los 65 con aporte de $2,400 al inicio de cada año, 10% anual, 25 años (empieza a los 40)",
+   "expresion": "round(2400*1.1*((1.1**25-1)/0.1),2)",
+   "resultado": 259636.24
+  },
+  {
+   "descripcion": "Ganancia proyectada (valor final menos lo aportado)",
+   "expresion": "round(2400*1.1*((1.1**25-1)/0.1)-2400*25,2)",
+   "resultado": 199636.24
+  }
+ ],
+ "consejo": "Ayuda a tu hijo, pero ponle un tope mensual a esa ayuda. Primero separa tu parte del retiro, aunque sean $200 al mes, y lo que sobre lo das. Dile a tu hijo la cifra y por cuánto tiempo, para que sea un plan y no una puerta abierta. Para el retiro, pregunta por un seguro de vida indexado (IUL) que crece hasta un 10% en un buen año y tiene piso cero.",
+ "que_no_decir": [
+  "Que el IUL te da 10% seguro cada año (es el máximo de un buen año, y un año malo vale 0%).",
+  "Que $259,636 está garantizado (es una proyección con 10% cada año).",
+  "Que ayudar a tus hijos es un error o que debes dejar de hacerlo.",
+  "Que tus hijos son tu plan de retiro o que mantenerte les quita dinero (ya se hizo en FF-059).",
+  "Que el IUL no tiene reglas ni costos.",
+  "Culpar a los hijos o a la generación joven de ser flojos."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "Los hijos de ahora batallan para pagar su propia renta.",
+ "gancho_pedido": "Los hijos de ahora batallan para pagar su propia renta.",
+ "ganchos_recientes": [
+  "Tu hijo está sano hoy, / pero hay una puerta que se le puede cerrar. / Sin que nadie tenga culpa. / Al final te digo la pregunta",
+  "Todos culpan a la insulina / del gasto de la diabetes. / Pero en un estudio fue solo 18% / de lo que la gente pagó de bolsillo.",
+  "La casa pagada es un techo, / no es un sueldo. / Mucha gente de oficio sueña con terminar de pagarla. / Cree que ya puede retirarse.",
+  "Tu esposa y tu mamá / pueden cobrar el mismo seguro. / Tú decides cuánto le toca a cada quien. / Y hay un segundo nombre en el formulario",
+  "La presión alta no duele, / y es lo que más provoca derrames. / Un derrame te puede dejar meses sin trabajar. / Y la renta de octubre llega igual.",
+  "Si piensas rentar un cuarto para tu retiro, / ese cuarto paga solo dos meses del año. / Al final te digo dónde apartar / un pedazo de esa renta, desde hoy.",
+  "Tu esposa no trabaja fuera de casa. / ¿Cuánto tardaría en encontrar un sueldo como el tuyo? / La respuesta no son meses, son dólares. / Al final te digo la resta exacta",
+  "Muchos hombres de oficio no van al doctor / hasta que ya no pueden trabajar. / Al final te digo las seis palabras / que le tienes que decir al doctor."
+ ]
+}

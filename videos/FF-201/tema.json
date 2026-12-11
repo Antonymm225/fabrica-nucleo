@@ -1,0 +1,89 @@
+{
+ "titulo": "El doctor al final",
+ "angulo": "Para un hombre de oficio el doctor es lo último que hace, pero el cuerpo no avisa a tiempo: 72% prefiere limpiar el baño antes que ir, y 1 de cada 5 no le dice toda la verdad al doctor cuando por fin va.",
+ "explicacion": "Una encuesta nacional de Cleveland Clinic a 1,174 hombres encontró que 72% prefiere hacer quehaceres de la casa antes que ir al doctor. Además, 20% de los hombres admite que no ha sido completamente honesto con su doctor. Entre ellos, 46% dijo que fue por vergüenza. Así, la enfermedad se detecta tarde y en el momento en que ya no puedes trabajar. El problema no es el dolor: es que se espera a que el cuerpo pare, y entonces el ingreso para y la casa sigue gastando. Un seguro de vida con beneficios en vida no evita la enfermedad, pero te da dinero a ti si el diagnóstico llega tarde.",
+ "datos": [
+  {
+   "dato": "Hombres que prefieren hacer quehaceres de la casa (limpiar el baño, cortar el pasto) antes que ir al doctor, encuesta de 1,174 hombres en EE. UU.",
+   "valor": 72,
+   "unidad": "%",
+   "fuente": "https://newsroom.clevelandclinic.org/2019/09/04/cleveland-clinic-survey-men-will-do-almost-anything-to-avoid-going-to-the-doctor"
+  },
+  {
+   "dato": "Hombres que admiten no haber sido completamente honestos con su doctor alguna vez",
+   "valor": 20,
+   "unidad": "%",
+   "fuente": "https://newsroom.clevelandclinic.org/2019/09/04/cleveland-clinic-survey-men-will-do-almost-anything-to-avoid-going-to-the-doctor"
+  },
+  {
+   "dato": "De los que no fueron honestos, los que lo hicieron por vergüenza",
+   "valor": 46,
+   "unidad": "%",
+   "fuente": "https://newsroom.clevelandclinic.org/2019/09/04/cleveland-clinic-survey-men-will-do-almost-anything-to-avoid-going-to-the-doctor"
+  },
+  {
+   "dato": "Tamaño de la muestra de la encuesta (hombres de 18 años o más)",
+   "valor": 1174,
+   "unidad": "hombres",
+   "fuente": "https://newsroom.clevelandclinic.org/2019/09/04/cleveland-clinic-survey-men-will-do-almost-anything-to-avoid-going-to-the-doctor"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "De cada 100 hombres, cuántos prefieren los quehaceres antes que el doctor",
+   "expresion": "100*0.72",
+   "resultado": 72.0
+  },
+  {
+   "descripcion": "De cada 100 hombres, cuántos no le han dicho toda la verdad a su doctor",
+   "expresion": "100*0.20",
+   "resultado": 20.0
+  },
+  {
+   "descripcion": "De cada 100 hombres, cuántos no fueron honestos por vergüenza (46% del 20%)",
+   "expresion": "round(100*0.20*0.46, 2)",
+   "resultado": 9.2
+  },
+  {
+   "descripcion": "Aproximadamente cuántos hombres de la encuesta de 1,174 prefieren los quehaceres",
+   "expresion": "round(1174*0.72)",
+   "resultado": 845
+  }
+ ],
+ "consejo": "Haz una cita de chequeo este mes, antes de que duela, y dile al doctor todo, aunque te dé pena. Pregunta qué cubre tu seguro médico y busca una clínica comunitaria si no tienes. Después revisa un seguro de vida con beneficios en vida (IUL: crece hasta 10% al año con piso cero), que puede darte parte del dinero a ti si te diagnostican una enfermedad crónica, crítica o terminal. Pregunta qué diagnósticos cubre y cómo los define esa póliza específica.",
+ "que_no_decir": [
+  "Que ir al doctor evita que te enfermes: detecta a tiempo, no garantiza nada.",
+  "Que todos los hombres de oficio, o todos los hispanos, evitan al doctor: la encuesta es de hombres en general, no solo de oficios.",
+  "Que el seguro de vida paga siempre y por cualquier enfermedad: depende de la póliza y de cómo defina cada diagnóstico.",
+  "Que el IUL cura, previene o sustituye el seguro médico.",
+  "Cifras de ahorro, retiro o cuánto se junta en el IUL.",
+  "Que ir tarde al doctor es 'de flojos': es cultura y miedo, no falta de carácter."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "comenta",
+ "idea": "Muchos hombres de oficio no van al doctor hasta que ya no pueden trabajar.",
+ "gancho_pedido": "Muchos hombres de oficio no van al doctor hasta que ya no pueden trabajar.",
+ "ganchos_recientes": [
+  "Si tu retiro es tu troca / y tus herramientas, cada año tienes menos. / Y nadie te las compra como nuevas / el día que tu espalda ya no aguante.",
+  "Tu hijo está sano hoy, / pero hay una puerta que se le puede cerrar. / Sin que nadie tenga culpa. / Al final te digo la pregunta",
+  "Todos culpan a la insulina / del gasto de la diabetes. / Pero en un estudio fue solo 18% / de lo que la gente pagó de bolsillo.",
+  "La casa pagada es un techo, / no es un sueldo. / Mucha gente de oficio sueña con terminar de pagarla. / Cree que ya puede retirarse.",
+  "Tu esposa y tu mamá / pueden cobrar el mismo seguro. / Tú decides cuánto le toca a cada quien. / Y hay un segundo nombre en el formulario",
+  "La presión alta no duele, / y es lo que más provoca derrames. / Un derrame te puede dejar meses sin trabajar. / Y la renta de octubre llega igual.",
+  "Si piensas rentar un cuarto para tu retiro, / ese cuarto paga solo dos meses del año. / Al final te digo dónde apartar / un pedazo de esa renta, desde hoy.",
+  "Tu esposa no trabaja fuera de casa. / ¿Cuánto tardaría en encontrar un sueldo como el tuyo? / La respuesta no son meses, son dólares. / Al final te digo la resta exacta"
+ ]
+}

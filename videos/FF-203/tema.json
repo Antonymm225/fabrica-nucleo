@@ -1,0 +1,110 @@
+{
+ "titulo": "El ingreso baja más que los gastos",
+ "angulo": "Cuando falta uno, el ingreso de la casa se cae cerca de 37%, pero las cuentas de la casa casi no bajan: la renta, la luz y la troca siguen igual, y el hueco aparece desde el primer año.",
+ "explicacion": "Un estudio de la Fed de Chicago encontró que el ingreso promedio de un hogar pasa de unos $75,000 al año a unos $47,000 en los tres años después de que muere el cónyuge. Con el Seguro Social, el sobreviviente se queda solo con el cheque más grande de los dos, y el más chico se pierde. Pero los gastos no se achican igual: los planificadores suponen que bajan cerca de 20%, porque la renta, la luz y el seguro de la troca son los mismos. Esa diferencia entre lo que baja el ingreso y lo que bajan las cuentas es el hueco que la familia tiene que llenar cada mes. El seguro de vida existe para cubrir ese hueco, y no el funeral.",
+ "datos": [
+  {
+   "dato": "Ingreso anual promedio del hogar en los 3 años antes de que muera el cónyuge",
+   "valor": 75000,
+   "unidad": "$",
+   "fuente": "https://www.chicagofed.org/publications/chicago-fed-letter/2020/438"
+  },
+  {
+   "dato": "Ingreso anual promedio del hogar en los 3 años después de que muere el cónyuge",
+   "valor": 47000,
+   "unidad": "$",
+   "fuente": "https://www.chicagofed.org/publications/chicago-fed-letter/2020/438"
+  },
+  {
+   "dato": "Baja típica del Seguro Social cuando muere uno de los cónyuges (por ley, el sobreviviente se queda con el cheque mayor)",
+   "valor": 33,
+   "unidad": "%",
+   "fuente": "https://ccpr.ucla.edu/wp-content/uploads/2024/04/Widow-Poverty-and-Out-of-Pocket-Medical-Expenditures-at-the-End-of-Life.pdf"
+  },
+  {
+   "dato": "Baja supuesta en los gastos del hogar cuando muere el primer cónyuge (supuesto de planificadores financieros)",
+   "valor": 20,
+   "unidad": "%",
+   "fuente": "https://rodgers-associates.com/blog/death-spouse-affects-taxes-retirement-income/"
+  },
+  {
+   "dato": "Baja en la posición económica del viudo o viuda 1 a 2 años después, medida en percentiles de ingreso",
+   "valor": 23,
+   "unidad": "percentiles",
+   "fuente": "https://www.netspar.nl/wp-content/uploads/P20240730_DP024_VanWinkle.pdf"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Ingreso anual que se pierde en el hogar promedio del estudio",
+   "expresion": "75000-47000",
+   "resultado": 28000
+  },
+  {
+   "descripcion": "Porcentaje que baja el ingreso del hogar",
+   "expresion": "round((75000-47000)/75000*100,2)",
+   "resultado": 37.33
+  },
+  {
+   "descripcion": "Ingreso que se pierde por mes",
+   "expresion": "round((75000-47000)/12,2)",
+   "resultado": 2333.33
+  },
+  {
+   "descripcion": "Ingreso mensual del hogar después (ejemplo ilustrativo)",
+   "expresion": "round(47000/12,2)",
+   "resultado": 3916.67
+  },
+  {
+   "descripcion": "Gasto mensual del hogar después, si el gasto era $6,000 y baja 20% (ejemplo ilustrativo)",
+   "expresion": "6000*(1-0.20)",
+   "resultado": 4800
+  },
+  {
+   "descripcion": "Hueco mensual: gasto menos ingreso después",
+   "expresion": "round(6000*(1-0.20)-47000/12,2)",
+   "resultado": 883.33
+  },
+  {
+   "descripcion": "Hueco anual",
+   "expresion": "round((6000*(1-0.20)-47000/12)*12,2)",
+   "resultado": 10600
+  }
+ ],
+ "consejo": "Haz la cuenta de tu casa en dos columnas. La primera es lo que gasta tu casa al mes sin tu sueldo: renta o hipoteca, troca, luz, comida, escuela y lo que mandas a tu país. La segunda es lo que entraría sin ti: el sueldo de tu esposa y el cheque de Seguro Social que le tocaría. La diferencia por 12 meses, multiplicada por los años que tus hijos dependen de ti, es el tamaño del seguro de vida que debes cotizar. Pide cotizar un IUL por esa cifra mientras estás sano.",
+ "que_no_decir": [
+  "No digas que «la mayoría de las viudas» baja de nivel de vida como cifra exacta: el estudio mide ingreso del hogar, no un porcentaje de viudas.",
+  "No presentes los $6,000 de gasto como un dato real: es un ejemplo.",
+  "No digas que el 20% de baja en gastos es un dato de estudio: es un supuesto de planificadores.",
+  "No prometas que el seguro cubre todo el hueco sin saber el monto de la póliza.",
+  "No uses cifras de ahorro, retiro ni cuánto crece el IUL: este video es de protección.",
+  "No uses miedo ni culpa. Habla de cuidar a la familia, de papá a papá."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "La mayoría de las viudas baja su nivel de vida el primer año.",
+ "gancho_pedido": "La mayoría de las viudas baja su nivel de vida el primer año.",
+ "ganchos_recientes": [
+  "Todos culpan a la insulina / del gasto de la diabetes. / Pero en un estudio fue solo 18% / de lo que la gente pagó de bolsillo.",
+  "La casa pagada es un techo, / no es un sueldo. / Mucha gente de oficio sueña con terminar de pagarla. / Cree que ya puede retirarse.",
+  "Tu esposa y tu mamá / pueden cobrar el mismo seguro. / Tú decides cuánto le toca a cada quien. / Y hay un segundo nombre en el formulario",
+  "La presión alta no duele, / y es lo que más provoca derrames. / Un derrame te puede dejar meses sin trabajar. / Y la renta de octubre llega igual.",
+  "Si piensas rentar un cuarto para tu retiro, / ese cuarto paga solo dos meses del año. / Al final te digo dónde apartar / un pedazo de esa renta, desde hoy.",
+  "Tu esposa no trabaja fuera de casa. / ¿Cuánto tardaría en encontrar un sueldo como el tuyo? / La respuesta no son meses, son dólares. / Al final te digo la resta exacta",
+  "Muchos hombres de oficio no van al doctor / hasta que ya no pueden trabajar. / Al final te digo las seis palabras / que le tienes que decir al doctor.",
+  "Los hijos de ahora batallan con la renta. / Y tú les das más de lo que guardas. / Al final te digo el número exacto / que apartas antes de darles un dólar más."
+ ]
+}

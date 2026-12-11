@@ -1,0 +1,54 @@
+# FF-202 · Finanzas Familiares · EST-01 · Ayudas a tu hijo, ¿y tu retiro?
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Jóvenes de 18 a 34 años que viven con sus papás en 2024 (American Community Survey) = 32.5 % · https://eyeonhousing.org/2025/11/affordability-impacts-young-adults-are-once-again-moving-back-home/
+# Fuente: Tasa de inquilinos con carga de costo (más del 30% del ingreso en renta y servicios) en 2024 = 49 % · https://www.jchs.harvard.edu/sites/default/files/reports/files/Harvard_JCHS_Americas_Rental_Housing_2026.pdf
+# Fuente: Inquilinos con ingreso de $30,000 a $44,999 que pagan más del 30% de su ingreso en renta (2024) = 72 % · https://www.jchs.harvard.edu/sites/default/files/interactive-item/files/Harvard_JCHS_Americas_Rental_Housing_2026_Key-Facts.pdf
+# Fuente: Papás con hijos de 18 a 34 años que dieron ayuda económica a un hijo en el último año (Pew, 2024) = 59 % · https://www.pewresearch.org/social-trends/2024/01/25/financial-help-and-independence-in-young-adulthood/
+# Fuente: De los papás que ayudaron, los que dicen que eso afectó al menos un poco sus finanzas personales (Pew, 2024) = 36 % · https://www.pewresearch.org/social-trends/2024/01/25/financial-help-and-independence-in-young-adulthood/
+# Fuente: Promedio mensual que dan los papás que apoyan a hijos adultos (Savings.com, 2024) = 1384 $ · https://finance.yahoo.com/news/47-parents-still-support-adult-154846793.html
+# Fuente: Promedio mensual que aporta a su retiro el padre o madre trabajador del mismo estudio (Savings.com, 2024) = 609 $ · https://finance.yahoo.com/news/47-parents-still-support-adult-154846793.html
+# Fuente: Papás que apoyan económicamente al menos a un hijo adulto en 2024 (Savings.com) = 47 % · https://finance.yahoo.com/news/47-parents-still-support-adult-154846793.html
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Los hijos de ahora *batallan* con la renta.
+Y tú les das más de lo que *guardas*.
+Al final te digo el *número exacto*
+que apartas antes de darles un dólar más.
+Se llama *ayuda sin plan*.
+Casi uno de cada tres *jóvenes*
+vive con sus *papás*,
+y casi la mitad de los inquilinos
+gasta más del [30%|treinta por ciento] de su ingreso en *renta*.
+Por eso tú *ayudas*, y está bien.
+Pero esa ayuda sale del mismo bolsillo
+que tu *retiro*.
+Los papás que ayudan dan en promedio
+[$1,384|mil trescientos ochenta y cuatro] al *mes*.
+Y para su *retiro*, aportan [$609|seiscientos nueve].
+O sea, les dan más del *doble*.
+Y lo peor: más de uno de cada tres
+dice que eso afectó sus *finanzas*.
+Y casi nadie lo ve como *decisión*.
+Ayudar a tu hijo no es el *error*.
+El error es no separar *lo tuyo*.
+Primero tu *retiro*, lo que sobre, a tu hijo.
+Dile a tu hijo cuánto y *hasta cuándo*.
+Para tu parte hay un [IUL|a yu el],
+un *seguro de vida indexado*.
+Es *tuyo*, y puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierdes* por esa caída.
+Tiene *piso cero*.
+Ahora sí, el *número exacto* que apartas:
+[$2,400|dos mil cuatrocientos dólares] al *año*.
+Si empiezas hoy y sigues hasta tu *retiro*,
+podrías llegar a unos [$259,000|doscientos cincuenta y nueve mil].
+De tu bolsillo salen solo [$60,000|sesenta mil].
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien ayuda a su *hijo adulto*.

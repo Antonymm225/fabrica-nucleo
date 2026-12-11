@@ -1,0 +1,92 @@
+{
+ "titulo": "El sueldo que no se encuentra",
+ "angulo": "La pregunta no es cuánto tardaría tu esposa en encontrar trabajo, sino que aun con trabajo de tiempo completo, el sueldo típico de una mujer hispana ni se acerca al tuyo, y ese hueco se repite cada año.",
+ "explicacion": "Si tú faltas, tu esposa seguramente tendría que salir a trabajar. Pero encontrar trabajo no es lo mismo que encontrar un sueldo como el tuyo. La mujer hispana que trabaja tiempo completo gana, en mediana, $825 a la semana, y eso es para quien ya tiene años trabajando sin parar. Si tu cheque es de $1,300 a la semana, el hueco es de $475 cada semana, unos $24,700 al año. Un seguro de vida está para llenar ese hueco mientras tus hijos crecen.",
+ "datos": [
+  {
+   "dato": "Ingreso semanal mediano de mujeres hispanas que trabajan tiempo completo (primer trimestre 2024)",
+   "valor": 825,
+   "unidad": "$",
+   "fuente": "https://www.bls.gov/news.release/archives/wkyeng_04162024.pdf"
+  },
+  {
+   "dato": "Ingreso semanal mediano de hispanos (hombres y mujeres) que trabajan tiempo completo (primer trimestre 2024)",
+   "valor": 879,
+   "unidad": "$",
+   "fuente": "https://www.bls.gov/news.release/archives/wkyeng_04162024.pdf"
+  },
+  {
+   "dato": "Lo que ganan las mujeres hispanas comparado con las mujeres blancas (porcentaje)",
+   "valor": 79.3,
+   "unidad": "%",
+   "fuente": "https://www.bls.gov/news.release/archives/wkyeng_04162024.pdf"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Sueldo anual de una mujer hispana con tiempo completo (mediana, $825 por semana)",
+   "expresion": "825*52",
+   "resultado": 42900
+  },
+  {
+   "descripcion": "Sueldo anual del ejemplo hipotético: $1,300 por semana",
+   "expresion": "1300*52",
+   "resultado": 67600
+  },
+  {
+   "descripcion": "Hueco semanal entre el sueldo del ejemplo y la mediana de ella",
+   "expresion": "1300-825",
+   "resultado": 475
+  },
+  {
+   "descripcion": "Hueco anual",
+   "expresion": "(1300-825)*52",
+   "resultado": 24700
+  },
+  {
+   "descripcion": "Hueco en 12 años, hasta que un hijo de 6 cumple 18",
+   "expresion": "(1300-825)*52*12",
+   "resultado": 296400
+  },
+  {
+   "descripcion": "Qué porcentaje de tu sueldo recupera ella con la mediana",
+   "expresion": "round(825/1300*100,2)",
+   "resultado": 63.46
+  }
+ ],
+ "consejo": "Haz la cuenta en tu casa: tu sueldo semanal menos lo que ella podría ganar de verdad. Multiplica ese hueco por los años que le faltan a tu hijo para cumplir 18. Ese es el monto de protección que tu familia necesita. Cotiza un seguro de vida indexado (IUL) que cubra esa cifra, con ella como beneficiaria.",
+ "que_no_decir": [
+  "No digas que tu esposa no podría encontrar trabajo. Sí puede, y el mensaje es de respeto.",
+  "No presentes los $1,300 a la semana como dato oficial. Es un ejemplo.",
+  "No prometas cuánto tardaría en encontrar trabajo ni cuánto ganaría ella. La mediana es un promedio, no una garantía.",
+  "No hables de lo que se junta en el IUL ni de rendimientos. El video es de protección.",
+  "No repitas los $15,000 al mes de lo que cuesta reemplazar lo que hace en casa (FF-062)."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "Tu esposa no trabaja fuera de casa. ¿Cuánto tardaría en encontrar un sueldo como el tuyo?",
+ "gancho_pedido": "Tu esposa no trabaja fuera de casa. ¿Cuánto tardaría en encontrar un sueldo como el tuyo?",
+ "ganchos_recientes": [
+  "Una cirugía se paga una vez. / La diabetes se paga cada mes, de por vida. / Y hay un número de medicinas / donde la gente ya no alcanza a pagar.",
+  "Si tu retiro es tu troca / y tus herramientas, cada año tienes menos. / Y nadie te las compra como nuevas / el día que tu espalda ya no aguante.",
+  "Tu hijo está sano hoy, / pero hay una puerta que se le puede cerrar. / Sin que nadie tenga culpa. / Al final te digo la pregunta",
+  "Todos culpan a la insulina / del gasto de la diabetes. / Pero en un estudio fue solo 18% / de lo que la gente pagó de bolsillo.",
+  "La casa pagada es un techo, / no es un sueldo. / Mucha gente de oficio sueña con terminar de pagarla. / Cree que ya puede retirarse.",
+  "Tu esposa y tu mamá / pueden cobrar el mismo seguro. / Tú decides cuánto le toca a cada quien. / Y hay un segundo nombre en el formulario",
+  "La presión alta no duele, / y es lo que más provoca derrames. / Un derrame te puede dejar meses sin trabajar. / Y la renta de octubre llega igual.",
+  "Si piensas rentar un cuarto para tu retiro, / ese cuarto paga solo dos meses del año. / Al final te digo dónde apartar / un pedazo de esa renta, desde hoy."
+ ]
+}

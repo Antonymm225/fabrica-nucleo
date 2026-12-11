@@ -1,0 +1,628 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: encuesta a 1,174 hombres en Estados Unidos. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 3,
+  "fondo": "puntos",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "el doctor",
+   "contador": "doctor |al final",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 26,
+     "y": 94,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "ROOFER",
+     "cambia": {
+      "en": [
+       1,
+       "trabajar"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "id": "h",
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 72,
+     "y": 42,
+     "tam": 32,
+     "en": [
+      0,
+      "doctor"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "h",
+     "en": [
+      1,
+      "pueden"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "SEIS PALABRAS",
+     "x": 72,
+     "y": 74,
+     "tam": 5,
+     "color": "principal",
+     "en": [
+      2,
+      "seis"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    4
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "DOCTOR",
+    "FINAL"
+   ],
+   "en": [
+    4,
+    "doctor"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    5
+   ],
+   "capitulo": "la encuesta",
+   "contador": "encuesta |1,174 hombres",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 94,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "gorra"
+    },
+    {
+     "que": "cifra",
+     "texto": "72%",
+     "x": 55,
+     "y": 38,
+     "tam": 12,
+     "color": "principal",
+     "etiqueta": "limpiar el baño",
+     "en": [
+      6,
+      "72"
+     ]
+    },
+    {
+     "id": "h2",
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 76,
+     "y": 78,
+     "tam": 24,
+     "en": [
+      7,
+      "antes"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "h2",
+     "en": [
+      7,
+      "doctor"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    8
+   ],
+   "capitulo": "lo que callan",
+   "contador": "no dicen |la verdad",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 74,
+     "y": 94,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 2,
+     "piel": 2,
+     "cambia": {
+      "en": [
+       11,
+       "vergüenza"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "Todo bien, doctor.",
+     "piensa": false,
+     "cola": 1,
+     "x": 68,
+     "y": 22,
+     "en": [
+      8,
+      "fin"
+     ],
+     "sale": [
+      10,
+      "nadie"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "20%",
+     "x": 30,
+     "y": 48,
+     "tam": 10,
+     "color": "principal",
+     "etiqueta": "no dice todo",
+     "en": [
+      9,
+      "20"
+     ],
+     "sale": [
+      10,
+      "nadie"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "46%",
+     "x": 30,
+     "y": 48,
+     "tam": 10,
+     "color": "tinta",
+     "etiqueta": "por vergüenza",
+     "en": [
+      11,
+      "46"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "Me da pena decirlo.",
+     "piensa": true,
+     "cola": 1,
+     "x": 68,
+     "y": 22,
+     "en": [
+      11,
+      "calla"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    12
+   ],
+   "capitulo": "el cuerpo",
+   "contador": "sigues |trabajando",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 94,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "ROOFER"
+    },
+    {
+     "que": "globo",
+     "texto": "Ya se me pasa.",
+     "piensa": true,
+     "cola": -1,
+     "x": 30,
+     "y": 22,
+     "en": [
+      13,
+      "cansancio"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 72,
+     "y": 50,
+     "tam": 34,
+     "en": [
+      14,
+      "subiendo"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "NO ES EL DOLOR",
+     "x": 72,
+     "y": 82,
+     "tam": 5,
+     "color": "principal",
+     "en": [
+      15,
+      "dolor"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    16
+   ],
+   "capitulo": "sin ingreso",
+   "contador": "ingreso |se para",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 26,
+     "y": 42,
+     "tam": 30,
+     "etiqueta": "tu ingreso"
+    },
+    {
+     "que": "tacha",
+     "sobre": "c",
+     "en": [
+      18,
+      "ingreso"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 74,
+     "y": 42,
+     "tam": 30,
+     "etiqueta": "la renta",
+     "en": [
+      19,
+      "renta"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "LA RENTA SIGUE",
+     "x": 50,
+     "y": 82,
+     "tam": 5,
+     "color": "principal",
+     "en": [
+      19,
+      "siguen"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "qué hacer",
+   "contador": "paso |1 de 2",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 20,
+     "y": 52,
+     "tam": 22,
+     "etiqueta": "tu cita"
+    },
+    {
+     "que": "check",
+     "x": 20,
+     "y": 84,
+     "en": [
+      21,
+      "duela"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 78,
+     "y": 95,
+     "tam": 32,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "en": [
+      22,
+      "ahora"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "Le voy a decir todo.",
+     "piensa": false,
+     "cola": 1,
+     "x": 72,
+     "y": 18,
+     "en": [
+      23,
+      "Doctor"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    24
+   ],
+   "capitulo": "el seguro",
+   "contador": "paso |2 de 2",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "casco",
+     "ropa": 3,
+     "cambia": {
+      "en": [
+       27,
+       "terminal"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "x": 50,
+     "y": 18,
+     "tam": 9,
+     "color": "principal",
+     "en": [
+      24,
+      "IUL"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 22,
+     "y": 58,
+     "tam": 28,
+     "etiqueta": "diagnóstico",
+     "en": [
+      26,
+      "diagnostican"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    28
+   ],
+   "capitulo": "en vida",
+   "contador": "beneficio |en vida",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "A TI",
+    "etiqueta": "dinero en vida",
+    "en": [
+     28,
+     "ti"
+    ]
+   },
+   "cae": {
+    "objeto": "hospital",
+    "letrero": "EN VIDA",
+    "en": [
+     29,
+     "vida"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "tu dinero",
+   "contador": "crece |hasta 10%",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "cifra",
+     "texto": "hasta 10%",
+     "x": 50,
+     "y": 18,
+     "tam": 10,
+     "color": "verde",
+     "etiqueta": "al año",
+     "en": [
+      30,
+      "10"
+     ]
+    },
+    {
+     "que": "grafica",
+     "inicio": 10,
+     "final": 40,
+     "barras": 10,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON EL TIEMPO",
+     "etiqueta": "piso cero",
+     "x": 50,
+     "y": 92,
+     "en": [
+      30,
+      "tuyo"
+     ],
+     "hasta": [
+      32,
+      "cero"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    33
+   ],
+   "capitulo": "la pregunta",
+   "contador": "pregunta |a tu póliza",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Tu póliza",
+     "en": [
+      33
+     ],
+     "renglones": [
+      {
+       "texto": "Enfermedad crónica",
+       "valor": "¿?",
+       "en": [
+        33,
+        "diagnósticos"
+       ]
+      },
+      {
+       "texto": "Enfermedad crítica",
+       "valor": "¿?",
+       "en": [
+        33,
+        "cubre"
+       ]
+      },
+      {
+       "texto": "Enfermedad terminal",
+       "valor": "¿?",
+       "en": [
+        33,
+        "póliza"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 2,
+      "en": [
+       33,
+       "póliza"
+      ],
+      "texto": "¡PREGUNTA!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 20,
+     "cara": "neutro",
+     "gorro": "gorra"
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    34
+   ],
+   "capitulo": "siguiente paso",
+   "contador": "comenta |IUL",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "IUL",
+     "x": 28,
+     "y": 62
+    },
+    {
+     "que": "globo",
+     "texto": "IUL",
+     "piensa": false,
+     "cola": 1,
+     "x": 28,
+     "y": 16,
+     "en": [
+      34,
+      "IUL"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 60,
+     "tam": 32,
+     "en": [
+      37,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    38
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    38,
+    "Sígueme"
+   ],
+   "compartir": [
+    39,
+    "compártelo"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,657 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: un sueldo de $67,600 al año frente a la mediana de $825 a la semana de una mujer hispana con tiempo completo. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 2,
+  "fondo": "cruces",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu esposa",
+   "contador": "sueldo |en casa",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "TU ESPOSA",
+     "en": [
+      0,
+      "esposa"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 72,
+     "y": 48,
+     "tam": 32,
+     "en": [
+      0,
+      "casa"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Cuánto tardaría?",
+     "piensa": true,
+     "cola": 1,
+     "x": 28,
+     "y": 20,
+     "en": [
+      1,
+      "Cuánto"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "la respuesta",
+   "contador": "no son |meses",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "cal",
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 27,
+     "y": 35,
+     "tam": 28,
+     "en": [
+      2
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "cal",
+     "en": [
+      2,
+      "son"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 73,
+     "y": 35,
+     "tam": 28,
+     "en": [
+      2,
+      "dólares"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "una resta",
+     "x": 50,
+     "y": 75,
+     "tam": 6,
+     "color": "principal",
+     "en": [
+      3,
+      "resta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "el problema",
+   "filas": [
+    "HUECO",
+    "SUELDO"
+   ],
+   "en": [
+    5,
+    "hueco"
+   ],
+   "entrada": "cuadritos"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "tu esposa",
+   "contador": "trabajo |no es sueldo",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 93,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "ELLA"
+    },
+    {
+     "que": "globo",
+     "texto": "¡Sí puedo trabajar!",
+     "piensa": false,
+     "cola": 1,
+     "x": 28,
+     "y": 22,
+     "en": [
+      6,
+      "sí"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 55,
+     "tam": 30,
+     "etiqueta": "TU SUELDO",
+     "en": [
+      7,
+      "sueldo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    8
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "tu sueldo |$67,600",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Tu sueldo",
+     "en": [
+      8
+     ],
+     "renglones": [
+      {
+       "texto": "Sueldo al año",
+       "valor": "$67,600",
+       "en": [
+        8,
+        "67,600"
+       ]
+      },
+      {
+       "texto": "Es solo un ejemplo",
+       "valor": "tu cifra",
+       "en": [
+        9,
+        "ejemplo"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       9,
+       "pon"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      8,
+      "ganas"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "ella y tú",
+   "contador": "ella |$42,900 al año",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 16,
+     "y": 95,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "torre",
+     "x": 40,
+     "y": 95,
+     "tam": 55,
+     "valor": 67600,
+     "max": 67600,
+     "prefijo": "$",
+     "en": [
+      10,
+      "Una"
+     ],
+     "hasta": [
+      10,
+      "completo"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 63,
+     "y": 95,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "ELLA",
+     "en": [
+      10,
+      "mujer"
+     ],
+     "cambia": {
+      "en": [
+       13,
+       "parar"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "torre",
+     "x": 87,
+     "y": 95,
+     "tam": 55,
+     "valor": 42900,
+     "max": 67600,
+     "prefijo": "$",
+     "color": "gris",
+     "en": [
+      11,
+      "gana"
+     ],
+     "hasta": [
+      12,
+      "42,900"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    14
+   ],
+   "capitulo": "el hueco",
+   "contador": "hueco |$24,700 al año",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "cifra",
+     "texto": "$475",
+     "x": 50,
+     "y": 28,
+     "tam": 10,
+     "color": "principal",
+     "etiqueta": "cada semana",
+     "en": [
+      14
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "$24,700",
+     "x": 50,
+     "y": 62,
+     "tam": 10,
+     "color": "tinta",
+     "etiqueta": "al año",
+     "en": [
+      15,
+      "24,700"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    16
+   ],
+   "capitulo": "lo que nadie dice",
+   "contador": "ella |63% de tu sueldo",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 16,
+     "y": 95,
+     "tam": 28,
+     "cara": "preocupado",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "ELLA"
+    },
+    {
+     "que": "persona",
+     "x": 42,
+     "y": 95,
+     "tam": 20,
+     "cara": "feliz",
+     "gorro": "nada",
+     "ropa": 1,
+     "etiqueta": "TU HIJO",
+     "en": [
+      18,
+      "hijo"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "63%",
+     "x": 72,
+     "y": 28,
+     "tam": 8,
+     "color": "principal",
+     "etiqueta": "de tu sueldo",
+     "en": [
+      17,
+      "63"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 68,
+     "tam": 24,
+     "etiqueta": "12 años",
+     "en": [
+      19,
+      "12"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    20
+   ],
+   "capitulo": "el hueco",
+   "contador": "hueco |$300,000",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "$300,000",
+    "etiqueta": "sin tu sueldo",
+    "en": [
+     20,
+     "300,000"
+    ]
+   },
+   "cae": {
+    "objeto": "casa",
+    "letrero": "EL HUECO",
+    "en": [
+     21,
+     "hueco"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    22
+   ],
+   "capitulo": "la resta",
+   "contador": "la |resta",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      22
+     ],
+     "items": [
+      {
+       "texto": "Tu sueldo semanal",
+       "en": [
+        23,
+        "sueldo"
+       ]
+      },
+      {
+       "texto": "Menos lo que ella ganaría",
+       "en": [
+        23,
+        "ganaría"
+       ]
+      },
+      {
+       "texto": "Por los años de tu hijo",
+       "en": [
+        24,
+        "años"
+       ]
+      },
+      {
+       "texto": "Esa es tu protección",
+       "en": [
+        25,
+        "protección"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      22,
+      "resta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    26
+   ],
+   "capitulo": "la protección",
+   "contador": "protección |si faltas",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 25,
+     "y": 55,
+     "tam": 34,
+     "en": [
+      26
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "PROTEGIDA",
+     "color": "verde",
+     "x": 25,
+     "y": 55,
+     "en": [
+      27,
+      "seguro"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 76,
+     "y": 93,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "TU ESPOSA",
+     "en": [
+      28,
+      "esposa"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 78,
+     "y": 38,
+     "en": [
+      28,
+      "beneficiaria"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    29
+   ],
+   "capitulo": "tu IUL",
+   "contador": "hasta |10% al año",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 30,
+     "final": 100,
+     "barras": 8,
+     "desdeTexto": "PISO 0%",
+     "hastaTexto": "HASTA 10%",
+     "etiqueta": "tu IUL",
+     "x": 50,
+     "y": 85,
+     "en": [
+      29
+     ],
+     "hasta": [
+      31,
+      "caída"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "aplica",
+   "contador": "tu |link",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aplica aquí",
+     "x": 28,
+     "y": 50,
+     "en": [
+      32
+     ]
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "TU LINK",
+     "x": 72,
+     "y": 30,
+     "tam": 5,
+     "color": "principal",
+     "en": [
+      33,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      33,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 68,
+     "tam": 28,
+     "en": [
+      35,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    36
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    36,
+    "Sígueme"
+   ],
+   "compartir": [
+    37,
+    "compártelo"
+   ]
+  }
+ ]
+}

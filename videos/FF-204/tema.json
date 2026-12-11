@@ -1,0 +1,151 @@
+{
+ "titulo": "Un día contra un año",
+ "angulo": "Faltar un día al trabajo para hacerte un chequeo parece perder dinero, pero el cáncer de colon detectado temprano se sobrevive 91% de las veces y detectado tarde solo 13%: el día que 'ahorras' es el que más caro puede salir.",
+ "explicacion": "Mucha gente de oficio se salta el chequeo porque un día sin trabajar es un día sin cobrar. Pero en el cáncer de colon, lo que más cambia el resultado es en qué etapa lo encuentran. Si se encuentra localizado, 91% sigue vivo a los 5 años; si ya se regó a otras partes, solo 13%. Entre los hispanos, solo 49% de los que deben hacerse el examen se lo hace, y solo 33% de los casos se encuentra en etapa local. Un día de chequeo contra meses o un año sin poder trabajar: la cuenta no se parece.",
+ "datos": [
+  {
+   "dato": "Sobrevida a 5 años del cáncer de colon detectado localizado",
+   "valor": 91,
+   "unidad": "%",
+   "fuente": "https://www.cancer.org/cancer/types/colon-rectal-cancer/detection-diagnosis-staging/survival-rates.html"
+  },
+  {
+   "dato": "Sobrevida a 5 años del cáncer de colon ya regado a otras partes (distante)",
+   "valor": 13,
+   "unidad": "%",
+   "fuente": "https://www.cancer.org/cancer/types/colon-rectal-cancer/detection-diagnosis-staging/survival-rates.html"
+  },
+  {
+   "dato": "Sobrevida a 5 años del cáncer de colon regional",
+   "valor": 74,
+   "unidad": "%",
+   "fuente": "https://www.cancer.org/cancer/types/colon-rectal-cancer/detection-diagnosis-staging/survival-rates.html"
+  },
+  {
+   "dato": "Adultos hispanos elegibles que se hacen el examen de colon",
+   "valor": 49,
+   "unidad": "%",
+   "fuente": "https://www.cedars-sinai.org/stories-and-insights/healthy-living/colorectal-cancer-screening-latin-community"
+  },
+  {
+   "dato": "Adultos blancos no hispanos elegibles que se hacen el examen de colon",
+   "valor": 58,
+   "unidad": "%",
+   "fuente": "https://www.cedars-sinai.org/stories-and-insights/healthy-living/colorectal-cancer-screening-latin-community"
+  },
+  {
+   "dato": "Casos de cáncer de colon en hispanos diagnosticados en etapa local",
+   "valor": 33,
+   "unidad": "%",
+   "fuente": "https://www.cedars-sinai.org/stories-and-insights/healthy-living/colorectal-cancer-screening-latin-community"
+  },
+  {
+   "dato": "Hispanos que dicen que los horarios de trabajo o pedir permiso les dificultan hacerse chequeos a tiempo (Aflac 2024)",
+   "valor": 54,
+   "unidad": "%",
+   "fuente": "https://www.prnewswire.com/news-releases/88-of-hispanics-rely-on-family-encouragement-for-health-and-wellness-screenings-873532972.html"
+  },
+  {
+   "dato": "Latinos que se saltaron exámenes de salud recomendados (Aflac 2024)",
+   "valor": 64,
+   "unidad": "%",
+   "fuente": "https://salud-america.org/what-do-latinos-think-about-preventative-care/"
+  },
+  {
+   "dato": "EJEMPLO (no es dato oficial): sueldo diario de un trabajador de oficio",
+   "valor": 200,
+   "unidad": "$",
+   "fuente": "https://www.bls.gov/ooh/construction-and-extraction/roofers.htm"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Diferencia en puntos de sobrevida entre detectar temprano y tarde",
+   "expresion": "91-13",
+   "resultado": 78
+  },
+  {
+   "descripcion": "Cuántas veces mayor es la sobrevida si se detecta localizado vs. distante",
+   "expresion": "round(91/13,2)",
+   "resultado": 7.0
+  },
+  {
+   "descripcion": "De cada 100 personas, cuántas siguen vivas a 5 años si se detecta localizado",
+   "expresion": "100*91/100",
+   "resultado": 91.0
+  },
+  {
+   "descripcion": "De cada 100 personas, cuántas siguen vivas a 5 años si ya está regado",
+   "expresion": "100*13/100",
+   "resultado": 13.0
+  },
+  {
+   "descripcion": "Diferencia en puntos entre el examen en blancos no hispanos y en hispanos",
+   "expresion": "58-49",
+   "resultado": 9
+  },
+  {
+   "descripcion": "De cada 100 casos en hispanos, cuántos NO se encuentran en etapa local",
+   "expresion": "100-33",
+   "resultado": 67
+  },
+  {
+   "descripcion": "Lo que pierdes por faltar un día a hacerte el chequeo (ejemplo con $200 al día)",
+   "expresion": "200",
+   "resultado": 200
+  },
+  {
+   "descripcion": "Un año sin poder trabajar: días laborales (5 por semana, 52 semanas)",
+   "expresion": "5*52",
+   "resultado": 260
+  },
+  {
+   "descripcion": "Sueldo de un año sin trabajar (ejemplo $200 al día)",
+   "expresion": "200*5*52",
+   "resultado": 52000
+  },
+  {
+   "descripcion": "Cuántos días de chequeo caben en un año de sueldo perdido",
+   "expresion": "round(52000/200,2)",
+   "resultado": 260.0
+  }
+ ],
+ "consejo": "Agenda el chequeo con tiempo, en un día que ya sepas que puedes faltar, o en la primera cita temprano o la última del día. Pregunta en tu clínica o centro de salud comunitario por horarios de tarde o sábado. Si tienes 45 años o más, pregunta por el examen de colon. Muchos planes lo cubren como examen preventivo, así que confirma tu cobertura antes. Y piensa en la salida a largo plazo: un seguro de vida indexado (IUL) con beneficios en vida puede, si te diagnostican una enfermedad crónica, crítica o terminal y no puedes trabajar, dejarte usar parte del beneficio mientras estás vivo. Crece hasta 10% al año con piso cero.",
+ "que_no_decir": [
+  "No prometas que el chequeo evita el cáncer: lo que hace es encontrarlo antes.",
+  "No digas que el 91% o el 13% aplican a todos los cánceres: son cifras del cáncer de colon.",
+  "No digas que tu cáncer se va a curar si te haces el examen.",
+  "No presentes los $200 al día como dato oficial: es un ejemplo, y cada quien pone su sueldo.",
+  "No digas que el chequeo siempre es gratis: depende de tu plan o clínica.",
+  "No uses el IUL como sustituto del chequeo ni del seguro médico.",
+  "No hables de lo que se junta en el IUL ni de proyecciones de ahorro o retiro.",
+  "No digas que el 54% o el 64% son de todos los hispanos: son encuestas de adultos con empleo."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "El chequeo que no te haces por no perder un día de trabajo te puede costar un año.",
+ "gancho_pedido": "El chequeo que no te haces por no perder un día de trabajo te puede costar un año.",
+ "ganchos_recientes": [
+  "La casa pagada es un techo, / no es un sueldo. / Mucha gente de oficio sueña con terminar de pagarla. / Cree que ya puede retirarse.",
+  "Tu esposa y tu mamá / pueden cobrar el mismo seguro. / Tú decides cuánto le toca a cada quien. / Y hay un segundo nombre en el formulario",
+  "La presión alta no duele, / y es lo que más provoca derrames. / Un derrame te puede dejar meses sin trabajar. / Y la renta de octubre llega igual.",
+  "Si piensas rentar un cuarto para tu retiro, / ese cuarto paga solo dos meses del año. / Al final te digo dónde apartar / un pedazo de esa renta, desde hoy.",
+  "Tu esposa no trabaja fuera de casa. / ¿Cuánto tardaría en encontrar un sueldo como el tuyo? / La respuesta no son meses, son dólares. / Al final te digo la resta exacta",
+  "Muchos hombres de oficio no van al doctor / hasta que ya no pueden trabajar. / Al final te digo las seis palabras / que le tienes que decir al doctor.",
+  "Los hijos de ahora batallan con la renta. / Y tú les das más de lo que guardas. / Al final te digo el número exacto / que apartas antes de darles un dólar más.",
+  "Muchas viudas bajan de nivel de vida / desde el primer año. / Y no es porque gasten de más. / Al final te digo las dos columnas"
+ ]
+}

@@ -1,0 +1,52 @@
+# FF-209 · Finanzas Familiares · EST-01 · El seguro médico que se va contigo
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Prima anual promedio de seguro médico familiar de empleador, 2025 = 26993 $ · https://www.kff.org/health-costs/2025-employer-health-benefits-survey/
+# Fuente: Lo que el trabajador aporta al año por cobertura familiar (promedio) = 6850 $ · https://www.kff.org/health-costs/2025-employer-health-benefits-survey/
+# Fuente: Lo que el patrón paga al año por cobertura familiar (promedio) = 20143 $ · https://www.kff.org/health-costs/2025-employer-health-benefits-survey/
+# Fuente: Máximo que puede cobrar COBRA sobre la prima completa = 102 % · https://www.ag.state.mn.us/consumer/Handbooks/ManageHealthcare/CH09.asp
+# Fuente: Duración de COBRA para cónyuge e hijos si muere el empleado = 36 meses · https://www.newfront.com/blog/cobra-for-an-incapacitated-or-deceased-qualified-beneficiary
+# Fuente: Plazo en días para pedir seguro en el Marketplace después de perder la cobertura del trabajo = 60 días · https://www.healthcare.gov/have-job-based-coverage/if-you-lose-job-based-coverage/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Si faltas, tu familia pierde también
+el *seguro médico* de tu trabajo.
+Y hay un *número* que casi nadie pide.
+Al final te digo cuál es
+y a quién se lo pides.
+Se llama la trampa de *COBRA*.
+Si tu empresa lo tiene, tu esposa
+y tus hijos pueden *quedarse* en el plan,
+hasta [36|treinta y seis] *meses*.
+Suena bien, pero *aquí viene*
+lo que nadie te dice:
+tu patrón *deja de pagar* su parte.
+Era casi *tres cuartas partes* del costo.
+Hoy pagas unos [$571|quinientos setenta y uno] al *mes*.
+Con *COBRA*, tu familia paga
+unos [$2,294|dos mil doscientos noventa y cuatro] al *mes*.
+Son *cuatro veces* más,
+justo cuando entra un *sueldo menos*.
+Ahora sí, el *número* que nadie pide:
+pregúntale a *recursos humanos*,
+¿cuánto cuesta el *plan completo*
+de mi familia, sin la parte del patrón?
+Ese número es lo que pagaría *tu familia*.
+Y dile a tu esposa: si pierden el plan,
+tienen [60|sesenta] *días* para pedir otro.
+Por eso, suma ese número
+a tu *seguro de vida*.
+Así el dinero que reciban es *libre*
+para pagar esa cuenta o un *plan nuevo*.
+Para eso sirve un [IUL|a yu el],
+un *seguro de vida indexado*.
+Es tuyo, y tu dinero puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde*:
+tiene *piso cero*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien tiene *seguro del trabajo*.

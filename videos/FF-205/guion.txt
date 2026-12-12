@@ -1,0 +1,49 @@
+# FF-205 · Finanzas Familiares · EST-01 · Cien dólares: 30 contra 45
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Saldo mediano de retiro, familias de 45 a 54 años que tienen cuenta (Fed, SCF 2022) = 115000 $ · https://finance.yahoo.com/news/much-average-american-saved-retirement-221751105.html
+# Fuente: Saldo mediano de retiro, familias de 35 a 44 años que tienen cuenta (Fed, SCF 2022) = 45000 $ · https://finance.yahoo.com/markets/articles/retirement-savings-ages-35-44-191500455.html
+# Fuente: Porcentaje de familias de 45 a 54 años con alguna cuenta de retiro (SCF 2022) = 62.2 % · https://www.congress.gov/crs-product/IF12928
+# Fuente: Porcentaje de familias de 35 a 44 años con alguna cuenta de retiro (SCF 2022) = 61.5 % · https://finance.yahoo.com/markets/articles/retirement-savings-ages-35-44-191500455.html
+# Fuente: Trabajadores que dicen estar ahorrando para el retiro (EBRI 2024; verificar en el documento completo) = 71 % · https://www.ebri.org/docs/default-source/rcs/2024-rcs/rcs_24-fs-3_prep.pdf
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Dos roofers ahorran *cien dólares* al mes.
+A los [60|sesenta], uno tiene *cinco veces* más.
+Y no es el que gana más.
+Al final te digo cuánto valen
+solo los *primeros quince años*.
+Se llama el *costo de esperar*.
+Uno empieza a los treinta.
+El otro espera hasta los cuarenta y cinco.
+El primero pone [$36,000|treinta y seis mil dólares] de su bolsa.
+El segundo, solo [$18,000|dieciocho mil dólares].
+Y aquí viene lo que *nadie* te dice:
+el que pone la mitad no recibe la mitad.
+Con un [IUL|a yu el], un *seguro de vida indexado*,
+tu dinero puede crecer *hasta un* [10%|diez por ciento] al año
+y tiene *piso cero*:
+si el mercado cae, *no pierde* por esa caída.
+Con ese ritmo, el de los treinta
+podría llegar a unos [$217,000|doscientos diecisiete mil].
+El de los cuarenta y cinco, a unos [$42,000|cuarenta y dos mil].
+Puso el *doble* y tiene *cinco veces* más.
+Porque el dinero también *trabaja*,
+y los primeros años trabajan *más*.
+Ahora sí, los *primeros quince años*:
+fueron solo [$18,000|dieciocho mil dólares] de su bolsillo.
+Los dejó quietos otros quince años,
+sin poner un dólar *más*,
+y se volvieron unos [$175,000|ciento setenta y cinco mil].
+Los primeros pesan más que los *últimos* juntos.
+Si ya pasaste de los treinta, empieza *igual*.
+Cada año que esperas cuesta *más*.
+Abre hoy con lo que *puedas*,
+aunque sean cien dólares al mes.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien dice *mañana empiezo*.

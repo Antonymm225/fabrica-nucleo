@@ -1,0 +1,126 @@
+{
+ "titulo": "Cien dólares: 30 contra 45",
+ "angulo": "Empezar a los 30 pone el doble de dinero que empezar a los 45, pero a los 60 tienes 5 veces más; los primeros 15 años solos valen más que los últimos 15 juntos.",
+ "explicacion": "Los mismos $100 al mes no valen lo mismo según cuándo empiezas. Si empiezas a los 30 y llegas a los 60, pones $36,000 de tu bolsillo. Si empiezas a los 45, pones $18,000. Con 10% al año, el primero llega a unos $217,132 y el segundo a unos $41,940. Los primeros 15 años de quien empieza temprano ($18,000) se vuelven $175,192 sin agregar un dólar más. Un IUL crece hasta 10% al año con piso cero, y puedes abrirlo tú sin depender del patrón.",
+ "datos": [
+  {
+   "dato": "Saldo mediano de retiro, familias de 45 a 54 años que tienen cuenta (Fed, SCF 2022)",
+   "valor": 115000,
+   "unidad": "$",
+   "fuente": "https://finance.yahoo.com/news/much-average-american-saved-retirement-221751105.html"
+  },
+  {
+   "dato": "Saldo mediano de retiro, familias de 35 a 44 años que tienen cuenta (Fed, SCF 2022)",
+   "valor": 45000,
+   "unidad": "$",
+   "fuente": "https://finance.yahoo.com/markets/articles/retirement-savings-ages-35-44-191500455.html"
+  },
+  {
+   "dato": "Porcentaje de familias de 45 a 54 años con alguna cuenta de retiro (SCF 2022)",
+   "valor": 62.2,
+   "unidad": "%",
+   "fuente": "https://www.congress.gov/crs-product/IF12928"
+  },
+  {
+   "dato": "Porcentaje de familias de 35 a 44 años con alguna cuenta de retiro (SCF 2022)",
+   "valor": 61.5,
+   "unidad": "%",
+   "fuente": "https://finance.yahoo.com/markets/articles/retirement-savings-ages-35-44-191500455.html"
+  },
+  {
+   "dato": "Trabajadores que dicen estar ahorrando para el retiro (EBRI 2024; verificar en el documento completo)",
+   "valor": 71,
+   "unidad": "%",
+   "fuente": "https://www.ebri.org/docs/default-source/rcs/2024-rcs/rcs_24-fs-3_prep.pdf"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Aporte total de $100 al mes durante 30 años (de los 30 a los 60)",
+   "expresion": "100*12*30",
+   "resultado": 36000
+  },
+  {
+   "descripcion": "Aporte total de $100 al mes durante 15 años (de los 45 a los 60)",
+   "expresion": "100*12*15",
+   "resultado": 18000
+  },
+  {
+   "descripcion": "Saldo a los 60 empezando a los 30: $1,200 al inicio de cada año, 30 años, 10% anual",
+   "expresion": "round(1200*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 217132.11
+  },
+  {
+   "descripcion": "Saldo a los 60 empezando a los 45: $1,200 al inicio de cada año, 15 años, 10% anual",
+   "expresion": "round(1200*((1.1**15-1)/0.1)*1.1,2)",
+   "resultado": 41939.68
+  },
+  {
+   "descripcion": "Diferencia a los 60 entre empezar a los 30 y a los 45",
+   "expresion": "round(1200*((1.1**30-1)/0.1)*1.1-1200*((1.1**15-1)/0.1)*1.1,2)",
+   "resultado": 175192.43
+  },
+  {
+   "descripcion": "Cuántas veces más dinero tiene quien empezó a los 30",
+   "expresion": "round((1200*((1.1**30-1)/0.1)*1.1)/(1200*((1.1**15-1)/0.1)*1.1),2)",
+   "resultado": 5.18
+  },
+  {
+   "descripcion": "Interés ganado empezando a los 30 (saldo menos aportes)",
+   "expresion": "round(1200*((1.1**30-1)/0.1)*1.1-36000,2)",
+   "resultado": 181132.11
+  },
+  {
+   "descripcion": "Interés ganado empezando a los 45 (saldo menos aportes)",
+   "expresion": "round(1200*((1.1**15-1)/0.1)*1.1-18000,2)",
+   "resultado": 23939.68
+  },
+  {
+   "descripcion": "Los primeros 15 años de aportes ($18,000, de los 30 a los 44) crecen 15 años más sin agregar nada",
+   "expresion": "round(1200*((1.1**15-1)/0.1)*1.1*1.1**15,2)",
+   "resultado": 175192.43
+  }
+ ],
+ "consejo": "No esperes al 'mejor momento': abre hoy un ahorro de retiro con lo que sí puedas, aunque sean $100 al mes, y que se cobre automático el día de pago. Si ya pasaste de los 30, empieza igual: cada año que esperas cuesta más que el anterior. Pregunta por un IUL, que crece hasta 10% al año, tiene piso cero y no depende de tu patrón.",
+ "que_no_decir": [
+  "Que el 10% es una tasa fija o garantizada: es el máximo de un buen año, y un año malo vale 0%",
+  "Que vas a tener exactamente $217,132: es una proyección con 10% todos los años",
+  "Que empezar a los 45 no sirve de nada: sí sirve, solo que rinde menos",
+  "Que el IUL es una inversión en la bolsa o sustituye todo tu retiro",
+  "Comparar con 'cuenta de retiro con multa' o con 'el 401(k) es malo'",
+  "Prometer que el dinero se puede sacar sin ninguna regla o costo"
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "Cien dólares al mes desde los 30 no son lo mismo que desde los 45. Mira la diferencia.",
+ "gancho_pedido": "Cien dólares al mes desde los 30 no son lo mismo que desde los 45. Mira la diferencia.",
+ "ganchos_recientes": [
+  "Tu esposa y tu mamá / pueden cobrar el mismo seguro. / Tú decides cuánto le toca a cada quien. / Y hay un segundo nombre en el formulario",
+  "La presión alta no duele, / y es lo que más provoca derrames. / Un derrame te puede dejar meses sin trabajar. / Y la renta de octubre llega igual.",
+  "Si piensas rentar un cuarto para tu retiro, / ese cuarto paga solo dos meses del año. / Al final te digo dónde apartar / un pedazo de esa renta, desde hoy.",
+  "Tu esposa no trabaja fuera de casa. / ¿Cuánto tardaría en encontrar un sueldo como el tuyo? / La respuesta no son meses, son dólares. / Al final te digo la resta exacta",
+  "Muchos hombres de oficio no van al doctor / hasta que ya no pueden trabajar. / Al final te digo las seis palabras / que le tienes que decir al doctor.",
+  "Los hijos de ahora batallan con la renta. / Y tú les das más de lo que guardas. / Al final te digo el número exacto / que apartas antes de darles un dólar más.",
+  "Muchas viudas bajan de nivel de vida / desde el primer año. / Y no es porque gasten de más. / Al final te digo las dos columnas",
+  "El día que no faltas al trabajo / para hacerte el chequeo, te puede costar un año. / Al final te digo la pregunta exacta / que le haces a tu clínica"
+ ]
+}

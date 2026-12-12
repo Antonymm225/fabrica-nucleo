@@ -1,0 +1,52 @@
+# FF-207 · Finanzas Familiares · EST-01 · Seis semanas de colchón
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Semanas de ingreso que una familia necesita en efectivo para aguantar una baja de ingreso junto con un gasto fuerte (JPMorgan Chase Institute) = 6 semanas · https://www.jpmorganchase.com/institute/news-events/despite-economic-growth-financial-volatility-remains-for-most-american-families
+# Fuente: Colchón aproximado en efectivo que necesita una familia de ingreso medio para esas seis semanas = 5000 $ · https://www.jpmorganchase.com/institute/news-events/despite-economic-growth-financial-volatility-remains-for-most-american-families
+# Fuente: Porcentaje de familias sin ese colchón suficiente = 65 % · https://www.jpmorganchase.com/institute/all-topics/household-financial-health/report-weathering-volatility-2-a-monthly-stress-test-to-guide-saving
+# Fuente: La familia típica no repone ni un mes de ingreso con sus ahorros líquidos (Pew) = 1 meses (tope) · https://magazine.pewtrusts.org/en/archive/summer-2017/americans-financial-security-and-mobility-key-factors
+# Fuente: Efectivo en cuentas de la familia hispana típica (mediana, Reserva Federal) = 3000 $ · https://www.fool.com/money/research/average-savings-account-balance/
+# Fuente: Ahorro líquido de la familia hispana o negra típica en la encuesta SCF 2019 (tope: 'o menos') = 2000 $ · https://www.federalreserve.gov/econres/notes/feds-notes/disparities-in-wealth-by-race-and-ethnicity-in-the-2019-survey-of-consumer-finances-20200928.html
+# Fuente: Adultos que dicen tener ahorrado para tres meses de gastos (Fed, 2024) = 55 % · https://www.federalreserve.gov/publications/files/2024-report-economic-well-being-us-households-202505.pdf
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Si dices que tienes *algo ahorrado*,
+ese algo te dura *menos de un mes*.
+Al final te digo la *división* de dos números
+que te dice tus *semanas* exactas.
+Se llama el *colchón corto*.
+Piensa que te enfermas por *meses*.
+El sueldo se *corta*,
+y los gastos *suben*.
+Los expertos dicen que necesitas [6|seis] semanas
+de tu ingreso en *efectivo*.
+Para una familia de ingreso medio,
+son unos [$5,000|cinco mil dólares].
+Eso es más de [$800|ochocientos] a la semana.
+Pero el [65%|sesenta y cinco por ciento] de las familias
+no junta ese *colchón*.
+Y aquí viene lo que *nadie* te dice:
+la familia hispana típica tiene unos [$3,000|tres mil dólares].
+A ese ritmo, eso dura *tres semanas y media*.
+Y una enfermedad seria casi siempre dura *más*.
+Ahora sí, la *división*:
+lo que tienes en efectivo,
+entre lo que gastas a la *semana*.
+Ese resultado son tus *semanas de colchón*.
+Si te salen menos de [6|seis],
+no esperes a enfermarte para *darte cuenta*.
+Existe el [IUL|a yu el], un *seguro de vida indexado*.
+Si te diagnostican una enfermedad *crónica*,
+*crítica* o *terminal*,
+según tu póliza, puedes usar parte *en vida*.
+Ese dinero te llega *a ti*,
+aunque ya no puedas *trabajar*.
+Es tuyo, y crece *hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde* por esa caída.
+Tiene *piso cero*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien dice que tiene *algo ahorrado*.

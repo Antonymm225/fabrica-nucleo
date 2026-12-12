@@ -1,0 +1,723 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: gastos fijos de la casa de $48,000 al año durante casi 6 años, la diferencia de vida entre hombres y mujeres hispanos (promedios). Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 2,
+  "fondo": "puntos",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "los hombres",
+   "contador": "vivimos |menos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 95,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      0
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 76,
+     "y": 95,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "ELLA",
+     "en": [
+      1,
+      "mujeres"
+     ],
+     "cambia": {
+      "en": [
+       1,
+       "paga"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "cifra",
+     "texto": "5 años",
+     "etiqueta": "menos de vida",
+     "x": 50,
+     "y": 34,
+     "tam": 10,
+     "color": "principal",
+     "en": [
+      0,
+      "cinco"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "la promesa",
+   "contador": "cuentas |4",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 36,
+     "cara": "preocupado",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "ELLA",
+     "en": [
+      2
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "4 CUENTAS",
+     "x": 50,
+     "y": 20,
+     "tam": 7,
+     "color": "principal",
+     "en": [
+      2,
+      "cuatro"
+     ],
+     "sale": [
+      3,
+      "suman"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "¿CUÁNTO SUMAN?",
+     "x": 50,
+     "y": 20,
+     "tam": 6,
+     "color": "tinta",
+     "en": [
+      3,
+      "suman"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 80,
+     "y": 65,
+     "tam": 24,
+     "en": [
+      3,
+      "paga"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    4
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "CUENTA",
+    "SOLA"
+   ],
+   "en": [
+    4,
+    "cuenta"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    5
+   ],
+   "capitulo": "hispanos",
+   "contador": "casi |6 años",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 13,
+     "y": 95,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "ÉL",
+     "en": [
+      5
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 35,
+     "y": 95,
+     "tam": 52,
+     "valor": 77,
+     "max": 82.8,
+     "etiqueta": "77 años",
+     "en": [
+      5,
+      "hispanos"
+     ],
+     "hasta": [
+      5,
+      "diferencia"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 63,
+     "y": 95,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "ELLA",
+     "en": [
+      5,
+      "hispanos"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 86,
+     "y": 95,
+     "tam": 52,
+     "valor": 82.8,
+     "max": 82.8,
+     "etiqueta": "83 años",
+     "en": [
+      5,
+      "diferencia"
+     ],
+     "hasta": [
+      6,
+      "años"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "casi 6 años",
+     "etiqueta": "de diferencia",
+     "x": 50,
+     "y": 20,
+     "tam": 9,
+     "color": "principal",
+     "en": [
+      6,
+      "casi"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "las viudas",
+   "contador": "a los |85 años",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "ELLA",
+     "en": [
+      7
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "72%",
+     "etiqueta": "viudas",
+     "x": 50,
+     "y": 38,
+     "tam": 12,
+     "color": "principal",
+     "en": [
+      8,
+      "72"
+     ],
+     "sale": [
+      9,
+      "solo"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "35%",
+     "etiqueta": "viudos",
+     "x": 50,
+     "y": 38,
+     "tam": 12,
+     "color": "gris",
+     "en": [
+      9,
+      "35"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "años sola",
+   "contador": "viuda |15 años",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 26,
+     "y": 38,
+     "tam": 28,
+     "en": [
+      10
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 74,
+     "y": 95,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "ELLA",
+     "en": [
+      11,
+      "viudas"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "15 años",
+     "x": 72,
+     "y": 26,
+     "tam": 9,
+     "color": "principal",
+     "en": [
+      12,
+      "15"
+     ]
+    },
+    {
+     "id": "b",
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 26,
+     "y": 78,
+     "tam": 20,
+     "en": [
+      13,
+      "sueldo"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "b",
+     "en": [
+      13,
+      "cheque"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    14
+   ],
+   "capitulo": "las cuentas",
+   "contador": "cuentas |4",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "ELLA",
+     "en": [
+      14
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 20,
+     "y": 40,
+     "tam": 26,
+     "etiqueta": "renta",
+     "en": [
+      15,
+      "renta"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 80,
+     "y": 40,
+     "tam": 26,
+     "etiqueta": "troca",
+     "en": [
+      15,
+      "troca"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "LUZ",
+     "x": 80,
+     "y": 72,
+     "tam": 6,
+     "color": "principal",
+     "en": [
+      15,
+      "luz"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "tienda",
+     "x": 20,
+     "y": 72,
+     "tam": 20,
+     "etiqueta": "comida",
+     "en": [
+      15,
+      "comida"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    16
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "gastos |$48,000 al año",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 80,
+     "titulo": "Gastos de la casa",
+     "en": [
+      16
+     ],
+     "renglones": [
+      {
+       "texto": "Gastos al año",
+       "valor": "$48,000",
+       "en": [
+        16,
+        "48,000"
+       ]
+      },
+      {
+       "texto": "Años de diferencia",
+       "valor": "casi 6",
+       "en": [
+        17,
+        "años"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       17,
+       "diferencia"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "preocupado",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "ELLA",
+     "en": [
+      16
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    18
+   ],
+   "capitulo": "la cuenta",
+   "contador": "ella paga |sola",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "$278,000",
+    "etiqueta": "en cuentas",
+    "en": [
+     18,
+     "278,000"
+    ]
+   },
+   "cae": {
+    "objeto": "casa",
+    "letrero": "SIN TI",
+    "en": [
+     19,
+     "sola"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "la salida",
+   "contador": "seguro |de vida",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "x": 50,
+     "y": 20,
+     "tam": 9,
+     "color": "principal",
+     "en": [
+      20
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 50,
+     "y": 62,
+     "tam": 36,
+     "en": [
+      21,
+      "seguro"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 82,
+     "y": 48,
+     "en": [
+      21,
+      "indexado"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    22
+   ],
+   "capitulo": "si faltas",
+   "contador": "protección |de tu familia",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 16,
+     "y": 95,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      22
+     ]
+    },
+    {
+     "id": "ella",
+     "que": "persona",
+     "x": 84,
+     "y": 95,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "ELLA",
+     "en": [
+      22
+     ],
+     "cambia": {
+      "en": [
+       23,
+       "sola"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "dinero",
+     "de": "yo",
+     "a": "ella",
+     "en": [
+      22,
+      "dinero"
+     ],
+     "hasta": [
+      23,
+      "pague"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    24
+   ],
+   "capitulo": "piso cero",
+   "contador": "hasta |10% al año",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 1,
+     "final": 3,
+     "barras": 10,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "hasta 10% al año",
+     "x": 50,
+     "y": 88,
+     "en": [
+      24
+     ],
+     "hasta": [
+      24,
+      "año"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "x": 50,
+     "y": 18,
+     "tam": 7,
+     "color": "verde",
+     "en": [
+      25,
+      "mercado"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "da el paso",
+   "contador": "comenta |IUL",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "IUL",
+     "x": 24,
+     "y": 62,
+     "en": [
+      27
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "IUL",
+     "piensa": false,
+     "cola": -1,
+     "x": 66,
+     "y": 22,
+     "en": [
+      27,
+      "IUL"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 78,
+     "y": 70,
+     "tam": 26,
+     "en": [
+      30,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    31
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    31,
+    "Sígueme"
+   ],
+   "compartir": [
+    32,
+    "compártelo"
+   ]
+  }
+ ]
+}

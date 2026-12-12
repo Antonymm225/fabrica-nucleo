@@ -1,0 +1,663 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: plan médico familiar promedio de empleador en Estados Unidos, que pasa de unos $571 a unos $2,294 al mes con COBRA; son promedios nacionales. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 5,
+  "fondo": "liso",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "si faltas",
+   "contador": "tu familia |sin plan",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 92,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       0,
+       "pierde"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "id": "h",
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 72,
+     "y": 27,
+     "tam": 26,
+     "etiqueta": "seguro médico",
+     "en": [
+      1,
+      "seguro"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "h",
+     "en": [
+      1,
+      "trabajo"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 70,
+     "tam": 30,
+     "en": [
+      0,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "un número",
+   "contador": "el |número",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 92,
+     "tam": 32,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué número será?",
+     "piensa": true,
+     "cola": -1,
+     "x": 26,
+     "y": 22,
+     "en": [
+      3,
+      "digo"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "EL NÚMERO",
+     "color": "principal",
+     "tam": 6,
+     "x": 72,
+     "y": 50,
+     "en": [
+      2,
+      "número"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "TRAMPA",
+    "COBRA"
+   ],
+   "en": [
+    5,
+    "COBRA"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "la ley",
+   "contador": "COBRA |36 meses",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 28,
+     "y": 40,
+     "tam": 32,
+     "etiqueta": "tu familia"
+    },
+    {
+     "que": "check",
+     "x": 28,
+     "y": 80,
+     "en": [
+      7,
+      "quedarse"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 40,
+     "tam": 30,
+     "etiqueta": "36 meses",
+     "en": [
+      8,
+      "36"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "la otra parte",
+   "contador": "patrón |deja de pagar",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 92,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "etiqueta": "EL PATRÓN"
+    },
+    {
+     "que": "globo",
+     "texto": "Ya no pago mi parte.",
+     "piensa": false,
+     "cola": -1,
+     "x": 26,
+     "y": 13,
+     "en": [
+      10,
+      "nadie"
+     ]
+    },
+    {
+     "id": "p",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 80,
+     "y": 55,
+     "tam": 22,
+     "etiqueta": "su parte",
+     "en": [
+      11,
+      "patrón"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "p",
+     "en": [
+      11,
+      "pagar"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "CASI 3/4",
+     "color": "rojo",
+     "x": 80,
+     "y": 55,
+     "en": [
+      12,
+      "tres"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "la cuenta",
+   "contador": "al mes |$571",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 14,
+     "y": 95,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "HOY"
+    },
+    {
+     "que": "torre",
+     "x": 36,
+     "y": 95,
+     "tam": 52,
+     "valor": 571,
+     "max": 2294,
+     "prefijo": "$",
+     "etiqueta": "$571",
+     "en": [
+      13,
+      "pagas"
+     ],
+     "hasta": [
+      13,
+      "571"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 62,
+     "y": 95,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "CON COBRA",
+     "en": [
+      14,
+      "COBRA"
+     ],
+     "cambia": {
+      "en": [
+       15,
+       "2,294"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "torre",
+     "x": 85,
+     "y": 95,
+     "tam": 52,
+     "valor": 2294,
+     "max": 2294,
+     "prefijo": "$",
+     "color": "gris",
+     "etiqueta": "$2,294",
+     "en": [
+      15,
+      "unos"
+     ],
+     "hasta": [
+      15,
+      "mes"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    16
+   ],
+   "capitulo": "la cuenta",
+   "contador": "cuesta |4 veces más",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "4 VECES",
+    "etiqueta": "más caro",
+    "en": [
+     16,
+     "cuatro"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "FAMILIA",
+    "en": [
+     17,
+     "sueldo"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    18
+   ],
+   "capitulo": "qué hacer",
+   "contador": "tu pregunta |clave",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 20,
+     "y": 92,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "persona",
+     "x": 80,
+     "y": 92,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "pelo",
+     "ropa": 4,
+     "piel": 2,
+     "etiqueta": "RR. HH.",
+     "en": [
+      19,
+      "recursos"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Cuánto cuesta el plan completo, sin la parte del patrón?",
+     "piensa": false,
+     "cola": 1,
+     "x": 30,
+     "y": 22,
+     "en": [
+      20,
+      "cuesta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    22
+   ],
+   "capitulo": "tu esposa",
+   "contador": "plazo |60 días",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 26,
+     "y": 30,
+     "tam": 28,
+     "etiqueta": "tu familia"
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "TU ESPOSA",
+     "en": [
+      23,
+      "esposa"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 74,
+     "y": 30,
+     "tam": 28,
+     "etiqueta": "60 días",
+     "en": [
+      24,
+      "60"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    25
+   ],
+   "capitulo": "suma",
+   "contador": [
+    {
+     "en": [
+      25
+     ],
+     "texto": "paso |1 de 3"
+    },
+    {
+     "en": [
+      26
+     ],
+     "texto": "paso |2 de 3"
+    },
+    {
+     "en": [
+      27
+     ],
+     "texto": "paso |3 de 3"
+    }
+   ],
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 10,
+     "en": [
+      25
+     ],
+     "items": [
+      {
+       "texto": "Suma lo que costaría el plan",
+       "en": [
+        25,
+        "suma"
+       ]
+      },
+      {
+       "texto": "Ponlo en tu seguro de vida",
+       "en": [
+        26,
+        "seguro"
+       ]
+      },
+      {
+       "texto": "Dinero libre para tu familia",
+       "en": [
+        27,
+        "libre"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    29
+   ],
+   "capitulo": "el seguro",
+   "contador": "seguro de |vida",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 70,
+     "y": 40,
+     "tam": 32,
+     "etiqueta": "protegida",
+     "en": [
+      29
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "color": "principal",
+     "tam": 9,
+     "x": 26,
+     "y": 30,
+     "en": [
+      29,
+      "IUL"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 70,
+     "y": 82,
+     "en": [
+      30,
+      "indexado"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 92,
+     "tam": 32,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TUYO",
+     "en": [
+      31,
+      "tuyo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "piso cero",
+   "contador": "crece |hasta 10%",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 1,
+     "final": 5,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON EL TIEMPO",
+     "etiqueta": "hasta 10% al año",
+     "x": 50,
+     "y": 88,
+     "en": [
+      32,
+      "hasta"
+     ],
+     "hasta": [
+      33,
+      "cae"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "color": "verde",
+     "tam": 5,
+     "x": 50,
+     "y": 10,
+     "en": [
+      34,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    35
+   ],
+   "capitulo": "tu link",
+   "contador": "asesor |certificado",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí está el link",
+     "x": 28,
+     "y": 50
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "color": "principal",
+     "tam": 6,
+     "x": 72,
+     "y": 24,
+     "en": [
+      36,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      36,
+      "biografía"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 68,
+     "tam": 26,
+     "en": [
+      38,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    39
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    39,
+    "Sígueme"
+   ],
+   "compartir": [
+    40,
+    "compártelo"
+   ]
+  }
+ ]
+}

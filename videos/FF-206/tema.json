@@ -1,0 +1,135 @@
+{
+ "titulo": "Cinco años de diferencia",
+ "angulo": "Casi nadie lo piensa, pero como los hombres vivimos menos, la viuda es quien casi siempre queda sola con las cuentas, y por más años de lo que se imagina.",
+ "explicacion": "En Estados Unidos los hombres viven en promedio unos 5 años menos que las mujeres. Entre hispanos la diferencia es de casi 6 años. Por eso la mayoría de las mujeres mayores terminan viudas: a los 85 años o más, 72% de las mujeres son viudas y solo 35% de los hombres son viudos. Los datos citados no dicen cuántos años vive una viuda hispana. La mitad de las viudas de más de 65 años vive 15 años más que su esposo. Esa cuenta le toca a ella, sin tu sueldo y sin tu cheque. Un seguro de vida es la forma de que esa cuenta no la pague sola.",
+ "datos": [
+  {
+   "dato": "Esperanza de vida de hombres en EE.UU., 2023",
+   "valor": 75.8,
+   "unidad": "años",
+   "fuente": "https://www.cdc.gov/nchs/data/databriefs/db521.pdf"
+  },
+  {
+   "dato": "Esperanza de vida de mujeres en EE.UU., 2023",
+   "valor": 81.1,
+   "unidad": "años",
+   "fuente": "https://www.cdc.gov/nchs/data/databriefs/db521.pdf"
+  },
+  {
+   "dato": "Diferencia de esperanza de vida entre hombres y mujeres, 2022",
+   "valor": 5.4,
+   "unidad": "años",
+   "fuente": "https://www.cdc.gov/nchs/data/nvsr/nvsr74/nvsr74-04.pdf"
+  },
+  {
+   "dato": "Esperanza de vida de hombres hispanos, 2022",
+   "valor": 77.0,
+   "unidad": "años",
+   "fuente": "https://www.cdc.gov/nchs/data/nvsr/nvsr74/nvsr74-04.pdf"
+  },
+  {
+   "dato": "Esperanza de vida de mujeres hispanas, 2022",
+   "valor": 82.8,
+   "unidad": "años",
+   "fuente": "https://www.cdc.gov/nchs/data/nvsr/nvsr74/nvsr74-04.pdf"
+  },
+  {
+   "dato": "Mujeres de 85 años o más que son viudas",
+   "valor": 72,
+   "unidad": "%",
+   "fuente": "https://www.census.gov/content/dam/Census/library/publications/2018/acs/ACS-38.pdf"
+  },
+  {
+   "dato": "Hombres de 85 años o más que son viudos",
+   "valor": 35,
+   "unidad": "%",
+   "fuente": "https://www.census.gov/content/dam/Census/library/publications/2018/acs/ACS-38.pdf"
+  },
+  {
+   "dato": "Edad mediana a la que una mujer enviuda (primer matrimonio), según el Censo",
+   "valor": 59.4,
+   "unidad": "años",
+   "fuente": "https://www.kiplinger.com/personal-finance/602892/widows-move-forward-on-their-own-but-not-alone"
+  },
+  {
+   "dato": "Años que vive la mitad de las viudas de más de 65 después de su esposo",
+   "valor": 15,
+   "unidad": "años",
+   "fuente": "https://www.kiplinger.com/personal-finance/602892/widows-move-forward-on-their-own-but-not-alone"
+  },
+  {
+   "dato": "Viudas de 65 años o más bajo la línea de pobreza, 2017 (casadas: 4.3%)",
+   "valor": 13.9,
+   "unidad": "%",
+   "fuente": "https://www.everycrsreport.com/files/20190701_R45791_1fbcedf490bcf4a942b20a10607adbf19e8cc8dd.html"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Diferencia de vida entre hombres y mujeres hispanos (años)",
+   "expresion": "round(82.8-77.0,2)",
+   "resultado": 5.8
+  },
+  {
+   "descripcion": "Esa diferencia hispana en meses",
+   "expresion": "round((82.8-77.0)*12,2)",
+   "resultado": 69.6
+  },
+  {
+   "descripcion": "Diferencia de vida hombre-mujer en 2023 (años)",
+   "expresion": "round(81.1-75.8,2)",
+   "resultado": 5.3
+  },
+  {
+   "descripcion": "Puntos de diferencia entre mujeres y hombres viudos a los 85 años o más",
+   "expresion": "72-35",
+   "resultado": 37
+  },
+  {
+   "descripcion": "Ejemplo ilustrativo (no es un dato): una casa con $4,000 de gastos fijos al mes, durante los 69.6 meses de diferencia hispana",
+   "expresion": "round(4000*69.6,2)",
+   "resultado": 278400.0
+  },
+  {
+   "descripcion": "Ejemplo ilustrativo: gastos fijos de $4,000 al mes por un año",
+   "expresion": "4000*12",
+   "resultado": 48000
+  }
+ ],
+ "consejo": "Haz la cuenta como si ella fuera a quedarse sola entre 6 y 15 años: renta o hipoteca, troca, luz y comida. Después cotiza un seguro de vida con ella como beneficiaria, para que ese dinero llegue sin que ella tenga que juntarlo. Entre más joven y sano estés cuando lo cotices, mejor. El IUL es una opción: protege a la familia si tú faltas, crece hasta un 10% al año en los años buenos y tiene piso cero.",
+ "que_no_decir": [
+  "No decir que todas las mujeres se quedan viudas ni que todos los hombres mueren antes: son promedios.",
+  "No decir que una viuda hispana vive exactamente 15 años sola: ese dato es de la mitad de las viudas de más de 65 años.",
+  "No decir que $278,400 es un dato oficial: es un ejemplo con $4,000 de gastos al mes.",
+  "No prometer que el IUL rinde 10% fijo cada año: es el máximo de un año bueno y el piso es cero.",
+  "No usar la cifra de 37% de caída del ingreso al enviudar ni el funeral de $8,300: ya se usaron en otros videos.",
+  "No hablar de proyecciones de ahorro ni de retiro del IUL en este video."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "comenta",
+ "idea": "Los hombres vivimos unos cinco años menos que las mujeres. La cuenta la paga ella.",
+ "gancho_pedido": "Los hombres vivimos unos cinco años menos que las mujeres. La cuenta la paga ella.",
+ "ganchos_recientes": [
+  "La presión alta no duele, / y es lo que más provoca derrames. / Un derrame te puede dejar meses sin trabajar. / Y la renta de octubre llega igual.",
+  "Si piensas rentar un cuarto para tu retiro, / ese cuarto paga solo dos meses del año. / Al final te digo dónde apartar / un pedazo de esa renta, desde hoy.",
+  "Tu esposa no trabaja fuera de casa. / ¿Cuánto tardaría en encontrar un sueldo como el tuyo? / La respuesta no son meses, son dólares. / Al final te digo la resta exacta",
+  "Muchos hombres de oficio no van al doctor / hasta que ya no pueden trabajar. / Al final te digo las seis palabras / que le tienes que decir al doctor.",
+  "Los hijos de ahora batallan con la renta. / Y tú les das más de lo que guardas. / Al final te digo el número exacto / que apartas antes de darles un dólar más.",
+  "Muchas viudas bajan de nivel de vida / desde el primer año. / Y no es porque gasten de más. / Al final te digo las dos columnas",
+  "El día que no faltas al trabajo / para hacerte el chequeo, te puede costar un año. / Al final te digo la pregunta exacta / que le haces a tu clínica",
+  "Dos roofers ahorran cien dólares al mes. / A los 60, uno tiene cinco veces más. / Y no es el que gana más. / Al final te digo cuánto valen"
+ ]
+}

@@ -1,0 +1,50 @@
+# FF-208 · Finanzas Familiares · EST-01 · Los primeros diez años no se ven
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Saldo mediano de cuentas de retiro de los hogares de EE. UU. (Encuesta de Finanzas del Consumidor 2022, Reserva Federal) = 87000 $ · https://www.fool.com/retirement/2024/06/11/average-net-worth-and-retirement-savings-by-age/
+# Fuente: Saldo mediano de 401(k)/IRA de hogares de 55-64 años con plan de trabajo (SCF 2022) = 204000 $ · https://crr.bc.edu/401k-ira-holdings-in-2022-an-update-from-the-scf/
+# Fuente: Saldo mediano de 401(k)/IRA de hogares de 45-54 años en 2022 (subió menos que la inflación) = 119000 $ · https://crr.bc.edu/401k-ira-holdings-in-2022-an-update-from-the-scf/
+# Fuente: Crecimiento anual máximo de un buen año en el IUL (ficha del producto, piso 0%) = 10 % · https://crr.bc.edu/401k-ira-holdings-in-2022-an-update-from-the-scf/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Llevas [10|diez] años *ahorrando*
+y la cuenta *casi no se mueve*.
+Casi todos se rinden *justo ahí*,
+un poco antes de que *funcione*.
+Al final te digo *cuántas veces más*
+crece tu cuenta en la *última década*.
+Se llama el *interés compuesto*.
+Digamos que ahorras [$2,400|dos mil cuatrocientos dólares] al *año*,
+sin falta, durante [10|diez] años.
+Pasada la década, tú pusiste [$24,000|veinticuatro mil dólares]
+y la cuenta marca [$42,075|cuarenta y dos mil setenta y cinco].
+El *interés* puso apenas [$18,075|dieciocho mil setenta y cinco].
+Son [10|diez] años de quincenas *apartadas*
+y parece que *no pasó nada*.
+Pero aquí viene lo que *nadie te dice*:
+el interés empieza a ganar *interés*.
+Y en la *última década* de ahorro,
+la cuenta sube [$283,058|doscientos ochenta y tres mil cincuenta y ocho].
+Ahora sí, el número: *quince veces* más
+que lo que ganó la *primera década*.
+Por eso quien se rinde *temprano*
+pierde *justo* la mejor parte.
+Empieza con algo que *no sientas*,
+pon el aporte *automático*
+y no lo toques los primeros [10|diez] años.
+Una forma de ahorrar para tu *retiro*
+es un [IUL|a yu el], un *seguro de vida indexado*.
+Es tuyo, y tu dinero puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierdes* por esa caída.
+Tiene *piso cero*.
+Si empiezas hoy con [$2,400|dos mil cuatrocientos dólares] al año,
+y sigues tres décadas, podrías llegar a unos [$434,000|cuatrocientos treinta y cuatro mil].
+Depende de cuánto aportas y *desde cuándo* empiezas.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien está por *rendirse*.

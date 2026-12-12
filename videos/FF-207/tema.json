@@ -1,0 +1,118 @@
+{
+ "titulo": "Seis semanas de colchón",
+ "angulo": "Crees que 'tengo algo ahorrado' te protege, pero la familia típica no junta ni el colchón de seis semanas que mide JPMorgan Chase, y la familia hispana típica tiene como la mitad.",
+ "explicacion": "Cuando te enfermas por meses, el sueldo se corta y los gastos suben. JPMorgan Chase Institute calcula que una familia necesita cerca de seis semanas de su ingreso en efectivo (unos $5,000 en familias de ingreso medio) para aguantar ese golpe doble. El 65% de las familias no tiene ese colchón. Pew encontró que la familia típica no repone ni un mes de ingreso con sus ahorros. La Reserva Federal dice que la familia hispana típica tiene unos $3,000 en efectivo, o sea, alrededor de 3.6 semanas con ese gasto. Una enfermedad crónica, crítica o terminal casi siempre dura más que eso. Por eso conviene tener un beneficio en vida que te pague a ti cuando no puedas trabajar, y que no dependa de tus ahorros.",
+ "datos": [
+  {
+   "dato": "Semanas de ingreso que una familia necesita en efectivo para aguantar una baja de ingreso junto con un gasto fuerte (JPMorgan Chase Institute)",
+   "valor": 6,
+   "unidad": "semanas",
+   "fuente": "https://www.jpmorganchase.com/institute/news-events/despite-economic-growth-financial-volatility-remains-for-most-american-families"
+  },
+  {
+   "dato": "Colchón aproximado en efectivo que necesita una familia de ingreso medio para esas seis semanas",
+   "valor": 5000,
+   "unidad": "$",
+   "fuente": "https://www.jpmorganchase.com/institute/news-events/despite-economic-growth-financial-volatility-remains-for-most-american-families"
+  },
+  {
+   "dato": "Porcentaje de familias sin ese colchón suficiente",
+   "valor": 65,
+   "unidad": "%",
+   "fuente": "https://www.jpmorganchase.com/institute/all-topics/household-financial-health/report-weathering-volatility-2-a-monthly-stress-test-to-guide-saving"
+  },
+  {
+   "dato": "La familia típica no repone ni un mes de ingreso con sus ahorros líquidos (Pew)",
+   "valor": 1,
+   "unidad": "meses (tope)",
+   "fuente": "https://magazine.pewtrusts.org/en/archive/summer-2017/americans-financial-security-and-mobility-key-factors"
+  },
+  {
+   "dato": "Efectivo en cuentas de la familia hispana típica (mediana, Reserva Federal)",
+   "valor": 3000,
+   "unidad": "$",
+   "fuente": "https://www.fool.com/money/research/average-savings-account-balance/"
+  },
+  {
+   "dato": "Ahorro líquido de la familia hispana o negra típica en la encuesta SCF 2019 (tope: 'o menos')",
+   "valor": 2000,
+   "unidad": "$",
+   "fuente": "https://www.federalreserve.gov/econres/notes/feds-notes/disparities-in-wealth-by-race-and-ethnicity-in-the-2019-survey-of-consumer-finances-20200928.html"
+  },
+  {
+   "dato": "Adultos que dicen tener ahorrado para tres meses de gastos (Fed, 2024)",
+   "valor": 55,
+   "unidad": "%",
+   "fuente": "https://www.federalreserve.gov/publications/files/2024-report-economic-well-being-us-households-202505.pdf"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Gasto semanal que implica el colchón de $5,000 para seis semanas",
+   "expresion": "round(5000/6,2)",
+   "resultado": 833.33
+  },
+  {
+   "descripcion": "Semanas que duran $3,000 (hispana típica) a ese ritmo",
+   "expresion": "round(3000/(5000/6),1)",
+   "resultado": 3.6
+  },
+  {
+   "descripcion": "Semanas que duran $2,000 (dato SCF 2019) a ese ritmo",
+   "expresion": "round(2000/(5000/6),1)",
+   "resultado": 2.4
+  },
+  {
+   "descripcion": "Dinero que falta para llegar a $5,000 si tienes $3,000",
+   "expresion": "5000-3000",
+   "resultado": 2000
+  },
+  {
+   "descripcion": "Porcentaje de adultos SIN ahorro para tres meses (100 menos 55)",
+   "expresion": "100-55",
+   "resultado": 45
+  },
+  {
+   "descripcion": "Semanas que faltan para cubrir tres meses (13 semanas) si aguantas 3.6",
+   "expresion": "round(13-3.6,1)",
+   "resultado": 9.4
+  }
+ ],
+ "consejo": "Haz la cuenta de tu casa: junta lo que tienes en efectivo y divídelo entre lo que gastas cada semana. Ese número son tus semanas de colchón. Si salen menos de seis, no esperes a enfermarte para darte cuenta. Pregunta por un seguro de vida con beneficios en vida (IUL), que te deja usar parte del dinero si te diagnostican una enfermedad crónica, crítica o terminal. Así el dinero te llega a ti y no dependes solo de lo que ahorraste.",
+ "que_no_decir": [
+  "Que todas las familias aguantan solo 3 semanas: es un promedio y depende del gasto de cada casa.",
+  "Que los $5,000 y las seis semanas son lo que necesita TU familia: es un estimado para familias de ingreso medio.",
+  "Que el IUL reemplaza tu sueldo completo o que sustituye tener ahorros.",
+  "Que el beneficio en vida es automático: depende de la póliza y de cómo defina la enfermedad.",
+  "Que el IUL tiene tope en el dinero que junta: el único tope es el 10% de crecimiento de un año.",
+  "Cifras de proyección de ahorro, de retiro o de cuánto se junta en el IUL.",
+  "Repetir la cifra de $3,500 al mes, el '4 de cada 10 no juntan $400' o el 'mes sin cheque'."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "Los ahorros de una familia duran, en promedio, pocas semanas sin sueldo.",
+ "gancho_pedido": "Los ahorros de una familia duran, en promedio, pocas semanas sin sueldo.",
+ "ganchos_recientes": [
+  "Si piensas rentar un cuarto para tu retiro, / ese cuarto paga solo dos meses del año. / Al final te digo dónde apartar / un pedazo de esa renta, desde hoy.",
+  "Tu esposa no trabaja fuera de casa. / ¿Cuánto tardaría en encontrar un sueldo como el tuyo? / La respuesta no son meses, son dólares. / Al final te digo la resta exacta",
+  "Muchos hombres de oficio no van al doctor / hasta que ya no pueden trabajar. / Al final te digo las seis palabras / que le tienes que decir al doctor.",
+  "Los hijos de ahora batallan con la renta. / Y tú les das más de lo que guardas. / Al final te digo el número exacto / que apartas antes de darles un dólar más.",
+  "Muchas viudas bajan de nivel de vida / desde el primer año. / Y no es porque gasten de más. / Al final te digo las dos columnas",
+  "El día que no faltas al trabajo / para hacerte el chequeo, te puede costar un año. / Al final te digo la pregunta exacta / que le haces a tu clínica",
+  "Dos roofers ahorran cien dólares al mes. / A los 60, uno tiene cinco veces más. / Y no es el que gana más. / Al final te digo cuánto valen",
+  "Los hombres vivimos unos cinco años menos / que las mujeres. Y la cuenta la paga ella. / Al final te digo las cuatro cuentas / que ella paga sola, y cuánto suman."
+ ]
+}

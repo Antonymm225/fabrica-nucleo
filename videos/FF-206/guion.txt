@@ -1,0 +1,48 @@
+# FF-206 · Finanzas Familiares · EST-01 · Cinco años de diferencia
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Esperanza de vida de hombres en EE.UU., 2023 = 75.8 años · https://www.cdc.gov/nchs/data/databriefs/db521.pdf
+# Fuente: Esperanza de vida de mujeres en EE.UU., 2023 = 81.1 años · https://www.cdc.gov/nchs/data/databriefs/db521.pdf
+# Fuente: Diferencia de esperanza de vida entre hombres y mujeres, 2022 = 5.4 años · https://www.cdc.gov/nchs/data/nvsr/nvsr74/nvsr74-04.pdf
+# Fuente: Esperanza de vida de hombres hispanos, 2022 = 77.0 años · https://www.cdc.gov/nchs/data/nvsr/nvsr74/nvsr74-04.pdf
+# Fuente: Esperanza de vida de mujeres hispanas, 2022 = 82.8 años · https://www.cdc.gov/nchs/data/nvsr/nvsr74/nvsr74-04.pdf
+# Fuente: Mujeres de 85 años o más que son viudas = 72 % · https://www.census.gov/content/dam/Census/library/publications/2018/acs/ACS-38.pdf
+# Fuente: Hombres de 85 años o más que son viudos = 35 % · https://www.census.gov/content/dam/Census/library/publications/2018/acs/ACS-38.pdf
+# Fuente: Edad mediana a la que una mujer enviuda (primer matrimonio), según el Censo = 59.4 años · https://www.kiplinger.com/personal-finance/602892/widows-move-forward-on-their-own-but-not-alone
+# Fuente: Años que vive la mitad de las viudas de más de 65 después de su esposo = 15 años · https://www.kiplinger.com/personal-finance/602892/widows-move-forward-on-their-own-but-not-alone
+# Fuente: Viudas de 65 años o más bajo la línea de pobreza, 2017 (casadas: 4.3%) = 13.9 % · https://www.everycrsreport.com/files/20190701_R45791_1fbcedf490bcf4a942b20a10607adbf19e8cc8dd.html
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Los hombres vivimos unos *cinco años* menos
+que las mujeres. Y la *cuenta* la paga ella.
+Al final te digo las *cuatro cuentas*
+que ella paga sola, y cuánto *suman*.
+Se llama la *cuenta sola*.
+Entre hispanos, la diferencia es de
+casi [6|seis] *años*.
+A los [85|ochenta y cinco] años o más,
+[72%|setenta y dos por ciento] de las mujeres son *viudas*,
+y solo [35%|treinta y cinco por ciento] de los hombres *viudos*.
+Pero aquí viene lo que *nadie* te dice:
+la mitad de las viudas de más de [65|sesenta y cinco]
+vive [15|quince] años más que su *esposo*.
+Sin tu sueldo. Sin tu *cheque*.
+Ahora sí, las *cuatro cuentas* de ella:
+*renta*, troca, luz y comida.
+Imagina que suman [$48,000|cuarenta y ocho mil dólares] al *año*.
+Por casi [6|seis] *años* de diferencia,
+son unos [$278,000|doscientos setenta y ocho mil dólares] en *cuentas*.
+Y ella los paga *sola*.
+Una salida es el [IUL|a yu el],
+un *seguro de vida indexado*.
+Si tú faltas, ese dinero le *llega*
+para que no pague la cuenta *sola*.
+Es tuyo y crece *hasta un* [10%|diez por ciento] al *año*.
+Y si el mercado cae, *no pierde*.
+Tiene *piso cero*.
+Comenta la palabra [IUL|a yu el]
+y te mando el *link*.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien sostiene su *casa*.

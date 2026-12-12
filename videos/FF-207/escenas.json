@@ -1,0 +1,678 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: familia de ingreso medio con un colchón de unos $5,000 para seis semanas, frente a la familia hispana típica con unos $3,000. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 3,
+  "fondo": "rayas",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tus ahorros",
+   "contador": "ahorro |algo",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 36,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       1,
+       "menos"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "Tengo algo ahorrado",
+     "piensa": false,
+     "cola": -1,
+     "x": 32,
+     "y": 20,
+     "en": [
+      0,
+      "algo"
+     ],
+     "sale": [
+      1,
+      "dura"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 78,
+     "y": 40,
+     "tam": 26,
+     "en": [
+      0,
+      "ahorrado"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "MENOS DE UN MES",
+     "x": 72,
+     "y": 74,
+     "color": "principal",
+     "en": [
+      1,
+      "menos"
+     ],
+     "sale": [
+      2,
+      "final"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "AHORRO ÷ GASTO",
+     "x": 72,
+     "y": 74,
+     "color": "principal",
+     "en": [
+      2,
+      "división"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    4
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "COLCHON",
+    "CORTO"
+   ],
+   "en": [
+    4,
+    "colchón"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    5
+   ],
+   "capitulo": "si te enfermas",
+   "contador": "sueldo |se corta",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 94,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 74,
+     "y": 36,
+     "tam": 28,
+     "en": [
+      5,
+      "enfermas"
+     ]
+    },
+    {
+     "id": "b",
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 74,
+     "y": 72,
+     "tam": 22,
+     "en": [
+      6,
+      "sueldo"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "b",
+     "en": [
+      6,
+      "corta"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "LOS GASTOS SUBEN",
+     "x": 28,
+     "y": 30,
+     "color": "principal",
+     "en": [
+      7,
+      "suben"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    8
+   ],
+   "capitulo": "seis semanas",
+   "contador": "colchón |6 semanas",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 26,
+     "y": 40,
+     "tam": 32,
+     "etiqueta": "6 SEMANAS"
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 40,
+     "tam": 28,
+     "etiqueta": "EFECTIVO",
+     "en": [
+      9,
+      "efectivo"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "INGRESO MEDIO",
+     "x": 50,
+     "y": 80,
+     "color": "tinta",
+     "en": [
+      10,
+      "ingreso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    11
+   ],
+   "capitulo": "la cuenta",
+   "contador": "colchón |$5,000",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Colchón familiar",
+     "en": [
+      11
+     ],
+     "renglones": [
+      {
+       "texto": "Seis semanas",
+       "valor": "$5,000",
+       "en": [
+        11,
+        "5,000"
+       ]
+      },
+      {
+       "texto": "Gasto por semana",
+       "valor": "$800",
+       "en": [
+        12,
+        "800"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       12,
+       "semana"
+      ],
+      "texto": "¡OJO!"
+     },
+     "total": {
+      "texto": "Sin este colchón",
+      "valor": "65%",
+      "en": [
+       13,
+       "65%"
+      ]
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 24,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "en": [
+      14,
+      "junta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "familia hispana",
+   "contador": "efectivo |$3,000",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "torre",
+     "x": 72,
+     "y": 95,
+     "tam": 52,
+     "valor": 5000,
+     "max": 5000,
+     "prefijo": "$",
+     "en": [
+      15
+     ],
+     "hasta": [
+      15,
+      "dice"
+     ],
+     "etiqueta": "LO QUE NECESITAS"
+    },
+    {
+     "que": "torre",
+     "x": 28,
+     "y": 95,
+     "tam": 52,
+     "valor": 3000,
+     "max": 5000,
+     "prefijo": "$",
+     "color": "gris",
+     "en": [
+      16,
+      "hispana"
+     ],
+     "hasta": [
+      16,
+      "3,000"
+     ],
+     "etiqueta": "HISPANA TÍPICA"
+    },
+    {
+     "que": "texto",
+     "texto": "TRES SEMANAS Y MEDIA",
+     "x": 50,
+     "y": 16,
+     "color": "principal",
+     "en": [
+      17,
+      "semanas"
+     ],
+     "sale": [
+      18,
+      "una"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "UNA ENFERMEDAD DURA MÁS",
+     "x": 50,
+     "y": 16,
+     "color": "tinta",
+     "en": [
+      18,
+      "enfermedad"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    19
+   ],
+   "capitulo": "tu cuenta",
+   "contador": "ahorro |÷ gasto",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 10,
+     "en": [
+      19
+     ],
+     "items": [
+      {
+       "texto": "Lo que tienes en efectivo",
+       "en": [
+        20,
+        "efectivo"
+       ]
+      },
+      {
+       "texto": "÷ Lo que gastas por semana",
+       "en": [
+        21,
+        "semana"
+       ]
+      },
+      {
+       "texto": "= Tus semanas de colchón",
+       "en": [
+        22,
+        "semanas"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 22,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "en": [
+      20,
+      "lo"
+     ],
+     "cambia": {
+      "en": [
+       22,
+       "colchón"
+      ],
+      "cara": "sorprendido"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    23
+   ],
+   "capitulo": "tu resultado",
+   "contador": "meta |6 semanas",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       24,
+       "enfermarte"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "cifra",
+     "texto": "MENOS DE 6",
+     "etiqueta": "SEMANAS",
+     "x": 50,
+     "y": 38,
+     "tam": 11,
+     "color": "principal",
+     "en": [
+      23,
+      "menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    25
+   ],
+   "capitulo": "el beneficio",
+   "contador": "seguro |en vida",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "IUL: SEGURO INDEXADO",
+     "x": 50,
+     "y": 14,
+     "color": "principal",
+     "en": [
+      25
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 50,
+     "y": 48,
+     "tam": 32,
+     "en": [
+      26,
+      "enfermedad"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "CRÓNICA · CRÍTICA · TERMINAL",
+     "x": 50,
+     "y": 80,
+     "color": "tinta",
+     "en": [
+      27,
+      "crítica"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    28
+   ],
+   "capitulo": "en vida",
+   "contador": "te llega |a ti",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "p",
+     "que": "persona",
+     "x": 26,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       28,
+       "vida"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "id": "h",
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 74,
+     "y": 42,
+     "tam": 30,
+     "en": [
+      28,
+      "puedes"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "h",
+     "a": "p",
+     "en": [
+      28,
+      "usar"
+     ],
+     "hasta": [
+      28,
+      "vida"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    29
+   ],
+   "capitulo": "te llega",
+   "contador": "dinero |en vida",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "EN VIDA",
+    "etiqueta": "te llega a ti",
+    "en": [
+     29,
+     "dinero"
+    ]
+   },
+   "cae": {
+    "objeto": "billete",
+    "letrero": "PARA TI",
+    "en": [
+     30,
+     "puedas"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    31
+   ],
+   "capitulo": "tu dinero",
+   "contador": "piso |cero",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "grafica",
+     "x": 50,
+     "y": 86,
+     "inicio": 10,
+     "final": 20,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "HASTA 10% AL AÑO",
+     "en": [
+      31
+     ],
+     "hasta": [
+      33,
+      "cero"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "x": 50,
+     "y": 14,
+     "color": "verde",
+     "en": [
+      33,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    34
+   ],
+   "capitulo": "siguiente paso",
+   "contador": "link |en biografía",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aplica a tu IUL aquí",
+     "x": 28,
+     "y": 48,
+     "en": [
+      34
+     ]
+    },
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 55,
+     "tam": 32,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      35,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "fam",
+     "en": [
+      35,
+      "biografía"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    38
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    38,
+    "Sígueme"
+   ],
+   "compartir": [
+    39,
+    "compártelo"
+   ]
+  }
+ ]
+}

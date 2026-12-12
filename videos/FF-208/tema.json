@@ -1,0 +1,135 @@
+{
+ "titulo": "Los primeros diez años del interés compuesto",
+ "angulo": "A los 10 años de ahorrar, tu cuenta apenas se ve (ganó $18,075 sobre $24,000 aportados), pero la última década sola suma $283,058: el interés compuesto casi todo lo hace al final, y por eso mucha gente se rinde justo antes de que funcione.",
+ "explicacion": "Ahorras $200 al mes desde los 30 y parece que no pasa nada. A los 40 llevas $24,000 puestos por ti y la cuenta marca $42,075: el interés suma solo $18,075. Pero el interés empieza a ganar interés, y entre los 50 y los 60 la cuenta sube $283,058, quince veces más que en la primera década. Casi todo el crecimiento llega al final, así que quien se desanima en los primeros años pierde lo mejor. La cifra usa el 10% como el máximo de un buen año, no como promesa: hay años de 0%, así que el resultado real sería menor.",
+ "datos": [
+  {
+   "dato": "Saldo mediano de cuentas de retiro de los hogares de EE. UU. (Encuesta de Finanzas del Consumidor 2022, Reserva Federal)",
+   "valor": 87000,
+   "unidad": "$",
+   "fuente": "https://www.fool.com/retirement/2024/06/11/average-net-worth-and-retirement-savings-by-age/"
+  },
+  {
+   "dato": "Saldo mediano de 401(k)/IRA de hogares de 55-64 años con plan de trabajo (SCF 2022)",
+   "valor": 204000,
+   "unidad": "$",
+   "fuente": "https://crr.bc.edu/401k-ira-holdings-in-2022-an-update-from-the-scf/"
+  },
+  {
+   "dato": "Saldo mediano de 401(k)/IRA de hogares de 45-54 años en 2022 (subió menos que la inflación)",
+   "valor": 119000,
+   "unidad": "$",
+   "fuente": "https://crr.bc.edu/401k-ira-holdings-in-2022-an-update-from-the-scf/"
+  },
+  {
+   "dato": "Crecimiento anual máximo de un buen año en el IUL (ficha del producto, piso 0%)",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://crr.bc.edu/401k-ira-holdings-in-2022-an-update-from-the-scf/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Aporte anual: $200 al mes durante un año",
+   "expresion": "200*12",
+   "resultado": 2400
+  },
+  {
+   "descripcion": "Total aportado en 10 años (de los 30 a los 40)",
+   "expresion": "2400*10",
+   "resultado": 24000
+  },
+  {
+   "descripcion": "Saldo a los 40 (10 años) con 10% anual, aporte al inicio de cada año",
+   "expresion": "round(2400*1.1*((1.1**10-1)/0.1),2)",
+   "resultado": 42075.0
+  },
+  {
+   "descripcion": "Interés ganado en los primeros 10 años",
+   "expresion": "round(2400*1.1*((1.1**10-1)/0.1)-24000,2)",
+   "resultado": 18075.0
+  },
+  {
+   "descripcion": "Saldo a los 50 (20 años)",
+   "expresion": "round(2400*1.1*((1.1**20-1)/0.1),2)",
+   "resultado": 151206.0
+  },
+  {
+   "descripcion": "Total aportado en 20 años",
+   "expresion": "2400*20",
+   "resultado": 48000
+  },
+  {
+   "descripcion": "Saldo a los 60 (30 años)",
+   "expresion": "round(2400*1.1*((1.1**30-1)/0.1),2)",
+   "resultado": 434264.0
+  },
+  {
+   "descripcion": "Total aportado en 30 años",
+   "expresion": "2400*30",
+   "resultado": 72000
+  },
+  {
+   "descripcion": "Interés total ganado en 30 años",
+   "expresion": "round(2400*1.1*((1.1**30-1)/0.1)-72000,2)",
+   "resultado": 362264.0
+  },
+  {
+   "descripcion": "Cuánto sube la cuenta solo entre los 50 y los 60",
+   "expresion": "round(2400*1.1*((1.1**30-1)/0.1)-2400*1.1*((1.1**20-1)/0.1),2)",
+   "resultado": 283058.0
+  },
+  {
+   "descripcion": "Cuántas veces es mayor el crecimiento de la última década que el de la primera",
+   "expresion": "round((2400*1.1*((1.1**30-1)/0.1)-2400*1.1*((1.1**20-1)/0.1))/(2400*1.1*((1.1**10-1)/0.1)-24000),1)",
+   "resultado": 15.7
+  },
+  {
+   "descripcion": "Porcentaje del saldo final que es interés (no aportes)",
+   "expresion": "round((2400*1.1*((1.1**30-1)/0.1)-72000)/(2400*1.1*((1.1**30-1)/0.1))*100,1)",
+   "resultado": 83.4
+  }
+ ],
+ "consejo": "Empieza con una cantidad que no sientas, como $200 al mes, y no la toques en los primeros 10 años, que es cuando parece que no pasa nada. Pon un día fijo del mes para el aporte, de preferencia automático. Si la cuenta se ve chica a los 40, no es que falle: es que todavía no llegó su mejor década.",
+ "que_no_decir": [
+  "Que el 10% es una tasa fija o garantizada: es el máximo de un buen año, y un año malo vale 0%.",
+  "Que vas a tener $434,264 seguro: es una proyección con 10% todos los años, y el resultado real sería menor.",
+  "Que el IUL no tiene costos: la proyección no descuenta costos de la póliza ni cargos.",
+  "Que 'te vuelves rico' o que se hace 'sin esfuerzo'.",
+  "Comparar empezar a los 30 contra empezar tarde: es el tema de videos ya hechos.",
+  "Prometer que se puede retirar dinero sin límites o sin consecuencias."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "El interés compuesto: los primeros diez años parece que no pasa nada.",
+ "gancho_pedido": "El interés compuesto: los primeros diez años parece que no pasa nada.",
+ "ganchos_recientes": [
+  "Tu esposa no trabaja fuera de casa. / ¿Cuánto tardaría en encontrar un sueldo como el tuyo? / La respuesta no son meses, son dólares. / Al final te digo la resta exacta",
+  "Muchos hombres de oficio no van al doctor / hasta que ya no pueden trabajar. / Al final te digo las seis palabras / que le tienes que decir al doctor.",
+  "Los hijos de ahora batallan con la renta. / Y tú les das más de lo que guardas. / Al final te digo el número exacto / que apartas antes de darles un dólar más.",
+  "Muchas viudas bajan de nivel de vida / desde el primer año. / Y no es porque gasten de más. / Al final te digo las dos columnas",
+  "El día que no faltas al trabajo / para hacerte el chequeo, te puede costar un año. / Al final te digo la pregunta exacta / que le haces a tu clínica",
+  "Dos roofers ahorran cien dólares al mes. / A los 60, uno tiene cinco veces más. / Y no es el que gana más. / Al final te digo cuánto valen",
+  "Los hombres vivimos unos cinco años menos / que las mujeres. Y la cuenta la paga ella. / Al final te digo las cuatro cuentas / que ella paga sola, y cuánto suman.",
+  "Si dices que tienes algo ahorrado, / ese algo te dura menos de un mes. / Al final te digo la división de dos números / que te dice tus semanas exactas."
+ ]
+}

@@ -1,0 +1,179 @@
+{
+ "ficha": {
+  "titulo": "La renta no perdona",
+  "angulo": "Cuando el dinero no alcanza, lo primero que la gente deja sin pagar es la tarjeta, no la renta; pero la renta es la única cuenta que no se puede dejar de pagar sin perder la casa.",
+  "explicacion": "Cuando te enfermas y no cobras, no todas las cuentas se atrasan igual. Según la Fed, lo que más se deja sin pagar es la tarjeta de crédito. La renta, la hipoteca o la luz se atrasan en cerca de 4 de cada 10 de los que no alcanzan a pagar todo. Entre los inquilinos, 20.3% reportó haber faltado a un pago de vivienda en los últimos 3 meses, casi el doble del 11% de todos los encuestados. Quien pierde ingreso por 30 días o más tiene más problemas para pagar la vivienda. La renta es la cuenta que no se negocia, y un beneficio en vida es dinero que llega justo cuando el cheque se detiene.",
+  "datos": [
+   {
+    "dato": "Adultos que dijeron que no pagaron todas sus cuentas completas el mes anterior (SHED 2023)",
+    "valor": 17,
+    "unidad": "%",
+    "fuente": "https://www.federalreserve.gov/publications/2024-economic-well-being-of-us-households-in-2023-expenses.htm"
+   },
+   {
+    "dato": "Adultos con ingreso menor a $25,000 que no pagaron todas sus cuentas completas (SHED 2025)",
+    "valor": 34,
+    "unidad": "%",
+    "fuente": "https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-economic-hardships.htm"
+   },
+   {
+    "dato": "De los que no podían pagar todas sus cuentas (2019), cerca de 4 de cada 10 dejarían renta, hipoteca o servicios sin pagar al menos en parte (equivale a 6% de todos los adultos)",
+    "valor": 40,
+    "unidad": "%",
+    "fuente": "https://www.federalreserve.gov/publications/2020-economic-well-being-of-us-households-in-2019-dealing-with-unexpected-expenses.htm"
+   },
+   {
+    "dato": "En 2017, un tercio de los que no podían pagar todo dejaría renta, hipoteca o servicios sin pagar al menos en parte",
+    "valor": 33,
+    "unidad": "%",
+    "fuente": "https://www.federalreserve.gov/publications/2018-economic-well-being-of-us-households-in-2017-dealing-with-unexpected-expenses.htm"
+   },
+   {
+    "dato": "Encuestados que faltaron, pagaron parcial o pagaron tarde su renta o hipoteca en los últimos 3 meses (Fed de Filadelfia, julio 2025)",
+    "valor": 11,
+    "unidad": "%",
+    "fuente": "https://www.philadelphiafed.org/-/media/FRBP/Assets/Consumer-Finance/Briefs/cfi-life-survey-housing-payments-stress-sept2025.pdf"
+   },
+   {
+    "dato": "Inquilinos que faltaron a un pago de vivienda en ese mismo periodo (Fed de Filadelfia)",
+    "valor": 20.3,
+    "unidad": "%",
+    "fuente": "https://www.philadelphiafed.org/-/media/FRBP/Assets/Consumer-Finance/Briefs/cfi-life-survey-housing-payments-stress-sept2025.pdf"
+   },
+   {
+    "dato": "Millennials con deuda médica que se saltaron renta o hipoteca por esa deuda (encuesta HealthCare.com)",
+    "valor": 23,
+    "unidad": "%",
+    "fuente": "https://www.washingtoninformer.com/medical-debt-has-younger-generations-skipping-rent-and-mortgage-payments/"
+   },
+   {
+    "dato": "Hispanos que no podían pagar sus cuentas completas en los primeros meses de la pandemia (SHED, abril 2020); dato de una crisis de ingreso, no de enfermedad",
+    "valor": 20,
+    "unidad": "%",
+    "fuente": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC7744060/"
+   },
+   {
+    "dato": "Gasto de ejemplo INVENTADO (no es dato oficial): renta mensual de un hogar",
+    "valor": 1500,
+    "unidad": "$",
+    "fuente": "https://www.federalreserve.gov/publications/2020-economic-well-being-of-us-households-in-2019-dealing-with-unexpected-expenses.htm"
+   },
+   {
+    "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+    "valor": 10,
+    "unidad": "%",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   },
+   {
+    "dato": "Piso del IUL: no pierde por la caída del mercado",
+    "valor": 0,
+    "unidad": "%",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   }
+  ],
+  "calculos": [
+   {
+    "descripcion": "Cuántas veces más inquilinos que el total faltaron a un pago de vivienda (20.3% vs 11%)",
+    "expresion": "round(20.3/11, 2)",
+    "resultado": 1.85
+   },
+   {
+    "descripcion": "Ejemplo inventado: renta de $1,500 por 3 meses sin cobrar",
+    "expresion": "1500*3",
+    "resultado": 4500
+   },
+   {
+    "descripcion": "Ejemplo inventado: renta de $1,500 por 6 meses sin cobrar",
+    "expresion": "1500*6",
+    "resultado": 9000
+   },
+   {
+    "descripcion": "De cada 10 personas que no pueden pagar todo, cuántas dejan la renta o servicios sin pagar (aprox. 40%)",
+    "expresion": "round(10*0.4, 2)",
+    "resultado": 4.0
+   }
+  ],
+  "consejo": "Haz la cuenta de tu casa: cuántos meses de renta puedes pagar si hoy dejas de cobrar. Pregunta cuánto cuesta un seguro de vida con beneficios en vida y revisa si te adelanta dinero en una enfermedad crítica, crónica o terminal. Ese dinero llega a ti, no al hospital, y puede cubrir la renta mientras te recuperas.",
+  "que_no_decir": [
+   "Que la renta es lo primero que se atrasa, como si fuera dato oficial: la Fed dice que lo que más se deja sin pagar es la tarjeta de crédito.",
+   "Que 4 de cada 10 personas atrasan la renta cuando se enferman: son 4 de cada 10 de los que ya no pueden pagar todas sus cuentas, y no es un dato solo de enfermedad.",
+   "Presentar los $1,500 de renta como promedio nacional o dato oficial: es un ejemplo inventado.",
+   "Prometer que el IUL paga siempre o automáticamente: depende de la póliza, de la definición de enfermedad y de que un doctor la certifique.",
+   "Que el desalojo es inmediato: depende del estado y no lo investigué.",
+   "Usar la cifra de la encuesta de HealthCare.com como dato de todos los trabajadores: es una encuesta de marca sobre gente con deuda médica.",
+   "Mencionar ahorro, retiro, cuánto se junta en el IUL o rendimientos: este video es solo de beneficios en vida."
+  ],
+  "con_iul": true,
+  "beneficio_iul": "beneficios en vida si te enfermas",
+  "cta_iul": "biografia",
+  "idea": "Lo primero que se atrasa cuando alguien se enferma es la renta.",
+  "gancho_pedido": "Lo primero que se atrasa cuando alguien se enferma es la renta.",
+  "ganchos_recientes": [
+   "Los hijos de ahora batallan con la renta. / Y tú les das más de lo que guardas. / Al final te digo el número exacto / que apartas antes de darles un dólar más.",
+   "Muchas viudas bajan de nivel de vida / desde el primer año. / Y no es porque gasten de más. / Al final te digo las dos columnas",
+   "El día que no faltas al trabajo / para hacerte el chequeo, te puede costar un año. / Al final te digo la pregunta exacta / que le haces a tu clínica",
+   "Dos roofers ahorran cien dólares al mes. / A los 60, uno tiene cinco veces más. / Y no es el que gana más. / Al final te digo cuánto valen",
+   "Los hombres vivimos unos cinco años menos / que las mujeres. Y la cuenta la paga ella. / Al final te digo las cuatro cuentas / que ella paga sola, y cuánto suman.",
+   "Si dices que tienes algo ahorrado, / ese algo te dura menos de un mes. / Al final te digo la división de dos números / que te dice tus semanas exactas.",
+   "Llevas 10 años ahorrando / y la cuenta casi no se mueve. / Casi todos se rinden justo ahí, / un poco antes de que funcione.",
+   "Si faltas, tu familia pierde también / el seguro médico de tu trabajo. / Y hay un número que casi nadie pide. / Al final te digo cuál es"
+  ]
+ },
+ "video": {
+  "ganchos": [
+   "Error de hoy: Si dejas la tarjeta para después, la renta no se deja. / Y cuando te enfermas, lo descubres tarde. / Al final te digo los tres tipos de enfermedad / que pueden pagarte en vida.",
+   "Contradicción: Cuando no cobras, hay cuentas que esperan. / La renta no es una de ellas. / Al final te digo los tres tipos de enfermedad / que pueden pagarte en vida.",
+   "Secreto del otro lado: Tu casero no pregunta si estás enfermo. / Solo pregunta si ya pagaste. / Al final te digo los tres tipos de enfermedad / que pueden pagarte en vida.",
+   "Dos personas: Dos albañiles se enferman el mismo mes. / Uno recibe dinero en vida; al otro le llega el aviso del casero. / Al final te digo los tres tipos de enfermedad / que pueden pagarte en vida.",
+   "El reloj: Te enfermas y no cobras un mes. / La tarjeta espera. La renta no. / Al final te digo los tres tipos / de enfermedad que pueden pagarte en vida.",
+   "Pregunta que pica: ¿Quién paga tu renta si mañana no puedes trabajar? / Ni el hospital ni tu patrón. / Al final te digo los tres tipos de enfermedad / que pueden pagarte en vida.",
+   "Lo que te deben: Hay dinero que puede llegarte en vida cuando te enfermas, / y casi nadie te avisa. / Al final te digo los tres tipos de enfermedad / que pueden pagarte en vida.",
+   "Frase prohibida: Nunca le digas al casero 'me enfermé, te pago luego'. / Casi nadie sabe qué decirle en cambio. / Al final te digo los tres tipos de enfermedad / que pueden pagarte en vida."
+  ],
+  "gancho_elegido": "El reloj: 'Te enfermas y no cobras un mes. / La tarjeta espera. La renta no.' Frena el scroll porque habla de algo que le puede pasar hoy a cualquier trabajador de oficio, lo pone en tiempo de vida (un mes sin cheque) y el contraste tarjeta/renta se entiende a la primera, con un open loop concreto: los tres tipos de enfermedad.",
+  "titulo": "La renta no perdona",
+  "lineas": [
+   "Te enfermas y *no cobras* un mes.",
+   "La tarjeta espera. La *renta* no.",
+   "Al final te digo los *tres tipos*",
+   "de enfermedad que pueden pagarte *en vida*.",
+   "Se llama la *renta que no espera*.",
+   "Digamos que tu renta es de [$1,500|mil quinientos dólares].",
+   "Un doctor te dice: *no trabajes*.",
+   "Tu cheque se detiene,",
+   "pero el *casero* sigue cobrando.",
+   "De los que no alcanzan a pagar todo,",
+   "[4|cuatro] de cada [10|diez] atrasan la *renta*.",
+   "Los *inquilinos* faltan a su pago de vivienda",
+   "casi el *doble* que los demás.",
+   "Tres *meses sin cobrar* son",
+   "[$4,500|cuatro mil quinientos dólares] de *renta* que debes.",
+   "Pero aquí viene lo que *nadie te dice*:",
+   "el dinero que va al *hospital*",
+   "nunca llega a pagar tu *renta*.",
+   "Por eso existe el [IUL|a yu el],",
+   "un *seguro de vida indexado*.",
+   "Es tuyo, y puede crecer",
+   "*hasta un* [10%|diez por ciento] al año.",
+   "Y si el mercado cae,",
+   "*no pierde* por esa caída.",
+   "Tiene *piso cero*.",
+   "Y si te enfermas, puede adelantarte",
+   "dinero *en vida*, para tu *renta*.",
+   "Ese dinero llega *a ti*, no al hospital.",
+   "Ahora sí, los *tres tipos* de enfermedad:",
+   "*crónica*, *crítica* o *terminal*.",
+   "Si quieres aplicar a un [IUL|a yu el],",
+   "te dejo el *link* en mi biografía.",
+   "Un *asesor certificado* ve tu caso a detalle",
+   "y busca la mejor *opción* para tu familia.",
+   "*Sígueme* para más videos de finanzas,",
+   "y compártelo con quien paga *renta*."
+  ],
+  "escenas_json": "[{\"tipo\":\"lienzo\",\"desde\":[0],\"capitulo\":\"te enfermas\",\"contador\":\"sin cobrar |un mes\",\"elementos\":[{\"que\":\"persona\",\"x\":20,\"y\":93,\"tam\":34,\"cara\":\"preocupado\",\"gorro\":\"casco\",\"etiqueta\":\"TÚ\",\"cambia\":{\"en\":[1,\"renta\"],\"cara\":\"sorprendido\"}},{\"que\":\"objeto\",\"objeto\":\"calendario\",\"x\":80,\"y\":20,\"tam\":24,\"en\":[0,\"mes\"]},{\"que\":\"objeto\",\"objeto\":\"tarjeta\",\"x\":50,\"y\":52,\"tam\":24,\"giro\":-8,\"en\":[1,\"tarjeta\"]},{\"que\":\"objeto\",\"objeto\":\"casa\",\"x\":80,\"y\":58,\"tam\":24,\"etiqueta\":\"LA RENTA\",\"en\":[1,\"renta\"]}]},{\"tipo\":\"lienzo\",\"desde\":[2],\"capitulo\":\"al final\",\"contador\":\"tres |tipos\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"texto\",\"texto\":\"tres tipos de enfermedad\",\"x\":50,\"y\":20,\"tam\":5,\"color\":\"principal\"},{\"que\":\"objeto\",\"objeto\":\"hospital\",\"x\":28,\"y\":60,\"tam\":30,\"en\":[3,\"enfermedad\"]},{\"que\":\"objeto\",\"objeto\":\"billete\",\"x\":72,\"y\":60,\"tam\":26,\"en\":[3,\"pagarte\"]}]},{\"tipo\":\"tablero\",\"desde\":[4],\"capitulo\":\"la trampa\",\"filas\":[\"RENTA\",\"VENCE\"],\"en\":[4,\"renta\"],\"entrada\":\"destello\"},{\"tipo\":\"lienzo\",\"desde\":[5],\"capitulo\":\"el ejemplo\",\"contador\":\"renta |$1,500\",\"elementos\":[{\"que\":\"recibo\",\"x\":50,\"y\":8,\"tam\":82,\"titulo\":\"Tu mes\",\"en\":[5],\"renglones\":[{\"texto\":\"Renta del mes\",\"valor\":\"$1,500\",\"en\":[5,\"1,500\"]},{\"texto\":\"Cheque del mes\",\"valor\":\"no hay\",\"en\":[6,\"trabajes\"]}],\"marca\":{\"fila\":1,\"en\":[6,\"trabajes\"],\"texto\":\"¡OJO!\"}},{\"que\":\"persona\",\"x\":50,\"y\":95,\"tam\":26,\"cara\":\"preocupado\",\"gorro\":\"gorra\",\"en\":[6,\"doctor\"]}]},{\"tipo\":\"lienzo\",\"desde\":[7],\"capitulo\":\"el casero\",\"contador\":\"renta |sigue\",\"entrada\":\"corte\",\"elementos\":[{\"que\":\"persona\",\"x\":22,\"y\":94,\"tam\":30,\"cara\":\"preocupado\",\"gorro\":\"casco\",\"etiqueta\":\"TÚ\"},{\"id\":\"c\",\"que\":\"objeto\",\"objeto\":\"cartera\",\"x\":16,\"y\":34,\"tam\":18,\"etiqueta\":\"TU CHEQUE\",\"en\":[7,\"cheque\"]},{\"que\":\"tacha\",\"sobre\":\"c\",\"en\":[7,\"detiene\"]},{\"que\":\"persona\",\"x\":80,\"y\":94,\"tam\":32,\"cara\":\"enojado\",\"gorro\":\"sombrero\",\"ropa\":3,\"piel\":2,\"etiqueta\":\"EL CASERO\",\"en\":[8,\"casero\"]},{\"que\":\"globo\",\"texto\":\"¿Y la renta?\",\"cola\":1,\"x\":78,\"y\":30,\"en\":[8,\"cobrando\"]}]},{\"tipo\":\"lienzo\",\"desde\":[9],\"capitulo\":\"la cifra\",\"contador\":\"atrasan |la renta\",\"entrada\":\"ola\",\"elementos\":[{\"que\":\"persona\",\"x\":22,\"y\":94,\"tam\":32,\"cara\":\"preocupado\",\"gorro\":\"casco\",\"cambia\":{\"en\":[12,\"demás\"],\"cara\":\"neutro\"}},{\"que\":\"cifra\",\"texto\":\"4 de 10\",\"x\":50,\"y\":28,\"tam\":12,\"color\":\"principal\",\"etiqueta\":\"atrasan la renta\",\"en\":[10],\"sale\":[11,\"Los\"]},{\"que\":\"persona\",\"x\":78,\"y\":94,\"tam\":32,\"cara\":\"preocupado\",\"gorro\":\"gorra\",\"ropa\":2,\"etiqueta\":\"INQUILINOS\",\"en\":[11,\"inquilinos\"]},{\"que\":\"texto\",\"texto\":\"casi el doble\",\"x\":50,\"y\":45,\"tam\":5,\"color\":\"principal\",\"en\":[12,\"doble\"]}]},{\"tipo\":\"lienzo\",\"desde\":[13],\"capitulo\":\"la cuenta\",\"contador\":\"debes |$4,500\",\"elementos\":[{\"que\":\"objeto\",\"objeto\":\"calendario\",\"x\":50,\"y\":16,\"tam\":22,\"en\":[13,\"Tres\"]},{\"que\":\"cifra\",\"contar\":true,\"valor\":4500,\"prefijo\":\"$\",\"x\":50,\"y\":50,\"tam\":11,\"color\":\"principal\",\"etiqueta\":\"de renta\",\"en\":[14],\"hasta\":[14,\"renta\"]},{\"que\":\"persona\",\"x\":50,\"y\":95,\"tam\":26,\"cara\":\"preocupado\",\"gorro\":\"casco\",\"en\":[13,\"meses\"]}]},{\"tipo\":\"lienzo\",\"desde\":[15],\"capitulo\":\"el hospital\",\"contador\":\"lo que |nadie dice\",\"entrada\":\"destello\",\"elementos\":[{\"que\":\"persona\",\"x\":50,\"y\":94,\"tam\":30,\"cara\":\"sorprendido\",\"gorro\":\"casco\"},{\"id\":\"h\",\"que\":\"objeto\",\"objeto\":\"hospital\",\"x\":22,\"y\":38,\"tam\":26,\"en\":[16,\"dinero\"]},{\"id\":\"ca\",\"que\":\"objeto\",\"objeto\":\"casa\",\"x\":78,\"y\":38,\"tam\":26,\"en\":[17,\"pagar\"]},{\"id\":\"f\",\"que\":\"flecha\",\"de\":\"h\",\"a\":\"ca\",\"en\":[17,\"llega\"]},{\"que\":\"tacha\",\"sobre\":\"f\",\"en\":[17,\"renta\"]}]},{\"tipo\":\"lienzo\",\"desde\":[18],\"capitulo\":\"la salida\",\"contador\":\"beneficio |en vida\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"texto\",\"texto\":\"IUL\",\"x\":50,\"y\":14,\"tam\":7,\"color\":\"principal\"},{\"que\":\"grafica\",\"inicio\":100,\"final\":110,\"barras\":6,\"desdeTexto\":\"HOY\",\"hastaTexto\":\"HASTA 10%\",\"etiqueta\":\"hasta 10% al año\",\"en\":[20,\"tuyo\"],\"hasta\":[21,\"año\"],\"x\":50,\"y\":88}]},{\"tipo\":\"lienzo\",\"desde\":[22],\"capitulo\":\"el piso\",\"contador\":\"piso |cero\",\"elementos\":[{\"que\":\"persona\",\"x\":25,\"y\":94,\"tam\":32,\"cara\":\"preocupado\",\"gorro\":\"gorra\",\"cambia\":{\"en\":[24,\"piso\"],\"cara\":\"feliz\"}},{\"que\":\"texto\",\"texto\":\"el mercado cae\",\"x\":50,\"y\":14,\"tam\":5,\"color\":\"gris\",\"en\":[22,\"mercado\"]},{\"que\":\"check\",\"x\":72,\"y\":75,\"en\":[23,\"pierde\"]},{\"que\":\"cifra\",\"texto\":\"0%\",\"x\":50,\"y\":38,\"tam\":13,\"color\":\"verde\",\"etiqueta\":\"piso cero\",\"en\":[24,\"piso\"]}]},{\"tipo\":\"lienzo\",\"desde\":[25],\"capitulo\":\"en vida\",\"contador\":\"para tu |renta\",\"entrada\":\"ola\",\"elementos\":[{\"id\":\"h\",\"que\":\"objeto\",\"objeto\":\"hospital\",\"x\":22,\"y\":36,\"tam\":26},{\"id\":\"ca\",\"que\":\"objeto\",\"objeto\":\"casa\",\"x\":78,\"y\":36,\"tam\":26,\"etiqueta\":\"TU RENTA\",\"en\":[25,\"enfermas\"]},{\"id\":\"p\",\"que\":\"persona\",\"x\":50,\"y\":94,\"tam\":30,\"cara\":\"preocupado\",\"gorro\":\"casco\",\"etiqueta\":\"TÚ\",\"cambia\":{\"en\":[27,\"llega\"],\"cara\":\"feliz\"}},{\"que\":\"dinero\",\"de\":\"p\",\"a\":\"ca\",\"en\":[26,\"para\"],\"hasta\":[26,\"renta\"]},{\"que\":\"tacha\",\"sobre\":\"h\",\"en\":[27,\"hospital\"]}]},{\"tipo\":\"oscura\",\"desde\":[28],\"capitulo\":\"la respuesta\",\"contador\":\"beneficio |en vida\",\"entrada\":\"corte\",\"cifra\":{\"texto\":\"3 TIPOS\",\"etiqueta\":\"de enfermedad\",\"en\":[28,\"tres\"]},\"cae\":{\"objeto\":\"casa\",\"letrero\":\"TU CASA\",\"en\":[29,\"terminal\"]}},{\"tipo\":\"lienzo\",\"desde\":[30],\"capitulo\":\"el link\",\"contador\":\"asesor |certificado\",\"entrada\":\"destello\",\"elementos\":[{\"id\":\"cel\",\"que\":\"celular\",\"modo\":\"mensaje\",\"texto\":\"Aplica aquí\",\"x\":25,\"y\":48},{\"id\":\"l\",\"que\":\"texto\",\"texto\":\"LINK\",\"x\":72,\"y\":24,\"tam\":6,\"color\":\"principal\",\"en\":[31,\"link\"]},{\"que\":\"flecha\",\"de\":\"cel\",\"a\":\"l\",\"en\":[31,\"biografía\"]},{\"que\":\"objeto\",\"objeto\":\"familia\",\"x\":72,\"y\":68,\"tam\":28,\"en\":[33,\"familia\"]}]},{\"tipo\":\"cierre\",\"desde\":[34],\"capitulo\":\"síguenos\",\"contador\":\"finanzas |familiares\",\"entrada\":\"ola\",\"nombre\":\"Finanzas Familiares\",\"sub\":\"dinero claro para tu familia\",\"seguir\":[34,\"Sígueme\"],\"compartir\":[35,\"compártelo\"]}]",
+  "aviso": "Ejemplo: renta de $1,500 al mes y tres meses sin cobrar por una enfermedad. Contenido educativo, no es asesoría financiera."
+ },
+ "errores": [
+  "escena 4 (lienzo): objeto «TU CHEQUE» y globo «¿Y la renta?» se enciman; sepáralos (cambia x/y o tam)"
+ ]
+}

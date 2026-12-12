@@ -1,0 +1,736 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: gasto promedio en salud por persona al año, Estados Unidos contra México; no es lo que tú pagas de tu bolsillo. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 2,
+  "fondo": "rayas",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "enfermarse",
+   "contador": "cuenta |más grande",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 92,
+     "tam": 36,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       2,
+       "quimioterapia"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 70,
+     "y": 38,
+     "tam": 34,
+     "en": [
+      0,
+      "aquí"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "A MEDIAS",
+     "x": 72,
+     "y": 72,
+     "tam": 5,
+     "color": "principal",
+     "en": [
+      2,
+      "mitad"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "tres preguntas",
+   "contador": "pregunta |al final",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 6,
+     "en": [
+      3
+     ],
+     "items": [
+      {
+       "texto": "Pregunta uno",
+       "en": [
+        3,
+        "tres"
+       ]
+      },
+      {
+       "texto": "Pregunta dos",
+       "en": [
+        4,
+        "nadie"
+       ]
+      },
+      {
+       "texto": "Pregunta tres",
+       "en": [
+        4,
+        "final"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 26,
+     "cara": "sorprendido",
+     "gorro": "sombrero",
+     "ropa": 1,
+     "en": [
+      3,
+      "seguro"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "PLAN",
+    "REGRESO"
+   ],
+   "en": [
+    5,
+    "regresarme"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "tu plan",
+   "contador": "plan |regresarme",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 92,
+     "tam": 36,
+     "cara": "feliz",
+     "gorro": "sombrero",
+     "ropa": 1,
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       7,
+       "verdad"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "Si me enfermo, me regreso.",
+     "piensa": true,
+     "cola": -1,
+     "x": 30,
+     "y": 24,
+     "en": [
+      6,
+      "enfermo"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 74,
+     "y": 55,
+     "tam": 30,
+     "etiqueta": "MI PAÍS",
+     "en": [
+      6,
+      "regreso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    8
+   ],
+   "capitulo": "el gasto",
+   "contador": "gasto |por persona",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "GASTO EN SALUD",
+     "x": 50,
+     "y": 14,
+     "tam": 4.5,
+     "color": "tinta",
+     "en": [
+      8,
+      "estudio"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 28,
+     "y": 95,
+     "tam": 55,
+     "valor": 14885,
+     "max": 14885,
+     "prefijo": "$",
+     "etiqueta": "EE. UU.",
+     "en": [
+      9,
+      "Estados"
+     ],
+     "hasta": [
+      9,
+      "14,885"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 72,
+     "y": 95,
+     "tam": 55,
+     "valor": 1588,
+     "max": 14885,
+     "prefijo": "$",
+     "color": "gris",
+     "etiqueta": "MÉXICO",
+     "en": [
+      10,
+      "México"
+     ],
+     "hasta": [
+      10,
+      "1,588"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    11
+   ],
+   "capitulo": "la cuenta",
+   "contador": "gasto |9 veces más",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "cifra",
+     "texto": "9 VECES",
+     "x": 50,
+     "y": 40,
+     "tam": 13,
+     "color": "principal",
+     "etiqueta": "MÁS QUE ALLÁ",
+     "en": [
+      11,
+      "nueve"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "NO ES TU CUENTA",
+     "x": 50,
+     "y": 76,
+     "tam": 5,
+     "color": "tinta",
+     "en": [
+      12,
+      "cuenta"
+     ],
+     "sale": [
+      13,
+      "muestra"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "CUENTA MÁS GRANDE",
+     "x": 50,
+     "y": 76,
+     "tam": 5,
+     "color": "principal",
+     "en": [
+      14,
+      "cuenta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "tu doctor",
+   "contador": "tratamiento |no a medias",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 92,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "casco",
+     "ropa": 2,
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       17,
+       "riesgoso"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "texto",
+     "texto": "NO A MEDIAS",
+     "x": 50,
+     "y": 42,
+     "tam": 5,
+     "color": "principal",
+     "en": [
+      16,
+      "dejar"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 74,
+     "y": 92,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "pelo",
+     "ropa": 4,
+     "piel": 1,
+     "etiqueta": "TU DOCTOR",
+     "en": [
+      18,
+      "doctor"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "Eso lo decido yo.",
+     "cola": 1,
+     "x": 72,
+     "y": 24,
+     "en": [
+      18,
+      "decide"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    19
+   ],
+   "capitulo": "qué hacer",
+   "contador": [
+    {
+     "en": [
+      19
+     ],
+     "texto": "paso |1 de 2"
+    },
+    {
+     "en": [
+      20
+     ],
+     "texto": "paso |2 de 2"
+    }
+   ],
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "id": "yo",
+     "x": 28,
+     "y": 92,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 3,
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       20,
+       "ti"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "tarjeta",
+     "x": 72,
+     "y": 22,
+     "tam": 24,
+     "etiqueta": "SEGURO MÉDICO",
+     "en": [
+      19,
+      "seguro"
+     ]
+    },
+    {
+     "que": "objeto",
+     "id": "b",
+     "objeto": "billete",
+     "x": 70,
+     "y": 55,
+     "tam": 22,
+     "en": [
+      20,
+      "dinero"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "b",
+     "a": "yo",
+     "en": [
+      20,
+      "llegue"
+     ],
+     "hasta": [
+      21,
+      "allá"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "TÚ DECIDES",
+     "x": 68,
+     "y": 82,
+     "tam": 4.5,
+     "color": "principal",
+     "en": [
+      21,
+      "decidas"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    22
+   ],
+   "capitulo": "el IUL",
+   "contador": "crece |hasta 10%",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "grafica",
+     "x": 50,
+     "y": 88,
+     "inicio": 100,
+     "final": 400,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "PISO CERO",
+     "en": [
+      22,
+      "Ahí"
+     ],
+     "hasta": [
+      24,
+      "cero"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "HASTA 10%",
+     "x": 50,
+     "y": 18,
+     "tam": 10,
+     "color": "verde",
+     "en": [
+      23,
+      "10%"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    25
+   ],
+   "capitulo": "en vida",
+   "contador": "beneficio |en vida",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "id": "yo",
+     "x": 74,
+     "y": 92,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 28,
+     "y": 30,
+     "tam": 32,
+     "en": [
+      25,
+      "beneficio"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "ENFERMEDAD GRAVE",
+     "x": 28,
+     "y": 66,
+     "tam": 4.5,
+     "color": "principal",
+     "en": [
+      26,
+      "crónica"
+     ]
+    },
+    {
+     "que": "objeto",
+     "id": "b",
+     "objeto": "billete",
+     "x": 74,
+     "y": 40,
+     "tam": 22,
+     "en": [
+      28,
+      "adelantan"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "b",
+     "a": "yo",
+     "en": [
+      28,
+      "adelantan"
+     ],
+     "hasta": [
+      28,
+      "beneficio"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    29
+   ],
+   "capitulo": "el premio",
+   "contador": "te llega |a ti",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "EN VIDA",
+    "etiqueta": "te lo pagan a ti",
+    "en": [
+     29,
+     "Te"
+    ]
+   },
+   "cae": {
+    "objeto": "cartera",
+    "letrero": "PARA TI",
+    "en": [
+     29,
+     "hospital"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "las preguntas",
+   "contador": [
+    {
+     "en": [
+      30
+     ],
+     "texto": "pregunta |1 de 3"
+    },
+    {
+     "en": [
+      32
+     ],
+     "texto": "pregunta |2 de 3"
+    },
+    {
+     "en": [
+      33
+     ],
+     "texto": "pregunta |3 de 3"
+    }
+   ],
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 6,
+     "en": [
+      30
+     ],
+     "items": [
+      {
+       "texto": "¿Permite adelantar dinero en vida?",
+       "en": [
+        31,
+        "adelantar"
+       ]
+      },
+      {
+       "texto": "¿Qué enfermedades cubre?",
+       "en": [
+        32,
+        "enfermedades"
+       ]
+      },
+      {
+       "texto": "¿Cómo las define el contrato?",
+       "en": [
+        33,
+        "define"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 95,
+     "tam": 26,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "ropa": 2,
+     "en": [
+      30,
+      "Ahora"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    34
+   ],
+   "capitulo": "tu familia",
+   "contador": "asesor |certificado",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "celular",
+     "id": "c",
+     "modo": "mensaje",
+     "texto": "Link para aplicar",
+     "x": 28,
+     "y": 50
+    },
+    {
+     "que": "texto",
+     "id": "l",
+     "texto": "LINK",
+     "x": 72,
+     "y": 30,
+     "tam": 6,
+     "color": "principal",
+     "en": [
+      35,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "c",
+     "a": "l",
+     "en": [
+      35,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 74,
+     "tam": 30,
+     "en": [
+      37,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    38
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    38,
+    "Sígueme"
+   ],
+   "compartir": [
+    39,
+    "compártelo"
+   ]
+  }
+ ]
+}

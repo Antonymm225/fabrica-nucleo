@@ -1,0 +1,111 @@
+{
+ "titulo": "Enfermarse aquí cuesta diez veces más",
+ "angulo": "Muchos piensan que, si se enferman, pueden irse a curar a su país por menos dinero, pero en Estados Unidos se gasta cerca de 9 veces más en salud por persona que en México, y el tratamiento no se puede dejar a la mitad.",
+ "explicacion": "Para muchos, la idea de respaldo es: si me enfermo de gravedad, me regreso. Pero aquí enfermarse cuesta mucho más. La OCDE calcula que Estados Unidos gasta unos $14,885 por persona al año en salud, y México unos $1,588. Esa diferencia no es lo que tú pagas de tu bolsillo, es el gasto total del sistema. Aun así, muestra que aquí cada tratamiento llega con una cuenta mucho más grande. Un tratamiento largo, como la quimioterapia, no se puede dejar a la mitad. Por eso conviene tener dinero que te llegue a ti en efectivo y que tú decidas cómo usar. Algunos seguros de vida (IUL) permiten usar parte del beneficio en vida si te diagnostican una enfermedad crónica, crítica o terminal. Depende de la póliza.",
+ "datos": [
+  {
+   "dato": "Gasto en salud por persona al año en Estados Unidos, 2024 (dólares ajustados por poder de compra, OCDE)",
+   "valor": 14885,
+   "unidad": "$",
+   "fuente": "https://www.oecd.org/en/publications/2025/11/health-at-a-glance-2025_a894f72e/full-report/health-expenditure-per-capita_affe6b0a.html"
+  },
+  {
+   "dato": "Gasto en salud por persona al año en México, 2024 (dólares ajustados por poder de compra, OCDE)",
+   "valor": 1588,
+   "unidad": "$",
+   "fuente": "https://www.oecd.org/en/publications/2025/11/health-at-a-glance-2025_a894f72e/full-report/health-expenditure-per-capita_affe6b0a.html"
+  },
+  {
+   "dato": "Promedio de gasto en salud por persona de los países de la OCDE, 2024",
+   "valor": 5967,
+   "unidad": "$",
+   "fuente": "https://www.oecd.org/en/publications/2025/11/health-at-a-glance-2025_a894f72e/full-report/health-expenditure-per-capita_affe6b0a.html"
+  },
+  {
+   "dato": "Estados Unidos gasta en salud, como porcentaje del PIB, 2024 (según la tabla de Wikipedia que cita a la OCDE)",
+   "valor": 17.2,
+   "unidad": "%",
+   "fuente": "https://en.wikipedia.org/wiki/List_of_countries_by_health_insurance_coverage"
+  },
+  {
+   "dato": "México gasta en salud, como porcentaje del PIB, 2024",
+   "valor": 5.9,
+   "unidad": "%",
+   "fuente": "http://www.prnewswire.com/news-releases/americas-9-to-1-health-spending-gap-with-mexico-explains-lower-rehab-costs-tranquilhearts-new-analysis-finds-302842887.html"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Cuántas veces más gasta Estados Unidos que México por persona al año",
+   "expresion": "round(14885/1588,2)",
+   "resultado": 9.37
+  },
+  {
+   "descripcion": "Diferencia en dólares por persona al año",
+   "expresion": "14885-1588",
+   "resultado": 13297
+  },
+  {
+   "descripcion": "Gasto en salud por persona al mes en Estados Unidos",
+   "expresion": "round(14885/12,2)",
+   "resultado": 1240.42
+  },
+  {
+   "descripcion": "Gasto en salud por persona al mes en México",
+   "expresion": "round(1588/12,2)",
+   "resultado": 132.33
+  },
+  {
+   "descripcion": "Gasto anual en salud de una familia de 4 en Estados Unidos (promedio del sistema, no lo que paga la familia)",
+   "expresion": "14885*4",
+   "resultado": 59540
+  },
+  {
+   "descripcion": "Gasto anual en salud de una familia de 4 en México (promedio del sistema)",
+   "expresion": "1588*4",
+   "resultado": 6352
+  },
+  {
+   "descripcion": "Estados Unidos contra el promedio de la OCDE, veces más",
+   "expresion": "round(14885/5967,2)",
+   "resultado": 2.49
+  }
+ ],
+ "consejo": "No hagas de 'me regreso a mi país' tu plan de salud. Hoy mismo revisa tu seguro médico y pregunta qué paga y qué no. Después pregunta si tu seguro de vida permite adelantar dinero en vida por enfermedad crónica, crítica o terminal, qué enfermedades cubre y cómo las define. Ese dinero te llega a ti, no al hospital, y tú decides si lo usas aquí o allá.",
+ "que_no_decir": [
+  "Que el cáncer o la quimioterapia cuestan tal cantidad en México. No tenemos ese dato verificado.",
+  "Que la diferencia de $13,297 es lo que tú vas a pagar. Es el gasto promedio del sistema por persona, no tu cuenta.",
+  "Que no puedes volver a tu país a tratarte. Di que cortar un tratamiento a la mitad es riesgoso, y que eso lo decide tu doctor.",
+  "Que los inmigrantes no tienen seguro o que no califican a ayuda. No verificamos esas cifras.",
+  "Que el IUL paga siempre si te enfermas. Depende de la póliza, de la enfermedad y de cómo la defina el contrato.",
+  "Que el IUL cubre el tratamiento o le paga al hospital. El adelanto te lo pagan a ti.",
+  "Que en México la salud es mala o gratis. Solo comparamos el gasto por persona."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "Enfermarse aquí es más caro que en tu país. Y no puedes irte a media quimioterapia.",
+ "gancho_pedido": "Enfermarse aquí es más caro que en tu país. Y no puedes irte a media quimioterapia.",
+ "ganchos_recientes": [
+  "El día que no faltas al trabajo / para hacerte el chequeo, te puede costar un año. / Al final te digo la pregunta exacta / que le haces a tu clínica",
+  "Dos roofers ahorran cien dólares al mes. / A los 60, uno tiene cinco veces más. / Y no es el que gana más. / Al final te digo cuánto valen",
+  "Los hombres vivimos unos cinco años menos / que las mujeres. Y la cuenta la paga ella. / Al final te digo las cuatro cuentas / que ella paga sola, y cuánto suman.",
+  "Si dices que tienes algo ahorrado, / ese algo te dura menos de un mes. / Al final te digo la división de dos números / que te dice tus semanas exactas.",
+  "Llevas 10 años ahorrando / y la cuenta casi no se mueve. / Casi todos se rinden justo ahí, / un poco antes de que funcione.",
+  "Si faltas, tu familia pierde también / el seguro médico de tu trabajo. / Y hay un número que casi nadie pide. / Al final te digo cuál es",
+  "Si sacas tu ahorro diez años antes de retirarte, / te pierdes casi dos tercios de tu retiro. / Casi nadie te lo dice. / Al final te digo cuántos dólares son.",
+  "Crees que en la obra mata la máquina. / Pero la muerte más común es una caída. / Y casi nunca de un edificio alto. / Al final te digo cuatro palabras"
+ ]
+}

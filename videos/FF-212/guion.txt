@@ -1,0 +1,50 @@
+# FF-212 · Finanzas Familiares · EST-01 · Enfermarse aquí cuesta más
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Gasto en salud por persona al año en Estados Unidos, 2024 (dólares ajustados por poder de compra, OCDE) = 14885 $ · https://www.oecd.org/en/publications/2025/11/health-at-a-glance-2025_a894f72e/full-report/health-expenditure-per-capita_affe6b0a.html
+# Fuente: Gasto en salud por persona al año en México, 2024 (dólares ajustados por poder de compra, OCDE) = 1588 $ · https://www.oecd.org/en/publications/2025/11/health-at-a-glance-2025_a894f72e/full-report/health-expenditure-per-capita_affe6b0a.html
+# Fuente: Promedio de gasto en salud por persona de los países de la OCDE, 2024 = 5967 $ · https://www.oecd.org/en/publications/2025/11/health-at-a-glance-2025_a894f72e/full-report/health-expenditure-per-capita_affe6b0a.html
+# Fuente: Estados Unidos gasta en salud, como porcentaje del PIB, 2024 (según la tabla de Wikipedia que cita a la OCDE) = 17.2 % · https://en.wikipedia.org/wiki/List_of_countries_by_health_insurance_coverage
+# Fuente: México gasta en salud, como porcentaje del PIB, 2024 = 5.9 % · http://www.prnewswire.com/news-releases/americas-9-to-1-health-spending-gap-with-mexico-explains-lower-rehab-costs-tranquilhearts-new-analysis-finds-302842887.html
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Enfermarse aquí cuesta *mucho más*
+que en tu país. Pero nadie deja
+una *quimioterapia* a la mitad.
+Hay *tres preguntas* para tu seguro de vida
+que casi nadie hace. Al final te las digo.
+Se llama el *plan de regresarme*.
+Mucha gente piensa: si me enfermo, me regreso.
+Suena lógico, ¿verdad?
+Un estudio midió cuánto se gasta en *salud*.
+En Estados Unidos, [$14,885|catorce mil ochocientos ochenta y cinco] por persona al año.
+En México, [$1,588|mil quinientos ochenta y ocho].
+Más de *nueve veces* lo que se gasta allá.
+Ojo: no es tu cuenta, es del *sistema*.
+Pero muestra que aquí cada tratamiento
+llega con una cuenta *mucho más grande*.
+Y aquí viene lo que nadie te dice:
+una quimioterapia no se puede *dejar a medias*.
+Cortarla a la mitad es *riesgoso*,
+y eso lo decide tu *doctor*, no tú.
+Revisa qué paga y qué no *tu seguro médico*.
+Y busca dinero que te llegue *a ti*,
+para usarlo aquí o *allá*, como tú decidas.
+Ahí entra el [IUL|a yu el], un *seguro de vida indexado*.
+Es tuyo, y crece *hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde*: tiene *piso cero*.
+Y su mejor beneficio es *en vida*:
+si te diagnostican una enfermedad *crónica*,
+*crítica* o *terminal*,
+algunos contratos te adelantan parte del *beneficio*.
+Te lo pagan *a ti*, no al hospital.
+Ahora sí, las *tres preguntas* para tu seguro:
+Una: ¿permite adelantar dinero *en vida*?
+Dos: ¿qué *enfermedades* cubre?
+Tres: ¿cómo las *define* el contrato?
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien piensa *regresarse a curarse*.

@@ -1,0 +1,592 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: cifras de muertes en construcción en Estados Unidos en un año; el seguro del trabajo para contratistas varía por estado. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 1,
+  "fondo": "puntos",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "la obra",
+   "contador": "causa |número uno",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 92,
+     "tam": 36,
+     "cara": "neutro",
+     "gorro": "casco",
+     "cambia": {
+      "en": [
+       1,
+       "caída"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "globo",
+     "x": 32,
+     "y": 20,
+     "texto": "¿La máquina?",
+     "piensa": true,
+     "cola": -1,
+     "en": [
+      0,
+      "máquina"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "La causa número uno",
+     "x": 72,
+     "y": 60,
+     "color": "principal",
+     "en": [
+      1,
+      "caída"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "la pregunta",
+   "contador": "pregunta |4 palabras",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 92,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "persona",
+     "x": 76,
+     "y": 92,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 2,
+     "piel": 2,
+     "etiqueta": "EL PATRÓN",
+     "en": [
+      4,
+      "patrón"
+     ]
+    },
+    {
+     "que": "globo",
+     "x": 28,
+     "y": 24,
+     "texto": "¿ ____ ____ ____ ____ ?",
+     "piensa": false,
+     "cola": -1,
+     "en": [
+      3,
+      "cuatro"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "CAIDA",
+    "DIARIA"
+   ],
+   "en": [
+    5,
+    "caída"
+   ],
+   "entrada": "cuadritos"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "las cifras",
+   "contador": "murieron |1,075",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "cifra",
+     "contar": true,
+     "valor": 1075,
+     "prefijo": "",
+     "x": 50,
+     "y": 38,
+     "tam": 13,
+     "en": [
+      6
+     ],
+     "hasta": [
+      6,
+      "1,075"
+     ],
+     "etiqueta": "muertes en obra",
+     "color": "principal",
+     "sale": [
+      8
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 27,
+     "y": 95,
+     "tam": 52,
+     "valor": 39,
+     "max": 39,
+     "prefijo": "",
+     "etiqueta": "CAÍDAS",
+     "en": [
+      8,
+      "Casi"
+     ],
+     "hasta": [
+      8,
+      "diez"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 73,
+     "y": 95,
+     "tam": 52,
+     "valor": 22,
+     "max": 39,
+     "prefijo": "",
+     "color": "gris",
+     "etiqueta": "TRANSPORTE",
+     "en": [
+      9,
+      "Más"
+     ],
+     "hasta": [
+      9,
+      "transporte"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "qué altura",
+   "contador": "caídas |poca altura",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 92,
+     "tam": 36,
+     "cara": "sorprendido",
+     "gorro": "casco",
+     "ropa": 1,
+     "cambia": {
+      "en": [
+       12,
+       "todos"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 72,
+     "y": 36,
+     "tam": 32,
+     "etiqueta": "POCA ALTURA",
+     "en": [
+      10,
+      "altura"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "Todos los días",
+     "x": 72,
+     "y": 72,
+     "color": "tinta",
+     "en": [
+      12,
+      "todos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    14
+   ],
+   "capitulo": "lo que no dicen",
+   "contador": "contratista |sin cobertura",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 92,
+     "tam": 36,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 3,
+     "etiqueta": "CONTRATISTA",
+     "cambia": {
+      "en": [
+       17,
+       "caes"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 56,
+     "tam": 34,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      16,
+      "seguro"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "SIN PAGO",
+     "color": "rojo",
+     "x": 72,
+     "y": 56,
+     "en": [
+      16,
+      "nada"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    18
+   ],
+   "capitulo": "tu caso",
+   "contador": "tú eres |¿cuál?",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 92,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 4,
+     "etiqueta": "EMPLEADO"
+    },
+    {
+     "que": "check",
+     "x": 24,
+     "y": 40,
+     "en": [
+      19,
+      "beneficios"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 74,
+     "y": 92,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 2,
+     "piel": 1,
+     "etiqueta": "¿CUÁL SOY?",
+     "en": [
+      20,
+      "muchos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    21
+   ],
+   "capitulo": "el golpe",
+   "contador": "seguro del trabajo |$0",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "$0",
+    "etiqueta": "para tu familia",
+    "en": [
+     21,
+     "caída"
+    ]
+   },
+   "cae": {
+    "objeto": "casa",
+    "letrero": "LA RENTA",
+    "en": [
+     22,
+     "renta"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    23
+   ],
+   "capitulo": "la respuesta",
+   "contador": "pregunta |4 palabras",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 92,
+     "tam": 36,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       25,
+       "contratista"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "globo",
+     "x": 62,
+     "y": 24,
+     "texto": "¿Soy empleado o contratista?",
+     "piensa": false,
+     "cola": -1,
+     "en": [
+      24,
+      "Soy"
+     ]
+    },
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 76,
+     "y": 62,
+     "tam": 28,
+     "etiqueta": "EL SEGURO",
+     "en": [
+      25,
+      "respuesta"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "c",
+     "en": [
+      26,
+      "nada"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "la salida",
+   "contador": "seguro |de vida",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 92,
+     "tam": 36,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 1,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "texto",
+     "texto": "Seguro de vida",
+     "x": 60,
+     "y": 18,
+     "color": "verde",
+     "en": [
+      27,
+      "seguro"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 60,
+     "tam": 34,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      27,
+      "IUL"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "PROTEGIDA",
+     "color": "verde",
+     "x": 72,
+     "y": 60,
+     "en": [
+      29,
+      "nombres"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "cómo crece",
+   "contador": "crece |hasta 10%",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "grafica",
+     "x": 50,
+     "y": 88,
+     "inicio": 0,
+     "final": 3,
+     "barras": 10,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "hasta 10% al año",
+     "en": [
+      30
+     ],
+     "hasta": [
+      31,
+      "pierde"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "Piso cero",
+     "x": 50,
+     "y": 14,
+     "color": "verde",
+     "en": [
+      32,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    33
+   ],
+   "capitulo": "da el paso",
+   "contador": "comenta |IUL",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "IUL",
+     "x": 28,
+     "y": 58
+    },
+    {
+     "que": "globo",
+     "x": 30,
+     "y": 14,
+     "texto": "IUL",
+     "piensa": false,
+     "cola": -1,
+     "en": [
+      33,
+      "IUL"
+     ]
+    },
+    {
+     "id": "f",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 58,
+     "tam": 32,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      35,
+      "asesor"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "f",
+     "en": [
+      36,
+      "opción"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    37
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    37,
+    "Sígueme"
+   ],
+   "compartir": [
+    38,
+    "compártelo"
+   ]
+  }
+ ]
+}

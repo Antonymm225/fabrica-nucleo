@@ -1,0 +1,47 @@
+# FF-210 · Finanzas Familiares · EST-01 · Los últimos diez años pesan más
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Saldo mediano de cuentas de retiro entre familias de 55 a 64 años que tienen cuenta (Encuesta de Finanzas del Consumidor 2022, Reserva Federal). Sin verificar por búsqueda; confirmar antes de publicar = 185000 $ · https://www.federalreserve.gov/publications/files/scf23.pdf
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Si sacas tu ahorro *diez años* antes de retirarte,
+te pierdes casi *dos tercios* de tu retiro.
+Casi nadie te lo dice.
+Al final te digo *cuántos dólares* son.
+Se llama la *bola de nieve*.
+Digamos que ahorras *treinta años*,
+con la misma *cantidad* cada año,
+y un crecimiento de *hasta* [10%|diez por ciento] al año.
+A los veinte años, podrías llevar unos [$378,000|trescientos setenta y ocho mil].
+Veinte años *ahorrando*.
+Pero mira lo que *nadie* te dice:
+en los *diez años* que siguen,
+unos [$647,000|seiscientos cuarenta y siete mil] son *puro interés*.
+Y tu dinero casi se *triplica*.
+Y podrías terminar con unos [$1,085,000|un millón ochenta y cinco mil].
+Casi el [65%|sesenta y cinco por ciento] del total
+se junta en esos *últimos diez años*.
+Primero la bola es *lenta*,
+y al final se hace *enorme*.
+Lo que importa es llegar a esos años
+sin haber soltado el *ahorro*.
+Para eso existe el [IUL|a yu el],
+un *seguro de vida indexado*.
+Es *tuyo*, y puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierdes* por esa caída.
+Tiene *piso cero*.
+Empieza con lo que puedas *sostener*,
+una cantidad *fija* cada mes, y no la sueltes.
+Ahora sí, los *dólares* que te dije:
+si sacas tu ahorro *diez años* antes,
+dejas en la mesa *más de* [$700,000|setecientos mil dólares].
+Aunque las *rodillas* pidan parar,
+no sueltes tu *ahorro*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien ahorra para su *retiro*.

@@ -1,0 +1,117 @@
+{
+ "titulo": "Los últimos diez años pesan más",
+ "angulo": "Creemos que el retiro se arma poco a poco, pero casi dos terceras partes del dinero final aparecen en los últimos 10 años, justo cuando los techos y las rodillas piden parar.",
+ "explicacion": "Con $6,000 al año al 10% desde los 35, a los 55 tienes $378,015. A los 65 tienes $1,085,660.55. Es decir, el 65% del saldo final se juntó en los últimos 10 años, aunque solo pusiste $60,000 de tu bolsa en esa década. El interés compuesto es lento al inicio y rápido al final. El que se sale a los 55 o 60 se pierde justo la parte más grande. Un IUL crece hasta 10% en un buen año y en un año malo vale 0%, no pierde. Lo que hay que cuidar es llegar a esos últimos años sin haber soltado el ahorro.",
+ "datos": [
+  {
+   "dato": "Saldo mediano de cuentas de retiro entre familias de 55 a 64 años que tienen cuenta (Encuesta de Finanzas del Consumidor 2022, Reserva Federal). Sin verificar por búsqueda; confirmar antes de publicar",
+   "valor": 185000,
+   "unidad": "$",
+   "fuente": "https://www.federalreserve.gov/publications/files/scf23.pdf"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Saldo a los 55 (20 años, $6,000 al inicio de cada año, 10% anual, empieza a los 35)",
+   "expresion": "round(6000*1.1*((1.1**20-1)/0.1),2)",
+   "resultado": 378015.0
+  },
+  {
+   "descripcion": "Saldo a los 60 (25 años)",
+   "expresion": "round(6000*1.1*((1.1**25-1)/0.1),2)",
+   "resultado": 649090.59
+  },
+  {
+   "descripcion": "Saldo a los 65 (30 años)",
+   "expresion": "round(6000*1.1*((1.1**30-1)/0.1),2)",
+   "resultado": 1085660.55
+  },
+  {
+   "descripcion": "Total que tú pones en 30 años",
+   "expresion": "6000*30",
+   "resultado": 180000
+  },
+  {
+   "descripcion": "Lo que crece el saldo solo entre los 55 y los 65",
+   "expresion": "round(6000*1.1*((1.1**30-1)/0.1)-6000*1.1*((1.1**20-1)/0.1),2)",
+   "resultado": 707645.55
+  },
+  {
+   "descripcion": "Porcentaje del saldo final que se junta en los últimos 10 años",
+   "expresion": "round((6000*1.1*((1.1**30-1)/0.1)-6000*1.1*((1.1**20-1)/0.1))/(6000*1.1*((1.1**30-1)/0.1))*100,2)",
+   "resultado": 65.18
+  },
+  {
+   "descripcion": "Lo que crece el saldo solo entre los 60 y los 65",
+   "expresion": "round(6000*1.1*((1.1**30-1)/0.1)-6000*1.1*((1.1**25-1)/0.1),2)",
+   "resultado": 436569.96
+  },
+  {
+   "descripcion": "Porcentaje del saldo final que se junta en los últimos 5 años",
+   "expresion": "round((6000*1.1*((1.1**30-1)/0.1)-6000*1.1*((1.1**25-1)/0.1))/(6000*1.1*((1.1**30-1)/0.1))*100,2)",
+   "resultado": 40.21
+  },
+  {
+   "descripcion": "Intereses totales ganados en 30 años",
+   "expresion": "round(6000*1.1*((1.1**30-1)/0.1)-180000,2)",
+   "resultado": 905660.55
+  },
+  {
+   "descripcion": "Intereses de los últimos 10 años (crecimiento menos los $60,000 que tú pones)",
+   "expresion": "round(6000*1.1*((1.1**30-1)/0.1)-6000*1.1*((1.1**20-1)/0.1)-60000,2)",
+   "resultado": 647645.55
+  },
+  {
+   "descripcion": "Porcentaje de todos los intereses que caen en los últimos 10 años",
+   "expresion": "round((6000*1.1*((1.1**30-1)/0.1)-6000*1.1*((1.1**20-1)/0.1)-60000)/(6000*1.1*((1.1**30-1)/0.1)-180000)*100,2)",
+   "resultado": 71.51
+  },
+  {
+   "descripcion": "Cuántas veces crece el saldo de los 55 a los 65",
+   "expresion": "round(6000*1.1*((1.1**30-1)/0.1)/(6000*1.1*((1.1**20-1)/0.1)),2)",
+   "resultado": 2.87
+  }
+ ],
+ "consejo": "Aunque tu cuerpo o tu plan te digan que pares antes, no saques ni dejes de aportar en los últimos años: son los que más pesan. Empieza hoy con una cantidad que puedas sostener, como $500 al mes, y pregunta por un IUL: crece hasta 10% en un buen año y su piso es 0%. Piensa en dejar el dinero quieto, no en mover cifras cada año.",
+ "que_no_decir": [
+  "Que el 10% está garantizado cada año: es el máximo de un buen año, y un año malo vale 0%.",
+  "Que $1,085,660.55 es una promesa: es una proyección con 10% todos los años, y el promedio real casi siempre queda por debajo.",
+  "Que el IUL es una inversión en la bolsa o que no tiene costos ni condiciones.",
+  "Que nunca pasa nada si sacas el dinero antes: retirar en los primeros años puede reducir el valor y generar cargos.",
+  "Que se puede saber cuánto da cada año: la tasa depende del índice y de la póliza.",
+  "Repetir las cifras de FF-208 ($18,075, $283,058) o la comparación 30 vs 45 de FF-205."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "La mayoría del dinero de una cuenta de retiro se gana en los últimos años.",
+ "gancho_pedido": "La mayoría del dinero de una cuenta de retiro se gana en los últimos años.",
+ "ganchos_recientes": [
+  "Los hijos de ahora batallan con la renta. / Y tú les das más de lo que guardas. / Al final te digo el número exacto / que apartas antes de darles un dólar más.",
+  "Muchas viudas bajan de nivel de vida / desde el primer año. / Y no es porque gasten de más. / Al final te digo las dos columnas",
+  "El día que no faltas al trabajo / para hacerte el chequeo, te puede costar un año. / Al final te digo la pregunta exacta / que le haces a tu clínica",
+  "Dos roofers ahorran cien dólares al mes. / A los 60, uno tiene cinco veces más. / Y no es el que gana más. / Al final te digo cuánto valen",
+  "Los hombres vivimos unos cinco años menos / que las mujeres. Y la cuenta la paga ella. / Al final te digo las cuatro cuentas / que ella paga sola, y cuánto suman.",
+  "Si dices que tienes algo ahorrado, / ese algo te dura menos de un mes. / Al final te digo la división de dos números / que te dice tus semanas exactas.",
+  "Llevas 10 años ahorrando / y la cuenta casi no se mueve. / Casi todos se rinden justo ahí, / un poco antes de que funcione.",
+  "Si faltas, tu familia pierde también / el seguro médico de tu trabajo. / Y hay un número que casi nadie pide. / Al final te digo cuál es"
+ ]
+}

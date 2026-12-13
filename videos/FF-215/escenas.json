@@ -1,0 +1,720 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: adelanto de 75% del beneficio de muerte, solo para ilustrar. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 5,
+  "fondo": "cruces",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu seguro",
+   "contador": "seguro |de vida",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 93,
+     "tam": 36,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       0,
+       "vivo"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 30,
+     "tam": 28,
+     "en": [
+      0,
+      "pagarte"
+     ],
+     "etiqueta": "te paga"
+    },
+    {
+     "que": "texto",
+     "texto": "TRES PUERTAS",
+     "x": 72,
+     "y": 62,
+     "color": "principal",
+     "en": [
+      1,
+      "puertas"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "un solo pago",
+   "contador": "pagos |solo uno",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "bi",
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 24,
+     "y": 30,
+     "tam": 30,
+     "etiqueta": "un solo pago",
+     "en": [
+      2,
+      "pago"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "IMPUESTOS",
+     "color": "rojo",
+     "x": 24,
+     "y": 30,
+     "en": [
+      3,
+      "impuestos"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 76,
+     "y": 95,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "en": [
+      3,
+      "puertas"
+     ],
+     "cambia": {
+      "en": [
+       5,
+       "escrito"
+      ],
+      "cara": "neutro"
+     }
+    },
+    {
+     "que": "texto",
+     "texto": "¿CUÁL PUERTA?",
+     "x": 76,
+     "y": 46,
+     "tam": 3.8,
+     "color": "principal",
+     "en": [
+      4,
+      "cuál"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    6
+   ],
+   "capitulo": "el nombre",
+   "filas": [
+    "PAGO",
+    "VIDA"
+   ],
+   "en": [
+    6,
+    "pago"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "puerta uno",
+   "contador": "plazo |24 meses",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 28,
+     "tam": 30,
+     "en": [
+      8,
+      "doctor"
+     ],
+     "etiqueta": "terminal"
+    },
+    {
+     "que": "texto",
+     "texto": "24 MESES O MENOS",
+     "x": 72,
+     "y": 62,
+     "en": [
+      9,
+      "24"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "puerta dos",
+   "contador": "actividades |2 de 6",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 95,
+     "tam": 28,
+     "cara": "preocupado",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "piel": 2
+    },
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      11,
+      "No"
+     ],
+     "items": [
+      {
+       "texto": "No haces 2 de 6 cosas",
+       "en": [
+        11,
+        "2"
+       ]
+      },
+      {
+       "texto": "Bañarte o vestirte solo",
+       "en": [
+        12,
+        "bañarte"
+       ]
+      },
+      {
+       "texto": "Por 90 días o más",
+       "en": [
+        12,
+        "90"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 76,
+     "y": 78,
+     "tam": 22,
+     "en": [
+      12,
+      "días"
+     ],
+     "etiqueta": "90 días"
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "puerta tres",
+   "contador": "puerta |3 crítica",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 28,
+     "y": 30,
+     "tam": 30,
+     "en": [
+      13,
+      "Puerta"
+     ],
+     "etiqueta": "crítica"
+    },
+    {
+     "que": "persona",
+     "x": 74,
+     "y": 93,
+     "tam": 34,
+     "cara": "sorprendido",
+     "gorro": "casco",
+     "ropa": 4,
+     "etiqueta": "TÚ",
+     "en": [
+      14,
+      "infarto"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "INFARTO",
+     "x": 28,
+     "y": 64,
+     "tam": 4,
+     "en": [
+      14,
+      "infarto"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "DERRAME",
+     "x": 28,
+     "y": 73,
+     "tam": 4,
+     "en": [
+      14,
+      "derrame"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "CÁNCER",
+     "x": 28,
+     "y": 82,
+     "tam": 4,
+     "en": [
+      14,
+      "cáncer"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "un solo pago",
+   "contador": "pagos |solo 1",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 34,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       17,
+       "resta"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "id": "ad",
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 72,
+     "y": 26,
+     "tam": 26,
+     "en": [
+      16,
+      "adelanto"
+     ],
+     "etiqueta": "un adelanto"
+    },
+    {
+     "id": "fa",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 68,
+     "tam": 28,
+     "en": [
+      17,
+      "sacas"
+     ],
+     "etiqueta": "tu familia"
+    },
+    {
+     "que": "flecha",
+     "de": "fa",
+     "a": "ad",
+     "en": [
+      17,
+      "resta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    19
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "adelanto |75%",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      19,
+      "adelantas"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "ADELANTAS 75%",
+     "x": 50,
+     "y": 24,
+     "en": [
+      19,
+      "75%"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 20,
+     "y": 95,
+     "tam": 55,
+     "valor": 375000,
+     "max": 375000,
+     "prefijo": "$",
+     "en": [
+      20,
+      "sacas"
+     ],
+     "hasta": [
+      20,
+      "375,000"
+     ],
+     "etiqueta": "lo que sacas"
+    },
+    {
+     "que": "torre",
+     "x": 80,
+     "y": 95,
+     "tam": 55,
+     "valor": 125000,
+     "max": 375000,
+     "prefijo": "$",
+     "color": "gris",
+     "en": [
+      21,
+      "quedan"
+     ],
+     "hasta": [
+      21,
+      "125,000"
+     ],
+     "etiqueta": "tu familia"
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    22
+   ],
+   "capitulo": "impuestos",
+   "contador": "puertas |3",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 20,
+     "y": 95,
+     "tam": 26,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 1,
+     "cambia": {
+      "en": [
+       23,
+       "crítica"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 6,
+     "en": [
+      23,
+      "crítica"
+     ],
+     "items": [
+      {
+       "texto": "Crítica: puede cobrar",
+       "en": [
+        23,
+        "crítica"
+       ]
+      },
+      {
+       "texto": "Terminal: normalmente no",
+       "en": [
+        24,
+        "terminal"
+       ]
+      },
+      {
+       "texto": "Crónica: con condiciones",
+       "en": [
+        24,
+        "condiciones"
+       ]
+      },
+      {
+       "texto": "No todas traen las tres",
+       "en": [
+        25,
+        "tres"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    26
+   ],
+   "capitulo": "antes de firmar",
+   "contador": "pide |por escrito",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "nada",
+     "ropa": 5,
+     "etiqueta": "EL DOCTOR"
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 28,
+     "tam": 26,
+     "en": [
+      26,
+      "inmediato"
+     ],
+     "etiqueta": "no al instante"
+    },
+    {
+     "que": "check",
+     "x": 24,
+     "y": 48,
+     "en": [
+      27,
+      "certificarlo"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PÍDELO POR ESCRITO",
+     "x": 72,
+     "y": 62,
+     "en": [
+      28,
+      "escrito"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "el iul",
+   "contador": "crece |hasta 10%",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "x": 22,
+     "y": 14,
+     "tam": 6
+    },
+    {
+     "que": "grafica",
+     "x": 50,
+     "y": 90,
+     "tam": 40,
+     "inicio": 1,
+     "final": 3,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "en": [
+      32,
+      "crece"
+     ],
+     "hasta": [
+      32,
+      "año"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "x": 74,
+     "y": 14,
+     "tam": 4.5,
+     "color": "verde",
+     "en": [
+      33,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    34
+   ],
+   "capitulo": "en vida",
+   "contador": "te enfermas |te paga",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "EN VIDA",
+    "etiqueta": "te puede pagar",
+    "en": [
+     34,
+     "enfermas"
+    ]
+   },
+   "cae": {
+    "objeto": "hospital",
+    "letrero": "TU SALUD",
+    "en": [
+     34,
+     "pagar"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    35
+   ],
+   "capitulo": "aplica aquí",
+   "contador": "link |en mi biografía",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Link para aplicar",
+     "x": 26,
+     "y": 42
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "x": 76,
+     "y": 40,
+     "color": "principal",
+     "en": [
+      36,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      36,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 50,
+     "y": 80,
+     "tam": 24,
+     "en": [
+      38,
+      "familia"
+     ],
+     "etiqueta": "tu familia"
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    39
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "destello",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    39,
+    "Sígueme"
+   ],
+   "compartir": [
+    40,
+    "compártelo"
+   ]
+  }
+ ]
+}

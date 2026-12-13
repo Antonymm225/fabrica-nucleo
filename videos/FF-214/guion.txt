@@ -1,0 +1,53 @@
+# FF-214 · Finanzas Familiares · EST-01 · El calor en el techo
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Muertes de trabajadores por lesiones relacionadas con calor en EE.UU. en 2023 = 55 muertes · https://stacks.cdc.gov/view/cdc/260013/cdc_260013_DS1.pdf
+# Fuente: Muertes por calor en construcción en 2023 = 18 muertes · https://www.ecmag.com/magazine/articles/article-detail/heat-injuries-and-illnesses-hit-construction-industry-hardest
+# Fuente: Porcentaje de la fuerza laboral que es construcción = 7 % · https://stacks.cdc.gov/view/cdc/260013/cdc_260013_DS1.pdf
+# Fuente: Parte de las muertes por calor en el trabajo que son de construcción (más de un tercio) = 33.33 % · https://stacks.cdc.gov/view/cdc/260013/cdc_260013_DS1.pdf
+# Fuente: Muertes por calor en el trabajo en 2012 (todos los trabajadores) = 31 muertes · https://stacks.cdc.gov/view/cdc/260013/cdc_260013_DS1.pdf
+# Fuente: Aumento de muertes por calor en el trabajo de 2012 a 2023 = 77.4 % · https://stacks.cdc.gov/view/cdc/260013/cdc_260013_DS1.pdf
+# Fuente: OSHA estima que la cifra real puede ser hasta este múltiplo de la oficial, por casos mal identificados o no reportados = 7 veces · https://www.houstonchronicle.com/news/investigations/article/texas-workers-heat-death-illness-22375499.php
+# Fuente: Más de 1 de cada 4 muertes por calor en 2023 no tiene industria identificada en los datos del BLS = 25 % · https://stacks.cdc.gov/view/cdc/260013/cdc_260013_DS1.pdf
+# Fuente: Riesgo de morir por calor de los hispanos en construcción comparado con todos los de construcción (índice 1) = 1.21 índice · https://www.researchgate.net/publication/334608674_Heat-related_deaths_among_construction_workers_in_the_United_States
+# Fuente: Riesgo de morir por calor de los nacidos en México en construcción comparado con todos los de construcción (índice 1) = 1.91 índice · https://www.researchgate.net/publication/334608674_Heat-related_deaths_among_construction_workers_in_the_United_States
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Cada verano el *calor* mata trabajadores,
+y en Estados Unidos lo cuentan *de menos*.
+Al final te digo una pregunta
+de *cinco palabras* para tu patrón.
+Se llama el *conteo corto*.
+El gobierno contó [55|cincuenta y cinco] muertes por *calor*.
+[18|dieciocho] fueron en *construcción*.
+Pero construcción es solo [7%|siete por ciento]
+de todos los *trabajadores*.
+Eso es más de *un tercio* de las muertes.
+Y la cifra real es *más grande*.
+Muchas se anotan como *infarto* o caída.
+OSHA calcula hasta [7|siete] *veces* más.
+Pero aquí viene lo que nadie te dice:
+En una década, las muertes por *calor*
+subieron [77%|setenta y siete por ciento].
+Si trabajas en *techo*, jardinería o obra,
+estás en el grupo *más golpeado*.
+Si un día no regresas del techo,
+tu familia se queda con la *renta* por pagar.
+El seguro del *trabajo* paga poco,
+y se pierde cuando *cambias de patrón*.
+Ahora sí, la pregunta de *cinco palabras*:
+¿Cuánto paga si yo *falto*?
+Pide la respuesta *por escrito*.
+Si es poco, hay otra salida:
+un [IUL|a yu el], un *seguro de vida indexado*.
+Es tuyo y va contigo de *trabajo en trabajo*.
+Paga directo a quien tú *nombras*.
+Puede crecer *hasta un* [10%|diez por ciento] al año,
+y si el mercado cae, tiene *piso cero*.
+Mientras tanto, agua, sombra y *descansos*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien trabaja bajo el *sol*.

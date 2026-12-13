@@ -1,0 +1,53 @@
+# FF-215 · Finanzas Familiares · EST-01 · Tres puertas, un solo pago
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Meses de vida esperada que define 'enfermedad terminal' para la ley federal (IRC 101(g)) = 24 meses · https://www.irs.gov/publications/p525
+# Fuente: Días mínimos que una persona crónicamente enferma no puede hacer al menos 2 actividades diarias sin ayuda = 90 días · https://www.irs.gov/pub/ebook/p525.epub
+# Fuente: Número de actividades diarias en la lista (comer, ir al baño, moverse, bañarse, vestirse, controlar esfínteres) = 6 actividades · https://www.irs.gov/pub/irs-dft/p525--dft.pdf
+# Fuente: Número de actividades que no puedes hacer solo para calificar como crónico = 2 actividades · https://www.irs.gov/pub/irs-dft/p525--dft.pdf
+# Fuente: Porcentaje del beneficio de muerte que muchos riders permiten acelerar (hasta 75% o más, según la póliza) = 75 % · https://www.ethos.com/life-insurance/accelerated-death-benefit-rider/
+# Fuente: Pagos acelerados que puede hacer el rider de infarto/derrame/terminal de la aseguradora ejemplo: solo uno = 1 pago · https://colonialpenn.com/documents/7880008/7878584/ABR_Heartattack_SIWL_new.html/7e2f022b-17ef-f4ce-e4cf-df84065f1ff5?t=1630499970681
+# Fuente: Número de puertas o razones que cubre un seguro con beneficios en vida completo (terminal, crónica, crítica); depende de la póliza = 3 razones · https://www.mountaintopins.com/blog/accelerated-death-benefit
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Un seguro de vida puede pagarte *vivo*
+por [3|tres] puertas distintas.
+Pero el pago es *uno solo*.
+Y una de esas puertas puede cobrar *impuestos*.
+Al final te digo *cuál* puerta es,
+y qué pedir por *escrito* antes de firmar.
+Se llama *pago en vida*.
+Puerta uno: *enfermedad terminal*.
+Un doctor espera que vivas
+[24|veinticuatro] meses o *menos*.
+Puerta dos: *enfermedad crónica*.
+No puedes hacer [2|dos] de [6|seis] cosas *diarias*,
+como bañarte o vestirte, por [90|noventa] días.
+Puerta tres: *enfermedad crítica*,
+como infarto, derrame o *cáncer*.
+Pero aquí viene lo que nadie te dice:
+no son tres pagos. Es *un solo adelanto*.
+Y lo que sacas se resta
+de lo que recibe tu *familia*.
+Si adelantas [75%|setenta y cinco por ciento] del seguro,
+En este ejemplo, sacas [$375,000|trescientos setenta y cinco mil dólares],
+y a tu familia le quedan [$125,000|ciento veinticinco mil].
+Ahora sí, la puerta de los *impuestos*:
+la *crítica* sí puede cobrarlos.
+La terminal normalmente no; la crónica, con *condiciones*.
+Y no todas las pólizas traen las tres.
+Tampoco llega de inmediato:
+un doctor tiene que *certificarlo*.
+Antes de firmar, pide por *escrito*
+qué puertas incluye tu *póliza*.
+Puede venir en un [IUL|a yu el],
+un *seguro de vida indexado*.
+Es tuyo y crece *hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde*: *piso cero*.
+Y si te enfermas, te puede pagar *en vida*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien tiene *seguro de vida*.

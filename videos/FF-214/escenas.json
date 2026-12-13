@@ -1,0 +1,714 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: cifras oficiales del gobierno y el cálculo de OSHA de hasta 7 veces más. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 4,
+  "fondo": "liso",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "el verano",
+   "contador": "muertes |por calor",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      0,
+      "Cada"
+     ],
+     "cambia": {
+      "en": [
+       0,
+       "mata"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 28,
+     "tam": 30,
+     "etiqueta": "VERANO",
+     "en": [
+      0,
+      "verano"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "cuentan de menos",
+     "color": "gris",
+     "x": 72,
+     "y": 62,
+     "tam": 5,
+     "en": [
+      1,
+      "menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "la pregunta",
+   "contador": "pregunta |cinco palabras",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 94,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      2,
+      "Al"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿ ___ ___ ___ ___ ___ ?",
+     "piensa": false,
+     "cola": -1,
+     "x": 32,
+     "y": 24,
+     "en": [
+      3,
+      "cinco"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 78,
+     "y": 94,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 2,
+     "piel": 2,
+     "etiqueta": "TU PATRÓN",
+     "en": [
+      3,
+      "patrón"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    4
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "CONTEO",
+    "CORTO"
+   ],
+   "en": [
+    4,
+    "conteo"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    5
+   ],
+   "capitulo": "lo oficial",
+   "contador": "oficial |55 muertes",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Conteo oficial",
+     "en": [
+      5
+     ],
+     "renglones": [
+      {
+       "texto": "Muertes por calor",
+       "valor": "55",
+       "en": [
+        5,
+        "55"
+       ]
+      },
+      {
+       "texto": "En construcción",
+       "valor": "18",
+       "en": [
+        6,
+        "18"
+       ]
+      },
+      {
+       "texto": "Parte de la fuerza",
+       "valor": "7%",
+       "en": [
+        7,
+        "7%"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 2,
+      "en": [
+       7,
+       "solo"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "en": [
+      8,
+      "trabajadores"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "el peso",
+   "contador": "construcción |más de 1/3",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "torre",
+     "x": 28,
+     "y": 95,
+     "tam": 55,
+     "valor": 7,
+     "max": 33,
+     "prefijo": "",
+     "etiqueta": "7% DE GENTE",
+     "color": "gris",
+     "en": [
+      9,
+      "Eso"
+     ],
+     "hasta": [
+      9,
+      "más"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 72,
+     "y": 95,
+     "tam": 55,
+     "valor": 33,
+     "max": 33,
+     "prefijo": "",
+     "etiqueta": "MÁS DE 1/3",
+     "en": [
+      9,
+      "tercio"
+     ],
+     "hasta": [
+      9,
+      "muertes"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "¿infarto o calor?",
+     "color": "principal",
+     "x": 50,
+     "y": 12,
+     "tam": 4.5,
+     "en": [
+      11,
+      "infarto"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    12
+   ],
+   "capitulo": "lo que falta",
+   "contador": "OSHA |hasta 7 veces",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 30,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "ropa": 3,
+     "etiqueta": "TÚ",
+     "en": [
+      12,
+      "OSHA"
+     ],
+     "cambia": {
+      "en": [
+       13,
+       "nadie"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "cifra",
+     "texto": "x7",
+     "color": "principal",
+     "x": 50,
+     "y": 36,
+     "tam": 13,
+     "etiqueta": "según OSHA",
+     "en": [
+      12,
+      "veces"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    14
+   ],
+   "capitulo": "cada año",
+   "contador": "sube |77%",
+   "entrada": "destello",
+   "cifra": {
+    "texto": "+77%",
+    "etiqueta": "muertes por calor",
+    "en": [
+     15,
+     "subieron"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "FAMILIA",
+    "en": [
+     15,
+     "77%"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    16
+   ],
+   "capitulo": "tu oficio",
+   "contador": "grupo |más golpeado",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 16,
+     "y": 93,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TECHO",
+     "en": [
+      16,
+      "trabajas"
+     ],
+     "cambia": {
+      "en": [
+       17,
+       "golpeado"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 93,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 2,
+     "piel": 2,
+     "etiqueta": "JARDÍN",
+     "en": [
+      16,
+      "jardinería"
+     ],
+     "cambia": {
+      "en": [
+       17,
+       "golpeado"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 84,
+     "y": 93,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 4,
+     "piel": 1,
+     "etiqueta": "OBRA",
+     "en": [
+      16,
+      "obra"
+     ],
+     "cambia": {
+      "en": [
+       17,
+       "golpeado"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "texto",
+     "texto": "el grupo más golpeado",
+     "color": "principal",
+     "x": 50,
+     "y": 14,
+     "tam": 4.5,
+     "en": [
+      17,
+      "grupo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    19
+   ],
+   "capitulo": "tu familia",
+   "contador": "si faltas |renta",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 24,
+     "y": 28,
+     "tam": 34,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      19,
+      "familia"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 76,
+     "y": 28,
+     "tam": 30,
+     "etiqueta": "LA RENTA",
+     "en": [
+      19,
+      "renta"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "paga poco",
+     "color": "gris",
+     "x": 50,
+     "y": 56,
+     "tam": 5,
+     "en": [
+      20,
+      "poco"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 26,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 1,
+     "etiqueta": "TÚ",
+     "en": [
+      20,
+      "seguro"
+     ],
+     "cambia": {
+      "en": [
+       21,
+       "pierde"
+      ],
+      "cara": "preocupado"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    22
+   ],
+   "capitulo": "la pregunta",
+   "contador": "pregunta |cinco palabras",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 94,
+     "tam": 32,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      22,
+      "Ahora"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Cuánto paga si yo falto?",
+     "piensa": false,
+     "cola": -1,
+     "x": 32,
+     "y": 24,
+     "en": [
+      23,
+      "Cuánto"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 78,
+     "y": 94,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 2,
+     "piel": 2,
+     "etiqueta": "TU PATRÓN",
+     "en": [
+      22,
+      "pregunta"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 78,
+     "y": 46,
+     "en": [
+      24,
+      "escrito"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    25
+   ],
+   "capitulo": "otra salida",
+   "contador": "tu |IUL",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 16,
+     "y": 94,
+     "tam": 32,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      25,
+      "Si"
+     ]
+    },
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 50,
+     "y": 55,
+     "tam": 26,
+     "etiqueta": "TU IUL",
+     "en": [
+      26,
+      "IUL"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "yo",
+     "a": "c",
+     "en": [
+      27,
+      "contigo"
+     ]
+    },
+    {
+     "id": "f",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 82,
+     "y": 55,
+     "tam": 28,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      28,
+      "directo"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "c",
+     "a": "f",
+     "en": [
+      28,
+      "Paga"
+     ],
+     "hasta": [
+      28,
+      "nombras"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    29
+   ],
+   "capitulo": "piso cero",
+   "contador": "hasta |10% al año",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 10,
+     "final": 20,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "piso cero",
+     "x": 50,
+     "y": 86,
+     "en": [
+      29,
+      "Puede"
+     ],
+     "hasta": [
+      30,
+      "cero"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "qué hacer",
+   "contador": "link |en biografía",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Link para aplicar",
+     "x": 26,
+     "y": 46,
+     "en": [
+      32,
+      "Si"
+     ]
+    },
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 50,
+     "tam": 34,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      33,
+      "dejo"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "fam",
+     "en": [
+      33,
+      "link"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    36
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    36,
+    "Sígueme"
+   ],
+   "compartir": [
+    37,
+    "compártelo"
+   ]
+  }
+ ]
+}

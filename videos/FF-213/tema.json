@@ -1,0 +1,136 @@
+{
+ "titulo": "El impuesto que se come tu interés cada año",
+ "angulo": "La gente mira la tasa de crecimiento y no el impuesto que se cobra cada año sobre la ganancia: ese impuesto no solo quita una parte, también le quita al dinero la oportunidad de crecer sobre lo que ya pagó.",
+ "explicacion": "En una cuenta normal, el interés o la ganancia que te dan cada año cuenta como ingreso de ese año, y el IRS cobra su parte aunque no saques nada. Esa plata que pagas ya no sigue creciendo contigo. Si aportas $3,600 al año desde los 30 hasta los 60, y tu dinero crece 10% cada año pero pagas 12% de impuesto sobre esa ganancia, tu rendimiento real baja a 8.8% y terminas con unos $137,000 menos que con el mismo 10% sin impuesto anual. Con un IUL, el dinero dentro de la póliza crece sin pagar impuesto cada año, hasta un 10% anual y con piso cero. Ese 10% es el máximo de un buen año, no una promesa, y la póliza tiene costos.",
+ "datos": [
+  {
+   "dato": "El interés en cuentas de banco y similares es ingreso gravable en el año en que queda disponible (IRS Tema 403)",
+   "valor": 1,
+   "unidad": "año",
+   "fuente": "https://www.irs.gov/taxtopics/tc403"
+  },
+  {
+   "dato": "Parte del rendimiento anual que el fondo mutuo promedio de acciones cede a impuestos, según Morningstar (citado por un asesor financiero; verificar en la fuente original)",
+   "valor": 1.48,
+   "unidad": "%",
+   "fuente": "https://www.vineyardwealthgroup.com/planning-investing-insights/tax-integrated-financial-planning-guide"
+  },
+  {
+   "dato": "Tramo federal de impuesto 2025 para pareja con ingreso gravable de $23,851 a $96,950",
+   "valor": 12,
+   "unidad": "%",
+   "fuente": "https://www.instead.com/resources/blog/2025-tax-brackets-married-filing-jointly-breakdown"
+  },
+  {
+   "dato": "Tramo federal siguiente 2025 para pareja, de $96,951 a $206,700",
+   "valor": 22,
+   "unidad": "%",
+   "fuente": "https://www.instead.com/resources/blog/2025-tax-brackets-married-filing-jointly-breakdown"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Total aportado: $3,600 al año (unos $300 al mes) durante 30 años, de los 30 a los 60",
+   "expresion": "3600*30",
+   "resultado": 108000
+  },
+  {
+   "descripcion": "Rendimiento real si pagas 12% de impuesto cada año sobre una ganancia de 10% (en %)",
+   "expresion": "round(10*(1-0.12),2)",
+   "resultado": 8.8
+  },
+  {
+   "descripcion": "Rendimiento real si pagas 22% de impuesto cada año sobre una ganancia de 10% (en %)",
+   "expresion": "round(10*(1-0.22),2)",
+   "resultado": 7.8
+  },
+  {
+   "descripcion": "A los 60 con 10% anual sin impuesto cada año, aporte al inicio de cada año (escenario máximo, no garantizado)",
+   "expresion": "round(3600*((1.10**30-1)/0.10)*1.10,2)",
+   "resultado": 651396.33
+  },
+  {
+   "descripcion": "A los 60 con 8.8% neto (10% menos 12% de impuesto anual), mismo aporte",
+   "expresion": "round(3600*((1.088**30-1)/0.088)*1.088,2)",
+   "resultado": 514367.07
+  },
+  {
+   "descripcion": "A los 60 con 7.8% neto (10% menos 22% de impuesto anual), mismo aporte",
+   "expresion": "round(3600*((1.078**30-1)/0.078)*1.078,2)",
+   "resultado": 423821.94
+  },
+  {
+   "descripcion": "Diferencia a los 60 contra la cuenta con 12% de impuesto anual",
+   "expresion": "round(651396.33-514367.07,2)",
+   "resultado": 137029.26
+  },
+  {
+   "descripcion": "Diferencia a los 60 contra la cuenta con 22% de impuesto anual",
+   "expresion": "round(651396.33-423821.94,2)",
+   "resultado": 227574.39
+  },
+  {
+   "descripcion": "Ganancia total sin impuesto anual (total menos lo aportado)",
+   "expresion": "round(651396.33-108000,2)",
+   "resultado": 543396.33
+  },
+  {
+   "descripcion": "Ganancia total con 12% de impuesto anual",
+   "expresion": "round(514367.07-108000,2)",
+   "resultado": 406367.07
+  },
+  {
+   "descripcion": "Un solo depósito de $10,000 a 30 años al 10% sin impuesto anual",
+   "expresion": "round(10000*1.10**30,2)",
+   "resultado": 174494.02
+  },
+  {
+   "descripcion": "Un solo depósito de $10,000 a 30 años al 8.8% neto",
+   "expresion": "round(10000*1.088**30,2)",
+   "resultado": 125564.5
+  }
+ ],
+ "consejo": "Antes de comparar tasas, pregunta cuánto te queda después del impuesto de cada año. Si ahorras para el retiro, revisa con un agente con licencia de seguros cómo funciona un IUL: el crecimiento dentro de la póliza no paga impuesto cada año, tiene piso de 0% y un máximo de 10% en un buen año. Pide la ilustración con costos y cargos y revisa las reglas de retiros y préstamos antes de decidir.",
+ "que_no_decir": [
+  "No digas que el IUL siempre rinde 10% al año: es el máximo de un año bueno, no un promedio ni una garantía.",
+  "No digas que el IUL es gratis ni que no tiene costos: la póliza tiene costos y cargos que bajan el resultado.",
+  "No digas que nunca pagas impuestos con un IUL: el crecimiento no paga impuesto cada año, pero las reglas de retiro y préstamo importan.",
+  "No digas que la cuenta normal siempre paga 12% de impuesto: depende del ingreso, el tipo de cuenta y el estado. Es solo un ejemplo.",
+  "No compares empezar a los 30 contra empezar a los 45: ese tema ya se hizo en FF-205 y FF-079.",
+  "No uses cifras ni ejemplos de videos anteriores como los $100 al mes, los $300 al mes con $125,000 o el IUL como 'multa' del 59 y medio.",
+  "No prometas un resultado de $651,396: es una proyección ilustrativa con el máximo de 10% todos los años."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "El dinero que crece sin pagar impuestos cada año llega mucho más lejos.",
+ "gancho_pedido": "El dinero que crece sin pagar impuestos cada año llega mucho más lejos.",
+ "ganchos_recientes": [
+  "Dos roofers ahorran cien dólares al mes. / A los 60, uno tiene cinco veces más. / Y no es el que gana más. / Al final te digo cuánto valen",
+  "Los hombres vivimos unos cinco años menos / que las mujeres. Y la cuenta la paga ella. / Al final te digo las cuatro cuentas / que ella paga sola, y cuánto suman.",
+  "Si dices que tienes algo ahorrado, / ese algo te dura menos de un mes. / Al final te digo la división de dos números / que te dice tus semanas exactas.",
+  "Llevas 10 años ahorrando / y la cuenta casi no se mueve. / Casi todos se rinden justo ahí, / un poco antes de que funcione.",
+  "Si faltas, tu familia pierde también / el seguro médico de tu trabajo. / Y hay un número que casi nadie pide. / Al final te digo cuál es",
+  "Si sacas tu ahorro diez años antes de retirarte, / te pierdes casi dos tercios de tu retiro. / Casi nadie te lo dice. / Al final te digo cuántos dólares son.",
+  "Crees que en la obra mata la máquina. / Pero la muerte más común es una caída. / Y casi nunca de un edificio alto. / Al final te digo cuatro palabras",
+  "Enfermarse aquí cuesta mucho más / que en tu país. Pero nadie deja / una quimioterapia a la mitad. / Hay tres preguntas para tu seguro de vida"
+ ]
+}

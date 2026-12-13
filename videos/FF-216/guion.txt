@@ -1,0 +1,49 @@
+# FF-216 · Finanzas Familiares · EST-01 · El 30% que pide 43% para volver
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Pérdida anual del Nasdaq Composite en 2022 = 33 % · https://www.cbsnews.com/news/stocks-down-last-day-worst-year-since-financial-crisis-2022-12-30/
+# Fuente: Pérdida anual del S&P 500 en 2022, la peor desde 2008 = 19.4 % · https://www.cbsnews.com/news/stocks-down-last-day-worst-year-since-financial-crisis-2022-12-30/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Si tu *retiro* pierde [30%|treinta por ciento] en un año,
+necesitas ganar *más de* [40%|cuarenta por ciento] solo para volver.
+Una vez el *Nasdaq* perdió [33%|treinta y tres por ciento] en un año.
+Al final te digo el *número exacto*
+que necesita subir para volver.
+Se llama la *trampa del regreso*.
+Imagina que juntaste [$100,000|cien mil dólares].
+Llega un mal año y *pierdes* [30%|treinta por ciento].
+Te quedan [$70,000|setenta mil dólares].
+Para volver a [$100,000|cien mil dólares],
+tienes que ganar *más* de lo que perdiste,
+pero lo ganas sobre *solo* [$70,000|setenta mil dólares].
+Y eso no es [30%|treinta por ciento],
+es *casi* [43%|cuarenta y tres por ciento].
+Pero aquí viene lo que *nadie* te dice.
+Si el año siguiente ganas apenas [30%|treinta por ciento],
+llegas a [$91,000|noventa y un mil dólares].
+Sigues [$9,000|nueve mil dólares] *abajo*,
+aunque perdiste y ganaste *lo mismo*.
+Y cerca de tu *retiro*
+no te sobran *años* para esperar.
+Ahora sí, el *número exacto*:
+si pierdes [33%|treinta y tres por ciento] como el *Nasdaq*,
+necesitas subir casi [50%|cincuenta por ciento].
+Por eso, una parte de tu *retiro*
+puede ir en un [IUL|a yu el],
+un *seguro de vida indexado*.
+Es tuyo, y tu dinero puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde* por esa caída.
+Tiene *piso cero*.
+Si empiezas hoy y aportas en total
+[$108,000|ciento ocho mil dólares] en [30|treinta] años,
+podrías llegar a unos [$650,000|seiscientos cincuenta mil dólares].
+Depende de cuándo *empieces*.
+Comenta la palabra [IUL|a yu el]
+y te mando el *link*.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien se acerca al *retiro*.

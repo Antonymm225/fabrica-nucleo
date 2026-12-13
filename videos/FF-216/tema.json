@@ -1,0 +1,103 @@
+{
+ "titulo": "El 30% que pide 43% para volver",
+ "angulo": "Perder 30% y ganar 30% no te deja en cero: te deja 9% abajo, porque la subida que necesitas para volver es de 42.86%, no de 30%.",
+ "explicacion": "Los porcentajes de pérdida y de ganancia no se cancelan, porque cada uno se calcula sobre un saldo distinto. Si tienes $100,000 y pierdes 30%, te quedan $70,000. Para regresar a $100,000 tienes que ganar $30,000 sobre solo $70,000, y eso es 42.86%. Si el año siguiente ganas apenas 30%, llegas a $91,000 y sigues $9,000 abajo. En 2022 el Nasdaq cerró con una pérdida de 33%, y para volver necesita subir casi 50%.",
+ "datos": [
+  {
+   "dato": "Pérdida anual del Nasdaq Composite en 2022",
+   "valor": 33,
+   "unidad": "%",
+   "fuente": "https://www.cbsnews.com/news/stocks-down-last-day-worst-year-since-financial-crisis-2022-12-30/"
+  },
+  {
+   "dato": "Pérdida anual del S&P 500 en 2022, la peor desde 2008",
+   "valor": 19.4,
+   "unidad": "%",
+   "fuente": "https://www.cbsnews.com/news/stocks-down-last-day-worst-year-since-financial-crisis-2022-12-30/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Saldo de $100,000 después de perder 30%",
+   "expresion": "100000*(1-0.30)",
+   "resultado": 70000.0
+  },
+  {
+   "descripcion": "Ganancia necesaria (%) para volver a $100,000 después de perder 30%",
+   "expresion": "round((100000/70000-1)*100,2)",
+   "resultado": 42.86
+  },
+  {
+   "descripcion": "Saldo si el año siguiente solo ganas 30% sobre $70,000",
+   "expresion": "70000*1.30",
+   "resultado": 91000.0
+  },
+  {
+   "descripcion": "Lo que sigues debiendo a tu propio ahorro después de ganar 30%",
+   "expresion": "100000-70000*1.30",
+   "resultado": 9000.0
+  },
+  {
+   "descripcion": "Ganancia necesaria (%) para volver después de una pérdida de 33% como el Nasdaq 2022",
+   "expresion": "round((1/0.67-1)*100,2)",
+   "resultado": 49.25
+  },
+  {
+   "descripcion": "Aportes totales: $3,600 al año (unos $300 al mes) de los 30 a los 60",
+   "expresion": "3600*30",
+   "resultado": 108000
+  },
+  {
+   "descripcion": "Valor a los 60 con 10% anual, aporte al inicio de cada año, 30 años (escenario máximo, no promesa)",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 651396.33
+  },
+  {
+   "descripcion": "Interés ganado en esos 30 años con 10% anual",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1-3600*30,2)",
+   "resultado": 543396.33
+  }
+ ],
+ "consejo": "Si ya estás cerca de retirarte, no pongas todo tu retiro donde un año malo te puede quitar 30% y necesitas años para recuperarte. Pon una parte en un ahorro con piso cero, como un seguro de vida indexado (IUL), donde un año malo vale 0% y no pierdes lo que ya juntaste. Antes de firmar, pide que te expliquen los costos y los topes de la póliza.",
+ "que_no_decir": [
+  "No prometer que el IUL da 10% cada año: el 10% es el máximo de un buen año, y el promedio real casi siempre queda por debajo.",
+  "No decir que el IUL nunca baja: el piso cero es sobre el crecimiento del índice, y los costos de la póliza existen.",
+  "No decir que la bolsa es mala o que hay que salirse de ella.",
+  "No decir que el 30% pasa seguido: el Nasdaq perdió 33% en 2022, pero el S&P 500 perdió 19.4%.",
+  "No usar la cifra de 37% ni de 59%, que ya se usó en el video del 2008.",
+  "No presentar los $651,396.33 como garantía: es una proyección de un escenario máximo."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "comenta",
+ "idea": "Un año de pérdida del 30% necesita una ganancia de más del 40% solo para volver.",
+ "gancho_pedido": "Un año de pérdida del 30% necesita una ganancia de más del 40% solo para volver.",
+ "ganchos_recientes": [
+  "Llevas 10 años ahorrando / y la cuenta casi no se mueve. / Casi todos se rinden justo ahí, / un poco antes de que funcione.",
+  "Si faltas, tu familia pierde también / el seguro médico de tu trabajo. / Y hay un número que casi nadie pide. / Al final te digo cuál es",
+  "Si sacas tu ahorro diez años antes de retirarte, / te pierdes casi dos tercios de tu retiro. / Casi nadie te lo dice. / Al final te digo cuántos dólares son.",
+  "Crees que en la obra mata la máquina. / Pero la muerte más común es una caída. / Y casi nunca de un edificio alto. / Al final te digo cuatro palabras",
+  "Enfermarse aquí cuesta mucho más / que en tu país. Pero nadie deja / una quimioterapia a la mitad. / Hay tres preguntas para tu seguro de vida",
+  "Dos cuentas ganan lo mismo cada año, / y una te deja miles menos en el retiro. / Porque en una, el IRS cobra cada año, / aunque no saques ni un dólar.",
+  "Cada verano el calor mata trabajadores, / y en Estados Unidos lo cuentan de menos. / Al final te digo una pregunta / de cinco palabras para tu patrón.",
+  "Un seguro de vida puede pagarte vivo / por 3 puertas distintas. / Pero el pago es uno solo. / Y una de esas puertas puede cobrar impuestos."
+ ]
+}

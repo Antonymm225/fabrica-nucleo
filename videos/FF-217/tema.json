@@ -1,0 +1,101 @@
+{
+ "titulo": "El choque que mata más que la caída",
+ "angulo": "Todos le tememos a caernos del techo, pero la causa de muerte más común en el trabajo es un vehículo en el camino, y ese choque no siempre cuenta como accidente de trabajo para la familia.",
+ "explicacion": "Piensas que el peligro está arriba del techo. Pero OSHA dice que los choques de vehículos son la primera causa de muerte en el trabajo en Estados Unidos. En Texas, en 2023, los incidentes de transporte fueron 246 muertes, el 44% del total, y 192 fueron en carretera. De esos, 114 fueron choques con otro vehículo. Las cifras oficiales cuentan el manejo por trabajo, no el camino de ida y vuelta, así que ese choque a veces no entra como accidente laboral y el seguro del trabajo puede no responder. Si faltas en ese camino, el pago de la casa sigue llegando.",
+ "datos": [
+  {
+   "dato": "Muertes de trabajadores por incidentes de transporte en Texas, 2023",
+   "valor": 246,
+   "unidad": "muertes",
+   "fuente": "https://www.tdi.texas.gov/wc/safety/sis/documents/2023fatalrpt.pdf"
+  },
+  {
+   "dato": "Porcentaje de todas las muertes en el trabajo en Texas que fueron incidentes de transporte, 2023",
+   "valor": 44,
+   "unidad": "%",
+   "fuente": "https://www.tdi.texas.gov/wc/safety/sis/documents/2023fatalrpt.pdf"
+  },
+  {
+   "dato": "Incidentes en carretera con vehículos motorizados en Texas, 2023",
+   "valor": 192,
+   "unidad": "muertes",
+   "fuente": "https://www.tdi.texas.gov/wc/safety/sis/documents/2023fatalrpt.pdf"
+  },
+  {
+   "dato": "Choques en carretera con otros vehículos (de los 192), Texas 2023",
+   "valor": 114,
+   "unidad": "muertes",
+   "fuente": "https://www.tdi.texas.gov/wc/safety/sis/documents/2023fatalrpt.pdf"
+  },
+  {
+   "dato": "Muertes de trabajadores en Estados Unidos en 2023 (BLS)",
+   "valor": 5283,
+   "unidad": "muertes",
+   "fuente": "https://www.tdi.texas.gov/wc/safety/sis/documents/2023fatalrpt.pdf"
+  },
+  {
+   "dato": "OSHA: los incidentes con vehículos de motor son la principal causa de muerte en el trabajo en el país",
+   "valor": 1,
+   "unidad": "primera causa",
+   "fuente": "https://www.osha.gov/news/newsreleases/osha-trade-release/20250116"
+  },
+  {
+   "dato": "Los choques en carretera fueron la primera causa de muerte laboral de 1992 a 2001 (13,337 muertes, 22% de las muertes por lesión)",
+   "valor": 22,
+   "unidad": "%",
+   "fuente": "https://www.osha.gov/motor-vehicle-safety/hazards-solutions"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Porcentaje de las muertes por transporte en Texas que fueron en carretera",
+   "expresion": "round(192/246*100,2)",
+   "resultado": 78.05
+  },
+  {
+   "descripcion": "Porcentaje de las muertes en carretera que fueron choques con otro vehículo",
+   "expresion": "round(114/192*100,2)",
+   "resultado": 59.38
+  },
+  {
+   "descripcion": "Muertes de transporte que no fueron en carretera (Texas 2023)",
+   "expresion": "246-192",
+   "resultado": 54
+  }
+ ],
+ "consejo": "Pregunta hoy en tu trabajo o a tu agente si el seguro del trabajo cubre el camino de ida y vuelta. Lo más probable es que no. Después revisa qué recibiría tu familia si un choque te quita del trabajo: el seguro de vida del patrón se pierde al cambiar de trabajo. Un seguro de vida tuyo (IUL, con beneficiario nombrado) protege a tu familia sin importar dónde o cómo pase. Crece hasta 10% al año con piso cero. Sin tope en el dinero que se junta, el único tope es el 10% de crecimiento de un año.",
+ "que_no_decir": [
+  "No digas que el camino es más peligroso que la obra: las cifras oficiales no miden el camino de casa a la obra.",
+  "No uses el 44% como cifra nacional: es de Texas.",
+  "No digas que el seguro del trabajo nunca cubre el camino: depende del estado y de las circunstancias, así que di que puede no cubrirlo.",
+  "No prometas rendimientos fijos del IUL: el 10% es el máximo de un buen año, no una tasa garantizada.",
+  "No asustes ni uses imágenes de choques: sé cálido y directo, de papá a papá."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "El camino a la obra es más peligroso que la obra: los choques son de las primeras causas de muerte en el trabajo.",
+ "gancho_pedido": "El camino a la obra es más peligroso que la obra: los choques son de las primeras causas de muerte en el trabajo.",
+ "ganchos_recientes": [
+  "Si faltas, tu familia pierde también / el seguro médico de tu trabajo. / Y hay un número que casi nadie pide. / Al final te digo cuál es",
+  "Si sacas tu ahorro diez años antes de retirarte, / te pierdes casi dos tercios de tu retiro. / Casi nadie te lo dice. / Al final te digo cuántos dólares son.",
+  "Crees que en la obra mata la máquina. / Pero la muerte más común es una caída. / Y casi nunca de un edificio alto. / Al final te digo cuatro palabras",
+  "Enfermarse aquí cuesta mucho más / que en tu país. Pero nadie deja / una quimioterapia a la mitad. / Hay tres preguntas para tu seguro de vida",
+  "Dos cuentas ganan lo mismo cada año, / y una te deja miles menos en el retiro. / Porque en una, el IRS cobra cada año, / aunque no saques ni un dólar.",
+  "Cada verano el calor mata trabajadores, / y en Estados Unidos lo cuentan de menos. / Al final te digo una pregunta / de cinco palabras para tu patrón.",
+  "Un seguro de vida puede pagarte vivo / por 3 puertas distintas. / Pero el pago es uno solo. / Y una de esas puertas puede cobrar impuestos.",
+  "Si tu retiro pierde 30% en un año, / necesitas ganar más de 40% solo para volver. / Una vez el Nasdaq perdió 33% en un año. / Al final te digo el número exacto"
+ ]
+}

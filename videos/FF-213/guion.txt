@@ -1,0 +1,45 @@
+# FF-213 · Finanzas Familiares · EST-01 · El impuesto que se come tu ahorro
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: El interés en cuentas de banco y similares es ingreso gravable en el año en que queda disponible (IRS Tema 403) = 1 año · https://www.irs.gov/taxtopics/tc403
+# Fuente: Parte del rendimiento anual que el fondo mutuo promedio de acciones cede a impuestos, según Morningstar (citado por un asesor financiero; verificar en la fuente original) = 1.48 % · https://www.vineyardwealthgroup.com/planning-investing-insights/tax-integrated-financial-planning-guide
+# Fuente: Tramo federal de impuesto 2025 para pareja con ingreso gravable de $23,851 a $96,950 = 12 % · https://www.instead.com/resources/blog/2025-tax-brackets-married-filing-jointly-breakdown
+# Fuente: Tramo federal siguiente 2025 para pareja, de $96,951 a $206,700 = 22 % · https://www.instead.com/resources/blog/2025-tax-brackets-married-filing-jointly-breakdown
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Dos cuentas ganan lo *mismo* cada año,
+y una te deja *miles* menos en el retiro.
+Porque en una, el *IRS* cobra cada año,
+aunque no saques ni un dólar.
+Al final te digo la *pregunta* exacta
+que le haces al banco antes de comparar.
+Se llama el *impuesto anual*.
+Digamos que ahorras *cada mes*
+durante años, hasta tu *retiro*.
+Son [$108,000|ciento ocho mil dólares] de tu *bolsillo*.
+Tu cuenta gana *hasta* [10%|diez por ciento] al año.
+Pero el *IRS* se lleva [12%|doce por ciento]
+de esa *ganancia*, cada año.
+Y lo peor: esa parte ya no *crece* contigo.
+Tu ganancia *real* baja a [8.8%|ocho punto ocho por ciento].
+Parece poca diferencia, ¿verdad?
+Al retirarte juntas unos [$514,000|quinientos catorce mil dólares].
+Sin ese *impuesto* cada año,
+podrías llegar a unos [$651,000|seiscientos cincuenta y un mil dólares].
+Son [$137,000|ciento treinta y siete mil dólares] que se quedan en el *camino*.
+Para eso existe el [IUL|a yu el],
+un *seguro de vida indexado*.
+Es tuyo y crece *hasta un* [10%|diez por ciento] al año.
+Su crecimiento *no paga impuesto* cada año.
+Si el mercado cae, tiene *piso cero*.
+Es ahorro para tu *retiro*, no para el *IRS*.
+Ahora sí, la *pregunta* para el banco:
+¿Cuánto me queda después del *impuesto* de cada año?
+Antes de comparar tasas, pregunta *eso*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien ahorra en una *cuenta normal*.

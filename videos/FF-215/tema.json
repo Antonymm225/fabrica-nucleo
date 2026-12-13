@@ -1,0 +1,103 @@
+{
+ "titulo": "Tres puertas, un solo pago",
+ "angulo": "Un mismo seguro de vida te paga en vida por tres caminos distintos (terminal, crónica o crítica), pero es un solo pago que sale de lo que le toca a tu familia, y cada puerta se trata distinto con los impuestos.",
+ "explicacion": "Muchos seguros de vida con beneficios en vida se activan por tres razones: una enfermedad terminal, una crónica que te quita funciones básicas, o un diagnóstico crítico como infarto, derrame o cáncer. No son tres seguros ni tres pagos: es un solo adelanto del mismo beneficio de muerte, y lo que sacas se resta de lo que recibe tu familia. Terminal significa que un doctor espera la muerte en 24 meses o menos. Crónica significa no poder hacer 2 de 6 actividades diarias por al menos 90 días. La enfermedad crítica puede pagar impuestos, y no todas las pólizas incluyen las tres puertas, así que hay que preguntar.",
+ "datos": [
+  {
+   "dato": "Meses de vida esperada que define 'enfermedad terminal' para la ley federal (IRC 101(g))",
+   "valor": 24,
+   "unidad": "meses",
+   "fuente": "https://www.irs.gov/publications/p525"
+  },
+  {
+   "dato": "Días mínimos que una persona crónicamente enferma no puede hacer al menos 2 actividades diarias sin ayuda",
+   "valor": 90,
+   "unidad": "días",
+   "fuente": "https://www.irs.gov/pub/ebook/p525.epub"
+  },
+  {
+   "dato": "Número de actividades diarias en la lista (comer, ir al baño, moverse, bañarse, vestirse, controlar esfínteres)",
+   "valor": 6,
+   "unidad": "actividades",
+   "fuente": "https://www.irs.gov/pub/irs-dft/p525--dft.pdf"
+  },
+  {
+   "dato": "Número de actividades que no puedes hacer solo para calificar como crónico",
+   "valor": 2,
+   "unidad": "actividades",
+   "fuente": "https://www.irs.gov/pub/irs-dft/p525--dft.pdf"
+  },
+  {
+   "dato": "Porcentaje del beneficio de muerte que muchos riders permiten acelerar (hasta 75% o más, según la póliza)",
+   "valor": 75,
+   "unidad": "%",
+   "fuente": "https://www.ethos.com/life-insurance/accelerated-death-benefit-rider/"
+  },
+  {
+   "dato": "Pagos acelerados que puede hacer el rider de infarto/derrame/terminal de la aseguradora ejemplo: solo uno",
+   "valor": 1,
+   "unidad": "pago",
+   "fuente": "https://colonialpenn.com/documents/7880008/7878584/ABR_Heartattack_SIWL_new.html/7e2f022b-17ef-f4ce-e4cf-df84065f1ff5?t=1630499970681"
+  },
+  {
+   "dato": "Número de puertas o razones que cubre un seguro con beneficios en vida completo (terminal, crónica, crítica); depende de la póliza",
+   "valor": 3,
+   "unidad": "razones",
+   "fuente": "https://www.mountaintopins.com/blog/accelerated-death-benefit"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Ejemplo: seguro de $500,000, adelanto de 75% (ejemplo, no cifra de póliza real)",
+   "expresion": "500000*0.75",
+   "resultado": 375000.0
+  },
+  {
+   "descripcion": "Lo que queda para la familia después del adelanto",
+   "expresion": "500000-500000*0.75",
+   "resultado": 125000.0
+  },
+  {
+   "descripcion": "Porcentaje que queda para la familia",
+   "expresion": "round((500000-375000)/500000*100,2)",
+   "resultado": 25.0
+  }
+ ],
+ "consejo": "Antes de comprar, pregunta por escrito qué puertas incluye la póliza (terminal, crónica, crítica), qué enfermedades cuentan, qué porcentaje puedes adelantar, si es un solo pago o por partes, si trae costo extra y cuánto baja lo que recibe tu familia. Pregunta también si pagaría impuestos y si afecta ayudas del gobierno. Pide que te lo den por escrito.",
+ "que_no_decir": [
+  "No digas que son tres seguros o tres pagos: es un solo adelanto del mismo beneficio.",
+  "No prometas que todas las pólizas cubren las tres puertas ni que cubren todas las enfermedades.",
+  "No digas que todo adelanto es libre de impuestos: el terminal normalmente sí, el crónico tiene límite y el crítico puede pagar impuestos.",
+  "No digas que el adelanto no afecta a tu familia: lo que sacas se resta de lo que ellos reciben.",
+  "No digas que el dinero llega de inmediato o sin trámite: un doctor tiene que certificar y la aseguradora tiene que aprobar.",
+  "No prometas que el adelanto no afecta Medicaid u otras ayudas.",
+  "No inventes cifras de ahorro, crecimiento ni retiro en este video."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "Un seguro de vida con beneficios en vida funciona como tres protecciones en un solo pago.",
+ "gancho_pedido": "Un seguro de vida con beneficios en vida funciona como tres protecciones en un solo pago.",
+ "ganchos_recientes": [
+  "Si dices que tienes algo ahorrado, / ese algo te dura menos de un mes. / Al final te digo la división de dos números / que te dice tus semanas exactas.",
+  "Llevas 10 años ahorrando / y la cuenta casi no se mueve. / Casi todos se rinden justo ahí, / un poco antes de que funcione.",
+  "Si faltas, tu familia pierde también / el seguro médico de tu trabajo. / Y hay un número que casi nadie pide. / Al final te digo cuál es",
+  "Si sacas tu ahorro diez años antes de retirarte, / te pierdes casi dos tercios de tu retiro. / Casi nadie te lo dice. / Al final te digo cuántos dólares son.",
+  "Crees que en la obra mata la máquina. / Pero la muerte más común es una caída. / Y casi nunca de un edificio alto. / Al final te digo cuatro palabras",
+  "Enfermarse aquí cuesta mucho más / que en tu país. Pero nadie deja / una quimioterapia a la mitad. / Hay tres preguntas para tu seguro de vida",
+  "Dos cuentas ganan lo mismo cada año, / y una te deja miles menos en el retiro. / Porque en una, el IRS cobra cada año, / aunque no saques ni un dólar.",
+  "Cada verano el calor mata trabajadores, / y en Estados Unidos lo cuentan de menos. / Al final te digo una pregunta / de cinco palabras para tu patrón."
+ ]
+}

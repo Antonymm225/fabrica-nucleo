@@ -1,0 +1,735 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: adelantas el 40% de una póliza de $250,000 y a tu familia le quedan $150,000. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 2,
+  "fondo": "cuadricula",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu seguro",
+   "contador": "infarto |sobrevivido",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 92,
+     "tam": 36,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       1,
+       "enfermo"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 72,
+     "y": 40,
+     "tam": 34,
+     "en": [
+      0,
+      "infarto"
+     ],
+     "sale": [
+      2,
+      "Al"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "NO ENFERMO",
+     "color": "rojo",
+     "x": 72,
+     "y": 42,
+     "en": [
+      1,
+      "enfermo"
+     ],
+     "sale": [
+      2,
+      "Al"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "5 PREGUNTAS",
+     "color": "principal",
+     "x": 72,
+     "y": 38,
+     "tam": 6,
+     "en": [
+      2,
+      "cinco"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "POR ESCRITO",
+     "color": "tinta",
+     "x": 72,
+     "y": 55,
+     "tam": 5,
+     "en": [
+      3,
+      "escrito"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    4
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "TRES",
+    "PUERTAS"
+   ],
+   "en": [
+    4,
+    "puertas"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    5
+   ],
+   "capitulo": "puerta uno",
+   "contador": "seguro |en vida",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 76,
+     "y": 92,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "globo",
+     "id": "g",
+     "texto": "Estoy muy enfermo",
+     "piensa": false,
+     "cola": 1,
+     "x": 68,
+     "y": 24,
+     "en": [
+      5,
+      "paga"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "g",
+     "en": [
+      6,
+      "enfermo"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 26,
+     "y": 50,
+     "tam": 30,
+     "etiqueta": "TERMINAL",
+     "en": [
+      7,
+      "primera"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "12 A 24 MESES",
+     "color": "principal",
+     "x": 26,
+     "y": 80,
+     "tam": 4.5,
+     "en": [
+      8,
+      "12"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "puerta dos",
+   "contador": "puerta |2 de 3",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "items": [
+      {
+       "texto": "No puedes hacer 2 de 6 actividades",
+       "en": [
+        10,
+        "2"
+       ]
+      },
+      {
+       "texto": "Bañarte, vestirte, comer...",
+       "en": [
+        11,
+        "bañarte"
+       ]
+      },
+      {
+       "texto": "Por 90 días o más",
+       "en": [
+        11,
+        "días"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "preocupado",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "etiqueta": "CRÓNICA"
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    12
+   ],
+   "capitulo": "puerta tres",
+   "contador": "puerta |3 de 3",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 26,
+     "y": 42,
+     "tam": 30,
+     "etiqueta": "CRÍTICA"
+    },
+    {
+     "que": "persona",
+     "x": 74,
+     "y": 92,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      12,
+      "tercera"
+     ],
+     "cambia": {
+      "en": [
+       14,
+       "infarto"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "texto",
+     "texto": "INFARTO DERRAME CÁNCER",
+     "color": "principal",
+     "x": 50,
+     "y": 12,
+     "tam": 4,
+     "en": [
+      13,
+      "infarto"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 74,
+     "y": 40,
+     "en": [
+      14,
+      "crítica"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "los impuestos",
+   "contador": "impuesto |según puerta",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "ropa": 1,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "¿Paga impuesto?",
+     "en": [
+      16,
+      "IRS"
+     ],
+     "renglones": [
+      {
+       "texto": "Terminal",
+       "valor": "casi nunca",
+       "en": [
+        17,
+        "terminal"
+       ]
+      },
+      {
+       "texto": "Crónica",
+       "valor": "hasta $430/día",
+       "en": [
+        18,
+        "430"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    19
+   ],
+   "capitulo": "el adelanto",
+   "contador": "adelanto |se resta",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "banco",
+     "x": 28,
+     "y": 38,
+     "tam": 32,
+     "etiqueta": "IRS",
+     "sale": [
+      20,
+      "adelantas"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "IMPUESTO",
+     "color": "rojo",
+     "x": 28,
+     "y": 40,
+     "en": [
+      19,
+      "pagar"
+     ],
+     "sale": [
+      20,
+      "adelantas"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "id": "c",
+     "x": 26,
+     "y": 40,
+     "tam": 30,
+     "etiqueta": "ADELANTAS",
+     "en": [
+      20,
+      "adelantas"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "id": "f",
+     "x": 72,
+     "y": 64,
+     "tam": 34,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      20,
+      "resta"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "f",
+     "a": "c",
+     "en": [
+      20,
+      "resta"
+     ],
+     "hasta": [
+      21,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    22
+   ],
+   "capitulo": "lo que adelantas",
+   "contador": "adelantas |40%",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "-40%",
+    "etiqueta": "de tu póliza",
+    "en": [
+     22,
+     "40%"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "$150,000",
+    "en": [
+     23,
+     "150,000"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    24
+   ],
+   "capitulo": "qué preguntar",
+   "contador": [
+    {
+     "en": [
+      24
+     ],
+     "texto": "preguntas |5"
+    },
+    {
+     "en": [
+      25
+     ],
+     "texto": "pregunta |1 de 5"
+    },
+    {
+     "en": [
+      26
+     ],
+     "texto": "pregunta |2 de 5"
+    }
+   ],
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "items": [
+      {
+       "texto": "¿Qué puertas trae mi póliza?",
+       "en": [
+        25,
+        "puertas"
+       ]
+      },
+      {
+       "texto": "¿Cuántos meses exige la terminal?",
+       "en": [
+        26,
+        "meses"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "neutro",
+     "gorro": "casco",
+     "ropa": 4,
+     "etiqueta": "TÚ"
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "qué preguntar",
+   "contador": "preguntas |3, 4 y 5",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 92,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué enfermedades cubre?",
+     "piensa": true,
+     "cola": 1,
+     "x": 50,
+     "y": 22,
+     "en": [
+      27,
+      "enfermedades"
+     ],
+     "sale": [
+      28,
+      "Cuatro"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 20,
+     "y": 58,
+     "tam": 26,
+     "etiqueta": "DÍAS",
+     "en": [
+      28,
+      "días"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 80,
+     "y": 58,
+     "tam": 26,
+     "etiqueta": "FAMILIA",
+     "en": [
+      29,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "la salida",
+   "contador": "seguro |IUL",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "id": "yo",
+     "x": 24,
+     "y": 92,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       32,
+       "vida"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "color": "principal",
+     "x": 74,
+     "y": 15,
+     "tam": 8,
+     "en": [
+      30,
+      "IUL"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "id": "h3",
+     "x": 74,
+     "y": 48,
+     "tam": 30,
+     "etiqueta": "EN VIDA",
+     "en": [
+      31,
+      "adelantar"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "h3",
+     "a": "yo",
+     "en": [
+      31,
+      "adelantar"
+     ],
+     "hasta": [
+      32,
+      "vida"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    33
+   ],
+   "capitulo": "piso cero",
+   "contador": "crece |hasta 10%",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "HASTA 10% AL AÑO",
+     "color": "principal",
+     "x": 50,
+     "y": 12,
+     "tam": 5
+    },
+    {
+     "que": "grafica",
+     "inicio": 10,
+     "final": 40,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON EL TIEMPO",
+     "etiqueta": "PISO CERO",
+     "x": 50,
+     "y": 88,
+     "en": [
+      33,
+      "crecer"
+     ],
+     "hasta": [
+      34,
+      "cae"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    35
+   ],
+   "capitulo": "da el paso",
+   "contador": "tu familia |primero",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "celular",
+     "id": "cel",
+     "modo": "mensaje",
+     "texto": "Link para aplicar",
+     "x": 26,
+     "y": 48
+    },
+    {
+     "que": "texto",
+     "id": "lk",
+     "texto": "LINK",
+     "color": "principal",
+     "x": 72,
+     "y": 24,
+     "tam": 8,
+     "en": [
+      36,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      36,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 68,
+     "tam": 30,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      37,
+      "asesor"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    39
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    39,
+    "Sígueme"
+   ],
+   "compartir": [
+    40,
+    "compártelo"
+   ]
+  }
+ ]
+}

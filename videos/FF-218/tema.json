@@ -1,0 +1,130 @@
+{
+ "titulo": "Tres puertas, tres reglas: terminal, crónica y crítica",
+ "angulo": "Creemos que 'enfermarte gravemente' abre el beneficio en vida, pero cada puerta tiene su propia definición: un infarto que sobrevives puede no ser 'terminal' ni 'crónico' y solo entra por la puerta crítica, y los impuestos también cambian según la puerta.",
+ "explicacion": "Los beneficios en vida no se activan por la palabra 'enfermo'. Se activan cuando tu caso encaja en una de tres definiciones. Terminal: se espera que mueras en 12 o 24 meses, según la póliza (la ley federal de impuestos usa 24). Crónica: no puedes hacer solo 2 de 6 actividades básicas (comer, bañarte, vestirte, ir al baño, moverte de la cama a la silla, controlar esfínteres) por al menos 90 días, o tienes un deterioro cognitivo grave. Crítica: una lista de eventos que define cada compañía, como infarto, derrame o cáncer. Los impuestos también cambian. Lo terminal generalmente no paga impuesto sobre la renta. Lo crónico no paga hasta el límite diario del IRS ($430 al día en 2026) o hasta tus costos reales de cuidado. Lo crítico, si queda fuera de esas definiciones federales, puede pagar impuesto. Lo que adelantas se resta de lo que recibe tu familia.",
+ "datos": [
+  {
+   "dato": "Ventana de vida esperada para 'terminal' en la ley federal (IRC 101(g)); las aseguradoras usan 12 o 24 meses",
+   "valor": 24,
+   "unidad": "meses",
+   "fuente": "https://retirementliteracyfoundation.org/research/living-benefit-riders-up-to/"
+  },
+  {
+   "dato": "Actividades diarias de las que no puedes hacer al menos 2 para ser 'crónico' (comer, ir al baño, moverte, bañarte, vestirte, controlar esfínteres)",
+   "valor": 6,
+   "unidad": "actividades",
+   "fuente": "https://optimizedseniorliving.com/life-insurance-to-pay-for-assisted-living-4-ways-to-use-a-policy/"
+  },
+  {
+   "dato": "Mínimo de actividades que no puedes hacer solo para calificar como crónico",
+   "valor": 2,
+   "unidad": "actividades",
+   "fuente": "https://optimizedseniorliving.com/life-insurance-to-pay-for-assisted-living-4-ways-to-use-a-policy/"
+  },
+  {
+   "dato": "Duración mínima de esa incapacidad para calificar como crónico",
+   "valor": 90,
+   "unidad": "días",
+   "fuente": "https://optimizedseniorliving.com/life-insurance-to-pay-for-assisted-living-4-ways-to-use-a-policy/"
+  },
+  {
+   "dato": "Límite diario del IRS para pagos periódicos libres de impuesto por enfermedad crónica en 2026 (Rev. Proc. 2025-32)",
+   "valor": 430,
+   "unidad": "$",
+   "fuente": "https://www.irs.gov/pub/irs-drop/rp-25-32.pdf"
+  },
+  {
+   "dato": "El IRS excluye del ingreso los beneficios adelantados si el asegurado es terminal o crónicamente enfermo",
+   "valor": 1,
+   "unidad": "regla (Pub. 525)",
+   "fuente": "https://www.irs.gov/publications/p525"
+  },
+  {
+   "dato": "Pagos por enfermedad crítica que quedan fuera de las definiciones del 101(g) pueden pagar impuesto",
+   "valor": 1,
+   "unidad": "regla",
+   "fuente": "https://retirementliteracyfoundation.org/research/living-benefit-riders-up-to/"
+  },
+  {
+   "dato": "Algunas pólizas permiten acelerar hasta el 100% del beneficio por enfermedad crítica (infarto, derrame, cáncer)",
+   "valor": 100,
+   "unidad": "%",
+   "fuente": "https://assets.fglife.com/is/content/fglife/ad-reviewed-materials/adv/adv2200s/ADV2280%20Living%20Benefits%20(CB)%20Standard.pdf"
+  },
+  {
+   "dato": "Lo que adelantas reduce el beneficio que recibe tu familia",
+   "valor": 1,
+   "unidad": "regla",
+   "fuente": "https://www.ethos.com/life-insurance/accelerated-death-benefit-rider/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Días de 90 días de incapacidad expresados en meses aproximados (30 días por mes)",
+   "expresion": "90/30",
+   "resultado": 3.0
+  },
+  {
+   "descripcion": "Porcentaje de las 6 actividades que bastan para calificar como crónico (2 de 6)",
+   "expresion": "round(2/6*100, 2)",
+   "resultado": 33.33
+  },
+  {
+   "descripcion": "Tope diario del IRS por 30 días (límite libre de impuesto por mes, caso de pago por día)",
+   "expresion": "430*30",
+   "resultado": 12900
+  },
+  {
+   "descripcion": "Tope diario del IRS por 365 días (límite libre de impuesto al año)",
+   "expresion": "430*365",
+   "resultado": 156950
+  },
+  {
+   "descripcion": "Ejemplo ilustrativo: póliza de $250,000, adelantas $100,000; lo que queda para tu familia",
+   "expresion": "250000-100000",
+   "resultado": 150000
+  },
+  {
+   "descripcion": "Ejemplo ilustrativo: porcentaje del seguro que ya usaste en vida",
+   "expresion": "round(100000/250000*100, 2)",
+   "resultado": 40.0
+  }
+ ],
+ "consejo": "Antes de comprar o confiar en una póliza, pregunta por escrito: 1) ¿qué puertas trae (terminal, crónica, crítica)? 2) ¿cuántos meses de vida esperados exige la terminal, 12 o 24? 3) ¿qué lista exacta de enfermedades cubre la crítica y cómo define cada una? 4) ¿cuántas de las 6 actividades y cuántos días exige la crónica? 5) ¿cuánto se resta del beneficio de mi familia si lo uso? Pide la lista por escrito y consulta con un contador sobre impuestos, sobre todo en la puerta crítica. Así sabes qué puerta se abre con qué diagnóstico antes de enfermarte. El IUL (crece hasta 10% al año, piso cero) es la salida porque en una misma póliza puedes tener ese adelanto en vida, si la póliza lo incluye.",
+ "que_no_decir": [
+  "No prometas que cualquier enfermedad grave paga: depende de cómo la defina la póliza.",
+  "No digas que todo lo que se adelanta está libre de impuestos: lo crítico puede pagar impuesto y lo crónico tiene límite.",
+  "No digas que el adelanto es dinero extra: se resta de lo que recibe tu familia.",
+  "No digas que 'terminal' son siempre 12 meses: varía entre 12 y 24 meses según la póliza y el estado.",
+  "No des consejo fiscal ni legal personal: recomienda confirmar con un contador y leer la póliza.",
+  "No prometas el 10% como tasa fija ni ninguna cifra de ahorro o retiro: este video es solo de beneficios en vida.",
+  "No uses cifras de costo de la enfermedad ya usadas en otros videos ($1,537, 5 meses, 6 meses, $3,500, etc.)."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "Enfermedad terminal, crónica y crítica: no son lo mismo, y cada una paga distinto.",
+ "gancho_pedido": "Enfermedad terminal, crónica y crítica: no son lo mismo, y cada una paga distinto.",
+ "ganchos_recientes": [
+  "Si sacas tu ahorro diez años antes de retirarte, / te pierdes casi dos tercios de tu retiro. / Casi nadie te lo dice. / Al final te digo cuántos dólares son.",
+  "Crees que en la obra mata la máquina. / Pero la muerte más común es una caída. / Y casi nunca de un edificio alto. / Al final te digo cuatro palabras",
+  "Enfermarse aquí cuesta mucho más / que en tu país. Pero nadie deja / una quimioterapia a la mitad. / Hay tres preguntas para tu seguro de vida",
+  "Dos cuentas ganan lo mismo cada año, / y una te deja miles menos en el retiro. / Porque en una, el IRS cobra cada año, / aunque no saques ni un dólar.",
+  "Cada verano el calor mata trabajadores, / y en Estados Unidos lo cuentan de menos. / Al final te digo una pregunta / de cinco palabras para tu patrón.",
+  "Un seguro de vida puede pagarte vivo / por 3 puertas distintas. / Pero el pago es uno solo. / Y una de esas puertas puede cobrar impuestos.",
+  "Si tu retiro pierde 30% en un año, / necesitas ganar más de 40% solo para volver. / Una vez el Nasdaq perdió 33% en un año. / Al final te digo el número exacto",
+  "Le tienes miedo a caerte del techo, / pero en el trabajo mata más un choque. / Y ese choque puede no contar / como accidente de trabajo para tu familia."
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "ficha": {
+  "titulo": "Mismo promedio, distinto final",
+  "angulo": "Dos cuentas pueden promediar lo mismo cada año y aun así terminar $18,581 distintas: la que no tuvo años negativos le gana a la que tuvo años mejores.",
+  "explicacion": "El promedio de rendimiento engaña. Si en 10 años una cuenta gana 15% en 8 años y pierde 20% en 2, el promedio simple es 8% al año. Otra cuenta gana 10% en 8 años y 0% en 2, y el promedio también es 8%. Con $100,000 la primera termina en $195,777.46 y la segunda en $214,358.88. Los años malos se llevan más de lo que los años buenos devuelven, y por eso el piso cero del IUL pesa más que el techo del 10%. En la bolsa, 1 de cada 4 años es negativo. Entre 2000 y 2009 el índice S&P 500 rindió cerca de -1% al año, es decir, una década entera sin ganar nada.",
+  "datos": [
+   {
+    "dato": "Años negativos del S&P 500 desde 1928: 27 de 97 (28%), o sea cerca de 1 de cada 4",
+    "valor": 28,
+    "unidad": "%",
+    "fuente": "https://dev.to/foo121/how-i-used-python-to-analyze-sp-500-returns-since-1928-50kd"
+   },
+   {
+    "dato": "Rendimiento total anualizado del S&P 500 entre 2000 y 2009, incluso con dividendos reinvertidos",
+    "valor": -0.95,
+    "unidad": "%",
+    "fuente": "https://www.ebc.com/forex/sp-500-lost-decade"
+   },
+   {
+    "dato": "Rendimiento acumulado del S&P 500 entre 2000 y 2009, la década perdida",
+    "valor": -9.14,
+    "unidad": "%",
+    "fuente": "https://www.ebc.com/forex/sp-500-lost-decade"
+   },
+   {
+    "dato": "Del 1928 al 2021 hubo 25 años negativos del S&P 500, y 11 de ellos fueron pérdidas de dos dígitos",
+    "valor": 11,
+    "unidad": "años",
+    "fuente": "https://site.assetmark.com/~/media/assetmark/files/onthemark/on_the_mark_june_special_edition_worst_years_for_stocks.pdf?la=en&hash=4948325280FB73AEA17C06BEBEC63F1B5CB11399"
+   },
+   {
+    "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+    "valor": 10,
+    "unidad": "%",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   },
+   {
+    "dato": "Piso del IUL: no pierde por la caída del mercado",
+    "valor": 0,
+    "unidad": "%",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   },
+   {
+    "dato": "Retiro: 'podrías llegar hasta medio millón'",
+    "valor": 500000,
+    "unidad": "$",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   }
+  ],
+  "calculos": [
+   {
+    "descripcion": "Promedio simple de la cuenta con años buenos y malos (8 años de +15%, 2 años de -20%)",
+    "expresion": "(8*15-2*20)/10",
+    "resultado": 8.0
+   },
+   {
+    "descripcion": "Cuenta A, con piso cero: $100,000, 8 años al 10% y 2 años al 0%, en 10 años",
+    "expresion": "round(100000*1.1**8,2)",
+    "resultado": 214358.88
+   },
+   {
+    "descripcion": "Cuenta B, sin piso: $100,000, 8 años al +15% y 2 años al -20%, en 10 años",
+    "expresion": "round(100000*1.15**8*0.8**2,2)",
+    "resultado": 195777.46
+   },
+   {
+    "descripcion": "Diferencia entre A y B, con el mismo promedio de 8%",
+    "expresion": "round(100000*1.1**8-100000*1.15**8*0.8**2,2)",
+    "resultado": 18581.42
+   },
+   {
+    "descripcion": "Década perdida: $100,000 con -9.14% acumulado, comparado con la cuenta con piso cero que se queda en $100,000",
+    "expresion": "round(100000*(1-0.0914),2)",
+    "resultado": 90860.0
+   },
+   {
+    "descripcion": "Proyección: $3,600 al año ($300 al mes) desde los 30 hasta los 60, 30 aportes al inicio de cada año, al 10% anual",
+    "expresion": "round(3600*((1.1**30-1)/0.1)*1.1,2)",
+    "resultado": 651396.33
+   },
+   {
+    "descripcion": "Total aportado en esos 30 años",
+    "expresion": "3600*30",
+    "resultado": 108000
+   },
+   {
+    "descripcion": "Interés ganado en esos 30 años",
+    "expresion": "round(3600*((1.1**30-1)/0.1)*1.1-3600*30,2)",
+    "resultado": 543396.33
+   }
+  ],
+  "consejo": "No te fijes solo en cuánto puede ganar tu ahorro en un año bueno. Pregunta cuánto puede perder en uno malo. Un retiro con piso cero (IUL) crece hasta 10% en los años buenos y vale 0% en los malos, sin restar. Pide una ilustración de IUL a un agente con licencia, con tu edad y tu aporte mensual, y pregúntale cuál es el tope, el piso y los cargos.",
+  "que_no_decir": [
+   "No prometas que el IUL siempre rinde 10%: ese es el máximo de un año bueno, no una tasa fija.",
+   "No digas que el IUL le gana a la bolsa. Lo que cambia es que no tiene años en negativo, y en años muy buenos el tope del 10% te deja ganar menos.",
+   "No presentes el ejemplo de 8 años buenos y 2 malos como historia real. Es un ejemplo con números para entender la idea.",
+   "No digas que el dinero está libre de riesgo o garantizado. Depende de la póliza, los cargos y que sigas pagando.",
+   "No repitas las cifras de 2008 (-37%), de 2000-2002 ($62,000), de 2022 (-20%) ni la de perder 30% y necesitar 43%: ya salieron en otros videos.",
+   "Aclara que $651,396 es una proyección con 10% parejo todos los años, no una promesa."
+  ],
+  "con_iul": true,
+  "beneficio_iul": "ahorro para el retiro",
+  "cta_iul": "biografia",
+  "idea": "No perder en los años malos importa más que ganar mucho en los buenos.",
+  "gancho_pedido": "No perder en los años malos importa más que ganar mucho en los buenos.",
+  "ganchos_recientes": [
+   "Crees que en la obra mata la máquina. / Pero la muerte más común es una caída. / Y casi nunca de un edificio alto. / Al final te digo cuatro palabras",
+   "Enfermarse aquí cuesta mucho más / que en tu país. Pero nadie deja / una quimioterapia a la mitad. / Hay tres preguntas para tu seguro de vida",
+   "Dos cuentas ganan lo mismo cada año, / y una te deja miles menos en el retiro. / Porque en una, el IRS cobra cada año, / aunque no saques ni un dólar.",
+   "Cada verano el calor mata trabajadores, / y en Estados Unidos lo cuentan de menos. / Al final te digo una pregunta / de cinco palabras para tu patrón.",
+   "Un seguro de vida puede pagarte vivo / por 3 puertas distintas. / Pero el pago es uno solo. / Y una de esas puertas puede cobrar impuestos.",
+   "Si tu retiro pierde 30% en un año, / necesitas ganar más de 40% solo para volver. / Una vez el Nasdaq perdió 33% en un año. / Al final te digo el número exacto",
+   "Le tienes miedo a caerte del techo, / pero en el trabajo mata más un choque. / Y ese choque puede no contar / como accidente de trabajo para tu familia.",
+   "Si sobrevives a un infarto, / tu seguro puede decir que no estás enfermo. / Al final te doy las cinco preguntas / que le pides al agente por escrito."
+  ]
+ },
+ "video": {
+  "ganchos": [
+   "Si solo miras cuánto gana tu retiro, / estás mirando lo que menos importa. / Pesa más lo que pierde en un año malo. / Al final te digo las tres palabras que le preguntas a quien te lo vende.",
+   "Una cuenta que gana más años buenos / puede dejarte con menos al final. / Y no es un error de cuentas. / Al final te digo la pregunta de tres palabras que lo evita.",
+   "Quien te vende un retiro te enseña los años buenos. / Los años malos casi nunca los enseña. / Al final te digo la pregunta que lo obliga a enseñarlos.",
+   "Dos roofers ahorran lo mismo y sus cuentas promedian igual. / Pero a uno le sobran miles de dólares al retirarse. / Al final te digo qué fue lo que cambió.",
+   "Hubo una década entera / en que la bolsa no dejó ganar nada. / Diez años esperando para quedar abajo. / Al final te digo qué pregunta te cuida de eso.",
+   "¿Cuánto vale tu retiro el día que la bolsa se cae? / Casi nadie lo pregunta antes de firmar. / Al final te digo las tres palabras para preguntarlo.",
+   "Hay una pregunta que nadie te hace / antes de abrir tu cuenta de retiro. / Al final te la digo: son tres palabras.",
+   "Nunca elijas tu retiro / por lo que gana en un año bueno. / Al final te digo qué mirar en su lugar, en tres palabras."
+  ],
+  "gancho_elegido": "Si solo miras cuánto gana tu retiro, estás mirando lo que menos importa: le habla de algo que hace hoy (mirar el rendimiento), le dice que está mirando lo equivocado y promete tres palabras concretas que solo se enteran al final.",
+  "titulo": "Mismo promedio, distinto final",
+  "lineas": [
+   "Si solo miras cuánto *gana* tu retiro,",
+   "estás mirando lo que *menos* importa.",
+   "Pesa más lo que pierde en un *año malo*.",
+   "Al final te digo las *tres palabras*",
+   "que le preguntas a quien te lo vende.",
+   "Se llama la trampa del *promedio*.",
+   "Fíjate en dos cuentas de [$100,000|cien mil dólares].",
+   "Las dos promedian [8%|ocho por ciento] al año en [10|diez] años.",
+   "La *primera* gana mucho en [8|ocho] años,",
+   "pero pierde fuerte en los otros [2|dos].",
+   "La *segunda* gana *hasta un* [10%|diez por ciento] en [8|ocho] años,",
+   "y en los otros dos, *cero*.",
+   "Mismo promedio, pero mira el *final*.",
+   "La primera termina en unos [$196,000|ciento noventa y seis mil dólares].",
+   "La segunda, en más de [$214,000|doscientos catorce mil dólares].",
+   "Y la que más ganó quedó [$18,581|dieciocho mil quinientos ochenta y uno] *abajo*.",
+   "Los años *malos* pesan más que los buenos.",
+   "En la bolsa, *uno de cada cuatro* años baja.",
+   "En una *década perdida*, [$100,000|cien mil dólares] quedaron en [$90,860|noventa mil ochocientos sesenta].",
+   "Por eso existe el [IUL|a yu el],",
+   "un *seguro de vida indexado*.",
+   "Es *tuyo* y crece *hasta un* [10%|diez por ciento] al año.",
+   "Si el mercado cae, *no pierdes* por esa caída.",
+   "Tiene *piso cero*: un año malo vale [0%|cero por ciento].",
+   "Si aportas [$108,000|ciento ocho mil dólares] de los [30|treinta] a los [60|sesenta],",
+   "podrías llegar a unos [$651,000|seiscientos cincuenta y un mil dólares] para tu retiro.",
+   "Es una *proyección*: depende de *cuándo empieces*.",
+   "Ahora sí, las *tres palabras* que preguntas:",
+   "¿Cuánto puedo *perder*?",
+   "Si quieres aplicar a un [IUL|a yu el],",
+   "te dejo el *link* en mi biografía.",
+   "Un *asesor certificado* ve tu caso a detalle",
+   "y busca la mejor *opción* para tu familia.",
+   "*Sígueme* para más videos de finanzas,",
+   "y compártelo con quien mira solo el *rendimiento*."
+  ],
+  "escenas_json": "[{\"tipo\":\"lienzo\",\"desde\":[0],\"capitulo\":\"tu retiro\",\"contador\":\"mirando |lo que gana\",\"elementos\":[{\"que\":\"persona\",\"x\":22,\"y\":92,\"tam\":34,\"cara\":\"neutro\",\"gorro\":\"casco\",\"cambia\":{\"en\":[1,\"menos\"],\"cara\":\"sorprendido\"}},{\"que\":\"globo\",\"texto\":\"¿Cuánto gana?\",\"piensa\":false,\"cola\":1,\"x\":24,\"y\":20,\"en\":[0,\"miras\"]},{\"que\":\"objeto\",\"objeto\":\"cartera\",\"x\":78,\"y\":58,\"tam\":28,\"etiqueta\":\"TU RETIRO\",\"en\":[0,\"retiro\"]},{\"que\":\"sello\",\"texto\":\"AÑO MALO\",\"color\":\"rojo\",\"x\":78,\"y\":58,\"en\":[2,\"malo\"]}]},{\"tipo\":\"lienzo\",\"desde\":[3],\"capitulo\":\"el secreto\",\"contador\":\"las |tres palabras\",\"entrada\":\"corte\",\"elementos\":[{\"que\":\"persona\",\"x\":22,\"y\":92,\"tam\":34,\"cara\":\"neutro\",\"gorro\":\"gorra\",\"etiqueta\":\"TÚ\"},{\"que\":\"texto\",\"texto\":\"TRES PALABRAS\",\"color\":\"principal\",\"x\":50,\"y\":30,\"tam\":6,\"en\":[3,\"tres\"]},{\"que\":\"persona\",\"x\":78,\"y\":92,\"tam\":34,\"cara\":\"neutro\",\"gorro\":\"pelo\",\"ropa\":3,\"piel\":2,\"etiqueta\":\"EL AGENTE\",\"en\":[4,\"vende\"]}]},{\"tipo\":\"tablero\",\"desde\":[5],\"capitulo\":\"la trampa\",\"filas\":[\"TRAMPA\",\"MEDIA\"],\"en\":[5,\"promedio\"],\"entrada\":\"destello\"},{\"tipo\":\"lienzo\",\"desde\":[6],\"capitulo\":\"dos cuentas\",\"contador\":\"cada una |$100,000\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"objeto\",\"objeto\":\"cartera\",\"x\":25,\"y\":28,\"tam\":26,\"etiqueta\":\"LA PRIMERA\",\"en\":[6,\"dos\"]},{\"que\":\"objeto\",\"objeto\":\"cartera\",\"x\":75,\"y\":28,\"tam\":26,\"etiqueta\":\"LA SEGUNDA\",\"en\":[6,\"cuentas\"]},{\"que\":\"cifra\",\"texto\":\"8%\",\"etiqueta\":\"promedio\",\"color\":\"principal\",\"x\":50,\"y\":68,\"tam\":11,\"en\":[7,\"8\"]}]},{\"tipo\":\"lienzo\",\"desde\":[8],\"capitulo\":\"año por año\",\"contador\":\"años |8 y 2\",\"entrada\":\"ola\",\"elementos\":[{\"que\":\"recibo\",\"x\":50,\"y\":8,\"tam\":82,\"titulo\":\"Cada cuenta en 10 años\",\"en\":[8],\"renglones\":[{\"texto\":\"Primera · 8 años\",\"valor\":\"sube\",\"en\":[8,\"mucho\"]},{\"texto\":\"Primera · 2 años\",\"valor\":\"baja\",\"en\":[9,\"pierde\"]},{\"texto\":\"Segunda · 8 años\",\"valor\":\"hasta 10%\",\"en\":[10,\"hasta\"]},{\"texto\":\"Segunda · 2 años\",\"valor\":\"0%\",\"en\":[11,\"cero\"]}],\"marca\":{\"fila\":1,\"en\":[9,\"fuerte\"],\"texto\":\"¡OJO!\"}}]},{\"tipo\":\"lienzo\",\"desde\":[12],\"capitulo\":\"el final\",\"contador\":\"final |10 años\",\"entrada\":\"corte\",\"elementos\":[{\"que\":\"persona\",\"x\":16,\"y\":95,\"tam\":30,\"cara\":\"feliz\",\"gorro\":\"casco\",\"etiqueta\":\"PRIMERA\",\"cambia\":{\"en\":[13,\"196,000\"],\"cara\":\"preocupado\"}},{\"que\":\"texto\",\"texto\":\"MISMO PROMEDIO\",\"color\":\"tinta\",\"x\":50,\"y\":15,\"tam\":5,\"en\":[12,\"Mismo\"]},{\"que\":\"torre\",\"x\":40,\"y\":95,\"tam\":52,\"valor\":195777,\"max\":214358,\"color\":\"gris\",\"en\":[13,\"primera\"],\"hasta\":[13,\"196,000\"]},{\"que\":\"persona\",\"x\":63,\"y\":95,\"tam\":30,\"cara\":\"neutro\",\"gorro\":\"gorra\",\"ropa\":2,\"etiqueta\":\"SEGUNDA\",\"en\":[14,\"segunda\"],\"cambia\":{\"en\":[14,\"214,000\"],\"cara\":\"feliz\"}},{\"que\":\"torre\",\"x\":85,\"y\":95,\"tam\":52,\"valor\":214358,\"max\":214358,\"en\":[14,\"segunda\"],\"hasta\":[14,\"214,000\"]}]},{\"tipo\":\"lienzo\",\"desde\":[15],\"capitulo\":\"la diferencia\",\"contador\":\"abajo |$18,581\",\"entrada\":\"destello\",\"elementos\":[{\"que\":\"persona\",\"x\":50,\"y\":92,\"tam\":30,\"cara\":\"preocupado\",\"gorro\":\"gorra\",\"cambia\":{\"en\":[15,\"18,581\"],\"cara\":\"sorprendido\"}},{\"que\":\"cifra\",\"texto\":\"$18,581\",\"etiqueta\":\"de diferencia\",\"color\":\"principal\",\"x\":50,\"y\":42,\"tam\":13,\"en\":[15,\"18,581\"],\"sale\":[16,\"malos\"]},{\"que\":\"texto\",\"texto\":\"LOS MALOS PESAN MÁS\",\"color\":\"tinta\",\"x\":50,\"y\":45,\"tam\":5.5,\"en\":[16,\"malos\"]}]},{\"tipo\":\"lienzo\",\"desde\":[17],\"capitulo\":\"la bolsa\",\"contador\":\"años malos |1 de 4\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"objeto\",\"objeto\":\"calendario\",\"x\":25,\"y\":24,\"tam\":26,\"etiqueta\":\"UNO DE CUATRO\"},{\"que\":\"sello\",\"texto\":\"AÑO MALO\",\"color\":\"rojo\",\"x\":25,\"y\":24,\"en\":[17,\"baja\"]},{\"que\":\"persona\",\"x\":75,\"y\":92,\"tam\":32,\"cara\":\"neutro\",\"gorro\":\"sombrero\",\"ropa\":1,\"piel\":3,\"en\":[18,\"En\"],\"cambia\":{\"en\":[18,\"década\"],\"cara\":\"preocupado\"}},{\"que\":\"texto\",\"texto\":\"DÉCADA PERDIDA\",\"color\":\"tinta\",\"x\":50,\"y\":52,\"tam\":5,\"en\":[18,\"década\"]}]},{\"tipo\":\"lienzo\",\"desde\":[19],\"capitulo\":\"el seguro\",\"contador\":\"seguro |indexado\",\"entrada\":\"ola\",\"elementos\":[{\"que\":\"grafica\",\"x\":50,\"y\":86,\"inicio\":100000,\"final\":214358,\"barras\":10,\"desdeTexto\":\"HOY\",\"hastaTexto\":\"EN 10 AÑOS\",\"etiqueta\":\"nunca baja\",\"hasta\":[22,\"caída\"]},{\"que\":\"texto\",\"texto\":\"IUL: SEGURO INDEXADO\",\"color\":\"principal\",\"x\":50,\"y\":15,\"tam\":5,\"en\":[19,\"existe\"],\"sale\":[21,\"tuyo\"]},{\"que\":\"texto\",\"texto\":\"HASTA 10% AL AÑO\",\"color\":\"verde\",\"x\":50,\"y\":15,\"tam\":5,\"en\":[21,\"hasta\"],\"sale\":[22,\"mercado\"]},{\"que\":\"texto\",\"texto\":\"NO PIERDES\",\"color\":\"verde\",\"x\":50,\"y\":15,\"tam\":5,\"en\":[22,\"mercado\"]}]},{\"tipo\":\"lienzo\",\"desde\":[23],\"capitulo\":\"tu aporte\",\"contador\":\"aportas |$108,000\",\"entrada\":\"destello\",\"elementos\":[{\"id\":\"p\",\"que\":\"persona\",\"x\":22,\"y\":92,\"tam\":34,\"cara\":\"feliz\",\"gorro\":\"gorra\",\"etiqueta\":\"A LOS 30\"},{\"id\":\"c\",\"que\":\"objeto\",\"objeto\":\"cartera\",\"x\":72,\"y\":42,\"tam\":32,\"etiqueta\":\"TU RETIRO\",\"en\":[23,\"Tiene\"]},{\"que\":\"sello\",\"texto\":\"PISO CERO\",\"color\":\"verde\",\"x\":72,\"y\":42,\"en\":[23,\"piso\"]},{\"que\":\"dinero\",\"de\":\"p\",\"a\":\"c\",\"en\":[24,\"108,000\"],\"hasta\":[24,\"60\"]}]},{\"tipo\":\"oscura\",\"desde\":[25],\"capitulo\":\"el retiro\",\"contador\":\"proyección |$651,000\",\"entrada\":\"corte\",\"cifra\":{\"texto\":\"+$651,000\",\"etiqueta\":\"para tu retiro\",\"en\":[25,\"651,000\"]},\"cae\":{\"objeto\":\"alcancia\",\"letrero\":\"RETIRO\",\"en\":[26,\"proyección\"]}},{\"tipo\":\"lienzo\",\"desde\":[27],\"capitulo\":\"la pregunta\",\"contador\":\"pregunta |de 3 palabras\",\"entrada\":\"destello\",\"elementos\":[{\"que\":\"persona\",\"x\":22,\"y\":92,\"tam\":34,\"cara\":\"neutro\",\"gorro\":\"gorra\",\"etiqueta\":\"TÚ\",\"cambia\":{\"en\":[28,\"perder\"],\"cara\":\"feliz\"}},{\"que\":\"persona\",\"x\":78,\"y\":92,\"tam\":34,\"cara\":\"neutro\",\"gorro\":\"pelo\",\"ropa\":3,\"piel\":2,\"etiqueta\":\"EL AGENTE\",\"en\":[27,\"palabras\"]},{\"que\":\"globo\",\"texto\":\"¿Cuánto puedo perder?\",\"piensa\":false,\"cola\":1,\"x\":30,\"y\":22,\"en\":[28,\"Cuánto\"]}]},{\"tipo\":\"lienzo\",\"desde\":[29],\"capitulo\":\"qué hacer\",\"contador\":\"tu paso |aplicar\",\"entrada\":\"cuadritos\",\"elementos\":[{\"id\":\"c\",\"que\":\"celular\",\"modo\":\"mensaje\",\"texto\":\"Link para aplicar\",\"x\":70,\"y\":38},{\"id\":\"l\",\"que\":\"texto\",\"texto\":\"TU LINK\",\"color\":\"principal\",\"x\":70,\"y\":80,\"tam\":5,\"en\":[30,\"link\"]},{\"que\":\"flecha\",\"de\":\"c\",\"a\":\"l\",\"en\":[30,\"link\"]},{\"que\":\"objeto\",\"objeto\":\"familia\",\"x\":28,\"y\":55,\"tam\":34,\"etiqueta\":\"TU FAMILIA\",\"en\":[32,\"familia\"]}]},{\"tipo\":\"cierre\",\"desde\":[33],\"capitulo\":\"síguenos\",\"contador\":\"finanzas |familiares\",\"entrada\":\"ola\",\"nombre\":\"Finanzas Familiares\",\"sub\":\"dinero claro para tu familia\",\"seguir\":[33,\"Sígueme\"],\"compartir\":[34,\"compártelo\"]}]",
+  "aviso": "Ejemplo: dos cuentas de $100,000 a 10 años con el mismo promedio de 8% al año; la proyección suma $108,000 aportados de los 30 a los 60 años, con 10% parejo. Contenido educativo, no es asesoría financiera."
+ },
+ "errores": [
+  "línea 24: la cifra 60 no sale de la ficha del tema (datos o cálculos)"
+ ]
+}

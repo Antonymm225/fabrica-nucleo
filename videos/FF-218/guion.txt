@@ -1,0 +1,55 @@
+# FF-218 · Finanzas Familiares · EST-01 · Tres puertas para cobrar en vida
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Ventana de vida esperada para 'terminal' en la ley federal (IRC 101(g)); las aseguradoras usan 12 o 24 meses = 24 meses · https://retirementliteracyfoundation.org/research/living-benefit-riders-up-to/
+# Fuente: Actividades diarias de las que no puedes hacer al menos 2 para ser 'crónico' (comer, ir al baño, moverte, bañarte, vestirte, controlar esfínteres) = 6 actividades · https://optimizedseniorliving.com/life-insurance-to-pay-for-assisted-living-4-ways-to-use-a-policy/
+# Fuente: Mínimo de actividades que no puedes hacer solo para calificar como crónico = 2 actividades · https://optimizedseniorliving.com/life-insurance-to-pay-for-assisted-living-4-ways-to-use-a-policy/
+# Fuente: Duración mínima de esa incapacidad para calificar como crónico = 90 días · https://optimizedseniorliving.com/life-insurance-to-pay-for-assisted-living-4-ways-to-use-a-policy/
+# Fuente: Límite diario del IRS para pagos periódicos libres de impuesto por enfermedad crónica en 2026 (Rev. Proc. 2025-32) = 430 $ · https://www.irs.gov/pub/irs-drop/rp-25-32.pdf
+# Fuente: El IRS excluye del ingreso los beneficios adelantados si el asegurado es terminal o crónicamente enfermo = 1 regla (Pub. 525) · https://www.irs.gov/publications/p525
+# Fuente: Pagos por enfermedad crítica que quedan fuera de las definiciones del 101(g) pueden pagar impuesto = 1 regla · https://retirementliteracyfoundation.org/research/living-benefit-riders-up-to/
+# Fuente: Algunas pólizas permiten acelerar hasta el 100% del beneficio por enfermedad crítica (infarto, derrame, cáncer) = 100 % · https://assets.fglife.com/is/content/fglife/ad-reviewed-materials/adv/adv2200s/ADV2280%20Living%20Benefits%20(CB)%20Standard.pdf
+# Fuente: Lo que adelantas reduce el beneficio que recibe tu familia = 1 regla · https://www.ethos.com/life-insurance/accelerated-death-benefit-rider/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Si sobrevives a un *infarto*,
+tu seguro puede decir que *no estás enfermo*.
+Al final te doy las *cinco preguntas*
+que le pides al agente *por escrito*.
+Se llama la trampa de las *tres puertas*.
+Un seguro que paga en vida
+no se abre con la palabra enfermo.
+La primera puerta: *terminal*.
+Esperan que vivas [12|doce] o [24|veinticuatro] meses.
+La segunda: *crónica*.
+No puedes hacer solo [2|dos] de [6|seis] *actividades*,
+como bañarte o vestirte, [90|noventa] días o más.
+La tercera: *crítica*.
+Una lista de la compañía: infarto, derrame, cáncer.
+Tu infarto solo entra por la puerta *crítica*.
+Pero aquí viene lo que *nadie te dice*:
+en Estados Unidos, el IRS cobra distinto.
+Lo terminal, por lo general, no paga impuesto.
+Lo crónico no paga hasta [$430|cuatrocientos treinta] al *día*.
+Y lo crítico puede *pagar impuesto*.
+Y lo que adelantas se resta
+de lo que recibe *tu familia*.
+Si adelantas el [40%|cuarenta por ciento] de tu póliza,
+a tu familia le quedan [$150,000|ciento cincuenta mil dólares].
+Ahora sí, las *cinco preguntas* por escrito:
+Uno: ¿qué *puertas* trae mi póliza?
+Dos: ¿cuántos meses exige la terminal?
+Tres: ¿qué enfermedades cubre la *crítica*?
+Cuatro: ¿cuántas actividades y días exige?
+Cinco: ¿cuánto se *resta* a mi familia?
+Te sirve el [IUL|a yu el], un *seguro de vida indexado*.
+Si la póliza lo incluye, puedes adelantar
+dinero en vida si te enfermas.
+Tu dinero puede crecer *hasta un* [10%|diez por ciento] al año,
+y si el mercado cae, tiene *piso cero*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien nunca leyó su *póliza*.

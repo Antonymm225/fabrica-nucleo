@@ -1,0 +1,714 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: aportas $75,000 en total durante veinticinco años, a 10% anual; un año malo vale 0%. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 5,
+  "fondo": "puntos",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu dinero",
+   "contador": "préstamo |sin banco",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 92,
+     "tam": 32,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "objeto",
+     "objeto": "alcancia",
+     "x": 76,
+     "y": 28,
+     "tam": 26,
+     "etiqueta": "TUYO",
+     "en": [
+      0,
+      "propio"
+     ]
+    },
+    {
+     "que": "objeto",
+     "id": "b",
+     "objeto": "banco",
+     "x": 24,
+     "y": 28,
+     "tam": 28,
+     "en": [
+      1,
+      "banco"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "b",
+     "en": [
+      2,
+      "nadie"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "tres preguntas",
+   "contador": "antes de |pedir",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      3
+     ],
+     "items": [
+      {
+       "texto": "Primera pregunta",
+       "en": [
+        3,
+        "preguntas"
+       ]
+      },
+      {
+       "texto": "Segunda pregunta",
+       "en": [
+        4,
+        "antes"
+       ]
+      },
+      {
+       "texto": "La que nadie hace",
+       "en": [
+        4,
+        "nadie"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "preocupado",
+     "gorro": "gorra"
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "el nombre",
+   "contador": "se llama |tu banco",
+   "filas": [
+    "BANCO",
+    "PROPIO"
+   ],
+   "en": [
+    5,
+    "propio"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "sin crédito",
+   "contador": "hispanos |sin crédito",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 92,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "etiqueta": "HISPANO",
+     "cambia": {
+      "en": [
+       8,
+       "apuro"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "cifra",
+     "texto": "27%",
+     "x": 50,
+     "y": 26,
+     "tam": 12,
+     "etiqueta": "sin crédito",
+     "color": "principal",
+     "en": [
+      6,
+      "27"
+     ]
+    },
+    {
+     "que": "objeto",
+     "id": "bk",
+     "objeto": "banco",
+     "x": 76,
+     "y": 64,
+     "tam": 26,
+     "en": [
+      9,
+      "banco"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "NO",
+     "color": "rojo",
+     "x": 76,
+     "y": 64,
+     "en": [
+      9,
+      "que"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "la tarjeta",
+   "contador": "intereses |$2,700",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Tarjeta de crédito",
+     "en": [
+      10
+     ],
+     "renglones": [
+      {
+       "texto": "Tasa al año",
+       "valor": "24%",
+       "en": [
+        11,
+        "24"
+       ]
+      },
+      {
+       "texto": "Pagas al mes",
+       "valor": "$528",
+       "en": [
+        12,
+        "528"
+       ]
+      },
+      {
+       "texto": "Plazo",
+       "valor": "24 meses",
+       "en": [
+        12,
+        "meses"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 0,
+      "en": [
+       11,
+       "año"
+      ],
+      "texto": "¡OJO!"
+     },
+     "total": {
+      "texto": "Intereses",
+      "valor": "$2,700",
+      "en": [
+       13,
+       "2,700"
+      ]
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 20,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 2
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    14
+   ],
+   "capitulo": "lo que nadie dice",
+   "contador": "tu |IUL",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 92,
+     "tam": 34,
+     "cara": "sorprendido",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       16,
+       "tuyo"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "¿Y eso qué es?",
+     "piensa": true,
+     "cola": 1,
+     "x": 28,
+     "y": 24,
+     "en": [
+      14,
+      "nadie"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "alcancia",
+     "x": 72,
+     "y": 52,
+     "tam": 34,
+     "etiqueta": "TU IUL",
+     "en": [
+      15,
+      "IUL"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    17
+   ],
+   "capitulo": "cómo crece",
+   "contador": "crece |hasta 10%",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "grafica",
+     "x": 50,
+     "y": 86,
+     "inicio": 3000,
+     "final": 324545,
+     "barras": 10,
+     "desdeTexto": "HOY",
+     "hastaTexto": "TU RETIRO",
+     "etiqueta": "hasta 10% al año",
+     "en": [
+      17,
+      "Puede"
+     ],
+     "hasta": [
+      19,
+      "aportas"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "Piso cero: nunca baja",
+     "color": "verde",
+     "x": 50,
+     "y": 8,
+     "tam": 4.5,
+     "en": [
+      18,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    20
+   ],
+   "capitulo": "tu retiro",
+   "contador": "podrías |$324,000",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "+$324,000",
+    "etiqueta": "para tu retiro",
+    "en": [
+     20,
+     "324,000"
+    ]
+   },
+   "cae": {
+    "objeto": "alcancia",
+    "letrero": "RETIRO",
+    "en": [
+     21,
+     "retiro"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    22
+   ],
+   "capitulo": "el préstamo",
+   "contador": "préstamo |sin crédito",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "id": "yo",
+     "x": 22,
+     "y": 92,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       25,
+       "creciendo"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "objeto",
+     "id": "a",
+     "objeto": "alcancia",
+     "x": 24,
+     "y": 28,
+     "tam": 28,
+     "etiqueta": "RESPALDO",
+     "en": [
+      22,
+      "años"
+     ]
+    },
+    {
+     "que": "objeto",
+     "id": "b",
+     "objeto": "banco",
+     "x": 76,
+     "y": 28,
+     "tam": 28,
+     "etiqueta": "ASEGURADORA",
+     "en": [
+      23,
+      "aseguradora"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "b",
+     "a": "yo",
+     "en": [
+      23,
+      "respaldo"
+     ],
+     "hasta": [
+      24,
+      "Nadie"
+     ]
+    },
+    {
+     "que": "objeto",
+     "id": "t",
+     "objeto": "tarjeta",
+     "x": 76,
+     "y": 64,
+     "tam": 22,
+     "etiqueta": "TU CRÉDITO",
+     "en": [
+      24,
+      "crédito"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "t",
+     "en": [
+      24,
+      "aprobarlo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    26
+   ],
+   "capitulo": "ojo con esto",
+   "contador": "es un |préstamo",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Préstamo de tu póliza",
+     "en": [
+      26
+     ],
+     "renglones": [
+      {
+       "texto": "Es un préstamo",
+       "valor": "real",
+       "en": [
+        26,
+        "verdad"
+       ]
+      },
+      {
+       "texto": "Cobra",
+       "valor": "interés",
+       "en": [
+        26,
+        "interés"
+       ]
+      },
+      {
+       "texto": "Tu familia",
+       "valor": "recibe menos",
+       "en": [
+        27,
+        "menos"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       26,
+       "interés"
+      ],
+      "texto": "¡OJO!"
+     },
+     "total": {
+      "texto": "La póliza",
+      "valor": "puede cancelarse",
+      "en": [
+       28,
+       "cancelar"
+      ]
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 20,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "ropa": 3,
+     "en": [
+      27,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    29
+   ],
+   "capitulo": "qué preguntar",
+   "contador": "tres |preguntas",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      29
+     ],
+     "items": [
+      {
+       "texto": "¿Cuánto puedo pedir?",
+       "en": [
+        30,
+        "cuánto"
+       ]
+      },
+      {
+       "texto": "¿Qué interés cobran?",
+       "en": [
+        31,
+        "interés"
+       ]
+      },
+      {
+       "texto": "La que nadie hace",
+       "en": [
+        32,
+        "nadie"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 1
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    33
+   ],
+   "capitulo": "la clave",
+   "contador": "pídelo |por escrito",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 92,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué pasa si no pago?",
+     "piensa": false,
+     "cola": 1,
+     "x": 30,
+     "y": 22,
+     "en": [
+      33,
+      "pasa"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "POR ESCRITO",
+     "color": "principal",
+     "x": 74,
+     "y": 38,
+     "tam": 5,
+     "en": [
+      33,
+      "escrito"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 74,
+     "y": 64,
+     "en": [
+      33,
+      "escrito"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    34
+   ],
+   "capitulo": "tu asesor",
+   "contador": "comenta |IUL",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "IUL",
+     "x": 28,
+     "y": 62
+    },
+    {
+     "que": "globo",
+     "texto": "IUL",
+     "piensa": false,
+     "cola": 1,
+     "x": 28,
+     "y": 20,
+     "en": [
+      34,
+      "IUL"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 60,
+     "tam": 34,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      37,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    38
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    38,
+    "Sígueme"
+   ],
+   "compartir": [
+    39,
+    "compártelo"
+   ]
+  }
+ ]
+}

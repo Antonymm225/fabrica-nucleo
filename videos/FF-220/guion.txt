@@ -1,0 +1,49 @@
+# FF-220 · Finanzas Familiares · EST-01 · El seguro barato que no te paga vivo
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Costo mensual mínimo típico de un seguro temporal de $500,000 a 20 años para un hombre sano de 35 años = 22 $ · https://accuquote.com/term-life-insurance-calculator/
+# Fuente: Costo mensual máximo típico del mismo seguro temporal = 34 $ · https://accuquote.com/term-life-insurance-calculator/
+# Fuente: Costo mensual mínimo típico de añadir los riders de enfermedad crónica y crítica = 15 $ · https://accuquote.com/chronic-critical-illness-riders/
+# Fuente: Costo mensual máximo típico de añadir los riders de enfermedad crónica y crítica = 40 $ · https://accuquote.com/chronic-critical-illness-riders/
+# Fuente: AccuQuote dice que muchas pólizas temporales incluyen sin costo el adelanto por enfermedad terminal. Los riders de enfermedad crónica y crítica no los ofrecen todas las aseguradoras y a menudo cuestan extra. = 0 $ extra por el adelanto terminal · https://accuquote.com/chronic-critical-illness-riders/
+# Fuente: Prudential ofrece su rider para enfermedad crónica o terminal con costo extra, en muchas de sus pólizas. La parte de enfermedad terminal tiene además un cargo de procesamiento de $150 ($100 en Florida). = 150 $ · https://www.prudential.com/personal/life-insurance/find-life-insurance-policy/benefit-access-rider
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+El seguro de vida *más barato*
+casi nunca te paga si *te enfermas*.
+Al final te digo las *dos palabras*
+que tu agente no te dice.
+Se llama la trampa del *seguro barato*.
+Un hombre sano de [35|treinta y cinco] años
+compra un seguro *temporal* barato.
+Paga unos [$22|veintidós dólares] al mes.
+Cree que ya está *cubierto* si se enferma.
+Lo común es que traiga solo
+el adelanto por enfermedad *terminal*.
+O sea, paga cuando te quedan *pocos meses*.
+Pero aquí viene lo que *nadie te dice*.
+Si sobrevives un *derrame*,
+o ya no puedes *vestirte solo*,
+esa es *otra puerta*.
+Y en el seguro barato, muchas veces no viene,
+o te cobran un *extra* cada mes.
+Ese extra puede costar [$15|quince] a [$40|cuarenta dólares] al mes.
+Tu pago de [$22|veintidós dólares] pasa a [$37|treinta y siete dólares] o más.
+Por eso, compara con un [IUL|a yu el],
+un *seguro de vida indexado*.
+Ahí los *beneficios en vida* son parte del plan.
+Si te da una enfermedad *crónica*, *crítica* o terminal,
+puede adelantarte dinero *en vida*, según tu póliza.
+Es tuyo, y crece *hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde* por esa caída.
+Tiene *piso cero*.
+Ahora sí, las *dos palabras*:
+*crónica* y *crítica*.
+Antes de firmar, pregunta si *las trae*.
+Y pide la respuesta *por escrito*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien compró el seguro *más barato*.

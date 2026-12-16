@@ -1,0 +1,125 @@
+{
+ "titulo": "El seguro de hace diez años",
+ "angulo": "Tu póliza sigue diciendo el mismo número, pero ese número compra cada año menos meses de vida para tu familia, porque la renta y las cuentas suben y el seguro no.",
+ "explicacion": "Sacaste un seguro hace diez años y crees que sigue protegiendo igual. El monto no cambió, pero la renta y todo lo demás sí subieron. La renta mediana en Estados Unidos pasó de $959 a $1,406 al mes en ocho años. Los precios en general subieron cerca de 34% en diez años. Entonces los mismos $300,000 que antes le duraban a tu familia más de seis años, hoy le duran menos de cinco.",
+ "datos": [
+  {
+   "dato": "Renta mediana bruta mensual en EE.UU., 2015 (Census, American Community Survey)",
+   "valor": 959,
+   "unidad": "$",
+   "fuente": "https://data.census.gov/table/ACSDT1Y2015.B25064"
+  },
+  {
+   "dato": "Renta mediana bruta mensual en EE.UU., 2023 (Census, American Community Survey)",
+   "valor": 1406,
+   "unidad": "$",
+   "fuente": "https://data.census.gov/table/ACSDT1Y2023.B25064"
+  },
+  {
+   "dato": "Índice de precios al consumidor (CPI-U), diciembre 2014",
+   "valor": 234.812,
+   "unidad": "índice",
+   "fuente": "https://www.bls.gov/cpi/data.htm"
+  },
+  {
+   "dato": "Índice de precios al consumidor (CPI-U), diciembre 2024",
+   "valor": 315.605,
+   "unidad": "índice",
+   "fuente": "https://www.bls.gov/cpi/data.htm"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Cuánto subió la renta mediana de 2015 a 2023 (%)",
+   "expresion": "round((1406/959-1)*100,2)",
+   "resultado": 46.61
+  },
+  {
+   "descripcion": "Cuántos dólares más al mes de renta",
+   "expresion": "1406-959",
+   "resultado": 447
+  },
+  {
+   "descripcion": "Cuántos dólares más al año solo de renta",
+   "expresion": "(1406-959)*12",
+   "resultado": 5364
+  },
+  {
+   "descripcion": "Cuánto subieron los precios en general en 10 años (%)",
+   "expresion": "round((315.605/234.812-1)*100,2)",
+   "resultado": 34.41
+  },
+  {
+   "descripcion": "Años de gastos que cubría un seguro de $300,000 cuando la casa gastaba $4,000 al mes",
+   "expresion": "round(300000/(4000*12),2)",
+   "resultado": 6.25
+  },
+  {
+   "descripcion": "Lo que cuesta hoy la misma vida que costaba $4,000 al mes (ajustado por inflación)",
+   "expresion": "round(4000*315.605/234.812,2)",
+   "resultado": 5376.3
+  },
+  {
+   "descripcion": "Años que alcanzan hoy esos mismos $300,000",
+   "expresion": "round(300000/(4000*315.605/234.812*12),2)",
+   "resultado": 4.65
+  },
+  {
+   "descripcion": "Años de gastos que pierde tu familia",
+   "expresion": "round(300000/(4000*12)-300000/(4000*315.605/234.812*12),2)",
+   "resultado": 1.6
+  },
+  {
+   "descripcion": "Cuánto seguro se necesita hoy para volver a cubrir los 6.25 años",
+   "expresion": "round(6.25*4000*315.605/234.812*12,2)",
+   "resultado": 403222.58
+  },
+  {
+   "descripcion": "Hueco en dólares entre tu póliza vieja y lo que hoy se necesita",
+   "expresion": "round(6.25*4000*315.605/234.812*12-300000,2)",
+   "resultado": 103222.58
+  },
+  {
+   "descripcion": "Lo que compran hoy $300,000 en dólares de hace 10 años",
+   "expresion": "round(300000/(315.605/234.812),2)",
+   "resultado": 223201.79
+  }
+ ],
+ "consejo": "Cada año, en la fecha en que renuevas el contrato de renta, revisa tu seguro de vida. Suma lo que gasta tu casa en un mes y multiplícalo por los años que quieres cubrir a tu familia. Compara ese número con el de tu póliza. Si te falta, abre un seguro permanente nuevo (IUL) por la diferencia, mientras sigas joven y sano. No cancelues el que ya tienes.",
+ "que_no_decir": [
+  "No digas que el seguro de hace diez años ya no sirve. Sirve, pero alcanza para menos.",
+  "No prometas que la renta o la inflación van a subir lo mismo cada año.",
+  "No uses los $300,000 ni los $4,000 al mes como cifras de tu familia. Son un ejemplo, y hay que decirlo.",
+  "No mezcles dos periodos como si fueran el mismo. La renta es de 2015 a 2023 (8 años) y los precios en general son de 2014 a 2024 (10 años).",
+  "No prometas la cifra de crecimiento del IUL como garantizada. El 10% es el máximo de un buen año, y en un año malo es 0%.",
+  "No hables de retiro, ahorro ni de cuánto se junta en el IUL.",
+  "No repitas los ganchos de los videos que ya hicimos: el seguro del patrón, los $255 del Seguro Social ni el costo del funeral."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "La renta sube cada año. La protección que sacaste hace diez años ya no alcanza.",
+ "gancho_pedido": "La renta sube cada año. La protección que sacaste hace diez años ya no alcanza.",
+ "ganchos_recientes": [
+  "Cada verano el calor mata trabajadores, / y en Estados Unidos lo cuentan de menos. / Al final te digo una pregunta / de cinco palabras para tu patrón.",
+  "Un seguro de vida puede pagarte vivo / por 3 puertas distintas. / Pero el pago es uno solo. / Y una de esas puertas puede cobrar impuestos.",
+  "Si tu retiro pierde 30% en un año, / necesitas ganar más de 40% solo para volver. / Una vez el Nasdaq perdió 33% en un año. / Al final te digo el número exacto",
+  "Le tienes miedo a caerte del techo, / pero en el trabajo mata más un choque. / Y ese choque puede no contar / como accidente de trabajo para tu familia.",
+  "Si sobrevives a un infarto, / tu seguro puede decir que no estás enfermo. / Al final te doy las cinco preguntas / que le pides al agente por escrito.",
+  "Tu familia necesita dinero el primer mes, / no cuando termine el papeleo. / Porque la aseguradora ni sabe que faltaste. / Al final te digo la pregunta",
+  "El seguro de vida más barato / casi nunca te paga si te enfermas. / Al final te digo las dos palabras / que tu agente no te dice.",
+  "Puedes pedirle prestado a tu propio dinero, / sin pedirle permiso a un banco. / Y sin que nadie revise tu crédito. / Al final te digo las tres preguntas"
+ ]
+}

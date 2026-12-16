@@ -1,0 +1,118 @@
+{
+ "titulo": "El primer mes sin papeleo",
+ "angulo": "El seguro de vida no se paga solo: la aseguradora ni se entera de que faltaste hasta que tu familia presenta el reclamo con el acta de defunción. Mientras tanto, el funeral se cobra antes del servicio y el cheque de Seguro Social del mes de tu muerte hay que devolverlo.",
+ "explicacion": "Cuando faltas, la cuenta más urgente llega primero: el funeral. La funeraria espera el pago en el servicio o antes, y el funeral mediano en EE. UU. cuesta $8,300 con entierro o $6,280 con cremación. La aseguradora no te busca. Tu familia tiene que presentar el reclamo con el acta de defunción, y el pago normalmente llega entre 14 y 60 días después de recibir el reclamo completo. El Seguro Social tampoco paga el mes en que falleces, y el cheque que llega al mes siguiente se devuelve. Si tu familia solicita el beneficio de sobrevivientes, el primer pago suele tardar de 1 a 2 meses, según fuentes secundarias. Por eso el problema no es solo cuánto dinero hay, sino cuándo llega.",
+ "datos": [
+  {
+   "dato": "Funeral mediano con velorio y entierro en EE. UU. (2023, NFDA)",
+   "valor": 8300,
+   "unidad": "$",
+   "fuente": "https://funeral.com/blogs/the-journal/assigning-life-insurance-to-pay-a-funeral-home-how-assignments-work-and-what-to-watch-for"
+  },
+  {
+   "dato": "Funeral mediano con velorio y cremación (2023, NFDA)",
+   "valor": 6280,
+   "unidad": "$",
+   "fuente": "https://funeral.com/blogs/the-journal/assigning-life-insurance-to-pay-a-funeral-home-how-assignments-work-and-what-to-watch-for"
+  },
+  {
+   "dato": "Mínimo de días que tarda normalmente el pago de un seguro de vida tras el reclamo",
+   "valor": 14,
+   "unidad": "días",
+   "fuente": "https://www.policygenius.com/life-insurance/how-quickly-do-life-insurance-companies-pay-out-death-claims/"
+  },
+  {
+   "dato": "Máximo de días que normalmente tarda el pago tras el reclamo",
+   "valor": 60,
+   "unidad": "días",
+   "fuente": "https://www.policygenius.com/life-insurance/how-quickly-do-life-insurance-companies-pay-out-death-claims/"
+  },
+  {
+   "dato": "Plazo del modelo NAIC para pagar un reclamo aceptado y sin disputa (los estados lo adaptan)",
+   "valor": 30,
+   "unidad": "días",
+   "fuente": "https://www.botminds.ai/solutions/death-claims-processing/how-long-can-a-life-insurance-company-take-to-pay-a-claim"
+  },
+  {
+   "dato": "La aseguradora no se entera de la muerte hasta que los beneficiarios presentan el reclamo con el acta de defunción",
+   "valor": 1,
+   "unidad": "regla (1 = sí aplica)",
+   "fuente": "https://www.policygenius.com/life-insurance/how-quickly-do-life-insurance-companies-pay-out-death-claims/"
+  },
+  {
+   "dato": "El Seguro Social no paga el mes del fallecimiento, y el depósito que llega al mes siguiente se devuelve",
+   "valor": 1,
+   "unidad": "regla (1 = sí aplica)",
+   "fuente": "https://www.aarp.org/social-security/faq/returning-payment/"
+  },
+  {
+   "dato": "Primer pago de beneficios de sobrevivientes del Seguro Social: máximo típico desde la solicitud (fuente secundaria; verificar en ssa.gov)",
+   "valor": 60,
+   "unidad": "días",
+   "fuente": "https://finance101.blog/how-long-to-start-getting-survivor-benefits"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Ejemplo ilustrativo (no es dato de fuente): funeral con entierro más una renta de $1,600 que vence el día 1, ambos en el primer mes",
+   "expresion": "8300+1600",
+   "resultado": 9900
+  },
+  {
+   "descripcion": "Ejemplo ilustrativo con cremación: funeral más la misma renta de $1,600",
+   "expresion": "6280+1600",
+   "resultado": 7880
+  },
+  {
+   "descripcion": "Diferencia entre el mejor y el peor caso de espera del pago del seguro (días)",
+   "expresion": "60-14",
+   "resultado": 46
+  },
+  {
+   "descripcion": "Peor caso de espera del pago del seguro, expresado en meses de 30 días",
+   "expresion": "60/30",
+   "resultado": 2.0
+  },
+  {
+   "descripcion": "Diferencia entre funeral con entierro y con cremación",
+   "expresion": "8300-6280",
+   "resultado": 2020
+  }
+ ],
+ "consejo": "Nombra un beneficiario en tu seguro de vida y díselo a tu esposa o a quien vaya a cobrar. Anota la compañía y el número de póliza en un papel que ella sepa dónde está. Así la familia presenta el reclamo con el acta de defunción desde el primer día, y el dinero llega directo a quien tú escribiste, sin pasar por el papeleo del estado. El IUL entra aquí porque es un seguro de vida con beneficiario: el dinero llega a tu familia como un pago único y sin que un juez decida. Pregunta también si la funeraria acepta cobrar con la póliza.",
+ "que_no_decir": [
+  "No prometas que el seguro paga en 24 o 48 horas: el plazo normal es de 14 a 60 días tras el reclamo completo.",
+  "No digas que el Seguro Social cubre el primer mes: no paga el mes del fallecimiento y el primer pago de sobrevivientes tarda.",
+  "No repitas el tema de la corte ni de la herencia de 20 meses (FF-104/155), ni las cifras de $255 o $6,440 al mes (FF-021/033).",
+  "No digas que la funeraria siempre exige el pago por adelantado: varía según la funeraria. Di que espera el pago en el servicio o antes.",
+  "No afirmes plazos de Seguro Social como oficiales sin confirmarlos en ssa.gov.",
+  "No hables de proyecciones de ahorro ni de cuánto se junta en el IUL."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "Tu familia necesita dinero el primer mes, no cuando termine el papeleo.",
+ "gancho_pedido": "Tu familia necesita dinero el primer mes, no cuando termine el papeleo.",
+ "ganchos_recientes": [
+  "Crees que en la obra mata la máquina. / Pero la muerte más común es una caída. / Y casi nunca de un edificio alto. / Al final te digo cuatro palabras",
+  "Enfermarse aquí cuesta mucho más / que en tu país. Pero nadie deja / una quimioterapia a la mitad. / Hay tres preguntas para tu seguro de vida",
+  "Dos cuentas ganan lo mismo cada año, / y una te deja miles menos en el retiro. / Porque en una, el IRS cobra cada año, / aunque no saques ni un dólar.",
+  "Cada verano el calor mata trabajadores, / y en Estados Unidos lo cuentan de menos. / Al final te digo una pregunta / de cinco palabras para tu patrón.",
+  "Un seguro de vida puede pagarte vivo / por 3 puertas distintas. / Pero el pago es uno solo. / Y una de esas puertas puede cobrar impuestos.",
+  "Si tu retiro pierde 30% en un año, / necesitas ganar más de 40% solo para volver. / Una vez el Nasdaq perdió 33% en un año. / Al final te digo el número exacto",
+  "Le tienes miedo a caerte del techo, / pero en el trabajo mata más un choque. / Y ese choque puede no contar / como accidente de trabajo para tu familia.",
+  "Si sobrevives a un infarto, / tu seguro puede decir que no estás enfermo. / Al final te doy las cinco preguntas / que le pides al agente por escrito."
+ ]
+}

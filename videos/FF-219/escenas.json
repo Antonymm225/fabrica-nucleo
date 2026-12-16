@@ -1,0 +1,641 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: funeral mediano con entierro de $8,300 en Estados Unidos. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 3,
+  "fondo": "liso",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu familia",
+   "contador": "dinero |primer mes",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 28,
+     "y": 38,
+     "tam": 32,
+     "en": [
+      0,
+      "familia"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 38,
+     "tam": 30,
+     "en": [
+      0,
+      "mes"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PAPELEO",
+     "x": 50,
+     "y": 76,
+     "tam": 6,
+     "color": "gris",
+     "en": [
+      1,
+      "papeleo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "la cuenta",
+   "contador": "funeral |primero",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 92,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "TU ESPOSA"
+    },
+    {
+     "que": "globo",
+     "texto": "¿Quién paga hoy?",
+     "piensa": true,
+     "cola": 1,
+     "x": 26,
+     "y": 22,
+     "en": [
+      2,
+      "ni"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "tienda",
+     "x": 72,
+     "y": 50,
+     "tam": 32,
+     "etiqueta": "FUNERARIA",
+     "en": [
+      4,
+      "funeraria"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "el problema",
+   "filas": [
+    "PRIMER",
+    "MES"
+   ],
+   "en": [
+    5,
+    "primer"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "el funeral",
+   "contador": "entierro |$8,300",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "torre",
+     "x": 30,
+     "y": 95,
+     "tam": 55,
+     "valor": 8300,
+     "max": 8300,
+     "prefijo": "$",
+     "en": [
+      6,
+      "funeral"
+     ],
+     "hasta": [
+      7,
+      "8,300"
+     ],
+     "etiqueta": "ENTIERRO"
+    },
+    {
+     "que": "torre",
+     "x": 70,
+     "y": 95,
+     "tam": 55,
+     "valor": 6280,
+     "max": 8300,
+     "prefijo": "$",
+     "en": [
+      8,
+      "cremación"
+     ],
+     "hasta": [
+      8,
+      "6,280"
+     ],
+     "etiqueta": "CREMACIÓN"
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "primer mes",
+   "contador": "funeral |y renta",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "tienda",
+     "x": 25,
+     "y": 20,
+     "tam": 26,
+     "etiqueta": "FUNERARIA",
+     "en": [
+      9,
+      "funeraria"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 72,
+     "y": 20,
+     "tam": 26,
+     "etiqueta": "LA RENTA",
+     "en": [
+      11,
+      "renta"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "TODO EN UN MES",
+     "x": 50,
+     "y": 66,
+     "tam": 6,
+     "color": "principal",
+     "en": [
+      12,
+      "mes"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "el reclamo",
+   "contador": "seguro |no te busca",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 92,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "TU ESPOSA",
+     "en": [
+      13
+     ]
+    },
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Ninguna llamada del seguro",
+     "x": 70,
+     "y": 42,
+     "en": [
+      14,
+      "aseguradora"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "cel",
+     "en": [
+      14,
+      "busca"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "Acta de defunción",
+     "x": 70,
+     "y": 80,
+     "tam": 4,
+     "color": "tinta",
+     "en": [
+      16,
+      "acta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    17
+   ],
+   "capitulo": "la espera",
+   "contador": "espera |14 a 60 días",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Pago del seguro",
+     "en": [
+      17
+     ],
+     "renglones": [
+      {
+       "texto": "Espera más corta",
+       "valor": "14 días",
+       "en": [
+        17,
+        "14"
+       ]
+      },
+      {
+       "texto": "Espera más larga",
+       "valor": "60 días",
+       "en": [
+        18,
+        "60"
+       ]
+      },
+      {
+       "texto": "Son hasta",
+       "valor": "2 meses",
+       "en": [
+        19,
+        "meses"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 2,
+      "en": [
+       19,
+       "Hasta"
+      ],
+      "texto": "¡OJO!"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "seguro social",
+   "contador": "ese mes |sin pago",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "bi",
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 24,
+     "y": 62,
+     "tam": 24,
+     "etiqueta": "SEGURO SOCIAL",
+     "en": [
+      20,
+      "Seguro"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "bi",
+     "en": [
+      21,
+      "devuelve"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 80,
+     "y": 94,
+     "tam": 30,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "ropa": 1,
+     "piel": 2,
+     "en": [
+      22,
+      "problema"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Cuándo llega?",
+     "piensa": false,
+     "cola": 1,
+     "x": 72,
+     "y": 22,
+     "en": [
+      23,
+      "cuándo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    24
+   ],
+   "capitulo": "la salida",
+   "contador": "protección |tu familia",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 20,
+     "y": 93,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "x": 60,
+     "y": 18,
+     "tam": 8,
+     "color": "principal",
+     "en": [
+      24,
+      "IUL"
+     ]
+    },
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 75,
+     "y": 66,
+     "tam": 32,
+     "etiqueta": "BENEFICIARIO",
+     "en": [
+      27,
+      "beneficiario"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "yo",
+     "a": "fam",
+     "en": [
+      26,
+      "llega"
+     ],
+     "hasta": [
+      27,
+      "beneficiario"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    28
+   ],
+   "capitulo": "piso cero",
+   "contador": "hasta |10% al año",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 100,
+     "final": 160,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "SUBE",
+     "etiqueta": "hasta 10% al año",
+     "x": 50,
+     "y": 90,
+     "en": [
+      28,
+      "crece"
+     ],
+     "hasta": [
+      29,
+      "cero"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "x": 50,
+     "y": 12,
+     "tam": 5,
+     "color": "verde",
+     "en": [
+      29,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    30
+   ],
+   "capitulo": "la pregunta",
+   "contador": "el funeral |$8,300",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "$8,300",
+    "etiqueta": "el funeral",
+    "en": [
+     30,
+     "funeraria"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "FAMILIA",
+    "en": [
+     31,
+     "póliza"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "qué hacer",
+   "contador": "un papel |hoy",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 12,
+     "en": [
+      32
+     ],
+     "items": [
+      {
+       "texto": "Compañía del seguro",
+       "en": [
+        32,
+        "compañía"
+       ]
+      },
+      {
+       "texto": "Número de póliza",
+       "en": [
+        32,
+        "número"
+       ]
+      },
+      {
+       "texto": "Dónde lo guardas",
+       "en": [
+        33,
+        "dónde"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 26,
+     "cara": "feliz",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "TU ESPOSA",
+     "en": [
+      33,
+      "esposa"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    34
+   ],
+   "capitulo": "el link",
+   "contador": "link |en biografía",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "cel2",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aplica aquí",
+     "x": 28,
+     "y": 48,
+     "en": [
+      34
+     ]
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "x": 72,
+     "y": 24,
+     "tam": 7,
+     "color": "principal",
+     "en": [
+      35,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel2",
+     "a": "lk",
+     "en": [
+      35,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 70,
+     "tam": 30,
+     "en": [
+      37,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    38
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    38,
+    "Sígueme"
+   ],
+   "compartir": [
+    39,
+    "compártelo"
+   ]
+  }
+ ]
+}

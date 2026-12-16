@@ -1,0 +1,53 @@
+# FF-219 · Finanzas Familiares · EST-01 · El primer mes sin papeleo
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Funeral mediano con velorio y entierro en EE. UU. (2023, NFDA) = 8300 $ · https://funeral.com/blogs/the-journal/assigning-life-insurance-to-pay-a-funeral-home-how-assignments-work-and-what-to-watch-for
+# Fuente: Funeral mediano con velorio y cremación (2023, NFDA) = 6280 $ · https://funeral.com/blogs/the-journal/assigning-life-insurance-to-pay-a-funeral-home-how-assignments-work-and-what-to-watch-for
+# Fuente: Mínimo de días que tarda normalmente el pago de un seguro de vida tras el reclamo = 14 días · https://www.policygenius.com/life-insurance/how-quickly-do-life-insurance-companies-pay-out-death-claims/
+# Fuente: Máximo de días que normalmente tarda el pago tras el reclamo = 60 días · https://www.policygenius.com/life-insurance/how-quickly-do-life-insurance-companies-pay-out-death-claims/
+# Fuente: Plazo del modelo NAIC para pagar un reclamo aceptado y sin disputa (los estados lo adaptan) = 30 días · https://www.botminds.ai/solutions/death-claims-processing/how-long-can-a-life-insurance-company-take-to-pay-a-claim
+# Fuente: La aseguradora no se entera de la muerte hasta que los beneficiarios presentan el reclamo con el acta de defunción = 1 regla (1 = sí aplica) · https://www.policygenius.com/life-insurance/how-quickly-do-life-insurance-companies-pay-out-death-claims/
+# Fuente: El Seguro Social no paga el mes del fallecimiento, y el depósito que llega al mes siguiente se devuelve = 1 regla (1 = sí aplica) · https://www.aarp.org/social-security/faq/returning-payment/
+# Fuente: Primer pago de beneficios de sobrevivientes del Seguro Social: máximo típico desde la solicitud (fuente secundaria; verificar en ssa.gov) = 60 días · https://finance101.blog/how-long-to-start-getting-survivor-benefits
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Tu familia necesita *dinero* el primer mes,
+no cuando termine el *papeleo*.
+Porque la *aseguradora* ni sabe que faltaste.
+Al final te digo la *pregunta*
+que le haces a la *funeraria* hoy.
+Se llama el *primer mes* sin papeleo.
+El funeral mediano con *entierro*
+cuesta [$8,300|ocho mil trescientos dólares] en Estados Unidos.
+Con *cremación*, [$6,280|seis mil doscientos ochenta].
+Y la *funeraria* espera su pago
+en el servicio, o *antes*.
+Y la *renta* también vence ese mes.
+Todo junto, en el primer *mes*.
+Pero aquí viene lo que *nadie* te dice:
+la aseguradora *no te busca*.
+Tu familia presenta el *reclamo*
+con el *acta de defunción*.
+Y el pago llega entre [14|catorce]
+y [60|sesenta] *días* después.
+Hasta [2|dos] *meses* de espera.
+Y el *Seguro Social* no paga ese mes.
+El cheque que llega después, *se devuelve*.
+El problema no es cuánto *dinero* hay.
+Es *cuándo* llega.
+Una salida es el [IUL|a yu el],
+un *seguro de vida indexado*.
+Si faltas, el dinero llega
+a quien tú escribiste como *beneficiario*.
+Es tuyo, crece *hasta un* [10%|diez por ciento] al año,
+y si el mercado cae, tiene *piso cero*.
+Ahora sí, la pregunta para la *funeraria*:
+¿Aceptan cobrar con la *póliza*?
+Anota la *compañía* y el número de póliza,
+y dile a tu *esposa* dónde está.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien no anotó su *póliza*.

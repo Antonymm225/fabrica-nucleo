@@ -1,0 +1,121 @@
+{
+ "titulo": "El seguro barato y sus beneficios en vida",
+ "angulo": "Compras el seguro temporal más barato creyendo que te cubre si te enfermas. Lo común es que solo incluya el adelanto por enfermedad terminal. Los de enfermedad crónica o crítica suelen ser un extra que se paga aparte.",
+ "explicacion": "Casi todos creen que cualquier seguro de vida te adelanta dinero si te enfermas. Muchas pólizas temporales sí traen gratis el adelanto por enfermedad terminal. Pero ese adelanto solo paga cuando te quedan pocos meses de vida. Si sobrevives un infarto o un derrame, o si ya no puedes bañarte ni vestirte solo, eso es otra puerta. Esa puerta, en el seguro más barato, muchas veces no viene, o cuesta extra. Un cálculo con rangos típicos muestra que ese extra puede subir el pago mensual entre 50% y 200%. Antes de comprar, pregunta qué enfermedades dan derecho a usar el dinero en vida. Pide la respuesta por escrito.",
+ "datos": [
+  {
+   "dato": "Costo mensual mínimo típico de un seguro temporal de $500,000 a 20 años para un hombre sano de 35 años",
+   "valor": 22,
+   "unidad": "$",
+   "fuente": "https://accuquote.com/term-life-insurance-calculator/"
+  },
+  {
+   "dato": "Costo mensual máximo típico del mismo seguro temporal",
+   "valor": 34,
+   "unidad": "$",
+   "fuente": "https://accuquote.com/term-life-insurance-calculator/"
+  },
+  {
+   "dato": "Costo mensual mínimo típico de añadir los riders de enfermedad crónica y crítica",
+   "valor": 15,
+   "unidad": "$",
+   "fuente": "https://accuquote.com/chronic-critical-illness-riders/"
+  },
+  {
+   "dato": "Costo mensual máximo típico de añadir los riders de enfermedad crónica y crítica",
+   "valor": 40,
+   "unidad": "$",
+   "fuente": "https://accuquote.com/chronic-critical-illness-riders/"
+  },
+  {
+   "dato": "AccuQuote dice que muchas pólizas temporales incluyen sin costo el adelanto por enfermedad terminal. Los riders de enfermedad crónica y crítica no los ofrecen todas las aseguradoras y a menudo cuestan extra.",
+   "valor": 0,
+   "unidad": "$ extra por el adelanto terminal",
+   "fuente": "https://accuquote.com/chronic-critical-illness-riders/"
+  },
+  {
+   "dato": "Prudential ofrece su rider para enfermedad crónica o terminal con costo extra, en muchas de sus pólizas. La parte de enfermedad terminal tiene además un cargo de procesamiento de $150 ($100 en Florida).",
+   "valor": 150,
+   "unidad": "$",
+   "fuente": "https://www.prudential.com/personal/life-insurance/find-life-insurance-policy/benefit-access-rider"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Pago mensual más bajo posible: seguro temporal barato más rider, caso favorable",
+   "expresion": "22+15",
+   "resultado": 37
+  },
+  {
+   "descripcion": "Pago mensual más alto posible: seguro temporal más rider, caso caro",
+   "expresion": "34+40",
+   "resultado": 74
+  },
+  {
+   "descripcion": "Extra por año del rider, caso bajo",
+   "expresion": "15*12",
+   "resultado": 180
+  },
+  {
+   "descripcion": "Extra por año del rider, caso alto",
+   "expresion": "40*12",
+   "resultado": 480
+  },
+  {
+   "descripcion": "Extra en 20 años del rider, caso bajo",
+   "expresion": "15*12*20",
+   "resultado": 3600
+  },
+  {
+   "descripcion": "Extra en 20 años del rider, caso alto",
+   "expresion": "40*12*20",
+   "resultado": 9600
+  },
+  {
+   "descripcion": "Cuánto sube el pago mensual (%) con el rider más barato sobre el seguro más caro",
+   "expresion": "round(15/34*100,2)",
+   "resultado": 44.12
+  },
+  {
+   "descripcion": "Cuánto sube el pago mensual (%) con el rider más caro sobre el seguro más barato",
+   "expresion": "round(40/22*100,2)",
+   "resultado": 181.82
+  }
+ ],
+ "consejo": "Antes de firmar un seguro temporal barato, haz tres preguntas al agente. 1) ¿Trae adelanto por enfermedad terminal, crónica y crítica, o solo terminal? 2) ¿Cuál enfermedad o qué incapacidad lo activa, y cuánto cuesta cada una? 3) ¿Me lo pueden poner por escrito? Compara el precio total con el de un seguro de vida indexado (IUL), donde el beneficio en vida es parte del plan. El IUL crece hasta 10% al año con piso cero, y el dinero que se junta no tiene tope.",
+ "que_no_decir": [
+  "Que ningún seguro temporal trae beneficios en vida. Algunos sí incluyen crónica o crítica sin costo, así que di «el más barato muchas veces solo trae terminal».",
+  "Que el adelanto terminal no existe en el temporal. Muchas pólizas lo traen gratis (ya está en FF-129).",
+  "Prometer que el IUL siempre paga por cualquier enfermedad. Depende de la póliza y de cómo defina cada enfermedad.",
+  "Dar cifras de ahorro o proyecciones de lo que se junta en el IUL.",
+  "Presentar $15–$40 al mes como precio fijo. Son rangos típicos de AccuQuote, y el precio real depende de la edad, la salud y la aseguradora.",
+  "Decir que el beneficio en vida es dinero extra. Se descuenta de lo que recibiría tu familia."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "El seguro de vida temporal más barato casi nunca trae beneficios en vida.",
+ "gancho_pedido": "El seguro de vida temporal más barato casi nunca trae beneficios en vida.",
+ "ganchos_recientes": [
+  "Enfermarse aquí cuesta mucho más / que en tu país. Pero nadie deja / una quimioterapia a la mitad. / Hay tres preguntas para tu seguro de vida",
+  "Dos cuentas ganan lo mismo cada año, / y una te deja miles menos en el retiro. / Porque en una, el IRS cobra cada año, / aunque no saques ni un dólar.",
+  "Cada verano el calor mata trabajadores, / y en Estados Unidos lo cuentan de menos. / Al final te digo una pregunta / de cinco palabras para tu patrón.",
+  "Un seguro de vida puede pagarte vivo / por 3 puertas distintas. / Pero el pago es uno solo. / Y una de esas puertas puede cobrar impuestos.",
+  "Si tu retiro pierde 30% en un año, / necesitas ganar más de 40% solo para volver. / Una vez el Nasdaq perdió 33% en un año. / Al final te digo el número exacto",
+  "Le tienes miedo a caerte del techo, / pero en el trabajo mata más un choque. / Y ese choque puede no contar / como accidente de trabajo para tu familia.",
+  "Si sobrevives a un infarto, / tu seguro puede decir que no estás enfermo. / Al final te doy las cinco preguntas / que le pides al agente por escrito.",
+  "Tu familia necesita dinero el primer mes, / no cuando termine el papeleo. / Porque la aseguradora ni sabe que faltaste. / Al final te digo la pregunta"
+ ]
+}

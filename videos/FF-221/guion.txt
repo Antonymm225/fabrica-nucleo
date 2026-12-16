@@ -1,0 +1,53 @@
+# FF-221 · Finanzas Familiares · EST-01 · Tu propio banco
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Tasa promedio de un préstamo personal a 24 meses en banco comercial (Fed de St. Louis, feb. 2026) = 11.4 % · https://www.thepennyhoarder.com/debt/personal-loan-rates/
+# Fuente: Tasa promedio de tarjeta de crédito = 23.79 % · https://www.thepennyhoarder.com/debt/personal-loan-rates/
+# Fuente: Tasa promedio de préstamo personal para crédito regular (630-689) = 22.58 % · https://www.thepennyhoarder.com/debt/personal-loan-rates/
+# Fuente: Hispanos sin historial de crédito (credit invisible) = 15 % · https://files.consumerfinance.gov/f/201505_cfpb_data-point-credit-invisibles.pdf
+# Fuente: Hispanos con historial que no se puede calificar (unscorable) = 12 % · https://www.consumerfinance.gov/archive/newsroom/cfpb-report-finds-26-million-consumers-are-credit-invisible/
+# Fuente: Los hispanos reportan más negativas o menos crédito del que pidieron, aunque piden a tasas parecidas a las de otros grupos (dato cualitativo) = 1 sí=1 · https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-credit.htm
+# Fuente: Si dejas el trabajo con un préstamo del 401(k) abierto, tienes hasta la fecha de tu declaración de impuestos (con prórroga) para reponerlo, o se trata como retiro cobrado = 1 sí=1 · https://finance.yahoo.com/markets/currencies/articles/laid-off-58-401-k-180502296.html
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Puedes pedirle prestado a *tu propio dinero*,
+sin pedirle permiso a un *banco*.
+Y sin que nadie revise tu *crédito*.
+Al final te digo las *tres preguntas*
+que haces antes, y *cuál* casi nadie hace.
+Se llama tu *propio banco*.
+El [27%|veintisiete por ciento] de los hispanos
+no tiene *crédito*, o no se puede calificar.
+Y cuando llega un *apuro*,
+el banco puede decirte *que no*.
+La *tarjeta* sí te dice que sí,
+pero cobra casi [24%|veinticuatro por ciento] al *año*.
+Pagando [$528|quinientos veintiocho] al mes por [24|veinticuatro] *meses*,
+la tarjeta te cobra casi [$2,700|dos mil setecientos] en *intereses*.
+Pero aquí viene lo que *nadie* te dice.
+El [IUL|a yu el], un *seguro de vida indexado*,
+junta dinero que *es tuyo*.
+Puede crecer *hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, tiene *piso cero*.
+Si empiezas joven y aportas en total [$75,000|setenta y cinco mil dólares],
+podrías llegar a unos [$324,000|trescientos veinticuatro mil]
+para tu *retiro*. Depende de cuándo *empieces*.
+Con los años puedes pedir un *préstamo*
+a la aseguradora, con ese dinero de *respaldo*.
+Nadie revisa tu *crédito* para aprobarlo,
+y tu ahorro sigue *creciendo*.
+Pero es un préstamo de *verdad*: tiene *interés*.
+Si no lo pagas, tu familia recibe *menos*,
+y la póliza se puede *cancelar*.
+Ahora sí, las *tres preguntas* para tu agente:
+Primera: ¿cuánto de mi dinero *puedo pedir*?
+Segunda: ¿qué *interés* cobra la aseguradora?
+Y la que casi *nadie* hace:
+¿Qué pasa si *no pago*? Pídelo por *escrito*.
+Comenta la palabra [IUL|a yu el]
+y te mando el *link*.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien paga todo con *tarjeta*.

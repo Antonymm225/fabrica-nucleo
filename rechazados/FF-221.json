@@ -1,0 +1,175 @@
+{
+ "ficha": {
+  "titulo": "Tu propio banco: el préstamo de tu IUL",
+  "angulo": "Cuando necesitas $10,000 de golpe, el banco decide si te los da, pero el dinero que ya juntaste en tu IUL lo puedes pedir tú, sin que nadie revise tu crédito ni te diga que no.",
+  "explicacion": "Si ahorras en un IUL, parte del dinero que se junta (valor en efectivo) puede servir de garantía para un préstamo de la propia aseguradora. No es un banco que te evalúa: la garantía es tu dinero ya acumulado. Por eso normalmente no hay revisión de crédito ni solicitud larga. Con $3,600 al año desde los 30, a los 45 la proyección al 10% llega a unos $125,819. Si necesitas $10,000, la alternativa común es la tarjeta, que cobra cerca de 22% al año. Pero el préstamo no es gratis: cobra interés, y si no lo manejas bien puede bajar lo que recibe tu familia o hacer que pierdas la póliza.",
+  "datos": [
+   {
+    "dato": "Tasa promedio de interés de tarjetas de crédito en cuentas con intereses (Reserva Federal, G.19). Cifra aproximada, la usan los videos FF-074 y FF-078. Verificar el dato más reciente.",
+    "valor": 22,
+    "unidad": "%",
+    "fuente": "https://www.federalreserve.gov/releases/g19/current/default.htm"
+   },
+   {
+    "dato": "Adultos en EE.UU. que no pagarían una emergencia de $400 solo con efectivo o equivalente (aprox. 4 de cada 10; la Fed reporta que 63% sí puede). Verificar.",
+    "valor": 37,
+    "unidad": "%",
+    "fuente": "https://www.federalreserve.gov/publications/2025-economic-well-being-of-us-households-in-2024-dealing-with-unexpected-expenses.htm"
+   },
+   {
+    "dato": "Tasa supuesta de un préstamo de póliza (SUPUESTO ilustrativo, no es dato de la ficha ni de fuente). Confirmar con la póliza real.",
+    "valor": 6,
+    "unidad": "%",
+    "fuente": "https://www.federalreserve.gov/releases/g19/current/default.htm"
+   },
+   {
+    "dato": "Crecimiento máximo anual del IUL en un buen año (ficha del producto). Un mal año vale 0%, no pérdida.",
+    "valor": 10,
+    "unidad": "%",
+    "fuente": "Ficha interna del producto IUL"
+   },
+   {
+    "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+    "valor": 10,
+    "unidad": "%",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   },
+   {
+    "dato": "Piso del IUL: no pierde por la caída del mercado",
+    "valor": 0,
+    "unidad": "%",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   },
+   {
+    "dato": "Retiro: 'podrías llegar hasta medio millón'",
+    "valor": 500000,
+    "unidad": "$",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   }
+  ],
+  "calculos": [
+   {
+    "descripcion": "Aportes de $3,600 al año durante 15 años (de los 30 a los 45)",
+    "expresion": "3600*15",
+    "resultado": 54000
+   },
+   {
+    "descripcion": "Valor proyectado a los 45 con $3,600 al año al inicio de cada año, 10% anual (escenario máximo)",
+    "expresion": "round(3600*1.1*(1.1**15-1)/0.1, 2)",
+    "resultado": 125819.03
+   },
+   {
+    "descripcion": "Interés de un año sobre $10,000 en tarjeta al 22%",
+    "expresion": "10000*0.22",
+    "resultado": 2200
+   },
+   {
+    "descripcion": "Interés de un año sobre $10,000 con préstamo de póliza al 6% (supuesto)",
+    "expresion": "10000*0.06",
+    "resultado": 600
+   },
+   {
+    "descripcion": "Diferencia de interés en un año entre tarjeta y préstamo de póliza",
+    "expresion": "10000*0.22-10000*0.06",
+    "resultado": 1600
+   },
+   {
+    "descripcion": "Parte del valor proyectado a los 45 que representa un préstamo de $10,000",
+    "expresion": "round(10000/125819.03*100, 2)",
+    "resultado": 7.95
+   },
+   {
+    "descripcion": "Valor proyectado a los 60 con el mismo aporte durante 30 años, 10% anual (escenario máximo)",
+    "expresion": "round(3600*1.1*(1.1**30-1)/0.1, 2)",
+    "resultado": 651396.33
+   }
+  ],
+  "consejo": "Si ya tienes un IUL o piensas abrir uno, pregunta por escrito tres cosas: la tasa del préstamo, qué pasa si no pagas el interés y cuánto bajaría el beneficio para tu familia. Piensa en el préstamo como una opción de emergencia y págalo. No lo uses como dinero para gastar. Y que el IUL sea parte de tu plan de retiro, no tu único colchón.",
+  "que_no_decir": [
+   "No digas que el préstamo es gratis ni que no cobra interés.",
+   "No digas que no tienes que pagarlo nunca. Un préstamo sin pagar baja el valor de la póliza y lo que recibe tu familia, y puede hacer que la póliza se cancele.",
+   "No prometas que el IUL crece 10% cada año. El 10% es el máximo de un buen año; un mal año vale 0%.",
+   "No digas que siempre es más barato que la tarjeta. La tasa del préstamo de la póliza depende de cada póliza.",
+   "No digas que no hay ningún impuesto. Si la póliza se cancela con un préstamo abierto, puede haber impuestos; recomienda hablar con un asesor.",
+   "No digas que el dinero está disponible desde el primer día. En los primeros años el valor en efectivo suele ser menor a lo aportado.",
+   "No presentes la proyección como garantía. Es un escenario ilustrativo con el máximo."
+  ],
+  "con_iul": true,
+  "beneficio_iul": "ahorro para el retiro",
+  "cta_iul": "comenta",
+  "idea": "Puedes pedirle prestado a tu propio IUL sin pedirle permiso a un banco.",
+  "gancho_pedido": "Puedes pedirle prestado a tu propio IUL sin pedirle permiso a un banco.",
+  "ganchos_recientes": [
+   "Dos cuentas ganan lo mismo cada año, / y una te deja miles menos en el retiro. / Porque en una, el IRS cobra cada año, / aunque no saques ni un dólar.",
+   "Cada verano el calor mata trabajadores, / y en Estados Unidos lo cuentan de menos. / Al final te digo una pregunta / de cinco palabras para tu patrón.",
+   "Un seguro de vida puede pagarte vivo / por 3 puertas distintas. / Pero el pago es uno solo. / Y una de esas puertas puede cobrar impuestos.",
+   "Si tu retiro pierde 30% en un año, / necesitas ganar más de 40% solo para volver. / Una vez el Nasdaq perdió 33% en un año. / Al final te digo el número exacto",
+   "Le tienes miedo a caerte del techo, / pero en el trabajo mata más un choque. / Y ese choque puede no contar / como accidente de trabajo para tu familia.",
+   "Si sobrevives a un infarto, / tu seguro puede decir que no estás enfermo. / Al final te doy las cinco preguntas / que le pides al agente por escrito.",
+   "Tu familia necesita dinero el primer mes, / no cuando termine el papeleo. / Porque la aseguradora ni sabe que faltaste. / Al final te digo la pregunta",
+   "El seguro de vida más barato / casi nunca te paga si te enfermas. / Al final te digo las dos palabras / que tu agente no te dice."
+  ]
+ },
+ "video": {
+  "ganchos": [
+   "Si necesitas una emergencia grande de golpe, / el banco decide si te da el dinero. / Pero hay dinero tuyo que no te puede decir que no. / Al final te digo cuántos dólares de interés te ahorras contra la tarjeta.",
+   "Pedirle prestado a tu propio dinero / puede costarte mucho menos que pedírselo a la tarjeta. / Pero tiene una letra chiquita que casi nadie lee. / Al final te digo cuánto te ahorras en un año.",
+   "El banco tiene una pregunta que siempre te hace: / tu historial de crédito. / Hay un préstamo donde nadie te la hace. / Al final te digo cuántos dólares de interés te ahorras.",
+   "Dos roofers necesitan dinero el mismo día. / A uno el banco le dice que no. / El otro ni pide permiso. / Al final te digo cuántos dólares le ahorró contra la tarjeta.",
+   "Si mañana te cae una emergencia grande, / ¿cuánto tardas en conseguir el dinero sin que nadie revise tu crédito? / Hay una forma. Al final te digo cuántos dólares de interés te ahorras.",
+   "¿Y si el dinero que ahorras / también te sirviera para pedir prestado sin permiso? / Se puede, pero cobra interés. / Al final te digo cuántos dólares te ahorras contra la tarjeta.",
+   "Puedes pedirle prestado a tu propio dinero, / sin pedirle permiso a un banco. / Al final te digo cuántos dólares / de interés te ahorras contra la tarjeta.",
+   "Nunca saques una tarjeta para una emergencia / sin saber que existe esto. / Es un préstamo que no pasa por el banco. / Al final te digo cuántos dólares de interés evitas."
+  ],
+  "gancho_elegido": "Puedes pedirle prestado a tu propio dinero, sin pedirle permiso a un banco. Frena el scroll porque le habla de algo que le pasa a él (necesitar dinero de golpe y que el banco le diga que no) con una sorpresa clara a la primera, y promete un número concreto al final.",
+  "titulo": "Pídele prestado a tu propio dinero",
+  "lineas": [
+   "Puedes pedirle prestado a *tu propio dinero*,",
+   "sin pedirle permiso a un *banco*.",
+   "Al final te digo cuántos dólares",
+   "de *interés* te ahorras contra la tarjeta.",
+   "Se llama el *préstamo de póliza*.",
+   "Sale de tu [IUL|a yu el], un *seguro de vida indexado*.",
+   "Tu dinero puede crecer *hasta un* [10%|diez por ciento] al año,",
+   "y si el mercado cae, tiene *piso cero*.",
+   "Si empiezas joven y aportas cada mes,",
+   "podrías llegar hasta [$500,000|medio millón]",
+   "para tu *retiro*, depende de cuándo empieces.",
+   "En Estados Unidos, [37%|treinta y siete por ciento] de adultos",
+   "no pagaría una emergencia solo con *efectivo*.",
+   "Ahora te cae una emergencia *grande*.",
+   "El banco revisa tu *crédito*",
+   "y puede decirte que *no*.",
+   "Con tu [IUL|a yu el], el *respaldo*",
+   "es el dinero que ya *juntaste*.",
+   "Normalmente no hay *revisión de crédito*.",
+   "Pero aquí viene lo que nadie te dice:",
+   "el préstamo *no es gratis*.",
+   "Cobra *interés*, y si no lo manejas bien,",
+   "baja lo que recibe tu *familia*",
+   "o puedes perder la *póliza*.",
+   "La tarjeta cobra cerca de [22%|veintidós por ciento].",
+   "En este ejemplo, son [$2,200|dos mil doscientos dólares] de *interés* al año.",
+   "Un préstamo de póliza al [6%|seis por ciento]",
+   "costaría [$600|seiscientos dólares] en el mismo año.",
+   "Ahora sí: te ahorras [$1,600|mil seiscientos dólares].",
+   "Pero la tasa depende de *tu póliza*.",
+   "Pide por escrito la *tasa*,",
+   "y qué pasa si no pagas el *interés*.",
+   "Úsalo en una *emergencia* y págalo.",
+   "Tu [IUL|a yu el] es para tu *retiro*,",
+   "no para *gastar*.",
+   "Comenta la palabra [IUL|a yu el]",
+   "y te mando el *link*.",
+   "Un *asesor certificado* ve tu caso a detalle",
+   "y busca la mejor *opción* para tu familia.",
+   "*Sígueme* para más videos de finanzas,",
+   "y compártelo con quien vive sin *colchón*."
+  ],
+  "escenas_json": "[{\"tipo\":\"lienzo\",\"desde\":[0],\"capitulo\":\"tu dinero\",\"contador\":\"sin |permiso\",\"elementos\":[{\"que\":\"persona\",\"x\":16,\"y\":92,\"tam\":32,\"cara\":\"feliz\",\"gorro\":\"casco\",\"etiqueta\":\"TÚ\",\"en\":[0,\"Puedes\"]},{\"id\":\"al\",\"que\":\"objeto\",\"objeto\":\"alcancia\",\"x\":50,\"y\":36,\"tam\":24,\"etiqueta\":\"TU DINERO\",\"en\":[0,\"dinero\"]},{\"id\":\"bn\",\"que\":\"objeto\",\"objeto\":\"banco\",\"x\":82,\"y\":36,\"tam\":26,\"etiqueta\":\"BANCO\",\"en\":[1,\"permiso\"]},{\"que\":\"tacha\",\"sobre\":\"bn\",\"en\":[1,\"banco\"]},{\"que\":\"objeto\",\"objeto\":\"tarjeta\",\"x\":55,\"y\":72,\"tam\":24,\"giro\":-8,\"en\":[3,\"tarjeta\"]}]},{\"tipo\":\"tablero\",\"desde\":[4],\"capitulo\":\"el nombre\",\"filas\":[\"PRESTAR\",\"POLIZA\"],\"en\":[4,\"préstamo\"],\"entrada\":\"destello\"},{\"tipo\":\"lienzo\",\"desde\":[5],\"capitulo\":\"tu ahorro\",\"contador\":\"crece |hasta 10%\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"persona\",\"x\":22,\"y\":92,\"tam\":30,\"cara\":\"feliz\",\"gorro\":\"casco\",\"etiqueta\":\"TÚ\"},{\"id\":\"iu\",\"que\":\"objeto\",\"objeto\":\"alcancia\",\"x\":70,\"y\":62,\"tam\":22,\"etiqueta\":\"TU IUL\",\"en\":[5,\"IUL\"]},{\"que\":\"cifra\",\"texto\":\"hasta 10%\",\"x\":50,\"y\":26,\"tam\":10,\"etiqueta\":\"al año\",\"color\":\"verde\",\"en\":[6,\"crecer\"]},{\"que\":\"sello\",\"texto\":\"PISO CERO\",\"color\":\"verde\",\"x\":70,\"y\":62,\"en\":[7,\"piso\"]}]},{\"tipo\":\"lienzo\",\"desde\":[8],\"capitulo\":\"tu retiro\",\"contador\":\"podrías llegar |hasta medio millón\",\"entrada\":\"ola\",\"elementos\":[{\"que\":\"grafica\",\"x\":50,\"y\":86,\"inicio\":1000,\"final\":500000,\"barras\":15,\"desdeTexto\":\"HOY\",\"hastaTexto\":\"TU RETIRO\",\"etiqueta\":\"tu ahorro\",\"en\":[8,\"Si\"],\"hasta\":[9,\"500,000\"]},{\"que\":\"texto\",\"texto\":\"DEPENDE DE CUÁNDO EMPIECES\",\"x\":50,\"y\":12,\"color\":\"verde\",\"tam\":4,\"en\":[10,\"depende\"]}]},{\"tipo\":\"lienzo\",\"desde\":[11],\"capitulo\":\"la emergencia\",\"contador\":\"sin |efectivo\",\"entrada\":\"corte\",\"elementos\":[{\"que\":\"persona\",\"x\":22,\"y\":94,\"tam\":30,\"cara\":\"neutro\",\"gorro\":\"gorra\",\"etiqueta\":\"TÚ\",\"cambia\":{\"en\":[13,\"emergencia\"],\"cara\":\"preocupado\"}},{\"que\":\"cifra\",\"texto\":\"37%\",\"x\":50,\"y\":26,\"tam\":11,\"etiqueta\":\"sin efectivo\",\"color\":\"gris\",\"en\":[11,\"37\"]},{\"que\":\"texto\",\"texto\":\"EMERGENCIA\",\"x\":72,\"y\":64,\"color\":\"principal\",\"en\":[13,\"emergencia\"]}]},{\"tipo\":\"lienzo\",\"desde\":[14],\"capitulo\":\"tu respaldo\",\"contador\":\"banco |dice no\",\"entrada\":\"destello\",\"elementos\":[{\"que\":\"persona\",\"x\":50,\"y\":92,\"tam\":30,\"cara\":\"preocupado\",\"gorro\":\"gorra\",\"cambia\":{\"en\":[16,\"respaldo\"],\"cara\":\"feliz\"}},{\"id\":\"bk\",\"que\":\"objeto\",\"objeto\":\"banco\",\"x\":24,\"y\":34,\"tam\":26,\"etiqueta\":\"BANCO\",\"en\":[14,\"banco\"]},{\"que\":\"sello\",\"texto\":\"NO\",\"color\":\"rojo\",\"x\":24,\"y\":34,\"en\":[15,\"no\"]},{\"que\":\"objeto\",\"objeto\":\"alcancia\",\"x\":76,\"y\":34,\"tam\":26,\"etiqueta\":\"TU DINERO\",\"en\":[16,\"respaldo\"]},{\"que\":\"check\",\"x\":76,\"y\":64,\"en\":[17,\"juntaste\"]}]},{\"tipo\":\"lienzo\",\"desde\":[18],\"capitulo\":\"sin revisión\",\"contador\":\"crédito |NO\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"recibo\",\"x\":50,\"y\":8,\"tam\":82,\"titulo\":\"Préstamo de póliza\",\"en\":[18,\"Normalmente\"],\"renglones\":[{\"texto\":\"Respaldo\",\"valor\":\"Tu ahorro\",\"en\":[18,\"Normalmente\"]},{\"texto\":\"Revisión de crédito\",\"valor\":\"NO\",\"en\":[18,\"revisión\"]}]},{\"que\":\"persona\",\"x\":50,\"y\":96,\"tam\":22,\"cara\":\"feliz\",\"gorro\":\"casco\",\"cambia\":{\"en\":[19,\"nadie\"],\"cara\":\"sorprendido\"}}]},{\"tipo\":\"lienzo\",\"desde\":[20],\"capitulo\":\"no es gratis\",\"contador\":\"préstamo |con interés\",\"entrada\":\"corte\",\"elementos\":[{\"que\":\"persona\",\"x\":22,\"y\":92,\"tam\":30,\"cara\":\"preocupado\",\"gorro\":\"gorra\",\"etiqueta\":\"TÚ\"},{\"que\":\"texto\",\"texto\":\"NO ES GRATIS\",\"x\":55,\"y\":10,\"color\":\"principal\",\"tam\":5.5,\"en\":[20,\"gratis\"]},{\"que\":\"texto\",\"texto\":\"COBRA INTERÉS\",\"x\":55,\"y\":20,\"color\":\"gris\",\"en\":[21,\"Cobra\"]},{\"que\":\"objeto\",\"objeto\":\"familia\",\"x\":74,\"y\":74,\"tam\":22,\"etiqueta\":\"TU FAMILIA\",\"en\":[22,\"familia\"]},{\"id\":\"po\",\"que\":\"objeto\",\"objeto\":\"cartera\",\"x\":74,\"y\":44,\"tam\":22,\"etiqueta\":\"TU PÓLIZA\",\"en\":[23,\"perder\"]},{\"que\":\"tacha\",\"sobre\":\"po\",\"en\":[23,\"póliza\"]}]},{\"tipo\":\"lienzo\",\"desde\":[24],\"capitulo\":\"la comparación\",\"contador\":\"interés |en un año\",\"entrada\":\"ola\",\"elementos\":[{\"que\":\"torre\",\"x\":26,\"y\":94,\"tam\":55,\"valor\":2200,\"max\":2200,\"prefijo\":\"$\",\"color\":\"gris\",\"etiqueta\":\"TARJETA 22%\",\"en\":[24,\"tarjeta\"],\"hasta\":[25,\"2,200\"]},{\"que\":\"torre\",\"x\":72,\"y\":94,\"tam\":55,\"valor\":600,\"max\":2200,\"prefijo\":\"$\",\"etiqueta\":\"PÓLIZA 6%\",\"en\":[26,\"préstamo\"],\"hasta\":[27,\"600\"]}]},{\"tipo\":\"oscura\",\"desde\":[28],\"capitulo\":\"el ahorro\",\"contador\":\"ahorras |$1,600\",\"entrada\":\"corte\",\"cifra\":{\"texto\":\"+$1,600\",\"etiqueta\":\"menos interés\",\"en\":[28,\"1,600\"]},\"cae\":{\"objeto\":\"alcancia\",\"letrero\":\"AHORRO\",\"en\":[28,\"ahorras\"]}},{\"tipo\":\"lienzo\",\"desde\":[29],\"capitulo\":\"qué hacer\",\"contador\":[{\"en\":[29],\"texto\":\"la tasa |depende\"},{\"en\":[30],\"texto\":\"pide |por escrito\"},{\"en\":[32],\"texto\":\"paso |final\"}],\"entrada\":\"destello\",\"elementos\":[{\"que\":\"lista\",\"x\":50,\"y\":8,\"en\":[29,\"Pero\"],\"items\":[{\"texto\":\"La tasa depende de tu póliza\",\"en\":[29,\"tasa\"]},{\"texto\":\"Pide por escrito la tasa\",\"en\":[30,\"escrito\"]},{\"texto\":\"Pregunta qué pasa si no pagas\",\"en\":[31,\"pasa\"]},{\"texto\":\"Úsalo en emergencias y págalo\",\"en\":[32,\"págalo\"]}]},{\"que\":\"persona\",\"x\":50,\"y\":96,\"tam\":20,\"cara\":\"neutro\",\"gorro\":\"casco\"}]},{\"tipo\":\"lienzo\",\"desde\":[33],\"capitulo\":\"tu retiro\",\"contador\":\"retiro |no gastar\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"persona\",\"x\":25,\"y\":92,\"tam\":30,\"cara\":\"feliz\",\"gorro\":\"casco\",\"etiqueta\":\"TÚ\"},{\"que\":\"objeto\",\"objeto\":\"alcancia\",\"x\":72,\"y\":48,\"tam\":30,\"etiqueta\":\"TU RETIRO\",\"en\":[33,\"retiro\"]},{\"id\":\"bi\",\"que\":\"objeto\",\"objeto\":\"billete\",\"x\":25,\"y\":36,\"tam\":22,\"en\":[34,\"gastar\"]},{\"que\":\"tacha\",\"sobre\":\"bi\",\"en\":[34,\"gastar\"]}]},{\"tipo\":\"lienzo\",\"desde\":[35],\"capitulo\":\"comenta\",\"contador\":\"comenta |IUL\",\"entrada\":\"ola\",\"elementos\":[{\"que\":\"celular\",\"modo\":\"mensaje\",\"texto\":\"Quiero el link\",\"x\":28,\"y\":62,\"en\":[35,\"Comenta\"]},{\"que\":\"globo\",\"texto\":\"IUL\",\"piensa\":false,\"cola\":1,\"x\":28,\"y\":16,\"en\":[35,\"palabra\"]},{\"que\":\"objeto\",\"objeto\":\"familia\",\"x\":74,\"y\":62,\"tam\":30,\"etiqueta\":\"TU FAMILIA\",\"en\":[38,\"familia\"]}]},{\"tipo\":\"cierre\",\"desde\":[39],\"capitulo\":\"síguenos\",\"contador\":\"finanzas |familiares\",\"entrada\":\"ola\",\"nombre\":\"Finanzas Familiares\",\"sub\":\"dinero claro para tu familia\",\"seguir\":[39,\"Sígueme\"],\"compartir\":[40,\"compártelo\"]}]",
+  "aviso": "Ejemplo: préstamo de diez mil dólares; tarjeta al 22% frente a préstamo de póliza al 6% (supuesto); IUL con crecimiento de hasta 10% al año. Contenido educativo, no es asesoría financiera."
+ },
+ "errores": [
+  "dato sin enlace de fuente: Crecimiento máximo anual del IUL en un buen año (ficha del producto). Un mal año vale 0%, no pérdida."
+ ]
+}

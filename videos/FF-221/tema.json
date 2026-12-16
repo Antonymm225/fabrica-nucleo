@@ -1,0 +1,150 @@
+{
+ "titulo": "Tu propio banco: el préstamo sobre tu IUL",
+ "angulo": "Casi todos creen que para conseguir dinero en un apuro hay que pedirle permiso a un banco, pero el dinero acumulado en tu IUL puede ser la garantía de un préstamo tuyo, sin que nadie revise tu crédito para aprobarlo.",
+ "explicacion": "Cuando surge un gasto grande, la gente tiene dos caminos: la tarjeta, que cobra en promedio 23.79%, o un banco que puede decir que no. Cerca del 27% de los consumidores hispanos no tiene crédito o su historial no se puede calificar. Con un IUL que ya acumuló dinero, puedes pedir un préstamo a la aseguradora usando ese dinero como garantía. No dependes de un banco, y tu ahorro sigue creciendo con interés compuesto. Es un préstamo de verdad: tiene interés, y si no lo pagas reduce lo que recibe tu familia y puede cancelar la póliza.",
+ "datos": [
+  {
+   "dato": "Tasa promedio de un préstamo personal a 24 meses en banco comercial (Fed de St. Louis, feb. 2026)",
+   "valor": 11.4,
+   "unidad": "%",
+   "fuente": "https://www.thepennyhoarder.com/debt/personal-loan-rates/"
+  },
+  {
+   "dato": "Tasa promedio de tarjeta de crédito",
+   "valor": 23.79,
+   "unidad": "%",
+   "fuente": "https://www.thepennyhoarder.com/debt/personal-loan-rates/"
+  },
+  {
+   "dato": "Tasa promedio de préstamo personal para crédito regular (630-689)",
+   "valor": 22.58,
+   "unidad": "%",
+   "fuente": "https://www.thepennyhoarder.com/debt/personal-loan-rates/"
+  },
+  {
+   "dato": "Hispanos sin historial de crédito (credit invisible)",
+   "valor": 15,
+   "unidad": "%",
+   "fuente": "https://files.consumerfinance.gov/f/201505_cfpb_data-point-credit-invisibles.pdf"
+  },
+  {
+   "dato": "Hispanos con historial que no se puede calificar (unscorable)",
+   "valor": 12,
+   "unidad": "%",
+   "fuente": "https://www.consumerfinance.gov/archive/newsroom/cfpb-report-finds-26-million-consumers-are-credit-invisible/"
+  },
+  {
+   "dato": "Los hispanos reportan más negativas o menos crédito del que pidieron, aunque piden a tasas parecidas a las de otros grupos (dato cualitativo)",
+   "valor": 1,
+   "unidad": "sí=1",
+   "fuente": "https://www.federalreserve.gov/publications/2026-economic-well-being-of-us-households-in-2025-credit.htm"
+  },
+  {
+   "dato": "Si dejas el trabajo con un préstamo del 401(k) abierto, tienes hasta la fecha de tu declaración de impuestos (con prórroga) para reponerlo, o se trata como retiro cobrado",
+   "valor": 1,
+   "unidad": "sí=1",
+   "fuente": "https://finance.yahoo.com/markets/currencies/articles/laid-off-58-401-k-180502296.html"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Dinero proyectado a los 50 si empieza a los 35 con $3,000 al año al inicio de cada año, 10% anual, 15 años (ejemplo de un buen año, no garantizado)",
+   "expresion": "round(3000*((1.1**15-1)/0.1)*1.1,2)",
+   "resultado": 104849.19
+  },
+  {
+   "descripcion": "Dinero proyectado a los 60 si empieza a los 35, 25 años, 10% anual",
+   "expresion": "round(3000*((1.1**25-1)/0.1)*1.1,2)",
+   "resultado": 324545.3
+  },
+  {
+   "descripcion": "Total aportado en 25 años",
+   "expresion": "3000*25",
+   "resultado": 75000
+  },
+  {
+   "descripcion": "Total aportado en 15 años (hasta los 50)",
+   "expresion": "3000*15",
+   "resultado": 45000
+  },
+  {
+   "descripcion": "Crecimiento ganado a los 60 sobre lo aportado",
+   "expresion": "round(3000*((1.1**25-1)/0.1)*1.1-3000*25,2)",
+   "resultado": 249545.3
+  },
+  {
+   "descripcion": "Pago mensual de $10,000 a 24 meses con tarjeta al 23.79%",
+   "expresion": "round(10000*(0.2379/12)/(1-(1+0.2379/12)**-24),2)",
+   "resultado": 527.66
+  },
+  {
+   "descripcion": "Intereses totales de $10,000 a 24 meses con tarjeta al 23.79%",
+   "expresion": "round(10000*(0.2379/12)/(1-(1+0.2379/12)**-24)*24-10000,2)",
+   "resultado": 2663.84
+  },
+  {
+   "descripcion": "Pago mensual de $10,000 a 24 meses con préstamo personal al 11.40%",
+   "expresion": "round(10000*(0.114/12)/(1-(1+0.114/12)**-24),2)",
+   "resultado": 467.94
+  },
+  {
+   "descripcion": "Intereses totales de $10,000 a 24 meses con préstamo personal al 11.40%",
+   "expresion": "round(10000*(0.114/12)/(1-(1+0.114/12)**-24)*24-10000,2)",
+   "resultado": 1230.56
+  },
+  {
+   "descripcion": "Diferencia de intereses entre tarjeta y préstamo personal en $10,000 a 24 meses",
+   "expresion": "round(2663.84-1230.56,2)",
+   "resultado": 1433.28
+  },
+  {
+   "descripcion": "Porcentaje de hispanos sin crédito o sin calificación (15% + 12%)",
+   "expresion": "15+12",
+   "resultado": 27
+  }
+ ],
+ "consejo": "Si ya tienes o vas a abrir un IUL, pregunta a tu agente qué porcentaje del dinero acumulado puedes pedir prestado, qué interés cobra la aseguradora y qué pasa si no pagas. Pide la respuesta por escrito. Antes de usar la tarjeta o un préstamo caro, revisa si el préstamo de tu póliza te conviene. Ese dinero es para emergencias reales, no para gastos del día a día. Si lo usas, págalo para no reducir lo que recibe tu familia.",
+ "que_no_decir": [
+  "Que es dinero gratis o sin intereses: el préstamo cobra interés",
+  "Que no tienes que pagarlo nunca: si no lo pagas, baja el beneficio de tu familia y la póliza puede cancelarse",
+  "Que se puede pedir prestado desde el primer día: el dinero acumulado se junta con los años",
+  "Que el 10% o los $324,545.30 están garantizados: son la proyección de un buen año, y un año malo vale 0%",
+  "Dar una tasa del préstamo de la póliza o un monto disponible sin ver la póliza específica",
+  "Que es mejor que el 401(k) o que reemplaza todo ahorro: no comparar como si fueran lo mismo",
+  "Decir que no hay ningún riesgo de impuestos: si la póliza se cancela con un préstamo pendiente, puede haber impuestos",
+  "Prometer que aprueban a todos: el IUL requiere calificar para el seguro, con salud y edad"
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "comenta",
+ "idea": "Puedes pedirle prestado a tu propio IUL sin pedirle permiso a un banco.",
+ "gancho_pedido": "Puedes pedirle prestado a tu propio IUL sin pedirle permiso a un banco.",
+ "ganchos_recientes": [
+  "Dos cuentas ganan lo mismo cada año, / y una te deja miles menos en el retiro. / Porque en una, el IRS cobra cada año, / aunque no saques ni un dólar.",
+  "Cada verano el calor mata trabajadores, / y en Estados Unidos lo cuentan de menos. / Al final te digo una pregunta / de cinco palabras para tu patrón.",
+  "Un seguro de vida puede pagarte vivo / por 3 puertas distintas. / Pero el pago es uno solo. / Y una de esas puertas puede cobrar impuestos.",
+  "Si tu retiro pierde 30% en un año, / necesitas ganar más de 40% solo para volver. / Una vez el Nasdaq perdió 33% en un año. / Al final te digo el número exacto",
+  "Le tienes miedo a caerte del techo, / pero en el trabajo mata más un choque. / Y ese choque puede no contar / como accidente de trabajo para tu familia.",
+  "Si sobrevives a un infarto, / tu seguro puede decir que no estás enfermo. / Al final te doy las cinco preguntas / que le pides al agente por escrito.",
+  "Tu familia necesita dinero el primer mes, / no cuando termine el papeleo. / Porque la aseguradora ni sabe que faltaste. / Al final te digo la pregunta",
+  "El seguro de vida más barato / casi nunca te paga si te enfermas. / Al final te digo las dos palabras / que tu agente no te dice."
+ ]
+}

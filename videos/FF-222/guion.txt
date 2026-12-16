@@ -1,0 +1,46 @@
+# FF-222 · Finanzas Familiares · EST-01 · El seguro que se encoge
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Renta mediana bruta mensual en EE.UU., 2015 (Census, American Community Survey) = 959 $ · https://data.census.gov/table/ACSDT1Y2015.B25064
+# Fuente: Renta mediana bruta mensual en EE.UU., 2023 (Census, American Community Survey) = 1406 $ · https://data.census.gov/table/ACSDT1Y2023.B25064
+# Fuente: Índice de precios al consumidor (CPI-U), diciembre 2014 = 234.812 índice · https://www.bls.gov/cpi/data.htm
+# Fuente: Índice de precios al consumidor (CPI-U), diciembre 2024 = 315.605 índice · https://www.bls.gov/cpi/data.htm
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Tu casero te sube la *renta* cada año,
+pero tu *seguro de vida* nunca sube.
+Y ese seguro de hace [10|diez] años
+hoy le alcanza *menos* a tu familia.
+Al final te enseño una *cuenta de dos números*
+que te dice cuánto *te falta*.
+Se llama el seguro que *se encoge*.
+Imagina un seguro que, hace [10|diez] años,
+cubría más de [6|seis] *años* de gastos.
+Es un *ejemplo*, no son tus números.
+Pero esto *nadie* te lo dice:
+la póliza no te avisa que *se encogió*.
+En [10|diez] años, los *precios* subieron
+más de [34%|treinta y cuatro por ciento].
+En Estados Unidos, la *renta* pasó de [$959|novecientos cincuenta y nueve]
+a [$1,406|mil cuatrocientos seis] al mes en [8|ocho] años.
+Hoy ese mismo seguro dura menos de [5|cinco] *años*.
+Para volver a cubrir esos años,
+hoy necesitarías unos [$400,000|cuatrocientos mil].
+Te faltan más de [$100,000|cien mil dólares].
+Tu seguro viejo *sí sirve*, pero alcanza menos.
+Ahora sí, la *cuenta*: lo que gasta tu casa
+en un mes, por los *años* que quieres cubrir.
+Compáralo con tu *póliza* cuando renueves tu renta.
+Si te falta, *no canceles* el que tienes,
+abre un seguro *permanente* por la diferencia.
+Es un [IUL|a yu el], un *seguro de vida indexado*.
+Es tuyo y crece *hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde* por esa caída.
+Tiene *piso cero*.
+Y si faltas, tu *familia* queda protegida.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien tiene un *seguro viejo*.

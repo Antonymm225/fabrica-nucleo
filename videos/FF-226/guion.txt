@@ -1,0 +1,50 @@
+# FF-226 · Finanzas Familiares · EST-01 · Más años de vida, más años enfermo
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Brecha entre años de vida y años de vida sana en EE.UU. (2019) = 12.4 años · https://www.usnews.com/news/health-news/articles/2024-12-16/study-americans-have-been-living-longer-but-sicker-lives
+# Fuente: Brecha en EE.UU. en el año 2000 = 10.9 años · https://www.usnews.com/news/health-news/articles/2024-12-16/study-americans-have-been-living-longer-but-sicker-lives
+# Fuente: Brecha promedio mundial en 2019 = 9.6 años · https://www.healio.com/news/primary-care/20241211/a-universal-challenge-increasing-lifespan-dulled-by-nearly-a-decade-of-disease-effects
+# Fuente: La brecha de EE.UU. supera el promedio mundial en = 29 % · https://www.sciencealert.com/health-gap-at-end-of-life-is-now-wider-in-us-than-any-other-country
+# Fuente: Esperanza de vida de hombres en EE.UU. en 2019 (era 74.1 en 2000) = 76.3 años · https://www.sciencealert.com/health-gap-at-end-of-life-is-now-wider-in-us-than-any-other-country
+# Fuente: Brecha de las mujeres en EE.UU. (subió de 12.2 a 13.7 años) = 13.7 años · https://www.usnews.com/news/health-news/articles/2024-12-16/study-americans-have-been-living-longer-but-sicker-lives
+# Fuente: Las mujeres de EE.UU. tienen una brecha mayor que los hombres por = 2.6 años · https://www.usnews.com/news/health-news/articles/2024-12-16/study-americans-have-been-living-longer-but-sicker-lives
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Hoy vives más años que tu papá,
+pero más de [12|doce] de ellos, *enfermo*.
+Y en Estados Unidos es la *peor*.
+Al final te digo la *pregunta*
+que le haces al agente antes de firmar.
+Se llama la brecha de *años sanos*.
+Antes la brecha era de [10.9|diez punto nueve] años.
+Hoy es de [12.4|doce punto cuatro] años.
+Creció *año y medio* mientras vivíamos más.
+Vivir más es buena noticia.
+Lo malo es cómo *llegas* a esos años.
+Tú trabajas con el *cuerpo*.
+Si el cuerpo falla, no hay *quincena*.
+Pero aquí viene lo que *nadie* te dice:
+en promedio, son casi [149|ciento cuarenta y nueve] meses
+de *renta*, biles y comida
+con el sueldo *parado*.
+Es un *promedio*, no a todos les toca igual.
+Por eso hay que *planearlo* desde hoy.
+Una salida es el [IUL|a yu el],
+un *seguro de vida indexado*.
+Es *tuyo*, con *piso cero* si cae el mercado.
+Y puede crecer *hasta un* [10%|diez por ciento] al año.
+Y lo que importa: los *beneficios en vida*.
+Si te dan una enfermedad *crónica*, *crítica* o *terminal*,
+y no puedes *trabajar*,
+puedes usar parte del beneficio *en vida*,
+sin esperar a que *mueras*.
+Pero cada póliza define *enfermedad* a su manera.
+Ahora sí, la *pregunta* para el agente:
+¿Cómo define esta póliza una *enfermedad crítica*?
+Pídele que te nombre *cuáles* enfermedades cubre.
+Comenta la palabra [IUL|a yu el]
+y te mando el *link*.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien trabaja con el *cuerpo*.

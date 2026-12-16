@@ -1,0 +1,49 @@
+# FF-227 · Finanzas Familiares · EST-01 · El retiro que la FAFSA no ve
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Máximo del valor de los activos de los padres que la FAFSA suma al Student Aid Index = 5.64 % · https://www.savingforcollege.com/article/how-to-shelter-assets-on-the-fafsa
+# Fuente: Máximo del valor de los activos del estudiante que la FAFSA suma al Student Aid Index = 20 % · https://thecollegeinvestor.com/65892/life-insurance-and-fafsa-rules/
+# Fuente: Promedio de colegiatura y cuotas en universidades privadas sin fines de lucro de 4 años, 2024-25 = 43250 $ · https://newsroom.collegeboard.org/trends-college-pricing-and-student-aid-report-published-tuition-prices-public-institutions-and
+# Fuente: Aporte anual del ejemplo (ilustrativo, $250 al mes) = 3000 $ · https://thecollegeinvestor.com/65892/life-insurance-and-fafsa-rules/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Lo que ahorras en el *banco*,
+la universidad de tu hijo *sí* lo cuenta.
+Pero hay un ahorro que la *FAFSA* ni mira.
+Al final te digo el *otro formulario*
+que algunas universidades piden *aparte*.
+Se llama *activo reportable*.
+La *FAFSA* es el formulario de *ayuda*
+para pagar la *universidad*.
+La FAFSA mira tus *ahorros* e inversiones.
+Y le suma hasta el [5.64%|cinco punto sesenta y cuatro por ciento]
+a lo que *puedes pagar*.
+Digamos que a los cincuenta años
+tienes [$104,849|ciento cuatro mil ochocientos cuarenta y nueve] *ahorrados*.
+La universidad cree que puedes pagar
+[$5,913|cinco mil novecientos trece] *más* cada año.
+Y una *privada* cobra en promedio
+[$43,250|cuarenta y tres mil doscientos cincuenta] al año.
+Pero aquí viene lo que *nadie te dice*.
+Hay un seguro con *valor acumulado*
+que la FAFSA *no reporta* como activo.
+Es el [IUL|a yu el], un *seguro de vida indexado*.
+Es tuyo, y crece *hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde* por esa caída.
+Tiene *piso cero*.
+Si empiezas a los treinta y cinco
+con [$3,000|tres mil dólares] al año,
+a los cincuenta podrías llegar a unos
+[$104,849|ciento cuatro mil ochocientos cuarenta y nueve] en tu *póliza*.
+Es ahorro para tu *retiro*, no para la universidad.
+Ahora sí, el *otro formulario*:
+se llama *CSS Profile*,
+y algunas privadas lo tratan *distinto*.
+Pregúntales cómo tratan un *seguro de vida*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien ahorra para *la universidad*.

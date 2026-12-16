@@ -1,0 +1,123 @@
+{
+ "titulo": "Más años de vida, más años enfermos",
+ "angulo": "Vivimos más años que antes, pero los años extra no son sanos: en Estados Unidos la brecha entre vivir y vivir sano es la más grande del mundo (12.4 años) y creció, así que el momento de enfermarte llega antes de lo que crees.",
+ "explicacion": "Un estudio de Mayo Clinic comparó 183 países. Entre 2000 y 2019 los estadounidenses ganaron años de vida, pero no ganaron los mismos años de salud. Hoy el promedio vive unos 12.4 años con enfermedad o discapacidad, la brecha más grande del mundo y 29% mayor que el promedio global. Esa brecha era de 10.9 años en 2000, o sea que creció año y medio. Para ti, que trabajas con el cuerpo, esos años enfermos pueden llegar con la casa gastando igual y sin que entre sueldo.",
+ "datos": [
+  {
+   "dato": "Brecha entre años de vida y años de vida sana en EE.UU. (2019)",
+   "valor": 12.4,
+   "unidad": "años",
+   "fuente": "https://www.usnews.com/news/health-news/articles/2024-12-16/study-americans-have-been-living-longer-but-sicker-lives"
+  },
+  {
+   "dato": "Brecha en EE.UU. en el año 2000",
+   "valor": 10.9,
+   "unidad": "años",
+   "fuente": "https://www.usnews.com/news/health-news/articles/2024-12-16/study-americans-have-been-living-longer-but-sicker-lives"
+  },
+  {
+   "dato": "Brecha promedio mundial en 2019",
+   "valor": 9.6,
+   "unidad": "años",
+   "fuente": "https://www.healio.com/news/primary-care/20241211/a-universal-challenge-increasing-lifespan-dulled-by-nearly-a-decade-of-disease-effects"
+  },
+  {
+   "dato": "La brecha de EE.UU. supera el promedio mundial en",
+   "valor": 29,
+   "unidad": "%",
+   "fuente": "https://www.sciencealert.com/health-gap-at-end-of-life-is-now-wider-in-us-than-any-other-country"
+  },
+  {
+   "dato": "Esperanza de vida de hombres en EE.UU. en 2019 (era 74.1 en 2000)",
+   "valor": 76.3,
+   "unidad": "años",
+   "fuente": "https://www.sciencealert.com/health-gap-at-end-of-life-is-now-wider-in-us-than-any-other-country"
+  },
+  {
+   "dato": "Brecha de las mujeres en EE.UU. (subió de 12.2 a 13.7 años)",
+   "valor": 13.7,
+   "unidad": "años",
+   "fuente": "https://www.usnews.com/news/health-news/articles/2024-12-16/study-americans-have-been-living-longer-but-sicker-lives"
+  },
+  {
+   "dato": "Las mujeres de EE.UU. tienen una brecha mayor que los hombres por",
+   "valor": 2.6,
+   "unidad": "años",
+   "fuente": "https://www.usnews.com/news/health-news/articles/2024-12-16/study-americans-have-been-living-longer-but-sicker-lives"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Cuánto creció la brecha en EE.UU. de 2000 a 2019 (años)",
+   "expresion": "round(12.4-10.9,2)",
+   "resultado": 1.5
+  },
+  {
+   "descripcion": "Lo mismo en meses",
+   "expresion": "round((12.4-10.9)*12,2)",
+   "resultado": 18.0
+  },
+  {
+   "descripcion": "Crecimiento porcentual de la brecha de EE.UU. desde 2000",
+   "expresion": "round((12.4-10.9)/10.9*100,2)",
+   "resultado": 13.76
+  },
+  {
+   "descripcion": "Años enfermos promedio expresados en meses",
+   "expresion": "round(12.4*12,2)",
+   "resultado": 148.8
+  },
+  {
+   "descripcion": "Brecha estimada de los hombres en EE.UU. (13.7 menos 2.6)",
+   "expresion": "round(13.7-2.6,2)",
+   "resultado": 11.1
+  },
+  {
+   "descripcion": "Edad hasta la que un hombre promedio vive sano (76.3 menos 11.1; cifra derivada)",
+   "expresion": "round(76.3-11.1,2)",
+   "resultado": 65.2
+  },
+  {
+   "descripcion": "Cuántos años más que el promedio mundial (12.4 menos 9.6)",
+   "expresion": "round(12.4-9.6,2)",
+   "resultado": 2.8
+  }
+ ],
+ "consejo": "Cuenta con que habrá años de salud más débil y planéalos desde ahora. Pregunta por un seguro de vida con beneficios en vida: si te diagnostican una enfermedad crónica, crítica o terminal y no puedes trabajar, puedes usar parte del beneficio mientras estás vivo, sin esperar a morir. Pídele a un agente que te explique qué enfermedades cubre la póliza y cómo las define.",
+ "que_no_decir": [
+  "No digas que todos se van a enfermar a cierta edad: 12.4 años es un promedio.",
+  "No presentes los 65.2 años como dato oficial. Es un cálculo aproximado para hombres.",
+  "No digas que 'vivir más es malo'. Vivir más es buena noticia; lo que cambia es cómo llegamos a esos años.",
+  "No prometas que el IUL cura, evita o cubre cualquier enfermedad.",
+  "No digas que el beneficio en vida paga todo ni que se puede usar sin condiciones: depende de la póliza y de cómo defina la enfermedad.",
+  "No uses cifras de ahorro, retiro, rendimiento del IUL ni costo de empezar tarde.",
+  "No digas que el estudio es de 2024 en cuanto a datos: los datos llegan hasta 2019 y la publicación es de diciembre de 2024."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "comenta",
+ "idea": "Vivimos más años que antes, pero más años enfermos.",
+ "gancho_pedido": "Vivimos más años que antes, pero más años enfermos.",
+ "ganchos_recientes": [
+  "Si sobrevives a un infarto, / tu seguro puede decir que no estás enfermo. / Al final te doy las cinco preguntas / que le pides al agente por escrito.",
+  "Tu familia necesita dinero el primer mes, / no cuando termine el papeleo. / Porque la aseguradora ni sabe que faltaste. / Al final te digo la pregunta",
+  "El seguro de vida más barato / casi nunca te paga si te enfermas. / Al final te digo las dos palabras / que tu agente no te dice.",
+  "Puedes pedirle prestado a tu propio dinero, / sin pedirle permiso a un banco. / Y sin que nadie revise tu crédito. / Al final te digo las tres preguntas",
+  "Tu casero te sube la renta cada año, / pero tu seguro de vida nunca sube. / Y ese seguro de hace 10 años / hoy le alcanza menos a tu familia.",
+  "Tu seguro de vida del trabajo / solo paga el día que mueres. / Si te enfermas, no te da nada. / Al final te digo las tres preguntas",
+  "Puedes deber miles de dólares / y tu reporte de crédito sale limpio. / Suena perfecto, pero tiene una trampa. / Al final te digo el papel exacto",
+  "Un seguro de $100,000 suena a fortuna. / Pero a tu familia le dura año y medio. / Al final te digo la cuenta de dos números / que dice cuánto seguro necesitas de verdad."
+ ]
+}

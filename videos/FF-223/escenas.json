@@ -1,0 +1,727 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: seis meses enfermo sin cobrar, con gastos fijos de renta, troca y comida, y un seguro del trabajo que solo paga por muerte. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 1,
+  "fondo": "cuadricula",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu seguro",
+   "contador": "paga en vida |$0",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 92,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       2,
+       "enfermas"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 34,
+     "tam": 28,
+     "etiqueta": "SEGURO TRABAJO",
+     "en": [
+      0,
+      "seguro"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "$0",
+     "x": 72,
+     "y": 72,
+     "tam": 10,
+     "color": "gris",
+     "en": [
+      2,
+      "nada"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "el papel",
+   "contador": "preguntas |3",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 95,
+     "tam": 22,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 6,
+     "tam": 82,
+     "titulo": "Seguro del trabajo",
+     "en": [
+      3,
+      "preguntas"
+     ],
+     "renglones": [
+      {
+       "texto": "Pregunta uno",
+       "valor": "?",
+       "en": [
+        3,
+        "preguntas"
+       ]
+      },
+      {
+       "texto": "Pregunta dos",
+       "valor": "?",
+       "en": [
+        4,
+        "Recursos"
+       ]
+      },
+      {
+       "texto": "Pregunta tres",
+       "valor": "?",
+       "en": [
+        4,
+        "Humanos"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "check",
+     "x": 76,
+     "y": 86,
+     "en": [
+      5,
+      "cubierto"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    6
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "SOLO",
+    "MUERTE"
+   ],
+   "en": [
+    6,
+    "muerte"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "el patrón",
+   "contador": "si mueres |cobran",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "pat",
+     "que": "persona",
+     "x": 16,
+     "y": 93,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "TU PATRÓN"
+    },
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 56,
+     "y": 40,
+     "tam": 30,
+     "en": [
+      8,
+      "familia"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "pat",
+     "a": "fam",
+     "en": [
+      8,
+      "cobra"
+     ],
+     "hasta": [
+      9,
+      "Pero"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 86,
+     "y": 93,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "ropa": 1,
+     "etiqueta": "TÚ",
+     "en": [
+      9,
+      "diagnóstico"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "en vida",
+   "contador": "adelanto |casi nada",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 78,
+     "y": 94,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 24,
+     "y": 34,
+     "tam": 24,
+     "etiqueta": "ADELANTO",
+     "en": [
+      10,
+      "adelanta"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "SOLO TERMINAL",
+     "color": "rojo",
+     "x": 24,
+     "y": 34,
+     "en": [
+      11,
+      "terminal"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "Crónicas y críticas: no",
+     "color": "tinta",
+     "x": 68,
+     "y": 48,
+     "tam": 4,
+     "en": [
+      12,
+      "crónicas"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    14
+   ],
+   "capitulo": "empresas chicas",
+   "contador": "sin seguro |58%",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "tienda",
+     "x": 24,
+     "y": 34,
+     "tam": 28,
+     "etiqueta": "EMPRESA CHICA"
+    },
+    {
+     "que": "sello",
+     "texto": "SIN SEGURO",
+     "color": "rojo",
+     "x": 24,
+     "y": 38,
+     "en": [
+      15,
+      "ofrece"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "58%",
+     "x": 74,
+     "y": 72,
+     "tam": 10,
+     "color": "gris",
+     "en": [
+      15,
+      "58%"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    16
+   ],
+   "capitulo": "seis meses",
+   "contador": "enfermo |6 meses",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 95,
+     "tam": 22,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 6,
+     "tam": 82,
+     "titulo": "Enfermo sin cobrar",
+     "en": [
+      16,
+      "Digamos"
+     ],
+     "renglones": [
+      {
+       "texto": "Meses enfermo",
+       "valor": "6",
+       "en": [
+        16,
+        "meses"
+       ]
+      },
+      {
+       "texto": "Tu sueldo",
+       "valor": "$0",
+       "en": [
+        17,
+        "cobras"
+       ]
+      }
+     ],
+     "total": {
+      "texto": "Sin cobrar",
+      "valor": "$21,000",
+      "en": [
+       19,
+       "21,000"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    20
+   ],
+   "capitulo": "lo que te paga",
+   "contador": "seguro en vida |$0",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "$0",
+    "etiqueta": "te paga en vida",
+    "en": [
+     20,
+     "seguro"
+    ]
+   },
+   "cae": {
+    "objeto": "cartera",
+    "letrero": "VACÍA",
+    "en": [
+     20,
+     "paga"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "tres preguntas",
+   "contador": [
+    {
+     "en": [
+      21
+     ],
+     "texto": "preguntas |3"
+    },
+    {
+     "en": [
+      22
+     ],
+     "texto": "pregunta |1 de 3"
+    },
+    {
+     "en": [
+      23
+     ],
+     "texto": "pregunta |2 de 3"
+    },
+    {
+     "en": [
+      24
+     ],
+     "texto": "pregunta |3 de 3"
+    }
+   ],
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      21
+     ],
+     "items": [
+      {
+       "texto": "¿Adelanta dinero en vida?",
+       "en": [
+        22,
+        "adelanta"
+       ]
+      },
+      {
+       "texto": "¿Por cuáles enfermedades?",
+       "en": [
+        23,
+        "cuáles"
+       ]
+      },
+      {
+       "texto": "¿Se queda si cambias de trabajo?",
+       "en": [
+        24,
+        "cambias"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 4,
+     "etiqueta": "TÚ",
+     "en": [
+      21,
+      "tres"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    25
+   ],
+   "capitulo": "otra salida",
+   "contador": "opción |IUL",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 93,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       26,
+       "salida"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "¿Solo paga si muero?",
+     "piensa": true,
+     "cola": -1,
+     "x": 28,
+     "y": 18,
+     "en": [
+      25
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "color": "principal",
+     "x": 76,
+     "y": 58,
+     "tam": 9,
+     "en": [
+      26,
+      "IUL"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "seguro indexado",
+     "color": "tinta",
+     "x": 72,
+     "y": 76,
+     "tam": 4.5,
+     "en": [
+      27,
+      "indexado"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    28
+   ],
+   "capitulo": "beneficio en vida",
+   "contador": "beneficio |en vida",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 22,
+     "y": 93,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       31,
+       "usar"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 24,
+     "tam": 24,
+     "etiqueta": "TU IUL",
+     "en": [
+      28,
+      "tuyo"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 72,
+     "y": 66,
+     "tam": 26,
+     "en": [
+      29,
+      "diagnostican"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "c",
+     "a": "yo",
+     "en": [
+      31,
+      "usar"
+     ],
+     "hasta": [
+      31,
+      "vida"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "piso cero",
+   "contador": "crece |hasta 10%",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 100,
+     "final": 110,
+     "barras": 6,
+     "desdeTexto": "HOY",
+     "hastaTexto": "UN BUEN AÑO",
+     "etiqueta": "hasta +10%",
+     "x": 50,
+     "y": 86,
+     "en": [
+      32,
+      "dinero"
+     ],
+     "hasta": [
+      32,
+      "año"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "Piso cero: no pierde",
+     "color": "verde",
+     "x": 50,
+     "y": 10,
+     "tam": 5,
+     "en": [
+      33,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    35
+   ],
+   "capitulo": "qué hacer",
+   "contador": "link |biografía",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Tu link para aplicar",
+     "x": 22,
+     "y": 40,
+     "en": [
+      35
+     ]
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "color": "principal",
+     "x": 58,
+     "y": 28,
+     "tam": 7,
+     "en": [
+      36,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      36,
+      "link"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 52,
+     "y": 94,
+     "tam": 28,
+     "cara": "feliz",
+     "gorro": "pelo",
+     "ropa": 5,
+     "etiqueta": "ASESOR",
+     "en": [
+      37,
+      "asesor"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 82,
+     "y": 50,
+     "tam": 26,
+     "en": [
+      38,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    39
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    39,
+    "Sígueme"
+   ],
+   "compartir": [
+    40,
+    "compártelo"
+   ]
+  }
+ ]
+}

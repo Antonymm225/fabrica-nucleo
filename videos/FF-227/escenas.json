@@ -1,0 +1,687 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: empezar a los 35 con $3,000 al año y crecimiento de hasta 10% al año, hasta los 50. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 5,
+  "fondo": "rayas",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu ahorro",
+   "contador": "ahorras |en el banco",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 93,
+     "tam": 36,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       2,
+       "mira"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "banco",
+     "x": 72,
+     "y": 22,
+     "tam": 28,
+     "en": [
+      0,
+      "banco"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "escuela",
+     "x": 72,
+     "y": 60,
+     "tam": 28,
+     "en": [
+      1,
+      "universidad"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "SÍ LO CUENTA",
+     "color": "rojo",
+     "x": 72,
+     "y": 60,
+     "en": [
+      1,
+      "cuenta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "el secreto",
+   "contador": "falta |un formulario",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 6,
+     "tam": 80,
+     "titulo": "Otro formulario",
+     "en": [
+      3
+     ],
+     "renglones": [
+      {
+       "texto": "Se llama",
+       "valor": "???",
+       "en": [
+        3,
+        "formulario"
+       ]
+      },
+      {
+       "texto": "Lo piden",
+       "valor": "algunas",
+       "en": [
+        4,
+        "algunas"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 0,
+      "en": [
+       4,
+       "aparte"
+      ],
+      "texto": "¿CUÁL?"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 26,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "en": [
+      3,
+      "digo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "el nombre",
+   "filas": [
+    "ACTIVO",
+    "REPORTA"
+   ],
+   "en": [
+    5,
+    "reportable"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "la fafsa",
+   "contador": "formulario |de ayuda",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "FAFSA",
+     "color": "principal",
+     "x": 50,
+     "y": 16,
+     "tam": 9,
+     "en": [
+      6,
+      "FAFSA"
+     ]
+    },
+    {
+     "id": "es",
+     "que": "objeto",
+     "objeto": "escuela",
+     "x": 27,
+     "y": 58,
+     "tam": 32,
+     "en": [
+      6,
+      "formulario"
+     ]
+    },
+    {
+     "id": "bi",
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 73,
+     "y": 58,
+     "tam": 26,
+     "en": [
+      7,
+      "pagar"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "bi",
+     "a": "es",
+     "en": [
+      7,
+      "universidad"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    8
+   ],
+   "capitulo": "lo que suma",
+   "contador": "suma |hasta 5.64%",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 27,
+     "y": 26,
+     "tam": 28,
+     "etiqueta": "TUS AHORROS",
+     "en": [
+      8,
+      "FAFSA"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "moneda",
+     "x": 73,
+     "y": 26,
+     "tam": 22,
+     "etiqueta": "INVERSIONES",
+     "en": [
+      8,
+      "inversiones"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "5.64%",
+     "etiqueta": "de tus ahorros",
+     "color": "principal",
+     "x": 50,
+     "y": 66,
+     "tam": 13,
+     "en": [
+      9,
+      "5.64"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    11
+   ],
+   "capitulo": "tu ahorro",
+   "contador": "ahorros |$104,849",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 18,
+     "y": 94,
+     "tam": 32,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       14,
+       "5,913"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "torre",
+     "x": 50,
+     "y": 95,
+     "tam": 48,
+     "valor": 104849,
+     "max": 104849,
+     "prefijo": "$",
+     "etiqueta": "AHORRADO",
+     "en": [
+      12,
+      "104,849"
+     ],
+     "hasta": [
+      12,
+      "ahorrados"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "escuela",
+     "x": 83,
+     "y": 72,
+     "tam": 22,
+     "en": [
+      13,
+      "universidad"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "+$5,913",
+     "etiqueta": "más cada año",
+     "color": "principal",
+     "x": 50,
+     "y": 22,
+     "tam": 10,
+     "en": [
+      14,
+      "5,913"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "la privada",
+   "contador": "colegiatura |$43,250",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "escuela",
+     "x": 50,
+     "y": 24,
+     "tam": 34,
+     "en": [
+      15,
+      "privada"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "$43,250",
+     "etiqueta": "al año",
+     "color": "tinta",
+     "x": 50,
+     "y": 58,
+     "tam": 12,
+     "en": [
+      16,
+      "43,250"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "Hay otro tipo de ahorro",
+     "color": "principal",
+     "x": 50,
+     "y": 86,
+     "tam": 5,
+     "en": [
+      17,
+      "nadie"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    18
+   ],
+   "capitulo": "el valor",
+   "contador": "FAFSA |no lo reporta",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 6,
+     "tam": 80,
+     "titulo": "Seguro de vida",
+     "en": [
+      18
+     ],
+     "renglones": [
+      {
+       "texto": "Valor acumulado",
+       "valor": "sube",
+       "en": [
+        18,
+        "acumulado"
+       ]
+      },
+      {
+       "texto": "¿La FAFSA lo cuenta?",
+       "valor": "NO",
+       "en": [
+        19,
+        "reporta"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 95,
+     "tam": 26,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "en": [
+      18,
+      "seguro"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 72,
+     "y": 80,
+     "en": [
+      19,
+      "activo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "el iul",
+   "contador": "crece |hasta 10%",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 3000,
+     "final": 104849,
+     "barras": 10,
+     "tam": 55,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "IUL",
+     "x": 50,
+     "y": 92,
+     "en": [
+      20,
+      "IUL"
+     ],
+     "hasta": [
+      23,
+      "cero"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "hasta 10%",
+     "color": "verde",
+     "x": 50,
+     "y": 14,
+     "tam": 8,
+     "en": [
+      21,
+      "10%"
+     ],
+     "sale": [
+      22,
+      "mercado"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "color": "verde",
+     "x": 50,
+     "y": 14,
+     "tam": 5,
+     "en": [
+      23,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    24
+   ],
+   "capitulo": "tu ejemplo",
+   "contador": "aportas |$3,000 al año",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 94,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "etiqueta": "EMPIEZAS"
+    },
+    {
+     "que": "cifra",
+     "texto": "$3,000",
+     "etiqueta": "al año",
+     "color": "principal",
+     "x": 62,
+     "y": 30,
+     "tam": 11,
+     "en": [
+      25,
+      "3,000"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 76,
+     "tam": 22,
+     "etiqueta": "MÁS ADELANTE",
+     "en": [
+      26,
+      "cincuenta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    27
+   ],
+   "capitulo": "tu retiro",
+   "contador": "tu retiro |$104,849",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "+$104,849",
+    "etiqueta": "para tu retiro",
+    "en": [
+     27,
+     "104,849"
+    ]
+   },
+   "cae": {
+    "objeto": "alcancia",
+    "letrero": "RETIRO",
+    "en": [
+     28,
+     "retiro"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    29
+   ],
+   "capitulo": "el formulario",
+   "contador": "otro |formulario",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      29,
+      "Ahora"
+     ],
+     "items": [
+      {
+       "texto": "Se llama CSS Profile",
+       "en": [
+        30,
+        "CSS"
+       ]
+      },
+      {
+       "texto": "Algunas privadas lo tratan distinto",
+       "en": [
+        31,
+        "distinto"
+       ]
+      },
+      {
+       "texto": "Pregunta cómo tratan un seguro de vida",
+       "en": [
+        32,
+        "Pregúntales"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "en": [
+      32,
+      "cómo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    33
+   ],
+   "capitulo": "da el paso",
+   "contador": "link |en biografía",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "c",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aplica aquí",
+     "x": 27,
+     "y": 38,
+     "en": [
+      33,
+      "aplicar"
+     ]
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "EL LINK",
+     "color": "principal",
+     "x": 27,
+     "y": 80,
+     "tam": 5,
+     "en": [
+      34,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "c",
+     "a": "lk",
+     "en": [
+      34,
+      "biografía"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 55,
+     "tam": 36,
+     "en": [
+      36,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    37
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    37,
+    "Sígueme"
+   ],
+   "compartir": [
+    38,
+    "compártelo"
+   ]
+  }
+ ]
+}

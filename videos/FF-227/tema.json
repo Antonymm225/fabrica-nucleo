@@ -1,0 +1,106 @@
+{
+ "titulo": "El retiro que la FAFSA no ve",
+ "angulo": "El dinero que ahorras para tu retiro en ahorros o inversiones sube lo que la universidad cree que puedes pagar, pero el valor acumulado de un seguro de vida no aparece en la FAFSA.",
+ "explicacion": "Muchos papás creen que todo lo ahorrado le resta ayuda a su hijo para la universidad. En la FAFSA, el valor en efectivo de un seguro de vida no se reporta como activo, igual que las cuentas de retiro y la casa donde vives. El dinero en cuentas de ahorro o inversión sí se reporta, y los activos de los padres se evalúan hasta 5.64%. Si empiezas a los 35 con $3,000 al año al 10% (el máximo, no una promesa), a los 50 podrías tener unos $104,849 en la póliza que la FAFSA no cuenta. Ojo: el CSS Profile de algunas universidades privadas puede tratarlo distinto, y hay que preguntar.",
+ "datos": [
+  {
+   "dato": "Máximo del valor de los activos de los padres que la FAFSA suma al Student Aid Index",
+   "valor": 5.64,
+   "unidad": "%",
+   "fuente": "https://www.savingforcollege.com/article/how-to-shelter-assets-on-the-fafsa"
+  },
+  {
+   "dato": "Máximo del valor de los activos del estudiante que la FAFSA suma al Student Aid Index",
+   "valor": 20,
+   "unidad": "%",
+   "fuente": "https://thecollegeinvestor.com/65892/life-insurance-and-fafsa-rules/"
+  },
+  {
+   "dato": "Promedio de colegiatura y cuotas en universidades privadas sin fines de lucro de 4 años, 2024-25",
+   "valor": 43250,
+   "unidad": "$",
+   "fuente": "https://newsroom.collegeboard.org/trends-college-pricing-and-student-aid-report-published-tuition-prices-public-institutions-and"
+  },
+  {
+   "dato": "Aporte anual del ejemplo (ilustrativo, $250 al mes)",
+   "valor": 3000,
+   "unidad": "$",
+   "fuente": "https://thecollegeinvestor.com/65892/life-insurance-and-fafsa-rules/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Valor a los 50 años (15 años de aportes de $3,000 al inicio de cada año, 10% anual, empezando a los 35)",
+   "expresion": "round(3000*((1.1**15-1)/0.1)*1.1,2)",
+   "resultado": 104849.19
+  },
+  {
+   "descripcion": "Lo que la FAFSA sumaría al Student Aid Index por año si esos $104,849.19 estuvieran en ahorros o inversiones de los padres (5.64%)",
+   "expresion": "round(104849.19*0.0564,2)",
+   "resultado": 5913.49
+  },
+  {
+   "descripcion": "Lo que sumaría si ese mismo dinero estuviera a nombre del estudiante (20%)",
+   "expresion": "round(104849.19*0.2,2)",
+   "resultado": 20969.84
+  },
+  {
+   "descripcion": "Valor a los 60 años (25 años de aportes de $3,000 al inicio de cada año, 10% anual, empezando a los 35)",
+   "expresion": "round(3000*((1.1**25-1)/0.1)*1.1,2)",
+   "resultado": 324545.3
+  },
+  {
+   "descripcion": "Total aportado en 25 años",
+   "expresion": "3000*25",
+   "resultado": 75000
+  },
+  {
+   "descripcion": "Crecimiento sobre lo aportado a los 60",
+   "expresion": "round(324545.3-75000,2)",
+   "resultado": 249545.3
+  }
+ ],
+ "consejo": "Antes de mover dinero, haz dos cosas. Revisa si las universidades a las que aplicará tu hijo piden solo la FAFSA o también el CSS Profile, y pregúntales cómo tratan el valor en efectivo de un seguro de vida. Luego habla con un agente con licencia para ver costos reales, cuánto valor tendrá en los primeros años y cómo sacar dinero sin problemas. Planea el IUL como retiro, no como cuenta para la universidad.",
+ "que_no_decir": [
+  "No digas que el IUL te garantiza más ayuda financiera.",
+  "No digas que el IUL es para esconder dinero de la universidad.",
+  "No prometas 10% al año: es el máximo de un buen año, y el piso cero protege de pérdidas por el mercado, pero no quita los costos de la póliza.",
+  "No digas que ninguna universidad lo cuenta: el CSS Profile y las universidades privadas pueden tratarlo distinto.",
+  "No digas que sacar dinero de la póliza nunca tiene consecuencias ni impuestos: depende de cómo se retire.",
+  "No digas que el dinero del pago de una póliza ya cobrada sigue sin contar: si lo depositas en el banco, se vuelve activo reportable.",
+  "No digas que esto es asesoría fiscal o de ayuda financiera personalizada."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "El valor acumulado de un seguro de vida no cuenta para la ayuda financiera de la universidad.",
+ "gancho_pedido": "El valor acumulado de un seguro de vida no cuenta para la ayuda financiera de la universidad.",
+ "ganchos_recientes": [
+  "Tu familia necesita dinero el primer mes, / no cuando termine el papeleo. / Porque la aseguradora ni sabe que faltaste. / Al final te digo la pregunta",
+  "El seguro de vida más barato / casi nunca te paga si te enfermas. / Al final te digo las dos palabras / que tu agente no te dice.",
+  "Puedes pedirle prestado a tu propio dinero, / sin pedirle permiso a un banco. / Y sin que nadie revise tu crédito. / Al final te digo las tres preguntas",
+  "Tu casero te sube la renta cada año, / pero tu seguro de vida nunca sube. / Y ese seguro de hace 10 años / hoy le alcanza menos a tu familia.",
+  "Tu seguro de vida del trabajo / solo paga el día que mueres. / Si te enfermas, no te da nada. / Al final te digo las tres preguntas",
+  "Puedes deber miles de dólares / y tu reporte de crédito sale limpio. / Suena perfecto, pero tiene una trampa. / Al final te digo el papel exacto",
+  "Un seguro de $100,000 suena a fortuna. / Pero a tu familia le dura año y medio. / Al final te digo la cuenta de dos números / que dice cuánto seguro necesitas de verdad.",
+  "Hoy vives más años que tu papá, / pero más de 12 de ellos, enfermo. / Y en Estados Unidos es la peor. / Al final te digo la pregunta"
+ ]
+}

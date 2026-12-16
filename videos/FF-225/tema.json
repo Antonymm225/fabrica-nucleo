@@ -1,0 +1,108 @@
+{
+ "titulo": "Cien mil dólares, año y medio",
+ "angulo": "Un seguro de $100,000 suena enorme, pero al gasto típico de un hogar hispano le alcanza para solo 18 meses, mucho menos que los tres años que se imagina la gente.",
+ "explicacion": "Un hogar hispano típico gasta $66,630 al año, unos $5,552.50 al mes. Un seguro de $100,000 parece una fortuna, pero entre renta, comida, troca y luz se acaba en unos 18 meses. Para cubrir tres años de ese gasto hacen falta casi $200,000, el doble. Para dar diez años a tu familia hacen falta unos $666,300. La cifra de la póliza no dice cuánto le dura a tu familia. Lo que importa es cuántos meses de vida compra.",
+ "datos": [
+  {
+   "dato": "Gasto anual promedio de un hogar hispano o latino en EE. UU. (2023)",
+   "valor": 66630,
+   "unidad": "$",
+   "fuente": "https://www.bls.gov/opub/reports/consumer-expenditures/2023/"
+  },
+  {
+   "dato": "Gasto anual promedio de todos los hogares de EE. UU. (2023)",
+   "valor": 77280,
+   "unidad": "$",
+   "fuente": "https://www.bls.gov/opub/reports/consumer-expenditures/2023/"
+  },
+  {
+   "dato": "Gasto anual promedio de un hogar de cuatro personas, todos los hogares (BLS, año por confirmar)",
+   "valor": 91955,
+   "unidad": "$",
+   "fuente": "https://www.bls.gov/opub/reports/consumer-expenditures/2023/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Gasto mensual del hogar hispano típico",
+   "expresion": "round(66630/12,2)",
+   "resultado": 5552.5
+  },
+  {
+   "descripcion": "Meses que dura un seguro de $100,000 con ese gasto",
+   "expresion": "round(100000/(66630/12),2)",
+   "resultado": 18.01
+  },
+  {
+   "descripcion": "Años que dura un seguro de $100,000",
+   "expresion": "round(100000/66630,2)",
+   "resultado": 1.5
+  },
+  {
+   "descripcion": "Gasto mensual de un hogar de cuatro personas",
+   "expresion": "round(91955/12,2)",
+   "resultado": 7662.92
+  },
+  {
+   "descripcion": "Meses que dura $100,000 en un hogar de cuatro personas",
+   "expresion": "round(100000/(91955/12),2)",
+   "resultado": 13.05
+  },
+  {
+   "descripcion": "Gasto de tres años del hogar hispano típico",
+   "expresion": "round(66630*3,2)",
+   "resultado": 199890
+  },
+  {
+   "descripcion": "Lo que faltaría para cubrir tres años con $100,000",
+   "expresion": "round(66630*3-100000,2)",
+   "resultado": 99890
+  },
+  {
+   "descripcion": "Gasto de diez años del hogar hispano típico",
+   "expresion": "round(66630*10,2)",
+   "resultado": 666300
+  },
+  {
+   "descripcion": "Lo que faltaría para cubrir diez años con $100,000",
+   "expresion": "round(66630*10-100000,2)",
+   "resultado": 566300
+  }
+ ],
+ "consejo": "Haz la cuenta al revés. Toma lo que gasta tu casa al mes y multiplícalo por los años que tu familia necesita, por ejemplo hasta que tu hijo más chico termine la escuela. Ese total es el seguro que necesitas, no un número que suene bonito. Cotiza un seguro de vida indexado (IUL) por esa cantidad, con beneficiario nombrado, para que el dinero llegue directo a tu familia.",
+ "que_no_decir": [
+  "No prometas que $100,000 duran exactamente 18 meses para todas las familias. Es un promedio y cada hogar es distinto.",
+  "No digas que el seguro de $100,000 es malo. Es poco para una familia con hijos chicos, pero es mejor que nada.",
+  "No prometas que el IUL crece 10% cada año. El 10% es el máximo de un año bueno, y un año malo vale 0%.",
+  "No des el precio exacto de la póliza sin cotización. Depende de tu edad, tu salud y el monto.",
+  "No hables de ahorro ni de retiro. Este video es solo sobre proteger a la familia si tú faltas.",
+  "No repitas el gasto de $6,440 al mes, el funeral de $8,300 ni las deudas de la casa y la troca. Ya salieron en otros videos."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "Un seguro de cien mil dólares suena a mucho. Dura menos de tres años de gastos.",
+ "gancho_pedido": "Un seguro de cien mil dólares suena a mucho. Dura menos de tres años de gastos.",
+ "ganchos_recientes": [
+  "Le tienes miedo a caerte del techo, / pero en el trabajo mata más un choque. / Y ese choque puede no contar / como accidente de trabajo para tu familia.",
+  "Si sobrevives a un infarto, / tu seguro puede decir que no estás enfermo. / Al final te doy las cinco preguntas / que le pides al agente por escrito.",
+  "Tu familia necesita dinero el primer mes, / no cuando termine el papeleo. / Porque la aseguradora ni sabe que faltaste. / Al final te digo la pregunta",
+  "El seguro de vida más barato / casi nunca te paga si te enfermas. / Al final te digo las dos palabras / que tu agente no te dice.",
+  "Puedes pedirle prestado a tu propio dinero, / sin pedirle permiso a un banco. / Y sin que nadie revise tu crédito. / Al final te digo las tres preguntas",
+  "Tu casero te sube la renta cada año, / pero tu seguro de vida nunca sube. / Y ese seguro de hace 10 años / hoy le alcanza menos a tu familia.",
+  "Tu seguro de vida del trabajo / solo paga el día que mueres. / Si te enfermas, no te da nada. / Al final te digo las tres preguntas",
+  "Puedes deber miles de dólares / y tu reporte de crédito sale limpio. / Suena perfecto, pero tiene una trampa. / Al final te digo el papel exacto"
+ ]
+}

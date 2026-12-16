@@ -1,0 +1,53 @@
+# FF-224 · Finanzas Familiares · EST-01 · El préstamo que el buró no ve
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Un préstamo de póliza de seguro de vida no aparece en el reporte de crédito. No hay deuda reportada a los burós ni revisión de crédito para darlo (MoneyGeek, guía 2026) = 0 revisiones de crédito · https://www.moneygeek.com/insurance/life/how-to-borrow-from-life-insurance/
+# Fuente: Porcentaje de consumidores hispanos que son «credit invisible» (sin historial en los burós), según el CFPB = 15 % · https://www.consumerfinance.gov/archive/newsroom/cfpb-report-finds-26-million-consumers-are-credit-invisible/
+# Fuente: Porcentaje adicional de consumidores hispanos con registro «no calificable» (sin puntaje) = 12 % · https://www.consumerfinance.gov/archive/newsroom/cfpb-report-finds-26-million-consumers-are-credit-invisible/
+# Fuente: Si la póliza se cancela o se deja vencer con un préstamo, el monto prestado se vuelve gravable en la medida en que el valor en efectivo exceda lo que aportaste (Tax Facts) = 1 riesgo (sí aplica) · https://www.thinkadvisor.com/tax-facts/2024/03/13/29-are-life-insurance-policy-loans-taxable/
+# Fuente: Si mueres con préstamo pendiente, el pago a tu familia se reduce por el monto del préstamo (Tax Facts) = 1 riesgo (sí aplica) · https://www.thinkadvisor.com/tax-facts/2024/03/13/29-are-life-insurance-policy-loans-taxable/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Puedes deber *miles de dólares*
+y tu *reporte de crédito* sale limpio.
+Suena perfecto, pero tiene una *trampa*.
+Al final te digo el *papel exacto*
+que le pides por escrito a tu agente.
+Se llama la *deuda oculta*.
+Viene de tu [IUL|a yu el], un *seguro de vida indexado*.
+Tu propio dinero acumulado es el *respaldo*.
+Nadie revisa tu *crédito* ni tus *ingresos*.
+Y la deuda no llega al *buró*.
+Alrededor de [15%|quince por ciento] de los hispanos
+no tienen *historial* de crédito.
+Pero aquí viene lo que *nadie te dice*.
+Lo que no se ve *también se debe*.
+Digamos que pides veinte mil dólares,
+con un interés de ejemplo de [6%|seis por ciento].
+Son [$1,200|mil doscientos dólares] de *interés* al año.
+Si no pagas nada, ese interés se *suma*.
+En [5|cinco] años, la deuda crece
+más de [$6,700|seis mil setecientos] *sin que la veas*.
+Y si la deuda crece más que tu dinero,
+la póliza se puede *cancelar*.
+Y parte del préstamo puede pagar *impuestos*.
+Un [IUL|a yu el] es *tuyo* y puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde* por esa caída.
+Tiene *piso cero*.
+Si empiezas *joven* y aportas cada mes
+durante treinta años, pones [$108,000|ciento ocho mil].
+y podrías llegar a unos [$651,000|seiscientos cincuenta y un mil] para tu *retiro*.
+Pide *poco* y paga el interés cada año.
+Ahora sí, el *papel exacto*:
+la *ilustración* con el préstamo incluido.
+Ahí ves la tasa real,
+cuánto frena tu *retiro*,
+y cuánto puedes pedir de verdad.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien necesita *dinero rápido*.

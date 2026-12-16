@@ -1,0 +1,667 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: gasto típico de un hogar hispano de unos $66,630 al año y un seguro de $100,000; cada hogar es distinto. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 3,
+  "fondo": "cruces",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu seguro",
+   "contador": "seguro |$100,000",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 92,
+     "tam": 36,
+     "cara": "feliz",
+     "gorro": "casco",
+     "cambia": {
+      "en": [
+       1,
+       "dura"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "texto",
+     "texto": "$100,000",
+     "x": 70,
+     "y": 26,
+     "tam": 7,
+     "color": "principal",
+     "en": [
+      0,
+      "100,000"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 66,
+     "tam": 30,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      1,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "la cuenta",
+   "contador": "cuenta |dos números",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2
+    },
+    {
+     "que": "globo",
+     "texto": "¿Cuánto seguro necesito?",
+     "piensa": true,
+     "cola": -1,
+     "x": 30,
+     "y": 22,
+     "en": [
+      3,
+      "cuánto"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "? × ?",
+     "x": 72,
+     "y": 58,
+     "tam": 10,
+     "color": "principal",
+     "en": [
+      2,
+      "cuenta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    4
+   ],
+   "capitulo": "la trampa",
+   "contador": "seguro |corto",
+   "filas": [
+    "SEGURO",
+    "CORTO"
+   ],
+   "en": [
+    4,
+    "seguro"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    5
+   ],
+   "capitulo": "tu casa",
+   "contador": "gasto |$5,500 al mes",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 6,
+     "titulo": "Gasto de un hogar hispano",
+     "en": [
+      5
+     ],
+     "renglones": [
+      {
+       "texto": "Al año",
+       "valor": "$66,630",
+       "en": [
+        6,
+        "66,630"
+       ]
+      },
+      {
+       "texto": "Al mes",
+       "valor": "$5,500",
+       "en": [
+        7,
+        "5,500"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       7,
+       "mes"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "preocupado",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "en": [
+      7,
+      "casi"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    8
+   ],
+   "capitulo": "los meses",
+   "contador": "dura |18 meses",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "casa",
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 22,
+     "y": 28,
+     "tam": 26,
+     "etiqueta": "RENTA",
+     "en": [
+      8,
+      "Renta"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 78,
+     "y": 28,
+     "tam": 28,
+     "etiqueta": "GASOLINA",
+     "en": [
+      8,
+      "gasolina"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "18 meses",
+     "x": 50,
+     "y": 68,
+     "tam": 11,
+     "color": "principal",
+     "etiqueta": "en promedio",
+     "en": [
+      10,
+      "18"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "SE ACABÓ",
+     "color": "rojo",
+     "x": 22,
+     "y": 30,
+     "en": [
+      11,
+      "acabó"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    12
+   ],
+   "capitulo": "el doble",
+   "contador": "tres años |$200,000",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 14,
+     "y": 95,
+     "tam": 28,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       15,
+       "doble"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "torre",
+     "x": 42,
+     "y": 95,
+     "tam": 50,
+     "valor": 100000,
+     "max": 199890,
+     "prefijo": "$",
+     "color": "gris",
+     "etiqueta": "TU SEGURO",
+     "en": [
+      12,
+      "aquí"
+     ],
+     "hasta": [
+      12,
+      "dice"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 78,
+     "y": 95,
+     "tam": 50,
+     "valor": 199890,
+     "max": 199890,
+     "prefijo": "$",
+     "etiqueta": "TRES AÑOS",
+     "en": [
+      13,
+      "cubrir"
+     ],
+     "hasta": [
+      14,
+      "200,000"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    16
+   ],
+   "capitulo": "la clave",
+   "contador": "compras |meses",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 25,
+     "y": 24,
+     "tam": 26,
+     "etiqueta": "LA PÓLIZA",
+     "en": [
+      16,
+      "cifra"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 75,
+     "y": 24,
+     "tam": 28,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      17,
+      "familia"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 50,
+     "y": 68,
+     "tam": 30,
+     "etiqueta": "MESES DE VIDA",
+     "en": [
+      18,
+      "meses"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    19
+   ],
+   "capitulo": "la cuenta",
+   "contador": [
+    {
+     "en": [
+      19
+     ],
+     "texto": "paso |1 de 3"
+    },
+    {
+     "en": [
+      20
+     ],
+     "texto": "paso |2 de 3"
+    },
+    {
+     "en": [
+      21
+     ],
+     "texto": "paso |3 de 3"
+    }
+   ],
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 6,
+     "en": [
+      19
+     ],
+     "items": [
+      {
+       "texto": "Gasto de tu casa al mes",
+       "en": [
+        20,
+        "mes"
+       ]
+      },
+      {
+       "texto": "× años que tu familia necesite",
+       "en": [
+        21,
+        "años"
+       ]
+      },
+      {
+       "texto": "Ej.: hasta que tu hijo se gradúe",
+       "en": [
+        22,
+        "hijo"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "ropa": 4,
+     "etiqueta": "TÚ",
+     "en": [
+      22,
+      "gradúe"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    23
+   ],
+   "capitulo": "la salida",
+   "contador": "tu seguro |IUL",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 20,
+     "y": 93,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "casco",
+     "ropa": 1
+    },
+    {
+     "que": "globo",
+     "texto": "¿Y si yo falto?",
+     "piensa": true,
+     "cola": -1,
+     "x": 24,
+     "y": 22,
+     "en": [
+      23,
+      "seguro"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "x": 78,
+     "y": 14,
+     "tam": 7,
+     "color": "principal",
+     "en": [
+      25,
+      "IUL"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 76,
+     "y": 62,
+     "tam": 28,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      26,
+      "seguro"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    27
+   ],
+   "capitulo": "tu familia",
+   "contador": "llega |directo",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "DIRECTO",
+    "etiqueta": "a quien nombraste",
+    "en": [
+     27,
+     "directo"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "A SALVO",
+    "en": [
+     28,
+     "nombraste"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    29
+   ],
+   "capitulo": "el IUL",
+   "contador": "crece |hasta 10%",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "grafica",
+     "x": 50,
+     "y": 86,
+     "inicio": 1,
+     "final": 6,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "hasta 10% al año",
+     "en": [
+      29
+     ],
+     "hasta": [
+      31,
+      "cero"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "x": 50,
+     "y": 10,
+     "tam": 6,
+     "color": "verde",
+     "en": [
+      31,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "el resultado",
+   "contador": "familia |años",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 28,
+     "y": 55,
+     "tam": 30,
+     "etiqueta": "AÑOS"
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 55,
+     "tam": 32,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      32,
+      "familia"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 72,
+     "y": 88,
+     "en": [
+      32,
+      "años"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    33
+   ],
+   "capitulo": "tu familia",
+   "contador": "siguiente |paso",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí está tu link",
+     "x": 26,
+     "y": 44,
+     "en": [
+      33
+     ]
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "x": 26,
+     "y": 90,
+     "tam": 5,
+     "color": "principal",
+     "en": [
+      34,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      34,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 52,
+     "tam": 32,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      36,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    37
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    37,
+    "Sígueme"
+   ],
+   "compartir": [
+    38,
+    "compártelo"
+   ]
+  }
+ ]
+}

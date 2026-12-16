@@ -1,0 +1,116 @@
+{
+ "titulo": "El préstamo que Equifax no ve",
+ "angulo": "Pides dinero prestado y no pasa nada en tu reporte de crédito: no hay revisión, no hay deuda reportada. Pero que no se vea no significa que no se deba, porque la deuda sigue corriendo adentro de tu póliza.",
+ "explicacion": "Un préstamo de tu póliza IUL sale de la aseguradora y tu propio dinero acumulado es la garantía. Por eso no hay revisión de crédito ni ingresos, y la deuda no llega a los burós. Esto ayuda a quien tiene crédito limitado, y alrededor de 15% de los consumidores hispanos son «invisibles» en crédito. Pero hay dos caras. Como no aparece en tu reporte, tampoco te construye historial. Y los intereses siguen sumándose: si la deuda crece más que el dinero de la póliza, esta puede cancelarse y parte del préstamo puede pagar impuestos.",
+ "datos": [
+  {
+   "dato": "Un préstamo de póliza de seguro de vida no aparece en el reporte de crédito. No hay deuda reportada a los burós ni revisión de crédito para darlo (MoneyGeek, guía 2026)",
+   "valor": 0,
+   "unidad": "revisiones de crédito",
+   "fuente": "https://www.moneygeek.com/insurance/life/how-to-borrow-from-life-insurance/"
+  },
+  {
+   "dato": "Porcentaje de consumidores hispanos que son «credit invisible» (sin historial en los burós), según el CFPB",
+   "valor": 15,
+   "unidad": "%",
+   "fuente": "https://www.consumerfinance.gov/archive/newsroom/cfpb-report-finds-26-million-consumers-are-credit-invisible/"
+  },
+  {
+   "dato": "Porcentaje adicional de consumidores hispanos con registro «no calificable» (sin puntaje)",
+   "valor": 12,
+   "unidad": "%",
+   "fuente": "https://www.consumerfinance.gov/archive/newsroom/cfpb-report-finds-26-million-consumers-are-credit-invisible/"
+  },
+  {
+   "dato": "Si la póliza se cancela o se deja vencer con un préstamo, el monto prestado se vuelve gravable en la medida en que el valor en efectivo exceda lo que aportaste (Tax Facts)",
+   "valor": 1,
+   "unidad": "riesgo (sí aplica)",
+   "fuente": "https://www.thinkadvisor.com/tax-facts/2024/03/13/29-are-life-insurance-policy-loans-taxable/"
+  },
+  {
+   "dato": "Si mueres con préstamo pendiente, el pago a tu familia se reduce por el monto del préstamo (Tax Facts)",
+   "valor": 1,
+   "unidad": "riesgo (sí aplica)",
+   "fuente": "https://www.thinkadvisor.com/tax-facts/2024/03/13/29-are-life-insurance-policy-loans-taxable/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Dinero acumulado a los 60 si empiezas a los 30 con $3,600 al año ($300 al mes) al inicio de cada año, 30 años, a 10% anual (proyección máxima, no garantizada)",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 651396.33
+  },
+  {
+   "descripcion": "Total que aportaste en 30 años",
+   "expresion": "3600*30",
+   "resultado": 108000
+  },
+  {
+   "descripcion": "Parte que sería crecimiento a 10%",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1-3600*30,2)",
+   "resultado": 543396.33
+  },
+  {
+   "descripcion": "Ejemplo: préstamo de $20,000 a los 60 como porcentaje del dinero acumulado",
+   "expresion": "round(20000/651396.33*100,2)",
+   "resultado": 3.07
+  },
+  {
+   "descripcion": "Interés de un año del préstamo de $20,000 a una tasa ilustrativa de 6% (la tasa real depende de la aseguradora)",
+   "expresion": "20000*0.06",
+   "resultado": 1200.0
+  },
+  {
+   "descripcion": "Deuda a los 5 años si no pagas nada y el interés se suma cada año al 6% ilustrativo",
+   "expresion": "round(20000*1.06**5,2)",
+   "resultado": 26764.51
+  },
+  {
+   "descripcion": "Cuánto crece la deuda en 5 años sin pagar nada",
+   "expresion": "round(20000*1.06**5-20000,2)",
+   "resultado": 6764.51
+  }
+ ],
+ "consejo": "Si algún día necesitas dinero rápido y tu póliza ya tiene valor acumulado, pregunta a tu agente cuánto puedes pedir prestado, qué tasa cobra el préstamo, cómo afecta el crecimiento del dinero y cuánto bajaría el pago a tu familia. Pide por escrito la ilustración con el préstamo incluido. Pide poco, paga los intereses cada año si puedes y revisa el saldo contra el valor de la póliza para que nunca se acerquen. Si lo que quieres es construir crédito, esto no lo hace: para eso usa una tarjeta asegurada o un préstamo que sí se reporte.",
+ "que_no_decir": [
+  "No digas que es dinero gratis, sin intereses o que no se debe devolver: el préstamo cobra interés y se descuenta del pago a tu familia.",
+  "No digas que el 10% está garantizado: es el máximo de un buen año, y un año malo vale 0%. La proyección de $651,396 es un escenario máximo.",
+  "No digas que nunca pagas impuestos: si la póliza se cancela con un préstamo pendiente, o si es un MEC, sí puede haberlos.",
+  "No digas que te mejora el crédito o que reemplaza la ayuda para construir historial: no se reporta, ni lo bueno ni lo malo.",
+  "No inventes una tasa de interés del préstamo: el 6% del ejemplo es ilustrativo, y la real depende de la aseguradora y del producto.",
+  "No digas que sirve desde el primer día: el valor en efectivo toma años en acumularse y hay que tener la póliza al día."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "Los préstamos de tu IUL no aparecen en tu reporte de crédito.",
+ "gancho_pedido": "Los préstamos de tu IUL no aparecen en tu reporte de crédito.",
+ "ganchos_recientes": [
+  "Si tu retiro pierde 30% en un año, / necesitas ganar más de 40% solo para volver. / Una vez el Nasdaq perdió 33% en un año. / Al final te digo el número exacto",
+  "Le tienes miedo a caerte del techo, / pero en el trabajo mata más un choque. / Y ese choque puede no contar / como accidente de trabajo para tu familia.",
+  "Si sobrevives a un infarto, / tu seguro puede decir que no estás enfermo. / Al final te doy las cinco preguntas / que le pides al agente por escrito.",
+  "Tu familia necesita dinero el primer mes, / no cuando termine el papeleo. / Porque la aseguradora ni sabe que faltaste. / Al final te digo la pregunta",
+  "El seguro de vida más barato / casi nunca te paga si te enfermas. / Al final te digo las dos palabras / que tu agente no te dice.",
+  "Puedes pedirle prestado a tu propio dinero, / sin pedirle permiso a un banco. / Y sin que nadie revise tu crédito. / Al final te digo las tres preguntas",
+  "Tu casero te sube la renta cada año, / pero tu seguro de vida nunca sube. / Y ese seguro de hace 10 años / hoy le alcanza menos a tu familia.",
+  "Tu seguro de vida del trabajo / solo paga el día que mueres. / Si te enfermas, no te da nada. / Al final te digo las tres preguntas"
+ ]
+}

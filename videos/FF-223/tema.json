@@ -1,0 +1,83 @@
+{
+ "titulo": "El seguro del trabajo solo paga si mueres",
+ "angulo": "Tienes seguro de vida en el trabajo, pero casi siempre no te paga nada mientras estás vivo y enfermo, que es cuando más falta hace el dinero.",
+ "explicacion": "El seguro de vida del trabajo está pensado para pagar cuando mueres. Si te diagnostican algo grave y no puedes trabajar, casi siempre no te adelanta nada. A lo mucho trae un adelanto por enfermedad terminal, y las crónicas o críticas casi nunca están incluidas. Además, en empresas chicas, donde trabaja mucho oficio, más de la mitad ni ofrece seguro de vida. Mientras tanto la renta, la troca y la comida llegan igual cada mes.",
+ "datos": [
+  {
+   "dato": "Trabajadores de la industria privada en empresas de menos de 100 empleados con acceso a seguro de vida del patrón",
+   "valor": 42,
+   "unidad": "%",
+   "fuente": "https://www.asppa-net.org/news/2025/9/strong-private-sector-retirement-plan-coverage-says-bls/"
+  },
+  {
+   "dato": "Trabajadores en empresas de 100 a 499 empleados con acceso a seguro de vida del patrón",
+   "valor": 72,
+   "unidad": "%",
+   "fuente": "https://www.asppa-net.org/news/2025/9/strong-private-sector-retirement-plan-coverage-says-bls/"
+  },
+  {
+   "dato": "Trabajadores en empresas de 500 o más empleados con acceso a seguro de vida del patrón",
+   "valor": 87,
+   "unidad": "%",
+   "fuente": "https://www.asppa-net.org/news/2025/9/strong-private-sector-retirement-plan-coverage-says-bls/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Porcentaje de trabajadores en empresas chicas (menos de 100) sin acceso a seguro de vida del patrón",
+   "expresion": "100-42",
+   "resultado": 58
+  },
+  {
+   "descripcion": "Gastos fijos de 6 meses (renta, troca y comida, $3,500 al mes) si te enfermas y no cobras (ejemplo ilustrativo)",
+   "expresion": "3500*6",
+   "resultado": 21000
+  },
+  {
+   "descripcion": "Lo que paga en vida el seguro del trabajo en ese caso (supuesto: solo paga por muerte)",
+   "expresion": "0",
+   "resultado": 0
+  },
+  {
+   "descripcion": "Hueco que queda tras 6 meses enfermo",
+   "expresion": "3500*6-0",
+   "resultado": 21000
+  }
+ ],
+ "consejo": "Pídele a Recursos Humanos el documento del seguro de vida del trabajo y pregunta tres cosas: si adelanta dinero en vida, por cuáles enfermedades (terminal, crónica o crítica) y si se queda contigo si cambias de trabajo. Si la respuesta es que solo paga por muerte, considera una póliza propia de seguro de vida (IUL) con beneficios en vida, que te permite usar parte del dinero si te diagnostican una enfermedad crónica, crítica o terminal. Pídele a un agente licenciado que te explique cómo define cada enfermedad.",
+ "que_no_decir": [
+  "Que ningún seguro del trabajo adelanta dinero en vida (algunos sí, por enfermedad terminal)",
+  "Que el seguro del trabajo es malo o no sirve (sí protege a la familia si mueres)",
+  "Prometer que el IUL cubre cualquier enfermedad (depende de la póliza y de cómo define cada una)",
+  "Prometer rendimientos garantizados del 10% (es el máximo de un buen año; el piso es 0%)",
+  "Cifras de ahorro, retiro o cuánto se junta en el IUL",
+  "Decir que el 21,000 es dato oficial (es un ejemplo con gastos supuestos)"
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "El seguro del trabajo no se usa en vida. Solo paga si mueres.",
+ "gancho_pedido": "El seguro del trabajo no se usa en vida. Solo paga si mueres.",
+ "ganchos_recientes": [
+  "Un seguro de vida puede pagarte vivo / por 3 puertas distintas. / Pero el pago es uno solo. / Y una de esas puertas puede cobrar impuestos.",
+  "Si tu retiro pierde 30% en un año, / necesitas ganar más de 40% solo para volver. / Una vez el Nasdaq perdió 33% en un año. / Al final te digo el número exacto",
+  "Le tienes miedo a caerte del techo, / pero en el trabajo mata más un choque. / Y ese choque puede no contar / como accidente de trabajo para tu familia.",
+  "Si sobrevives a un infarto, / tu seguro puede decir que no estás enfermo. / Al final te doy las cinco preguntas / que le pides al agente por escrito.",
+  "Tu familia necesita dinero el primer mes, / no cuando termine el papeleo. / Porque la aseguradora ni sabe que faltaste. / Al final te digo la pregunta",
+  "El seguro de vida más barato / casi nunca te paga si te enfermas. / Al final te digo las dos palabras / que tu agente no te dice.",
+  "Puedes pedirle prestado a tu propio dinero, / sin pedirle permiso a un banco. / Y sin que nadie revise tu crédito. / Al final te digo las tres preguntas",
+  "Tu casero te sube la renta cada año, / pero tu seguro de vida nunca sube. / Y ese seguro de hace 10 años / hoy le alcanza menos a tu familia."
+ ]
+}

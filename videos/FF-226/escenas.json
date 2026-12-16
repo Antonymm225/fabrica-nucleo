@@ -1,0 +1,627 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: promedio de Estados Unidos, con 12.4 años entre vivir y vivir sano (datos hasta 2019). Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 4,
+  "fondo": "puntos",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "vives más",
+   "contador": "enfermo |12 años",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 36,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       1,
+       "enfermo"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 38,
+     "tam": 32,
+     "en": [
+      0,
+      "años"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "ENFERMO",
+     "color": "rojo",
+     "x": 72,
+     "y": 38,
+     "en": [
+      1,
+      "enfermo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "la pregunta",
+   "contador": "antes de |firmar",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "en": [
+      3
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 76,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 2,
+     "etiqueta": "EL AGENTE",
+     "en": [
+      4,
+      "agente"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "Una pregunta antes de firmar",
+     "piensa": true,
+     "cola": -1,
+     "x": 28,
+     "y": 22,
+     "en": [
+      3,
+      "pregunta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "BRECHA",
+    "SANA"
+   ],
+   "en": [
+    5,
+    "brecha"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "la brecha",
+   "contador": "años |enfermo",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 10.9,
+     "final": 12.4,
+     "barras": 8,
+     "desdeTexto": "ANTES",
+     "hastaTexto": "HOY",
+     "etiqueta": "años enfermo",
+     "x": 50,
+     "y": 85,
+     "en": [
+      6,
+      "brecha"
+     ],
+     "hasta": [
+      8,
+      "medio"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "tu cuerpo",
+   "contador": "si falla |no hay sueldo",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 93,
+     "tam": 36,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 2,
+     "etiqueta": "TÚ",
+     "en": [
+      9
+     ],
+     "cambia": {
+      "en": [
+       10,
+       "malo"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 50,
+     "tam": 30,
+     "etiqueta": "tu quincena",
+     "en": [
+      12,
+      "falla"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "c",
+     "en": [
+      12,
+      "quincena"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "lo que pesa",
+   "contador": "meses |149",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 9,
+     "y": 93,
+     "tam": 24,
+     "cara": "sorprendido",
+     "gorro": "sombrero",
+     "ropa": 4
+    },
+    {
+     "que": "cifra",
+     "contar": true,
+     "valor": 149,
+     "prefijo": "",
+     "x": 55,
+     "y": 30,
+     "tam": 12,
+     "color": "principal",
+     "etiqueta": "meses",
+     "en": [
+      14,
+      "149"
+     ],
+     "hasta": [
+      14,
+      "meses"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 58,
+     "y": 74,
+     "tam": 18,
+     "etiqueta": "renta",
+     "en": [
+      15,
+      "renta"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "tienda",
+     "x": 90,
+     "y": 74,
+     "tam": 14,
+     "etiqueta": "comida",
+     "en": [
+      15,
+      "comida"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "SIN SUELDO",
+     "color": "rojo",
+     "x": 58,
+     "y": 74,
+     "en": [
+      16,
+      "parado"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    17
+   ],
+   "capitulo": "planéalo",
+   "contador": "un |promedio",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 72,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 1,
+     "en": [
+      17
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "Es un promedio",
+     "piensa": false,
+     "cola": 1,
+     "x": 66,
+     "y": 24,
+     "en": [
+      17,
+      "promedio"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 26,
+     "y": 55,
+     "tam": 28,
+     "etiqueta": "desde hoy",
+     "en": [
+      18,
+      "planearlo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    19
+   ],
+   "capitulo": "el IUL",
+   "contador": "crece |hasta 10%",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 10,
+     "final": 40,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "hasta 10% al año",
+     "x": 50,
+     "y": 85,
+     "en": [
+      19
+     ],
+     "hasta": [
+      22,
+      "año"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    23
+   ],
+   "capitulo": "si te enfermas",
+   "contador": "beneficios |en vida",
+   "elementos": [
+    {
+     "id": "h",
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 72,
+     "y": 42,
+     "tam": 30
+    },
+    {
+     "id": "p",
+     "que": "persona",
+     "x": 28,
+     "y": 93,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 3,
+     "etiqueta": "TÚ",
+     "en": [
+      24,
+      "enfermedad"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "h",
+     "a": "p",
+     "en": [
+      25,
+      "trabajar"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    26
+   ],
+   "capitulo": "en vida",
+   "contador": "beneficio |en vida",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "EN VIDA",
+    "etiqueta": "no al final",
+    "en": [
+     26,
+     "vida"
+    ]
+   },
+   "cae": {
+    "objeto": "billete",
+    "letrero": "PARA TI",
+    "en": [
+     27,
+     "mueras"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    28
+   ],
+   "capitulo": "tu póliza",
+   "contador": "define |enfermedad",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Tu póliza",
+     "en": [
+      28
+     ],
+     "renglones": [
+      {
+       "texto": "Crónica",
+       "valor": "¿sí?",
+       "en": [
+        28,
+        "póliza"
+       ]
+      },
+      {
+       "texto": "Crítica",
+       "valor": "¿sí?",
+       "en": [
+        28,
+        "enfermedad"
+       ]
+      },
+      {
+       "texto": "Terminal",
+       "valor": "¿sí?",
+       "en": [
+        28,
+        "manera"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       29,
+       "pregunta"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "en": [
+      29,
+      "Ahora"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "la pregunta",
+   "contador": "pregunta |al agente",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 93,
+     "tam": 32,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "en": [
+      30
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 78,
+     "y": 93,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 2,
+     "etiqueta": "EL AGENTE",
+     "en": [
+      30,
+      "Cómo"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Cómo define enfermedad crítica?",
+     "piensa": false,
+     "cola": -1,
+     "x": 30,
+     "y": 22,
+     "en": [
+      30,
+      "Cómo"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 76,
+     "y": 45,
+     "en": [
+      31,
+      "cubre"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "tu familia",
+   "contador": "comenta |IUL",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "IUL",
+     "x": 28,
+     "y": 62,
+     "en": [
+      32
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "IUL",
+     "piensa": false,
+     "cola": -1,
+     "x": 28,
+     "y": 20,
+     "en": [
+      32,
+      "IUL"
+     ]
+    },
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 62,
+     "tam": 34,
+     "en": [
+      34,
+      "asesor"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "fam",
+     "en": [
+      35,
+      "opción"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    36
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    36,
+    "Sígueme"
+   ],
+   "compartir": [
+    37,
+    "compártelo"
+   ]
+  }
+ ]
+}

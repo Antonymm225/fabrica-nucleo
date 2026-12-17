@@ -1,0 +1,56 @@
+# FF-238 · Finanzas Familiares · EST-01 · Lo que pone de su bolsillo quien cuida
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Gasto promedio anual de bolsillo de un cuidador familiar en EE.UU. (2026) = 11508 $ · https://www.aarp.org/caregiving/financial-legal/caregiving-out-of-pocket-cost-study/
+# Fuente: Gasto promedio anual del cuidador en 2021 = 7242 $ · https://www.aarp.org/pri/topics/ltss/family-caregiving/family-caregivers-cost-survey/
+# Fuente: Porcentaje de cuidadores que tiene gastos de bolsillo (2026) = 88 % · https://www.news10.com/wp-content/uploads/sites/64/2026/11/family-caregivers-cost-survey-2026.doi_.10.26419-2fres.01136.001.pdf
+# Fuente: Porcentaje del ingreso del hogar que se lleva el cuidado (promedio) = 31 % · https://www.aarp.org/caregiving/financial-legal/caregiving-out-of-pocket-cost-study/
+# Fuente: Gasto anual de cuidadores en hogares con menos de $40,000 de ingreso = 11448 $ · https://www.aarp.org/caregiving/financial-legal/caregiving-out-of-pocket-cost-study/
+# Fuente: Porcentaje del ingreso que gastan esos hogares de menos de $40,000 = 76 % · https://www.aarp.org/press/releases/2026-10-28-aarp-family-caregivers-out-of-pocket-costs-jump-almost-60-in-five-years-to-more-than-11500-annually.html
+# Fuente: Gasto anual de cuidadores hispanos/latinos = 10684 $ · https://www.aarp.org/press/releases/2026-10-28-aarp-family-caregivers-out-of-pocket-costs-jump-almost-60-in-five-years-to-more-than-11500-annually.html
+# Fuente: Porcentaje del ingreso del hogar que gastan los cuidadores hispanos/latinos (el grupo con mayor tensión financiera, según AARP) = 29 % · https://www.aarp.org/press/releases/2026-10-28-aarp-family-caregivers-out-of-pocket-costs-jump-almost-60-in-five-years-to-more-than-11500-annually.html
+# Fuente: Gasto anual del cuidador en vivienda y hogar = 4797 $ · https://www.aarp.org/press/releases/2026-10-28-aarp-family-caregivers-out-of-pocket-costs-jump-almost-60-in-five-years-to-more-than-11500-annually.html
+# Fuente: Gasto anual del cuidador en gastos médicos = 3313 $ · https://www.aarp.org/press/releases/2026-10-28-aarp-family-caregivers-out-of-pocket-costs-jump-almost-60-in-five-years-to-more-than-11500-annually.html
+# Fuente: Cuidadores que usan ahorros personales (1 de cada 3, dato de 2021) = 33 % · https://www.aarp.org/caregiving/financial-legal/financial-impact-caregiving/
+# Fuente: Cuidadores que piden préstamo o dinero prestado a familia o amigos (dato de 2021) = 12 % · https://www.aarp.org/caregiving/financial-legal/financial-impact-caregiving/
+# Fuente: Número de cuidadores familiares en EE.UU. = 63000000 personas · https://www.aarp.org/press/releases/2026-10-28-aarp-family-caregivers-out-of-pocket-costs-jump-almost-60-in-five-years-to-more-than-11500-annually.html
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+La enfermedad es de tu *papá*,
+pero la cuenta te llega a *ti*.
+Casi una *renta* cada mes, y nadie te avisa.
+Al final te digo las *tres palabras*
+que debes buscar en tu *seguro*.
+Se llama el *gasto oculto* del cuidador.
+Quien cuida pone *renta*, comida y medicinas
+de su propio *bolsillo*.
+Aquí en Estados Unidos, el cuidador promedio
+pone [$11,508|once mil quinientos ocho] al *año*.
+Son casi [$959|novecientos cincuenta y nueve] al *mes*.
+Hace cinco años eran [$7,242|siete mil doscientos cuarenta y dos].
+Subió casi [59%|cincuenta y nueve por ciento] en *cinco años*.
+Pero aquí viene lo que *nadie* te dice.
+Si en tu *casa* entra poco dinero,
+pagas casi lo mismo: [$11,448|once mil cuatrocientos cuarenta y ocho].
+Pero eso se come [76%|setenta y seis por ciento] de tu *ingreso*.
+Y el *seguro médico* no te lo devuelve.
+Muchos lo pagan con sus *ahorros*,
+o sacando de su cuenta de *retiro*.
+Y ahí te cobran *impuesto* y multa.
+Haz la cuenta *antes* de que pase.
+¿Cuánto pondrías al mes si se enferma tu mamá?
+¿Y si el enfermo eres *tú*?
+Para eso hay un [IUL|a yu el],
+un *seguro de vida indexado*.
+Si te enfermas, hay *beneficios en vida*:
+te pueden pagar a *ti*, no al hospital.
+Ahora sí, las *tres palabras* que buscas:
+enfermedad *crónica*, *crítica* o *terminal*.
+Cada póliza y cada estado *cambian*.
+Pide por escrito cómo define *cada una*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien cuida a un *enfermo*.

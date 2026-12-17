@@ -1,0 +1,90 @@
+{
+ "titulo": "La carga ya tiene factura",
+ "angulo": "Casi todos dicen 'no quiero ser carga para mis hijos', pero cuidar a un papá enfermo ya le cuesta a la familia unos $600 al mes de su bolsillo, y 1 de cada 4 cuidadores le dedica 40 horas o más por semana, como un segundo trabajo sin sueldo.",
+ "explicacion": "Querer no ser carga es amor, pero el amor no paga nada. Hoy 1 de cada 4 adultos en Estados Unidos cuida a alguien, y son 63 millones de personas. Un cuidador paga en promedio unos $7,200 al año de su propio bolsillo. Casi 1 de cada 4 dedica 40 horas o más por semana, y un tercio lleva 5 años o más. Si no hay un plan, esa cuenta le llega a tu hijo. Un seguro de vida con beneficios en vida puede darte dinero a ti, mientras estás vivo y enfermo, para que la cuenta no caiga sobre ellos.",
+ "datos": [
+  {
+   "dato": "Familiares que cuidan a alguien en Estados Unidos (millones)",
+   "valor": 63,
+   "unidad": "millones de personas",
+   "fuente": "https://www.aarp.org/states/maryland/caregiving-report/"
+  },
+  {
+   "dato": "Gasto promedio de bolsillo de un cuidador familiar al año",
+   "valor": 7200,
+   "unidad": "$",
+   "fuente": "https://www.aarp.org/states/maryland/caregiving-report/"
+  },
+  {
+   "dato": "Cuidadores que dan 40 horas o más de cuidado por semana (casi 1 de cada 4)",
+   "valor": 25,
+   "unidad": "%",
+   "fuente": "https://www.aarp.org/states/maryland/caregiving-report/"
+  },
+  {
+   "dato": "Cuidadores que llevan 5 años o más cuidando (un tercio)",
+   "valor": 33,
+   "unidad": "%",
+   "fuente": "https://www.aarp.org/states/maryland/caregiving-report/"
+  },
+  {
+   "dato": "Aumento de cuidadores desde 2015",
+   "valor": 20,
+   "unidad": "millones de personas",
+   "fuente": "https://www.aarp.org/states/maryland/caregiving-report/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Gasto de bolsillo del cuidador por mes",
+   "expresion": "round(7200/12,2)",
+   "resultado": 600.0
+  },
+  {
+   "descripcion": "Gasto de bolsillo en 5 años de cuidado, a ritmo promedio (ilustrativo)",
+   "expresion": "round(7200*5,2)",
+   "resultado": 36000.0
+  },
+  {
+   "descripcion": "Horas al año de un cuidador de 40 horas por semana",
+   "expresion": "round(40*52,2)",
+   "resultado": 2080.0
+  }
+ ],
+ "consejo": "Pon el plan por escrito mientras estás sano: define con tu hijo y tu esposa quién cuidaría de ti y cuánto costaría al mes. Luego pregunta por un seguro de vida con beneficios en vida (enfermedad crónica, crítica o terminal), para que el dinero te llegue a ti y no salga del bolsillo de tus hijos. Pide que te expliquen cómo define la póliza cada enfermedad y cuánto del beneficio se puede adelantar.",
+ "que_no_decir": [
+  "No prometas que el seguro cubre todo el cuidado ni que paga con cualquier diagnóstico: depende de la póliza y de cómo define la enfermedad.",
+  "No uses los $7,200 como costo garantizado: es un promedio de AARP, y el 5 años x $7,200 es solo un ejemplo.",
+  "No digas que los hijos 'no deben cuidar a sus papás': el mensaje es que la familia no cargue sola con la cuenta.",
+  "No repitas cifras de videos anteriores (asilo $9,000 al mes, 7 de cada 10 necesitan cuidado, 3 años promedio, hija que deja el trabajo).",
+  "No mezcles proyecciones de retiro ni lo que se junta en el IUL.",
+  "No culpes ni asustes a la audiencia: tono cálido, de papá a papá."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "comenta",
+ "idea": "Nadie quiere ser una carga para sus hijos. Casi nadie se prepara para no serlo.",
+ "gancho_pedido": "Nadie quiere ser una carga para sus hijos. Casi nadie se prepara para no serlo.",
+ "ganchos_recientes": [
+  "Tu saldo en el banco sube cada año. / Y aun así, cada año compras menos. / Al final te enseño cuánto juntas / ahorrando una cantidad fija al mes.",
+  "Tu troca se sigue debiendo / aunque tú ya no estés para manejarla. / Si faltas, el banco no cancela nada. / Al final te digo los dos números",
+  "Si una hija deja su trabajo / para cuidar a su papá, / lo que más pierde no es el sueldo. / Al final te digo la pregunta",
+  "Dejas tu dinero quieto en un certificado, / pero el IRS te cobra impuesto cada año. / Y al final te digo cuánto dinero / se queda en el camino en tres décadas.",
+  "Tus teléfonos cuestan más al mes / que un seguro de vida para tu familia. / Y los pagas sin pensarlo. / Al final te digo las cuatro cosas",
+  "La enfermedad es de tu papá, / pero la cuenta te llega a ti. / Casi una renta cada mes, y nadie te avisa. / Al final te digo las tres palabras",
+  "El efectivo que guardas en tu casa / no lo cuida nadie. / Ni del robo, ni del incendio, / ni del tiempo.",
+  "Aseguraste la troca completa. / Pero a quien la maneja, no. / Hay una palabra en un papel / que decide quién cobra si faltas."
+ ]
+}

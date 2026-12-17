@@ -1,0 +1,46 @@
+# FF-239 · Finanzas Familiares · EST-01 · El efectivo que el seguro no cubre
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Límite típico de una póliza de hogar para dinero en efectivo robado o perdido = 200 $ · https://www.valuepenguin.com/does-homeowners-insurance-cover-theft
+# Fuente: Protección de depósitos FDIC por depositor, por banco asegurado (cifra oficial, no verificada en esta sesión) = 250000 $ · https://www.fdic.gov/resources/deposit-insurance/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+El efectivo que guardas en tu casa
+no lo cuida *nadie*.
+Ni del *robo*, ni del *incendio*,
+ni del *tiempo*.
+Al final te digo las *dos palabras*
+que debes exigir antes de guardar un dólar más.
+Se llama *dinero quieto*.
+Un sobre en el clóset,
+una lata en la cocina.
+Imagina que juntas [$5,000|cinco mil dólares].
+Una noche *se los roban*,
+o se quema la *cocina*.
+Y aquí viene lo que *nadie* te dice:
+Normalmente, tu póliza paga solo unos [$200|doscientos dólares]
+en *efectivo* robado o quemado.
+De [$5,000|cinco mil dólares] pierdes [$4,800|cuatro mil ochocientos].
+Y si nunca pasa nada,
+igual no *crece* ni un centavo.
+Y cada año alcanza para *menos*.
+En Estados Unidos, un banco con [FDIC|ef di ai si]
+protege hasta [$250,000|doscientos cincuenta mil dólares] por persona y banco asegurado.
+Pero para tu *retiro* hay otra salida:
+el [IUL|a yu el], un *seguro de vida indexado*.
+Es tuyo, y tu dinero puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierdes* por esa caída.
+Ahora sí, las dos palabras: *piso cero*.
+Si empiezas hoy y apartas
+[$1,800|mil ochocientos dólares] al año,
+en veinticinco años podrías llegar a unos
+[$195,000|ciento noventa y cinco mil dólares] para tu *retiro*.
+En efectivo, serían solo [$45,000|cuarenta y cinco mil dólares].
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien guarda *efectivo en casa*.

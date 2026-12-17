@@ -1,0 +1,99 @@
+{
+ "titulo": "El efectivo que el seguro no cubre",
+ "angulo": "Crees que tu casa y tu seguro protegen el efectivo guardado, pero la póliza de hogar paga solo unos $200 de dinero en efectivo robado o quemado, mientras que un banco con FDIC protege hasta $250,000.",
+ "explicacion": "Mucha gente guarda efectivo en la casa porque se siente seguro. Si se lo roban o se quema, el seguro del hogar normalmente paga solo unos $200 en efectivo. Si guardas $5,000 y los pierdes, pierdes casi todo. Además, ese dinero en la caja no crece nada. Si lo mismo que juntarías en efectivo lo pones en un ahorro que crece con interés compuesto, a largo plazo la diferencia es enorme.",
+ "datos": [
+  {
+   "dato": "Límite típico de una póliza de hogar para dinero en efectivo robado o perdido",
+   "valor": 200,
+   "unidad": "$",
+   "fuente": "https://www.valuepenguin.com/does-homeowners-insurance-cover-theft"
+  },
+  {
+   "dato": "Protección de depósitos FDIC por depositor, por banco asegurado (cifra oficial, no verificada en esta sesión)",
+   "valor": 250000,
+   "unidad": "$",
+   "fuente": "https://www.fdic.gov/resources/deposit-insurance/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Pérdida si guardas $5,000 en efectivo en casa, te los roban y el seguro paga solo $200",
+   "expresion": "5000-200",
+   "resultado": 4800
+  },
+  {
+   "descripcion": "Porcentaje del efectivo que no te regresa el seguro",
+   "expresion": "round((5000-200)/5000*100, 2)",
+   "resultado": 96.0
+  },
+  {
+   "descripcion": "Efectivo guardado en casa si apartas $150 al mes durante 25 años (de los 35 a los 60), sin crecer",
+   "expresion": "150*12*25",
+   "resultado": 45000
+  },
+  {
+   "descripcion": "Aporte anual de $150 al mes",
+   "expresion": "150*12",
+   "resultado": 1800
+  },
+  {
+   "descripcion": "Proyección al 10% anual: $1,800 al inicio de cada año, de los 35 a los 60 (25 años), interés anual",
+   "expresion": "round(1800*((1+0.10)**25-1)/0.10*(1+0.10), 2)",
+   "resultado": 194725.37
+  },
+  {
+   "descripcion": "Diferencia entre lo proyectado al 10% y el efectivo guardado sin crecer",
+   "expresion": "round(1800*((1+0.10)**25-1)/0.10*(1+0.10)-45000, 2)",
+   "resultado": 149725.37
+  },
+  {
+   "descripcion": "Cuántas veces es mayor la proyección que el efectivo guardado",
+   "expresion": "round(1800*((1+0.10)**25-1)/0.10*(1+0.10)/45000, 2)",
+   "resultado": 4.33
+  }
+ ],
+ "consejo": "No guardes tus ahorros en efectivo en la casa. Abre una cuenta en un banco asegurado por la FDIC para lo del día a día y un colchón chico. Para el retiro, pregunta por un seguro de vida indexado (IUL) con piso cero: crece hasta un 10% al año en años buenos, no pierde por caídas del mercado y el dinero queda en un contrato, no en una caja. Si ya tienes efectivo guardado, empieza a moverlo este mes, poco a poco.",
+ "que_no_decir": [
+  "No prometas que el IUL siempre da 10%: es el máximo de un buen año; un año malo vale 0%.",
+  "No digas que 194,725 está garantizado: es una proyección con el 10% cada año.",
+  "No digas que el seguro nunca paga el efectivo: dilo como 'normalmente unos $200, según tu póliza'.",
+  "No digas que los bancos son 100% seguros sin decir 'hasta $250,000 por depositante y banco asegurado'.",
+  "No uses cifras de inflación ya usadas (mitad en 30 años, $10,000 a $6,000, $1,000 a $478).",
+  "No digas que el IUL es una cuenta de banco ni que tiene aseguranza FDIC.",
+  "No asustes con estadísticas de robos o incendios que no verificamos."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "Tu dinero en efectivo no está protegido contra robo, incendio ni inflación.",
+ "gancho_pedido": "Tu dinero en efectivo no está protegido contra robo, incendio ni inflación.",
+ "ganchos_recientes": [
+  "Si tú faltas, tu hijo mayor / deja la escuela para trabajar. / Y al salirse, pierde un cheque / que el gobierno ya le tenía listo.",
+  "El Alzheimer puede durar 10 años. / Y alguien tiene que cuidar cada día. / Casi siempre, esa persona eres tú. / Al final te digo las dos frases",
+  "Tu saldo en el banco sube cada año. / Y aun así, cada año compras menos. / Al final te enseño cuánto juntas / ahorrando una cantidad fija al mes.",
+  "Tu troca se sigue debiendo / aunque tú ya no estés para manejarla. / Si faltas, el banco no cancela nada. / Al final te digo los dos números",
+  "Si una hija deja su trabajo / para cuidar a su papá, / lo que más pierde no es el sueldo. / Al final te digo la pregunta",
+  "Dejas tu dinero quieto en un certificado, / pero el IRS te cobra impuesto cada año. / Y al final te digo cuánto dinero / se queda en el camino en tres décadas.",
+  "Tus teléfonos cuestan más al mes / que un seguro de vida para tu familia. / Y los pagas sin pensarlo. / Al final te digo las cuatro cosas",
+  "La enfermedad es de tu papá, / pero la cuenta te llega a ti. / Casi una renta cada mes, y nadie te avisa. / Al final te digo las tres palabras"
+ ]
+}

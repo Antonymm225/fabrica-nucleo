@@ -1,0 +1,684 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: seguro de vida temporal a unos $30 al mes (persona joven y sana) contra un plan de teléfonos de $120 a $220 al mes. El precio real depende de cada persona. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 3,
+  "fondo": "rayas",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tus teléfonos",
+   "contador": "plan |4 líneas",
+   "elementos": [
+    {
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Cobro del mes",
+     "x": 24,
+     "y": 52
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 34,
+     "tam": 26,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      1,
+      "familia"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 74,
+     "y": 95,
+     "tam": 24,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "en": [
+      2,
+      "pagas"
+     ],
+     "cambia": {
+      "en": [
+       2,
+       "pensarlo"
+      ],
+      "cara": "sorprendido"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "lo que sigue",
+   "contador": "te digo |4 cosas",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué cambia mi precio?",
+     "piensa": true,
+     "cola": 1,
+     "x": 50,
+     "y": 22,
+     "en": [
+      3,
+      "digo"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "LAS 4 COSAS",
+     "color": "principal",
+     "x": 50,
+     "y": 47,
+     "en": [
+      3,
+      "cuatro"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "PAGAR",
+    "CIEGAS"
+   ],
+   "en": [
+    5,
+    "ciegas"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "tu recibo",
+   "contador": "plan |4 líneas",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 6,
+     "tam": 82,
+     "titulo": "Plan de teléfonos",
+     "en": [
+      6
+     ],
+     "renglones": [
+      {
+       "texto": "Plan más barato",
+       "valor": "$120",
+       "en": [
+        7,
+        "120"
+       ]
+      },
+      {
+       "texto": "Plan más caro",
+       "valor": "$220",
+       "en": [
+        7,
+        "220"
+       ]
+      },
+      {
+       "texto": "Más barato, al año",
+       "valor": "$1,440",
+       "en": [
+        9,
+        "1,440"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 2,
+      "en": [
+       9,
+       "año"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 22,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "en": [
+      8,
+      "líneas"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "si faltas",
+   "contador": "si faltas |siguen",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "tel",
+     "que": "celular",
+     "modo": "llamada",
+     "x": 22,
+     "y": 50
+    },
+    {
+     "que": "tacha",
+     "sobre": "tel",
+     "en": [
+      11,
+      "cancela"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 48,
+     "y": 95,
+     "tam": 26,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "en": [
+      10,
+      "Ahora"
+     ],
+     "cambia": {
+      "en": [
+       12,
+       "renta"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 78,
+     "y": 24,
+     "tam": 26,
+     "etiqueta": "LA RENTA",
+     "en": [
+      12,
+      "renta"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 78,
+     "y": 62,
+     "tam": 28,
+     "etiqueta": "LA TROCA",
+     "en": [
+      13,
+      "troca"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cifra",
+   "desde": [
+    14
+   ],
+   "capitulo": "lo que cuesta",
+   "contador": "seguro |$1 al día",
+   "entrada": "destello",
+   "objeto": "familia",
+   "valor": 30,
+   "prefijo": "$",
+   "sufijo": " al mes",
+   "etiqueta": "seguro temporal",
+   "hasta": [
+    17,
+    "mes"
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    18
+   ],
+   "capitulo": "comparación",
+   "contador": "teléfonos |vs seguro",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 28,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 2,
+     "etiqueta": "SANO"
+    },
+    {
+     "que": "torre",
+     "x": 18,
+     "y": 95,
+     "tam": 52,
+     "valor": 120,
+     "max": 120,
+     "prefijo": "$",
+     "color": "gris",
+     "etiqueta": "TELÉFONOS",
+     "en": [
+      19,
+      "teléfonos"
+     ],
+     "hasta": [
+      19,
+      "veces"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 82,
+     "y": 95,
+     "tam": 52,
+     "valor": 30,
+     "max": 120,
+     "prefijo": "$",
+     "etiqueta": "SEGURO",
+     "en": [
+      19,
+      "cuatro"
+     ],
+     "hasta": [
+      19,
+      "veces"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "lo que pagas",
+   "contador": "pagas |sin pensar",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 24,
+     "y": 30,
+     "tam": 26,
+     "etiqueta": "TU DINERO"
+    },
+    {
+     "id": "t",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Pago del mes",
+     "x": 76,
+     "y": 48,
+     "en": [
+      20,
+      "sin"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "c",
+     "a": "t",
+     "en": [
+      20,
+      "sin"
+     ],
+     "hasta": [
+      20,
+      "nadie"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 24,
+     "y": 74,
+     "tam": 26,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      21,
+      "dejas"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "DESPUÉS",
+     "color": "gris",
+     "x": 76,
+     "y": 88,
+     "en": [
+      21,
+      "después"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    22
+   ],
+   "capitulo": "qué cambia",
+   "contador": "precio |4 cosas",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 6,
+     "items": [
+      {
+       "texto": "Tu edad",
+       "en": [
+        23,
+        "edad"
+       ]
+      },
+      {
+       "texto": "Tu salud",
+       "en": [
+        23,
+        "salud"
+       ]
+      },
+      {
+       "texto": "Tu oficio",
+       "en": [
+        24,
+        "oficio"
+       ]
+      },
+      {
+       "texto": "Tu estado",
+       "en": [
+        24,
+        "estado"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 22,
+     "cara": "feliz",
+     "gorro": "casco",
+     "en": [
+      22,
+      "Ahora"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    25
+   ],
+   "capitulo": "qué hacer",
+   "contador": [
+    {
+     "en": [
+      25
+     ],
+     "texto": "paso |1 de 2"
+    },
+    {
+     "en": [
+      26
+     ],
+     "texto": "paso |2 de 2"
+    }
+   ],
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Edad, salud, oficio, estado",
+     "x": 22,
+     "y": 55
+    },
+    {
+     "que": "persona",
+     "x": 76,
+     "y": 95,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "ropa": 3,
+     "etiqueta": "TÚ",
+     "en": [
+      25,
+      "Pide"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "Comparo mi recibo",
+     "piensa": false,
+     "cola": 1,
+     "x": 74,
+     "y": 18,
+     "en": [
+      26,
+      "compáralo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "la salida",
+   "contador": "seguro |toda la vida",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 95,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "color": "principal",
+     "tam": 9,
+     "x": 72,
+     "y": 24,
+     "en": [
+      28,
+      "IUL"
+     ]
+    },
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 62,
+     "tam": 30,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      29,
+      "familia"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "ES TUYO",
+     "color": "verde",
+     "x": 72,
+     "y": 62,
+     "en": [
+      30,
+      "tuyo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    31
+   ],
+   "capitulo": "el piso",
+   "contador": "crece |hasta 10%",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "hasta 10%",
+    "etiqueta": "al año",
+    "en": [
+     31,
+     "10%"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "PISO 0",
+    "en": [
+     33,
+     "piso"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    34
+   ],
+   "capitulo": "da el paso",
+   "contador": "link |en biografía",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí está el link",
+     "x": 24,
+     "y": 48
+    },
+    {
+     "id": "lnk",
+     "que": "texto",
+     "texto": "LINK",
+     "color": "verde",
+     "tam": 5,
+     "x": 24,
+     "y": 90,
+     "en": [
+      35,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lnk",
+     "en": [
+      35,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 30,
+     "tam": 26,
+     "en": [
+      37,
+      "familia"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 74,
+     "y": 95,
+     "tam": 28,
+     "cara": "feliz",
+     "gorro": "pelo",
+     "ropa": 4,
+     "etiqueta": "ASESOR",
+     "en": [
+      36,
+      "asesor"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    38
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    38,
+    "Sígueme"
+   ],
+   "compartir": [
+    39,
+    "compártelo"
+   ]
+  }
+ ]
+}

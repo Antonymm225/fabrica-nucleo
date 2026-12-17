@@ -1,0 +1,164 @@
+{
+ "titulo": "Lo que pone de su bolsillo quien cuida",
+ "angulo": "El que cuida a un familiar enfermo gasta casi lo mismo en dólares sea cual sea su sueldo, y en casas que ganan menos de $40,000 eso se come 76% del ingreso, y el seguro médico no se lo devuelve.",
+ "explicacion": "Cuando un familiar se enferma, casi todos piensan en la cuenta del hospital. Pero quien lo cuida gasta de su propio bolsillo en renta, comida, medicinas y primas del seguro. AARP encontró que el cuidador promedio pone $11,508 al año, y en 2021 eran $7,242. En hogares que ganan menos de $40,000, el gasto es casi igual ($11,448), pero se lleva 76% del ingreso. Muchos lo pagan con ahorros o sacando de su cuenta de retiro, y eso trae multas.",
+ "datos": [
+  {
+   "dato": "Gasto promedio anual de bolsillo de un cuidador familiar en EE.UU. (2026)",
+   "valor": 11508,
+   "unidad": "$",
+   "fuente": "https://www.aarp.org/caregiving/financial-legal/caregiving-out-of-pocket-cost-study/"
+  },
+  {
+   "dato": "Gasto promedio anual del cuidador en 2021",
+   "valor": 7242,
+   "unidad": "$",
+   "fuente": "https://www.aarp.org/pri/topics/ltss/family-caregiving/family-caregivers-cost-survey/"
+  },
+  {
+   "dato": "Porcentaje de cuidadores que tiene gastos de bolsillo (2026)",
+   "valor": 88,
+   "unidad": "%",
+   "fuente": "https://www.news10.com/wp-content/uploads/sites/64/2026/11/family-caregivers-cost-survey-2026.doi_.10.26419-2fres.01136.001.pdf"
+  },
+  {
+   "dato": "Porcentaje del ingreso del hogar que se lleva el cuidado (promedio)",
+   "valor": 31,
+   "unidad": "%",
+   "fuente": "https://www.aarp.org/caregiving/financial-legal/caregiving-out-of-pocket-cost-study/"
+  },
+  {
+   "dato": "Gasto anual de cuidadores en hogares con menos de $40,000 de ingreso",
+   "valor": 11448,
+   "unidad": "$",
+   "fuente": "https://www.aarp.org/caregiving/financial-legal/caregiving-out-of-pocket-cost-study/"
+  },
+  {
+   "dato": "Porcentaje del ingreso que gastan esos hogares de menos de $40,000",
+   "valor": 76,
+   "unidad": "%",
+   "fuente": "https://www.aarp.org/press/releases/2026-10-28-aarp-family-caregivers-out-of-pocket-costs-jump-almost-60-in-five-years-to-more-than-11500-annually.html"
+  },
+  {
+   "dato": "Gasto anual de cuidadores hispanos/latinos",
+   "valor": 10684,
+   "unidad": "$",
+   "fuente": "https://www.aarp.org/press/releases/2026-10-28-aarp-family-caregivers-out-of-pocket-costs-jump-almost-60-in-five-years-to-more-than-11500-annually.html"
+  },
+  {
+   "dato": "Porcentaje del ingreso del hogar que gastan los cuidadores hispanos/latinos (el grupo con mayor tensión financiera, según AARP)",
+   "valor": 29,
+   "unidad": "%",
+   "fuente": "https://www.aarp.org/press/releases/2026-10-28-aarp-family-caregivers-out-of-pocket-costs-jump-almost-60-in-five-years-to-more-than-11500-annually.html"
+  },
+  {
+   "dato": "Gasto anual del cuidador en vivienda y hogar",
+   "valor": 4797,
+   "unidad": "$",
+   "fuente": "https://www.aarp.org/press/releases/2026-10-28-aarp-family-caregivers-out-of-pocket-costs-jump-almost-60-in-five-years-to-more-than-11500-annually.html"
+  },
+  {
+   "dato": "Gasto anual del cuidador en gastos médicos",
+   "valor": 3313,
+   "unidad": "$",
+   "fuente": "https://www.aarp.org/press/releases/2026-10-28-aarp-family-caregivers-out-of-pocket-costs-jump-almost-60-in-five-years-to-more-than-11500-annually.html"
+  },
+  {
+   "dato": "Cuidadores que usan ahorros personales (1 de cada 3, dato de 2021)",
+   "valor": 33,
+   "unidad": "%",
+   "fuente": "https://www.aarp.org/caregiving/financial-legal/financial-impact-caregiving/"
+  },
+  {
+   "dato": "Cuidadores que piden préstamo o dinero prestado a familia o amigos (dato de 2021)",
+   "valor": 12,
+   "unidad": "%",
+   "fuente": "https://www.aarp.org/caregiving/financial-legal/financial-impact-caregiving/"
+  },
+  {
+   "dato": "Número de cuidadores familiares en EE.UU.",
+   "valor": 63000000,
+   "unidad": "personas",
+   "fuente": "https://www.aarp.org/press/releases/2026-10-28-aarp-family-caregivers-out-of-pocket-costs-jump-almost-60-in-five-years-to-more-than-11500-annually.html"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Gasto promedio mensual del cuidador (2026)",
+   "expresion": "round(11508/12,2)",
+   "resultado": 959.0
+  },
+  {
+   "descripcion": "Gasto mensual del cuidador hispano/latino",
+   "expresion": "round(10684/12,2)",
+   "resultado": 890.33
+  },
+  {
+   "descripcion": "Aumento en dólares del gasto anual entre 2021 y 2026",
+   "expresion": "round(11508-7242,2)",
+   "resultado": 4266.0
+  },
+  {
+   "descripcion": "Aumento porcentual entre 2021 y 2026",
+   "expresion": "round((11508-7242)/7242*100,2)",
+   "resultado": 58.91
+  },
+  {
+   "descripcion": "Vivienda más gastos médicos del cuidador al año",
+   "expresion": "round(4797+3313,2)",
+   "resultado": 8110.0
+  },
+  {
+   "descripcion": "Porcentaje del gasto total que son vivienda y médico",
+   "expresion": "round((4797+3313)/11508*100,2)",
+   "resultado": 70.47
+  },
+  {
+   "descripcion": "Diferencia en dólares entre el promedio nacional y los hogares de menos de $40,000",
+   "expresion": "round(11508-11448,2)",
+   "resultado": 60.0
+  },
+  {
+   "descripcion": "Gasto mensual del cuidador en hogares de menos de $40,000",
+   "expresion": "round(11448/12,2)",
+   "resultado": 954.0
+  }
+ ],
+ "consejo": "Haz la cuenta antes de que pase: anota cuánto pondrías cada mes si un papá, tu esposa o un hermano se enferma, y de dónde saldría. No lo saques de tu cuenta de retiro, porque ahí hay impuesto y multa. Los beneficios en vida de un seguro de vida indexado (IUL) pagan en dinero a ti, no al hospital, cuando hay una enfermedad crónica, crítica o terminal. Eso sirve si el enfermo eres tú o si te toca cubrir la casa. Pide una cotización y que te expliquen por escrito cómo define la póliza cada enfermedad.",
+ "que_no_decir": [
+  "No prometer que el IUL paga los gastos de cuidar a un familiar. El beneficio aplica a la persona asegurada y según la definición de su póliza.",
+  "No decir que el beneficio en vida está garantizado ni que ya viene en toda póliza.",
+  "No decir que $11,508 es lo que gasta cualquier familia. Es un promedio de AARP y cambia según el caso.",
+  "No presentar los $11,508 como lo que cuesta la enfermedad en sí. Es lo que pone el cuidador de su bolsillo.",
+  "No repetir cifras de otros videos: el sueldo que deja de cobrar quien cuida, los 3 años de cuidado ni la gasolina del hospital.",
+  "No mencionar cuánto crece el IUL ni proyecciones de ahorro.",
+  "No dar asesoría legal o fiscal. Decir que cada póliza y cada estado cambian."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "Cuidar a un familiar enfermo le cuesta miles al año al que cuida.",
+ "gancho_pedido": "Cuidar a un familiar enfermo le cuesta miles al año al que cuida.",
+ "ganchos_recientes": [
+  "Si sacas de tu retiro para el enganche, / pagas multa por tocar tu propio dinero. / Hay una forma de comprar tu casa / sin vaciar tu retiro.",
+  "Si tú faltas, tu hijo mayor / deja la escuela para trabajar. / Y al salirse, pierde un cheque / que el gobierno ya le tenía listo.",
+  "El Alzheimer puede durar 10 años. / Y alguien tiene que cuidar cada día. / Casi siempre, esa persona eres tú. / Al final te digo las dos frases",
+  "Tu saldo en el banco sube cada año. / Y aun así, cada año compras menos. / Al final te enseño cuánto juntas / ahorrando una cantidad fija al mes.",
+  "Tu troca se sigue debiendo / aunque tú ya no estés para manejarla. / Si faltas, el banco no cancela nada. / Al final te digo los dos números",
+  "Si una hija deja su trabajo / para cuidar a su papá, / lo que más pierde no es el sueldo. / Al final te digo la pregunta",
+  "Dejas tu dinero quieto en un certificado, / pero el IRS te cobra impuesto cada año. / Y al final te digo cuánto dinero / se queda en el camino en tres décadas.",
+  "Tus teléfonos cuestan más al mes / que un seguro de vida para tu familia. / Y los pagas sin pensarlo. / Al final te digo las cuatro cosas"
+ ]
+}

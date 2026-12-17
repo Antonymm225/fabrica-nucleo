@@ -1,0 +1,606 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: $5,000 en efectivo en casa y $1,800 al año durante veinticinco años, con crecimiento de hasta 10% al año. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 5,
+  "fondo": "liso",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu efectivo",
+   "contador": "efectivo |sin cuidar",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 24,
+     "y": 92,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "cambia": {
+      "en": [
+       2,
+       "robo"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 72,
+     "y": 30,
+     "tam": 32,
+     "en": [
+      0,
+      "casa"
+     ]
+    },
+    {
+     "id": "b",
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 72,
+     "y": 68,
+     "tam": 24,
+     "en": [
+      0,
+      "efectivo"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "b",
+     "en": [
+      1,
+      "nadie"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    4
+   ],
+   "capitulo": "dos palabras",
+   "contador": "dos |palabras",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 92,
+     "tam": 32,
+     "cara": "sorprendido",
+     "gorro": "casco",
+     "ropa": 2
+    },
+    {
+     "que": "globo",
+     "texto": "¿Cuáles serán?",
+     "piensa": true,
+     "cola": -1,
+     "x": 24,
+     "y": 14
+    },
+    {
+     "que": "texto",
+     "texto": "DOS PALABRAS",
+     "color": "principal",
+     "x": 74,
+     "y": 45,
+     "en": [
+      4,
+      "palabras"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 74,
+     "y": 74,
+     "tam": 20,
+     "en": [
+      5,
+      "dólar"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    6
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "DINERO",
+    "QUIETO"
+   ],
+   "en": [
+    6,
+    "dinero"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "en casa",
+   "contador": "guardado |en casa",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 28,
+     "y": 30,
+     "tam": 26,
+     "etiqueta": "EN EL CLÓSET",
+     "en": [
+      7,
+      "sobre"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "alcancia",
+     "x": 72,
+     "y": 66,
+     "tam": 28,
+     "etiqueta": "EN LA COCINA",
+     "en": [
+      8,
+      "lata"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "el robo",
+   "contador": "ahorro |$5,000",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 16,
+     "y": 92,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "cambia": {
+      "en": [
+       10,
+       "roban"
+      ],
+      "cara": "enojado"
+     }
+    },
+    {
+     "id": "b",
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 78,
+     "y": 24,
+     "tam": 22,
+     "etiqueta": "$5,000",
+     "en": [
+      9,
+      "5,000"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "b",
+     "en": [
+      10,
+      "roban"
+     ]
+    },
+    {
+     "id": "h",
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 76,
+     "y": 68,
+     "tam": 26,
+     "en": [
+      11,
+      "quema"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "INCENDIO",
+     "color": "rojo",
+     "x": 76,
+     "y": 68,
+     "en": [
+      11,
+      "cocina"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    12
+   ],
+   "capitulo": "tu póliza",
+   "contador": "pierdes |$4,800",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 6,
+     "tam": 82,
+     "titulo": "Póliza del hogar",
+     "en": [
+      12
+     ],
+     "renglones": [
+      {
+       "texto": "Efectivo guardado",
+       "valor": "$5,000",
+       "en": [
+        12
+       ]
+      },
+      {
+       "texto": "Paga la póliza",
+       "valor": "$200",
+       "en": [
+        13,
+        "200"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       14,
+       "efectivo"
+      ],
+      "texto": "¡OJO!"
+     },
+     "total": {
+      "texto": "Pierdes",
+      "valor": "$4,800",
+      "en": [
+       15,
+       "4,800"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    16
+   ],
+   "capitulo": "sin crecer",
+   "contador": "crece |$0",
+   "elementos": [
+    {
+     "que": "grafica",
+     "x": 50,
+     "y": 86,
+     "inicio": 5000,
+     "final": 5000,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "EN DIEZ AÑOS",
+     "etiqueta": "sin crecer",
+     "en": [
+      16
+     ],
+     "hasta": [
+      18,
+      "menos"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "NI UN CENTAVO",
+     "color": "gris",
+     "x": 50,
+     "y": 14,
+     "en": [
+      17,
+      "centavo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    19
+   ],
+   "capitulo": "el banco",
+   "contador": "banco |hasta $250,000",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "banco",
+     "x": 26,
+     "y": 32,
+     "tam": 32,
+     "etiqueta": "BANCO ASEGURADO"
+    },
+    {
+     "que": "cifra",
+     "texto": "$250,000",
+     "color": "verde",
+     "x": 72,
+     "y": 34,
+     "tam": 9,
+     "en": [
+      20,
+      "250,000"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 26,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "ropa": 1,
+     "en": [
+      20,
+      "persona"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "tu retiro",
+   "contador": "retiro |hasta 10%",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 92,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "sombrero",
+     "ropa": 4,
+     "piel": 2
+    },
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "color": "principal",
+     "x": 50,
+     "y": 14,
+     "tam": 7,
+     "en": [
+      22,
+      "IUL"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "HASTA 10%",
+     "color": "verde",
+     "x": 50,
+     "y": 40,
+     "tam": 10,
+     "en": [
+      24,
+      "10%"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    25
+   ],
+   "capitulo": "piso cero",
+   "contador": "piso |cero",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "grafica",
+     "x": 50,
+     "y": 88,
+     "inicio": 1800,
+     "final": 194725,
+     "barras": 12,
+     "desdeTexto": "HOY",
+     "hastaTexto": "AL FINAL",
+     "etiqueta": "nunca baja",
+     "en": [
+      25
+     ],
+     "hasta": [
+      26,
+      "cero"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "color": "verde",
+     "x": 50,
+     "y": 14,
+     "en": [
+      26,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "aportas |$1,800 al año",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 92,
+     "tam": 34,
+     "etiqueta": "TÚ HOY",
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 2
+    },
+    {
+     "que": "objeto",
+     "objeto": "moneda",
+     "x": 72,
+     "y": 28,
+     "tam": 22,
+     "etiqueta": "$1,800 AL AÑO",
+     "en": [
+      28,
+      "1,800"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 66,
+     "tam": 24,
+     "etiqueta": "EN 25 AÑOS",
+     "en": [
+      29,
+      "veinticinco"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    30
+   ],
+   "capitulo": "el resultado",
+   "contador": "podrías |$195,000",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "+$195,000",
+    "etiqueta": "para tu retiro",
+    "en": [
+     30,
+     "195,000"
+    ]
+   },
+   "cae": {
+    "objeto": "alcancia",
+    "letrero": "RETIRO",
+    "en": [
+     30,
+     "retiro"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "qué hacer",
+   "contador": "link |en biografía",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí está el link",
+     "x": 25,
+     "y": 52
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "color": "principal",
+     "x": 62,
+     "y": 26,
+     "en": [
+      33,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      33,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 78,
+     "y": 72,
+     "tam": 28,
+     "en": [
+      35,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    36
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    36,
+    "Sígueme"
+   ],
+   "compartir": [
+    37,
+    "compártelo"
+   ]
+  }
+ ]
+}

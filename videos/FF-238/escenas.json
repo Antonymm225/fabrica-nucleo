@@ -1,0 +1,714 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: promedio de gasto de bolsillo de un cuidador familiar en Estados Unidos según AARP (2026); cada póliza y cada estado cambian. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 4,
+  "fondo": "cuadricula",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "quien cuida",
+   "contador": "cuenta |de bolsillo",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       2,
+       "renta"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 72,
+     "y": 28,
+     "tam": 26,
+     "en": [
+      0,
+      "enfermedad"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 68,
+     "tam": 24,
+     "etiqueta": "TU BOLSILLO",
+     "en": [
+      1,
+      "cuenta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "al final",
+   "contador": "te digo |tres palabras",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "TRES PALABRAS",
+     "x": 50,
+     "y": 28,
+     "tam": 7,
+     "color": "principal"
+    },
+    {
+     "que": "texto",
+     "texto": "en tu seguro",
+     "x": 50,
+     "y": 44,
+     "tam": 4.5,
+     "color": "tinta",
+     "en": [
+      4,
+      "seguro"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "cambia": {
+      "en": [
+       4,
+       "seguro"
+      ],
+      "cara": "sorprendido"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "el problema",
+   "contador": "gasto |oculto",
+   "filas": [
+    "GASTO",
+    "OCULTO"
+   ],
+   "en": [
+    5,
+    "gasto"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "lo que pagas",
+   "contador": "de tu |bolsillo",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 3,
+     "etiqueta": "QUIEN CUIDA"
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 20,
+     "y": 30,
+     "tam": 24,
+     "etiqueta": "RENTA",
+     "en": [
+      6,
+      "renta"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "tienda",
+     "x": 50,
+     "y": 30,
+     "tam": 24,
+     "etiqueta": "COMIDA",
+     "en": [
+      6,
+      "comida"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 80,
+     "y": 30,
+     "tam": 24,
+     "etiqueta": "MEDICINAS",
+     "en": [
+      6,
+      "medicinas"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 82,
+     "y": 70,
+     "tam": 22,
+     "en": [
+      7,
+      "bolsillo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "lo que sube",
+   "contador": [
+    {
+     "en": [
+      9
+     ],
+     "texto": "al año |$11,508"
+    },
+    {
+     "en": [
+      10
+     ],
+     "texto": "al mes |$959"
+    },
+    {
+     "en": [
+      11
+     ],
+     "texto": "hace 5 años |$7,242"
+    },
+    {
+     "en": [
+      12
+     ],
+     "texto": "subió |casi 59%"
+    }
+   ],
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 7242,
+     "final": 11508,
+     "barras": 5,
+     "desdeTexto": "HACE 5 AÑOS",
+     "hastaTexto": "HOY",
+     "etiqueta": "lo que pone el cuidador",
+     "x": 50,
+     "y": 85,
+     "en": [
+      9
+     ],
+     "hasta": [
+      12,
+      "años"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "gana menos",
+   "contador": "gasto |casi igual",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 16,
+     "y": 95,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "GANAS POCO",
+     "cambia": {
+      "en": [
+       15,
+       "casi"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "torre",
+     "x": 40,
+     "y": 95,
+     "tam": 55,
+     "valor": 11448,
+     "max": 11508,
+     "prefijo": "$",
+     "etiqueta": "$11,448",
+     "en": [
+      14,
+      "casa"
+     ],
+     "hasta": [
+      15,
+      "11,448"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 63,
+     "y": 95,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "casco",
+     "ropa": 2,
+     "etiqueta": "PROMEDIO",
+     "en": [
+      15,
+      "pagas"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 87,
+     "y": 95,
+     "tam": 55,
+     "valor": 11508,
+     "max": 11508,
+     "prefijo": "$",
+     "color": "gris",
+     "etiqueta": "$11,508",
+     "en": [
+      15,
+      "casi"
+     ],
+     "hasta": [
+      15,
+      "11,448"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    16
+   ],
+   "capitulo": "tu ingreso",
+   "contador": "se come |76%",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Gasto del cuidador",
+     "en": [
+      16
+     ],
+     "renglones": [
+      {
+       "texto": "Gasto al año",
+       "valor": "$11,448",
+       "en": [
+        16
+       ]
+      },
+      {
+       "texto": "De tu ingreso",
+       "valor": "76%",
+       "en": [
+        16,
+        "76"
+       ]
+      },
+      {
+       "texto": "Lo devuelve el seguro",
+       "valor": "NO",
+       "en": [
+        17,
+        "devuelve"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       16,
+       "ingreso"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 18,
+     "cara": "enojado",
+     "gorro": "gorra",
+     "en": [
+      17,
+      "seguro"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    18
+   ],
+   "capitulo": "de dónde sale",
+   "contador": "multa |y impuesto",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "al",
+     "que": "objeto",
+     "objeto": "alcancia",
+     "x": 25,
+     "y": 30,
+     "tam": 26,
+     "etiqueta": "AHORROS"
+    },
+    {
+     "id": "re",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 75,
+     "y": 30,
+     "tam": 26,
+     "etiqueta": "TU RETIRO",
+     "en": [
+      19,
+      "retiro"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "MULTA",
+     "color": "rojo",
+     "x": 75,
+     "y": 30,
+     "en": [
+      20,
+      "multa"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 28,
+     "cara": "preocupado",
+     "gorro": "sombrero",
+     "ropa": 4
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "qué hacer",
+   "contador": "paso |1 y 2",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      21
+     ],
+     "items": [
+      {
+       "texto": "Anota cuánto pondrías al mes",
+       "en": [
+        21,
+        "cuenta"
+       ]
+      },
+      {
+       "texto": "Anota de dónde saldría",
+       "en": [
+        22,
+        "mes"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 1,
+     "en": [
+      22,
+      "pondrías"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    23
+   ],
+   "capitulo": "si eres tú",
+   "contador": "seguro |de vida",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 93,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "globo",
+     "texto": "¿Y si soy yo el enfermo?",
+     "piensa": true,
+     "cola": 1,
+     "x": 28,
+     "y": 16,
+     "en": [
+      23,
+      "enfermo"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 78,
+     "y": 52,
+     "tam": 22,
+     "en": [
+      23,
+      "enfermo"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "SEGURO DE VIDA",
+     "x": 76,
+     "y": 82,
+     "tam": 4,
+     "color": "principal",
+     "en": [
+      25,
+      "seguro"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    26
+   ],
+   "capitulo": "el beneficio",
+   "contador": "pago |en vida",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "EN VIDA",
+    "etiqueta": "te pueden pagar a ti",
+    "en": [
+     27,
+     "pagar"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "FAMILIA",
+    "en": [
+     26,
+     "beneficios"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    28
+   ],
+   "capitulo": "las palabras",
+   "contador": "busca |tres palabras",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Tu póliza",
+     "en": [
+      28
+     ],
+     "renglones": [
+      {
+       "texto": "Crónica",
+       "valor": "¿Cómo?",
+       "en": [
+        29,
+        "crónica"
+       ]
+      },
+      {
+       "texto": "Crítica",
+       "valor": "¿Cómo?",
+       "en": [
+        29,
+        "crítica"
+       ]
+      },
+      {
+       "texto": "Terminal",
+       "valor": "¿Cómo?",
+       "en": [
+        29,
+        "terminal"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 2,
+      "en": [
+       31,
+       "escrito"
+      ],
+      "texto": "¡PIDE!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 18,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "en": [
+      30,
+      "póliza"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "tu siguiente paso",
+   "contador": "link |en biografía",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí está tu link",
+     "x": 28,
+     "y": 45
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK EN BIOGRAFÍA",
+     "x": 72,
+     "y": 26,
+     "tam": 4.5,
+     "color": "principal",
+     "en": [
+      33,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      33,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 72,
+     "tam": 26,
+     "en": [
+      35,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    36
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    36,
+    "Sígueme"
+   ],
+   "compartir": [
+    37,
+    "compártelo"
+   ]
+  }
+ ]
+}

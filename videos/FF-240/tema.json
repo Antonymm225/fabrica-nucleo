@@ -1,0 +1,87 @@
+{
+ "titulo": "La troca asegurada, tú no",
+ "angulo": "La ley te obliga a asegurar la troca en casi todos los estados, pero nadie te obliga a asegurar al que la maneja, y la troca completa cuesta varias veces más al año que proteger a tu familia.",
+ "explicacion": "Cada mes pagas el seguro de la troca sin pensarlo, porque la ley y el banco te lo exigen. Si la troca se daña, la reparan o te pagan. Si el que la maneja falta, nadie te exige nada y tu familia se queda sin sueldo. El seguro completo de un carro en Estados Unidos cuesta en promedio $2,885 al año. Proteger a la persona que trae el dinero, que vale mucho más que la troca, puede costar una fracción de eso. Compáralos lado a lado.",
+ "datos": [
+  {
+   "dato": "Costo promedio nacional del seguro de carro de cobertura completa al año en EE.UU. (Experian)",
+   "valor": 2885,
+   "unidad": "$",
+   "fuente": "https://www.experian.com/blogs/ask-experian/average-cost-car-insurance/"
+  },
+  {
+   "dato": "Costo promedio mensual del seguro de carro de cobertura completa (Experian)",
+   "valor": 240,
+   "unidad": "$",
+   "fuente": "https://www.experian.com/blogs/ask-experian/average-cost-car-insurance/"
+  },
+  {
+   "dato": "SUPUESTO NO VERIFICADO: pago mensual ilustrativo de un seguro de vida temporal para un hombre sano de unos 35 años. Confirmar con cotización real antes de usar.",
+   "valor": 30,
+   "unidad": "$",
+   "fuente": "https://www.policygenius.com/life-insurance/how-much-does-life-insurance-cost/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Seguro de la troca (cobertura completa) al año, con el promedio de Experian",
+   "expresion": "round(240*12,2)",
+   "resultado": 2880
+  },
+  {
+   "descripcion": "Seguro de vida ilustrativo al año ($30 al mes, SUPUESTO por verificar)",
+   "expresion": "round(30*12,2)",
+   "resultado": 360
+  },
+  {
+   "descripcion": "Cuánto más se gasta en la troca que en la vida, al año (con el promedio anual de $2,885)",
+   "expresion": "round(2885-360,2)",
+   "resultado": 2525
+  },
+  {
+   "descripcion": "Cuántas veces es mayor el seguro de la troca que el de vida (SUPUESTO)",
+   "expresion": "round(2885/360,2)",
+   "resultado": 8.01
+  },
+  {
+   "descripcion": "Proporción del gasto en seguros que se va a la troca (SUPUESTO)",
+   "expresion": "round(2885/(2885+360)*100,2)",
+   "resultado": 88.9
+  }
+ ],
+ "consejo": "Pon los dos recibos lado a lado: el seguro de la troca y lo que pagas por proteger a tu familia. Si el segundo es mucho más chico, o es cero, cotiza hoy un seguro de vida indexado (IUL) para el que trae el dinero. Nómbrale beneficiario a tu familia y revisa que la cobertura no dependa del seguro del trabajo.",
+ "que_no_decir": [
+  "No digas que $30 al mes es el precio real hasta tener una cotización verificada. Depende de edad, salud y monto.",
+  "No digas que el seguro de la troca es un gasto malo o innecesario. Es obligatorio y se paga bien.",
+  "No prometas que el IUL siempre crece 10%. Ese es solo el tope de un buen año, y un año malo vale 0%.",
+  "No uses el dato de $1 al día por $500,000, porque ya salió en FF-110.",
+  "No compares el valor de la troca con el valor de la persona de forma dramática o con miedo."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "Gastamos más en asegurar la troca que en asegurar al que la maneja.",
+ "gancho_pedido": "Gastamos más en asegurar la troca que en asegurar al que la maneja.",
+ "ganchos_recientes": [
+  "El Alzheimer puede durar 10 años. / Y alguien tiene que cuidar cada día. / Casi siempre, esa persona eres tú. / Al final te digo las dos frases",
+  "Tu saldo en el banco sube cada año. / Y aun así, cada año compras menos. / Al final te enseño cuánto juntas / ahorrando una cantidad fija al mes.",
+  "Tu troca se sigue debiendo / aunque tú ya no estés para manejarla. / Si faltas, el banco no cancela nada. / Al final te digo los dos números",
+  "Si una hija deja su trabajo / para cuidar a su papá, / lo que más pierde no es el sueldo. / Al final te digo la pregunta",
+  "Dejas tu dinero quieto en un certificado, / pero el IRS te cobra impuesto cada año. / Y al final te digo cuánto dinero / se queda en el camino en tres décadas.",
+  "Tus teléfonos cuestan más al mes / que un seguro de vida para tu familia. / Y los pagas sin pensarlo. / Al final te digo las cuatro cosas",
+  "La enfermedad es de tu papá, / pero la cuenta te llega a ti. / Casi una renta cada mes, y nadie te avisa. / Al final te digo las tres palabras",
+  "El efectivo que guardas en tu casa / no lo cuida nadie. / Ni del robo, ni del incendio, / ni del tiempo."
+ ]
+}

@@ -1,0 +1,104 @@
+{
+ "titulo": "El seguro cuesta menos que los teléfonos",
+ "angulo": "Pagas cada mes el plan de teléfonos de toda la familia sin pensarlo, y proteger a esa misma familia con un seguro de vida cuesta menos que ese recibo.",
+ "explicacion": "Una familia de cuatro paga entre $120 y $220 al mes por sus cuatro líneas de teléfono. Nadie lo discute: es un gasto que se da por hecho. Un seguro de vida temporal de $500,000 para una persona joven y sana cuesta cerca de $1 al día, o sea unos $30 al mes (dato de la ficha, pendiente de verificar con una cotización). Si faltas, el teléfono se puede cancelar y no pasa nada, pero la renta y la troca siguen llegando. Lo raro es que pagamos sin pensar lo que no protege a nadie, y dejamos para después lo que sí.",
+ "datos": [
+  {
+   "dato": "Plan de teléfonos de familia de 4 líneas con las compañías grandes: mínimo mensual",
+   "valor": 120,
+   "unidad": "$",
+   "fuente": "https://www.tomsguide.com/best-picks/best-family-cell-phone-plan"
+  },
+  {
+   "dato": "Plan de teléfonos de familia de 4 líneas con las compañías grandes: máximo mensual",
+   "valor": 220,
+   "unidad": "$",
+   "fuente": "https://www.tomsguide.com/best-picks/best-family-cell-phone-plan"
+  },
+  {
+   "dato": "Costo diario aproximado de un seguro de vida temporal de $500,000 (PENDIENTE DE VERIFICAR con cotización real o fuente seria; viene de la ficha FF-110)",
+   "valor": 1,
+   "unidad": "$",
+   "fuente": "https://www.policygenius.com/life-insurance/how-much-does-life-insurance-cost/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Costo mensual aproximado del seguro de $500,000 a $1 al día (365 días entre 12 meses)",
+   "expresion": "round(1*365/12, 2)",
+   "resultado": 30.42
+  },
+  {
+   "descripcion": "Diferencia mensual contra el plan de teléfonos más barato ($120)",
+   "expresion": "round(120-1*365/12, 2)",
+   "resultado": 89.58
+  },
+  {
+   "descripcion": "Diferencia mensual contra el plan de teléfonos más caro ($220)",
+   "expresion": "round(220-1*365/12, 2)",
+   "resultado": 189.58
+  },
+  {
+   "descripcion": "Cuántas veces cabe el seguro dentro del plan de teléfonos más barato",
+   "expresion": "round(120/(1*365/12), 2)",
+   "resultado": 3.95
+  },
+  {
+   "descripcion": "Cuántas veces cabe el seguro dentro del plan de teléfonos más caro",
+   "expresion": "round(220/(1*365/12), 2)",
+   "resultado": 7.23
+  },
+  {
+   "descripcion": "Gasto anual en teléfonos de la familia, plan más barato",
+   "expresion": "120*12",
+   "resultado": 1440
+  },
+  {
+   "descripcion": "Gasto anual en el seguro a $1 al día",
+   "expresion": "1*365",
+   "resultado": 365
+  },
+  {
+   "descripcion": "Diferencia anual entre el plan de teléfonos más barato y el seguro",
+   "expresion": "120*12-1*365",
+   "resultado": 1075
+  }
+ ],
+ "consejo": "Saca tu recibo del teléfono y ponlo junto a una cotización real de seguro de vida temporal (pídela a un agente con licencia, sin compromiso). Si el seguro sale más barato que el recibo, ya sabes qué protege a tu familia y qué no. Pide la cotización con tu edad, tu oficio y tu estado, porque el precio cambia con eso. Y como el precio sube cada año que esperas, no lo dejes para después.",
+ "que_no_decir": [
+  "No prometas un precio fijo de seguro: depende de tu edad, tu salud, tu oficio y tu estado.",
+  "No digas que el seguro cuesta $1 al día para todos. Es un estimado para una persona joven y sana.",
+  "No digas que cancelar el teléfono es la solución ni que debes dejar tu plan.",
+  "No uses 'cuesta $1 al día' como gancho: ya se usó en FF-110.",
+  "No digas que el IUL cuesta lo mismo que el seguro temporal. El IUL es una póliza permanente y su prima es más alta.",
+  "No muestres cuánto se junta en el IUL ni proyecciones de ahorro o retiro en este video.",
+  "No des la cifra de $120 a $220 como el precio de todos los planes: es el rango de las compañías grandes para 4 líneas."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "Un seguro de vida cuesta menos al mes que el plan de teléfonos de la familia.",
+ "gancho_pedido": "Un seguro de vida cuesta menos al mes que el plan de teléfonos de la familia.",
+ "ganchos_recientes": [
+  "Los hispanos vivimos más que el promedio. / Pero más años son más años de cuidados. / Y ese cuidado no lo paga tu seguro médico. / Al final te digo cuántas de seis cosas",
+  "Si sacas de tu retiro para el enganche, / pagas multa por tocar tu propio dinero. / Hay una forma de comprar tu casa / sin vaciar tu retiro.",
+  "Si tú faltas, tu hijo mayor / deja la escuela para trabajar. / Y al salirse, pierde un cheque / que el gobierno ya le tenía listo.",
+  "El Alzheimer puede durar 10 años. / Y alguien tiene que cuidar cada día. / Casi siempre, esa persona eres tú. / Al final te digo las dos frases",
+  "Tu saldo en el banco sube cada año. / Y aun así, cada año compras menos. / Al final te enseño cuánto juntas / ahorrando una cantidad fija al mes.",
+  "Tu troca se sigue debiendo / aunque tú ya no estés para manejarla. / Si faltas, el banco no cancela nada. / Al final te digo los dos números",
+  "Si una hija deja su trabajo / para cuidar a su papá, / lo que más pierde no es el sueldo. / Al final te digo la pregunta",
+  "Dejas tu dinero quieto en un certificado, / pero el IRS te cobra impuesto cada año. / Y al final te digo cuánto dinero / se queda en el camino en tres décadas."
+ ]
+}

@@ -1,0 +1,152 @@
+{
+ "titulo": "Diez años de cuidado",
+ "angulo": "Medicare paga al doctor pero no el cuidado de todos los días, y el Alzheimer puede durar 10 años, así que casi siempre lo paga la familia: con su tiempo y con su bolsillo.",
+ "explicacion": "Una persona con Alzheimer vive en promedio de 4 a 8 años después del diagnóstico, y algunos llegan a 20. Con el tiempo necesita ayuda para bañarse, vestirse y comer, y no se le puede dejar sola. Medicare cubre al doctor y las medicinas, pero no ese cuidado de todos los días. Por eso el 70% del costo total de la enfermedad lo cargan las familias, con dinero propio o con su tiempo. Contratar a un ayudante en casa cuesta unos $77,792 al año, y en 10 años serían $777,920.",
+ "datos": [
+  {
+   "dato": "Años que vive en promedio una persona con Alzheimer después del diagnóstico (mínimo del rango 4 a 8)",
+   "valor": 4,
+   "unidad": "años",
+   "fuente": "https://www.alz.org/alzheimers-dementia/stages"
+  },
+  {
+   "dato": "Años que vive en promedio una persona con Alzheimer después del diagnóstico (máximo del rango 4 a 8)",
+   "valor": 8,
+   "unidad": "años",
+   "fuente": "https://www.alz.org/alzheimers-dementia/stages"
+  },
+  {
+   "dato": "Años máximos que algunas personas viven con Alzheimer después del diagnóstico",
+   "valor": 20,
+   "unidad": "años",
+   "fuente": "https://www.alz.org/alzheimers-dementia/stages"
+  },
+  {
+   "dato": "Costo total de por vida de cuidar a una persona con demencia (dólares de 2024)",
+   "valor": 405262,
+   "unidad": "$",
+   "fuente": "https://www.alz.org/alzheimers-dementia/facts-figures"
+  },
+  {
+   "dato": "Parte de ese costo que cargan las familias (gastos de bolsillo y cuidado sin paga)",
+   "valor": 70,
+   "unidad": "%",
+   "fuente": "https://www.alz.org/alzheimers-dementia/facts-figures"
+  },
+  {
+   "dato": "Personas en Estados Unidos que dan cuidado sin paga a alguien con Alzheimer u otra demencia (casi 13 millones)",
+   "valor": 13000000,
+   "unidad": "personas",
+   "fuente": "https://www.alz.org/alzheimers-dementia/facts-figures"
+  },
+  {
+   "dato": "Horas de cuidado por semana que da en promedio cada cuidador familiar",
+   "valor": 31,
+   "unidad": "horas por semana",
+   "fuente": "https://www.alz.org/getmedia/76e51bb6-c003-4d84-8019-e0779d8c4e8d/alzheimers-facts-and-figures.pdf"
+  },
+  {
+   "dato": "Horas de cuidado por año por cuidador familiar",
+   "valor": 1612,
+   "unidad": "horas por año",
+   "fuente": "https://www.alz.org/getmedia/76e51bb6-c003-4d84-8019-e0779d8c4e8d/alzheimers-facts-and-figures.pdf"
+  },
+  {
+   "dato": "Costo anual mediano en EE. UU. de un ayudante de salud en casa (baño, vestirse, comer), 2024",
+   "valor": 77792,
+   "unidad": "$",
+   "fuente": "https://investor.genworth.com/news-events/press-releases/detail/982/genworth-and-carescout-release-cost-of-care-survey-results"
+  },
+  {
+   "dato": "Medicare generalmente no paga el cuidado de todos los días (bañarse, vestirse, comer, supervisión)",
+   "valor": 0,
+   "unidad": "$ cubiertos",
+   "fuente": "https://www.wellcare.com/en/resources/medicare-alzheimers-care-coverage"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Horas de cuidado por año con 31 horas a la semana",
+   "expresion": "31*52",
+   "resultado": 1612
+  },
+  {
+   "descripcion": "Horas de cuidado en 10 años",
+   "expresion": "1612*10",
+   "resultado": 16120
+  },
+  {
+   "descripcion": "Esas horas expresadas en semanas de trabajo de 40 horas",
+   "expresion": "round(16120/40, 2)",
+   "resultado": 403.0
+  },
+  {
+   "descripcion": "Esas semanas de trabajo en años de trabajo de tiempo completo (52 semanas)",
+   "expresion": "round(403/52, 2)",
+   "resultado": 7.75
+  },
+  {
+   "descripcion": "Costo de un ayudante de salud en casa durante 10 años, a $77,792 al año",
+   "expresion": "77792*10",
+   "resultado": 777920
+  },
+  {
+   "descripcion": "Costo de un ayudante de salud en casa durante 4 años (parte baja del promedio)",
+   "expresion": "77792*4",
+   "resultado": 311168
+  },
+  {
+   "descripcion": "Costo de un ayudante de salud en casa durante 8 años (parte alta del promedio)",
+   "expresion": "77792*8",
+   "resultado": 622336
+  },
+  {
+   "descripcion": "Parte del costo de por vida que cargan las familias, 70% de $405,262",
+   "expresion": "round(405262*0.70, 2)",
+   "resultado": 283683.4
+  },
+  {
+   "descripcion": "Costo mensual del ayudante en casa, $77,792 entre 12 meses",
+   "expresion": "round(77792/12, 2)",
+   "resultado": 6482.67
+  }
+ ],
+ "consejo": "Haz la cuenta antes de que pase. Pregunta si tu seguro de vida o tu póliza trae beneficios en vida por enfermedad crónica, y pide que te expliquen cómo define la póliza «no poder hacer actividades diarias» o «deterioro cognitivo». Un IUL con beneficios en vida puede darte una parte del dinero mientras sigues vivo, para pagar al cuidador. Habla con un agente con licencia y pide por escrito qué enfermedades cubre, cuánto adelanta y cómo se descuenta de lo que recibiría tu familia.",
+ "que_no_decir": [
+  "«El Alzheimer dura diez años» como regla. El promedio es de 4 a 8 años y algunos llegan a 20.",
+  "«Medicare no paga nada del Alzheimer». Sí cubre al doctor, estudios y medicinas. Lo que no cubre es el cuidado de todos los días.",
+  "«El IUL te paga el cuidador seguro» o «cubre el Alzheimer». Depende de la póliza, de cómo defina la enfermedad crónica y de que se cumplan los requisitos.",
+  "No prometer cuánto va a crecer ni cuánto va a juntar el IUL. Solo el 10% como máximo de un buen año y el piso de 0%.",
+  "No decir que $77,792 es el costo para todos. Es la mediana nacional de 2024 y cambia por estado y por horas.",
+  "No dar la cifra de 31 horas como la de todas las familias. Es el promedio de los cuidadores.",
+  "No sumar los $777,920 con los $283,683 de la familia. Son dos cuentas distintas y se contarían doble.",
+  "No dar a entender que cuidar a un familiar en casa es algo malo o que hay que dejarlo en un asilo."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "El Alzheimer puede durar diez años. Alguien tiene que cuidar a esa persona todo ese tiempo.",
+ "gancho_pedido": "El Alzheimer puede durar diez años. Alguien tiene que cuidar a esa persona todo ese tiempo.",
+ "ganchos_recientes": [
+  "Puedes deber miles de dólares / y tu reporte de crédito sale limpio. / Suena perfecto, pero tiene una trampa. / Al final te digo el papel exacto",
+  "Un seguro de $100,000 suena a fortuna. / Pero a tu familia le dura año y medio. / Al final te digo la cuenta de dos números / que dice cuánto seguro necesitas de verdad.",
+  "Hoy vives más años que tu papá, / pero más de 12 de ellos, enfermo. / Y en Estados Unidos es la peor. / Al final te digo la pregunta",
+  "Lo que ahorras en el banco, / la universidad de tu hijo sí lo cuenta. / Pero hay un ahorro que la FAFSA ni mira. / Al final te digo el otro formulario",
+  "Dejarle $500,000 a tus hijos / no es dejarles $500,000. / Una parte se la queda el IRS. / Al final te digo la pregunta de seis palabras",
+  "Los hispanos vivimos más que el promedio. / Pero más años son más años de cuidados. / Y ese cuidado no lo paga tu seguro médico. / Al final te digo cuántas de seis cosas",
+  "Si sacas de tu retiro para el enganche, / pagas multa por tocar tu propio dinero. / Hay una forma de comprar tu casa / sin vaciar tu retiro.",
+  "Si tú faltas, tu hijo mayor / deja la escuela para trabajar. / Y al salirse, pierde un cheque / que el gobierno ya le tenía listo."
+ ]
+}

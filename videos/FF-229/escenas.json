@@ -1,0 +1,677 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: asistente de salud en casa con el costo mediano nacional ($77,792 al año) durante casi tres años. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 1,
+  "fondo": "liso",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "vivimos más",
+   "contador": "hispanos |+2.9 años",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 92,
+     "tam": 36,
+     "cara": "feliz",
+     "gorro": "sombrero",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       1,
+       "cuidados"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 30,
+     "tam": 28,
+     "en": [
+      1,
+      "años"
+     ],
+     "etiqueta": "MÁS AÑOS"
+    },
+    {
+     "id": "sm",
+     "que": "objeto",
+     "objeto": "tarjeta",
+     "x": 72,
+     "y": 68,
+     "tam": 28,
+     "en": [
+      2,
+      "seguro"
+     ],
+     "etiqueta": "SEGURO MÉDICO"
+    },
+    {
+     "que": "tacha",
+     "sobre": "sm",
+     "en": [
+      2,
+      "médico"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "la pregunta",
+   "contador": "seis |cosas del día",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "¿CUÁNTAS DE SEIS?",
+     "x": 50,
+     "y": 28,
+     "tam": 5,
+     "color": "principal"
+    },
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 92,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "casco",
+     "ropa": 1
+    },
+    {
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 72,
+     "y": 72,
+     "tam": 26,
+     "etiqueta": "ADELANTO",
+     "en": [
+      4,
+      "adelanto"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "el problema",
+   "filas": [
+    "CUIDADO",
+    "DIARIO"
+   ],
+   "en": [
+    5,
+    "cuidado"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "más años",
+   "contador": "vida |81.3 años",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 18,
+     "y": 95,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "sombrero",
+     "etiqueta": "HISPANO",
+     "en": [
+      6
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 40,
+     "y": 95,
+     "tam": 45,
+     "valor": 81.3,
+     "max": 81.3,
+     "prefijo": "",
+     "en": [
+      7,
+      "casi"
+     ],
+     "hasta": [
+      7,
+      "años"
+     ],
+     "etiqueta": "81.3 AÑOS"
+    },
+    {
+     "que": "persona",
+     "x": 63,
+     "y": 95,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "PROMEDIO",
+     "en": [
+      7,
+      "promedio"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 85,
+     "y": 95,
+     "tam": 45,
+     "valor": 78.4,
+     "max": 81.3,
+     "color": "gris",
+     "en": [
+      7,
+      "más"
+     ],
+     "hasta": [
+      7,
+      "promedio"
+     ],
+     "etiqueta": "78.4 AÑOS"
+    },
+    {
+     "que": "cifra",
+     "texto": "+2.9 AÑOS",
+     "x": 50,
+     "y": 26,
+     "tam": 9,
+     "en": [
+      7,
+      "casi"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "no es sano",
+   "contador": "alzheimer |14%",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 92,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "etiqueta": "HISPANO MAYOR",
+     "cambia": {
+      "en": [
+       9,
+       "Alzheimer"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "cifra",
+     "texto": "14%",
+     "x": 72,
+     "y": 48,
+     "tam": 10,
+     "color": "principal",
+     "etiqueta": "con Alzheimer",
+     "en": [
+      10,
+      "14%"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    11
+   ],
+   "capitulo": "mexicanos mayores",
+   "contador": "más de |la mitad",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 72,
+     "y": 92,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "sombrero",
+     "ropa": 4,
+     "piel": 2,
+     "etiqueta": "MEXICANO MAYOR",
+     "en": [
+      11
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 28,
+     "y": 32,
+     "tam": 30,
+     "en": [
+      13,
+      "vejez"
+     ],
+     "etiqueta": "SU VEJEZ"
+    },
+    {
+     "que": "texto",
+     "texto": "MÁS DE LA MITAD",
+     "x": 28,
+     "y": 68,
+     "tam": 4.5,
+     "color": "principal",
+     "en": [
+      12,
+      "mitad"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "LIMITADO",
+     "color": "rojo",
+     "x": 28,
+     "y": 34,
+     "en": [
+      13,
+      "limitación"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    14
+   ],
+   "capitulo": "el cuidado",
+   "contador": "al año |$77,792",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 6,
+     "tam": 82,
+     "titulo": "Asistente en casa",
+     "en": [
+      14
+     ],
+     "renglones": [
+      {
+       "texto": "Ayuda para bañarte",
+       "valor": "sí",
+       "en": [
+        15,
+        "bañarte"
+       ]
+      },
+      {
+       "texto": "Ayuda para vestirte",
+       "valor": "sí",
+       "en": [
+        15,
+        "vestirte"
+       ]
+      },
+      {
+       "texto": "Ayuda para comer",
+       "valor": "sí",
+       "en": [
+        15,
+        "comer"
+       ]
+      },
+      {
+       "texto": "Al mes",
+       "valor": "$6,400",
+       "en": [
+        17,
+        "6,400"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 3,
+      "en": [
+       17,
+       "mes"
+      ],
+      "texto": "¡OJO!"
+     },
+     "total": {
+      "texto": "Al año",
+      "valor": "$77,792",
+      "en": [
+       16,
+       "77,792"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    18
+   ],
+   "capitulo": "lo que cuesta",
+   "contador": "ejemplo |$225,000",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "+$225,000",
+    "etiqueta": "de cuidado",
+    "en": [
+     18,
+     "225,000"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "LO PAGAN",
+    "en": [
+     19,
+     "familia"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "la salida",
+   "contador": "piso |cero",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "grafica",
+     "x": 50,
+     "y": 86,
+     "inicio": 100,
+     "final": 250,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON EL TIEMPO",
+     "etiqueta": "hasta 10% al año",
+     "en": [
+      20
+     ],
+     "hasta": [
+      23,
+      "mercado"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    24
+   ],
+   "capitulo": "en vida",
+   "contador": "beneficio |en vida",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 28,
+     "y": 92,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       25,
+       "adelantar"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 72,
+     "y": 30,
+     "tam": 32,
+     "en": [
+      24,
+      "beneficios"
+     ]
+    },
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 68,
+     "tam": 26,
+     "etiqueta": "TU SEGURO",
+     "en": [
+      25,
+      "adelantar"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "c",
+     "a": "yo",
+     "en": [
+      25,
+      "parte"
+     ],
+     "hasta": [
+      26,
+      "faltar"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "la regla",
+   "contador": "2 de 6 |actividades",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "cifra",
+     "texto": "2 DE 6",
+     "x": 26,
+     "y": 66,
+     "tam": 10,
+     "color": "principal"
+    },
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 6,
+     "items": [
+      {
+       "texto": "Bañarte y vestirte",
+       "en": [
+        28,
+        "bañarte"
+       ]
+      },
+      {
+       "texto": "Comer e ir al baño",
+       "en": [
+        28,
+        "comer"
+       ]
+      },
+      {
+       "texto": "Controlarte y pasar de cama a silla",
+       "en": [
+        29,
+        "controlarte"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 76,
+     "y": 72,
+     "tam": 22,
+     "etiqueta": "90 DÍAS",
+     "en": [
+      30,
+      "90"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    31
+   ],
+   "capitulo": "hazlo hoy",
+   "contador": "mientras |estás sano",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 92,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "casco",
+     "ropa": 3,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué beneficios en vida trae mi seguro?",
+     "piensa": false,
+     "cola": -1,
+     "x": 58,
+     "y": 24,
+     "en": [
+      31,
+      "cómo"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 74,
+     "y": 66,
+     "en": [
+      31,
+      "sano"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "siguiente paso",
+   "contador": "asesor |certificado",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "ce",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Link en mi biografía",
+     "x": 28,
+     "y": 48
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "x": 72,
+     "y": 24,
+     "color": "principal",
+     "tam": 6,
+     "en": [
+      33,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "ce",
+     "a": "lk",
+     "en": [
+      33,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 70,
+     "tam": 32,
+     "en": [
+      35,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    36
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    36,
+    "Sígueme"
+   ],
+   "compartir": [
+    37,
+    "compártelo"
+   ]
+  }
+ ]
+}

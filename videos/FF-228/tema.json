@@ -1,0 +1,108 @@
+{
+ "titulo": "Lo que el IRS le cobra a tu herencia",
+ "angulo": "Los $500,000 de un 401(k) tradicional no son $500,000 para tus hijos: el IRS los obliga a sacarlos en 10 años y cobra impuesto por cada dólar, mientras que $500,000 de seguro de vida llegan completos.",
+ "explicacion": "El dinero de un seguro de vida que le llega a tu familia por tu muerte generalmente no paga impuesto sobre la renta. El dinero de un 401(k) tradicional sí paga, porque nunca se le cobró impuesto al ahorrarlo: solo se aplazó. Un hijo que hereda esa cuenta normalmente tiene que vaciarla en 10 años, y cada retiro cuenta como ingreso de ese año. Con $500,000 en un 401(k), tus hijos pueden pagar entre unos $38,700 y unos $139,000 de impuestos, según cómo saquen el dinero. Con $500,000 de seguro de vida, el pago por muerte llega completo.",
+ "datos": [
+  {
+   "dato": "Los pagos de seguro de vida por muerte del asegurado generalmente no son ingreso gravable (excepciones: póliza vendida a cambio de dinero, o intereses ganados después). Fuente: IRS Pub. 525",
+   "valor": 0,
+   "unidad": "% de impuesto sobre la renta al beneficio por muerte",
+   "fuente": "https://www.irs.gov/publications/p525"
+  },
+  {
+   "dato": "Años que la mayoría de los beneficiarios que no son cónyuge tiene para vaciar un 401(k) o IRA heredado (regla de 10 años; hay excepciones como cónyuge, hijo menor del dueño, discapacitados)",
+   "valor": 10,
+   "unidad": "años",
+   "fuente": "https://www.irs.gov/publications/p590b"
+  },
+  {
+   "dato": "Deducción estándar 2025, soltero (verificar)",
+   "valor": 15750,
+   "unidad": "$",
+   "fuente": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2025"
+  },
+  {
+   "dato": "Tramos de impuesto 2025 para soltero: 10% hasta $11,925; 12% hasta $48,475; 22% hasta $103,350; 24% hasta $197,300; 32% hasta $250,525; 35% hasta $626,350 (verificar)",
+   "valor": 35,
+   "unidad": "% tasa máxima usada en el ejemplo",
+   "fuente": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2025"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Impuesto federal si un hijo soltero, sin otro ingreso, saca $500,000 de un 401(k) tradicional en un solo año (2025, deducción estándar $15,750)",
+   "expresion": "round(11925*0.10+(48475-11925)*0.12+(103350-48475)*0.22+(197300-103350)*0.24+(250525-197300)*0.32+(500000-15750-250525)*0.35,2)",
+   "resultado": 139034.75
+  },
+  {
+   "descripcion": "Lo que le queda al hijo del 401(k) si lo saca de un golpe",
+   "expresion": "round(500000-139034.75,2)",
+   "resultado": 360965.25
+  },
+  {
+   "descripcion": "Impuesto de UN año si saca $50,000 al año durante 10 años (sin otro ingreso)",
+   "expresion": "round(11925*0.10+(50000-15750-11925)*0.12,2)",
+   "resultado": 3871.5
+  },
+  {
+   "descripcion": "Impuesto total en los 10 años sacando $50,000 cada año",
+   "expresion": "round(10*3871.5,2)",
+   "resultado": 38715.0
+  },
+  {
+   "descripcion": "Lo que le queda al hijo si saca $50,000 al año durante 10 años",
+   "expresion": "round(500000-38715,2)",
+   "resultado": 461285.0
+  },
+  {
+   "descripcion": "Diferencia entre $500,000 de seguro de vida y $500,000 de 401(k) sacados en un solo año",
+   "expresion": "round(500000-360965.25,2)",
+   "resultado": 139034.75
+  },
+  {
+   "descripcion": "Porcentaje que se va en impuesto si lo saca de un golpe",
+   "expresion": "round(139034.75/500000*100,2)",
+   "resultado": 27.81
+  },
+  {
+   "descripcion": "Porcentaje que se va en impuesto si lo reparte en 10 años (sin otro ingreso)",
+   "expresion": "round(38715/500000*100,2)",
+   "resultado": 7.74
+  }
+ ],
+ "consejo": "Haz una lista de dónde está tu dinero: cuenta de retiro, ahorros, seguro de vida. Pregunta cuál parte pagaría impuesto al heredarla. Si quieres que tus hijos reciban una cantidad exacta y completa, ponla en un seguro de vida y escribe bien el nombre del beneficiario. Revisa con un agente licenciado o un contador cómo queda tu caso, porque depende de tu estado, tu póliza y quién la posee.",
+ "que_no_decir": [
+  "Que el seguro de vida «nunca» paga impuestos (hay excepciones: intereses, póliza vendida a cambio de dinero, impuesto sobre bienes heredados en casos grandes, o si la familia lo cobra en pagos con intereses).",
+  "Que el 401(k) «es malo»: aportar a él te ahorró impuestos antes, y el impuesto aquí solo se aplazó.",
+  "Que los hijos siempre pagan $139,000: depende de su ingreso, estado, cómo saquen el dinero y las reglas vigentes. El ejemplo es una estimación federal sin otro ingreso.",
+  "Que el seguro de vida reemplaza el 401(k) o que sirve igual para todas las familias.",
+  "Prometer un dinero exacto o rendimientos del IUL; no dar consejo fiscal personal."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "El seguro de vida es de las pocas cosas que tus hijos reciben completas, sin descuentos de impuestos.",
+ "gancho_pedido": "El seguro de vida es de las pocas cosas que tus hijos reciben completas, sin descuentos de impuestos.",
+ "ganchos_recientes": [
+  "El seguro de vida más barato / casi nunca te paga si te enfermas. / Al final te digo las dos palabras / que tu agente no te dice.",
+  "Puedes pedirle prestado a tu propio dinero, / sin pedirle permiso a un banco. / Y sin que nadie revise tu crédito. / Al final te digo las tres preguntas",
+  "Tu casero te sube la renta cada año, / pero tu seguro de vida nunca sube. / Y ese seguro de hace 10 años / hoy le alcanza menos a tu familia.",
+  "Tu seguro de vida del trabajo / solo paga el día que mueres. / Si te enfermas, no te da nada. / Al final te digo las tres preguntas",
+  "Puedes deber miles de dólares / y tu reporte de crédito sale limpio. / Suena perfecto, pero tiene una trampa. / Al final te digo el papel exacto",
+  "Un seguro de $100,000 suena a fortuna. / Pero a tu familia le dura año y medio. / Al final te digo la cuenta de dos números / que dice cuánto seguro necesitas de verdad.",
+  "Hoy vives más años que tu papá, / pero más de 12 de ellos, enfermo. / Y en Estados Unidos es la peor. / Al final te digo la pregunta",
+  "Lo que ahorras en el banco, / la universidad de tu hijo sí lo cuenta. / Pero hay un ahorro que la FAFSA ni mira. / Al final te digo el otro formulario"
+ ]
+}

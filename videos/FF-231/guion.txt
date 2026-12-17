@@ -1,0 +1,50 @@
+# FF-231 · Finanzas Familiares · EST-01 · El hijo que deja la escuela
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Porcentaje máximo del beneficio del padre que puede recibir un hijo menor como sobreviviente = 75 % · https://www.thrivent.com/insights/social-security/social-security-benefits-for-the-child-of-a-deceased-parent
+# Fuente: Pago mensual promedio del Seguro Social a un hijo sobreviviente (agosto 2025, según SSA citada por Thrivent) = 1138 $ · https://www.thrivent.com/insights/social-security/social-security-benefits-for-the-child-of-a-deceased-parent
+# Fuente: Edad en que termina el cheque del hijo, salvo que siga en high school de tiempo completo = 18 años · https://www.thrivent.com/insights/social-security/social-security-benefits-for-the-child-of-a-deceased-parent
+# Fuente: Edad hasta la que puede seguir el cheque si el hijo sigue en high school de tiempo completo (hasta 12º grado) = 19 años · https://www.thrivent.com/insights/social-security/social-security-benefits-for-the-child-of-a-deceased-parent
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Si tú faltas, tu hijo mayor
+deja la *escuela* para *trabajar*.
+Y al salirse, pierde un *cheque*
+que el gobierno ya le tenía *listo*.
+Al final te digo la *frase*
+que tu familia podrá decirle a tu hijo.
+Se llama el *hijo seguro*.
+Sin seguro de vida en la casa,
+el hijo se vuelve el *seguro*.
+Pero en Estados Unidos, el *Seguro Social*
+sí le paga al hijo si el papá falta.
+Hasta [75%|setenta y cinco por ciento] de lo que le tocaba al papá.
+En promedio, unos [$1,138|mil ciento treinta y ocho dólares] al *mes*.
+Pero ese cheque se corta a los [18|dieciocho].
+Se estira hasta los [19|diecinueve]
+solo si sigue en *high school* de tiempo completo.
+Y aquí viene lo que *nadie* te dice:
+no lo pierde por *trabajar*,
+lo pierde por *salirse* de la escuela.
+Tu hijo cumple [18|dieciocho] y le falta un *año*.
+Si se sale, pierde hasta un año
+de cheque: más de [$13,000|trece mil dólares],
+además de su *diploma*.
+Ese dinero ya era *suyo*.
+Tu hijo no debe ser *el seguro*.
+Para eso existe el [IUL|a yu el],
+un *seguro de vida indexado*.
+Si tú faltas, ese dinero es para tu *familia*.
+Es tuyo: crece *hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde* por esa caída.
+Tiene *piso cero*.
+Así tu hijo termina la *escuela*.
+Ahora sí, la *frase*:
+*Tú termina la escuela*, hijo.
+Para la casa, ya hay con qué.
+Comenta la palabra [IUL|a yu el]
+y te mando el *link*.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien *mantiene su casa*.

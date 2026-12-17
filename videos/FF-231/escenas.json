@@ -1,0 +1,624 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: un hijo de 18 años que deja la high school y pierde hasta un año de cheque, con el promedio de $1,138 al mes. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 3,
+  "fondo": "puntos",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu hijo",
+   "contador": "si tú |faltas",
+   "elementos": [
+    {
+     "id": "h",
+     "que": "persona",
+     "x": 50,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "etiqueta": "TU HIJO",
+     "cambia": {
+      "en": [
+       2,
+       "pierde"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "id": "esc",
+     "que": "objeto",
+     "objeto": "escuela",
+     "x": 20,
+     "y": 38,
+     "tam": 28,
+     "en": [
+      1,
+      "escuela"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "esc",
+     "en": [
+      1,
+      "trabajar"
+     ]
+    },
+    {
+     "id": "ch",
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 80,
+     "y": 38,
+     "tam": 26,
+     "etiqueta": "SU CHEQUE",
+     "en": [
+      2,
+      "cheque"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "ch",
+     "en": [
+      3,
+      "listo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    4
+   ],
+   "capitulo": "la frase",
+   "contador": "al final |la frase",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 26,
+     "y": 60,
+     "tam": 32,
+     "etiqueta": "TU FAMILIA"
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué le dirán?",
+     "piensa": true,
+     "cola": 1,
+     "x": 28,
+     "y": 20,
+     "en": [
+      4,
+      "frase"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 74,
+     "y": 93,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "etiqueta": "TU HIJO",
+     "en": [
+      5,
+      "hijo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    6
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "HIJO",
+    "SEGURO"
+   ],
+   "en": [
+    6,
+    "seguro"
+   ],
+   "entrada": "cuadritos"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "sin seguro",
+   "contador": "casa |sin seguro",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "casa1",
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 26,
+     "y": 42,
+     "tam": 30,
+     "etiqueta": "LA CASA"
+    },
+    {
+     "id": "h2",
+     "que": "persona",
+     "x": 74,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "etiqueta": "EL HIJO",
+     "en": [
+      8,
+      "hijo"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "h2",
+     "a": "casa1",
+     "en": [
+      8,
+      "seguro"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "seguro social",
+   "contador": "hijo |$1,138 al mes",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Seguro Social",
+     "en": [
+      9
+     ],
+     "renglones": [
+      {
+       "texto": "Si el papá falta",
+       "valor": "SÍ PAGA",
+       "en": [
+        10,
+        "paga"
+       ]
+      },
+      {
+       "texto": "Parte del papá",
+       "valor": "hasta 75%",
+       "en": [
+        11,
+        "75%"
+       ]
+      },
+      {
+       "texto": "Promedio al mes",
+       "valor": "$1,138",
+       "en": [
+        12,
+        "1,138"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 24,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "etiqueta": "TU HIJO"
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "la regla",
+   "contador": "cheque |18 a 19",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "cal",
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 26,
+     "y": 36,
+     "tam": 28,
+     "etiqueta": "A LOS 18"
+    },
+    {
+     "que": "tacha",
+     "sobre": "cal",
+     "en": [
+      13,
+      "corta"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "hasta los 19",
+     "color": "principal",
+     "tam": 5,
+     "x": 26,
+     "y": 76,
+     "en": [
+      14,
+      "19"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "escuela",
+     "x": 74,
+     "y": 36,
+     "tam": 28,
+     "etiqueta": "HIGH SCHOOL",
+     "en": [
+      15,
+      "high"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 74,
+     "y": 72,
+     "en": [
+      15,
+      "completo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    16
+   ],
+   "capitulo": "lo que nadie dice",
+   "contador": "se pierde |al salirse",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 93,
+     "tam": 30,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "etiqueta": "TU HIJO",
+     "cambia": {
+      "en": [
+       19,
+       "año"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 22,
+     "y": 33,
+     "tam": 24,
+     "etiqueta": "TRABAJAR",
+     "en": [
+      17,
+      "trabajar"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 22,
+     "y": 68,
+     "en": [
+      17,
+      "trabajar"
+     ]
+    },
+    {
+     "id": "esc2",
+     "que": "objeto",
+     "objeto": "escuela",
+     "x": 78,
+     "y": 33,
+     "tam": 26,
+     "etiqueta": "SALIRSE",
+     "en": [
+      18,
+      "salirse"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "esc2",
+     "en": [
+      18,
+      "escuela"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "cumple 18 años",
+     "color": "principal",
+     "tam": 5,
+     "x": 50,
+     "y": 52,
+     "en": [
+      19,
+      "18"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    20
+   ],
+   "capitulo": "lo que pierde",
+   "contador": "pierde |$13,000",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "-$13,000",
+    "etiqueta": "que ya era suyo",
+    "en": [
+     21,
+     "13,000"
+    ]
+   },
+   "cae": {
+    "objeto": "escuela",
+    "letrero": "DIPLOMA",
+    "en": [
+     22,
+     "diploma"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    24
+   ],
+   "capitulo": "la salida",
+   "contador": "protección |de tu familia",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 32,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "etiqueta": "TU HIJO"
+    },
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "color": "principal",
+     "tam": 8,
+     "x": 74,
+     "y": 20,
+     "en": [
+      25,
+      "IUL"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 56,
+     "tam": 30,
+     "etiqueta": "FAMILIA",
+     "en": [
+      27,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    28
+   ],
+   "capitulo": "cómo funciona",
+   "contador": "crece |hasta 10%",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "grafica",
+     "x": 50,
+     "y": 88,
+     "inicio": 1,
+     "final": 10,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "HASTA 10% AL AÑO",
+     "hasta": [
+      28,
+      "año"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    29
+   ],
+   "capitulo": "piso cero",
+   "contador": "piso |cero",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 26,
+     "y": 50,
+     "tam": 28,
+     "etiqueta": "TU FAMILIA"
+    },
+    {
+     "que": "texto",
+     "texto": "no pierde: piso cero",
+     "color": "verde",
+     "tam": 4.5,
+     "x": 72,
+     "y": 50,
+     "en": [
+      29,
+      "pierde"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    31
+   ],
+   "capitulo": "la frase",
+   "contador": "tu hijo |termina",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 24,
+     "y": 68,
+     "tam": 26,
+     "etiqueta": "TU FAMILIA"
+    },
+    {
+     "que": "persona",
+     "x": 76,
+     "y": 93,
+     "tam": 32,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "etiqueta": "TU HIJO",
+     "en": [
+      31,
+      "hijo"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 76,
+     "y": 42,
+     "en": [
+      31,
+      "termina"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "Tú termina la escuela, hijo.",
+     "piensa": false,
+     "cola": -1,
+     "x": 30,
+     "y": 20,
+     "en": [
+      33,
+      "termina"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    35
+   ],
+   "capitulo": "qué hacer",
+   "contador": "paso |comenta",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "IUL",
+     "x": 28,
+     "y": 60,
+     "tam": 30
+    },
+    {
+     "que": "globo",
+     "texto": "IUL",
+     "piensa": false,
+     "cola": 1,
+     "x": 30,
+     "y": 16,
+     "en": [
+      35,
+      "IUL"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 55,
+     "tam": 32,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      38,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    39
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    39,
+    "Sígueme"
+   ],
+   "compartir": [
+    40,
+    "compártelo"
+   ]
+  }
+ ]
+}

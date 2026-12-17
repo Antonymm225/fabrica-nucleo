@@ -1,0 +1,660 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: cuidado de 10 años con un ayudante en casa a $77,792 al año (mediana nacional, cambia por estado y por horas). Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 4,
+  "fondo": "rayas",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "alzheimer",
+   "contador": "puede durar |10 años",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 38,
+     "tam": 32,
+     "etiqueta": "DIEZ AÑOS",
+     "en": [
+      0,
+      "Alzheimer"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "en": [
+      1,
+      "cuidar"
+     ],
+     "cambia": {
+      "en": [
+       2,
+       "tú"
+      ],
+      "cara": "sorprendido"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "tu póliza",
+   "contador": "buscas |2 frases",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Tu póliza",
+     "en": [
+      3
+     ],
+     "renglones": [
+      {
+       "texto": "Frase número uno",
+       "valor": "?",
+       "en": [
+        3,
+        "dos"
+       ]
+      },
+      {
+       "texto": "Frase número dos",
+       "valor": "?",
+       "en": [
+        3,
+        "frases"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       4,
+       "póliza"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "neutro",
+     "gorro": "casco",
+     "ropa": 1,
+     "en": [
+      4,
+      "tienes"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "el problema",
+   "filas": [
+    "CUIDADO",
+    "DIARIO"
+   ],
+   "en": [
+    5,
+    "cuidado"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "medicare",
+   "contador": "paga |el doctor",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 24,
+     "y": 38,
+     "tam": 30,
+     "etiqueta": "EL DOCTOR",
+     "en": [
+      6
+     ]
+    },
+    {
+     "que": "check",
+     "x": 46,
+     "y": 38,
+     "en": [
+      6,
+      "medicinas"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 76,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 2,
+     "etiqueta": "TU MAMÁ",
+     "en": [
+      7,
+      "quien"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "NO CUBRE",
+     "color": "principal",
+     "x": 76,
+     "y": 38,
+     "tam": 5,
+     "en": [
+      7,
+      "paga"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    8
+   ],
+   "capitulo": "el tiempo",
+   "contador": "cuidado |4 a 8 años",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 50,
+     "y": 22,
+     "tam": 26,
+     "en": [
+      8
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "4 a 8 años",
+     "x": 50,
+     "y": 62,
+     "tam": 12,
+     "etiqueta": "a veces más",
+     "color": "principal",
+     "en": [
+      10,
+      "4"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    11
+   ],
+   "capitulo": "horas de cuidado",
+   "contador": "cuidas |31 h a la semana",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      11
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "31 horas",
+     "x": 50,
+     "y": 28,
+     "tam": 11,
+     "etiqueta": "cada semana",
+     "color": "principal",
+     "en": [
+      12,
+      "31"
+     ],
+     "sale": [
+      13,
+      "En"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "casi 8 años",
+     "x": 50,
+     "y": 28,
+     "tam": 11,
+     "etiqueta": "trabajo sin paga",
+     "color": "tinta",
+     "en": [
+      13,
+      "ocho"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "el ayudante",
+   "contador": "ayudante |$77,792",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 6,
+     "tam": 82,
+     "titulo": "Ayudante en casa",
+     "en": [
+      15
+     ],
+     "renglones": [
+      {
+       "texto": "Un año",
+       "valor": "$77,792",
+       "en": [
+        16,
+        "77,792"
+       ]
+      },
+      {
+       "texto": "Diez años",
+       "valor": "$778,000",
+       "en": [
+        17,
+        "778,000"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       17,
+       "casi"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "neutro",
+     "gorro": "nada",
+     "ropa": 4,
+     "etiqueta": "EL AYUDANTE",
+     "en": [
+      15,
+      "ayudante"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    18
+   ],
+   "capitulo": "la familia",
+   "contador": "carga |70%",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 50,
+     "y": 68,
+     "tam": 32,
+     "etiqueta": "LA FAMILIA",
+     "en": [
+      18
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "70%",
+     "x": 50,
+     "y": 26,
+     "tam": 12,
+     "etiqueta": "del costo",
+     "color": "principal",
+     "en": [
+      18,
+      "70%"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 14,
+     "y": 68,
+     "tam": 20,
+     "en": [
+      19,
+      "dinero"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 86,
+     "y": 68,
+     "tam": 20,
+     "en": [
+      19,
+      "tiempo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "el IUL",
+   "contador": "beneficio |en vida",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "en": [
+      20
+     ],
+     "cambia": {
+      "en": [
+       22,
+       "enfermedad"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "color": "principal",
+     "x": 26,
+     "y": 22,
+     "tam": 7,
+     "en": [
+      20,
+      "IUL"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 72,
+     "y": 40,
+     "tam": 34,
+     "etiqueta": "EN VIDA",
+     "en": [
+      21,
+      "beneficios"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    24
+   ],
+   "capitulo": "en vida",
+   "contador": "beneficio |en vida",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "UNA PARTE",
+    "etiqueta": "mientras vives",
+    "en": [
+     25,
+     "vivo"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "CUIDADOR",
+    "en": [
+     25,
+     "cuidador"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    26
+   ],
+   "capitulo": "cómo crece",
+   "contador": "crece |hasta 10%",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 1,
+     "final": 3,
+     "barras": 6,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "NUNCA BAJA",
+     "x": 50,
+     "y": 86,
+     "en": [
+      26
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "HASTA 10% AL AÑO",
+     "color": "principal",
+     "x": 50,
+     "y": 14,
+     "tam": 5,
+     "en": [
+      26,
+      "hasta"
+     ],
+     "sale": [
+      28,
+      "Tiene"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "color": "verde",
+     "x": 50,
+     "y": 14,
+     "tam": 5,
+     "en": [
+      28,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    29
+   ],
+   "capitulo": "qué buscar",
+   "contador": "tu póliza |2 frases",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      29
+     ],
+     "items": [
+      {
+       "texto": "Actividades diarias",
+       "en": [
+        30,
+        "actividades"
+       ]
+      },
+      {
+       "texto": "Deterioro cognitivo",
+       "en": [
+        30,
+        "deterioro"
+       ]
+      },
+      {
+       "texto": "Pídelo por escrito",
+       "en": [
+        31,
+        "escrito"
+       ]
+      },
+      {
+       "texto": "Cuánto adelanta",
+       "en": [
+        32,
+        "adelanta"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 20,
+     "cara": "neutro",
+     "gorro": "casco",
+     "ropa": 1,
+     "en": [
+      29,
+      "Ahora"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    33
+   ],
+   "capitulo": "tu opción",
+   "contador": "asesor |certificado",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aplica aquí",
+     "x": 28,
+     "y": 40,
+     "en": [
+      33
+     ]
+    },
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 62,
+     "tam": 30,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      34
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "fam",
+     "en": [
+      34,
+      "link"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 72,
+     "y": 25,
+     "en": [
+      36,
+      "opción"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    37
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    37,
+    "Sígueme"
+   ],
+   "compartir": [
+    38,
+    "compártelo"
+   ]
+  }
+ ]
+}

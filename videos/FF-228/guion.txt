@@ -1,0 +1,48 @@
+# FF-228 · Finanzas Familiares · EST-01 · Lo que el IRS le cobra a tu herencia
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Los pagos de seguro de vida por muerte del asegurado generalmente no son ingreso gravable (excepciones: póliza vendida a cambio de dinero, o intereses ganados después). Fuente: IRS Pub. 525 = 0 % de impuesto sobre la renta al beneficio por muerte · https://www.irs.gov/publications/p525
+# Fuente: Años que la mayoría de los beneficiarios que no son cónyuge tiene para vaciar un 401(k) o IRA heredado (regla de 10 años; hay excepciones como cónyuge, hijo menor del dueño, discapacitados) = 10 años · https://www.irs.gov/publications/p590b
+# Fuente: Deducción estándar 2025, soltero (verificar) = 15750 $ · https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2025
+# Fuente: Tramos de impuesto 2025 para soltero: 10% hasta $11,925; 12% hasta $48,475; 22% hasta $103,350; 24% hasta $197,300; 32% hasta $250,525; 35% hasta $626,350 (verificar) = 35 % tasa máxima usada en el ejemplo · https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2025
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Dejarle [$500,000|quinientos mil dólares] a tus hijos
+no es dejarles [$500,000|quinientos mil dólares].
+Una parte se la queda el *IRS*.
+Al final te digo la *pregunta* de seis palabras
+que debes hacerle a *cada ahorro*.
+Se llama la *tajada del IRS*.
+Digamos que ahorraste [$500,000|quinientos mil dólares]
+en tu *cuenta de retiro* tradicional.
+Ese dinero nunca pagó *impuesto*.
+Solo se *aplazó*.
+Cuando faltas, tus hijos tienen [10|diez] *años*
+para vaciar la cuenta.
+Y cada retiro cuenta como *ingreso*.
+Si lo sacan de un solo golpe,
+el IRS les cobra casi [$139,000|ciento treinta y nueve mil].
+Les quedan unos [$361,000|trescientos sesenta y un mil].
+Pero aquí viene lo que *nadie te dice*:
+aun repartido en [10|diez] años,
+pagan unos [$38,700|treinta y ocho mil setecientos] de *impuesto*.
+Ahora mira un *seguro de vida*.
+El pago por tu muerte generalmente
+no cuenta como *ingreso* para el IRS.
+Llega *completo* a tus hijos.
+Para eso sirve el [IUL|a yu el],
+un *seguro de vida indexado*.
+Es tuyo y crece *hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde* por esa caída.
+Tiene *piso cero*.
+Y si tú faltas, tu *familia* queda protegida.
+Ahora sí, la *pregunta* de seis palabras:
+¿Esta cuenta paga *impuesto* al heredarla?
+Hazla con tu retiro, tus ahorros y tu seguro.
+Y escribe bien el nombre del *beneficiario*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien ahorra para *sus hijos*.

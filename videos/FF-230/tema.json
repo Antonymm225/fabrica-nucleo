@@ -1,0 +1,149 @@
+{
+ "titulo": "El enganche sin vaciar tu retiro",
+ "angulo": "Para el enganche, sacar de tu 401(k) te cobra multa e impuesto y no tiene excepción de primera casa. Un IUL con valor en efectivo se puede usar como garantía de un préstamo sin revisión de crédito, y el dinero sigue creciendo.",
+ "explicacion": "Casi todos sacan del retiro cuando necesitan enganche o colegiatura. El 401(k) no tiene excepción para primera casa: pagas impuesto más 10% de multa, y ese dinero deja de crecer. Con un IUL, el valor en efectivo puede ser la garantía de un préstamo, sin revisión de crédito y normalmente sin impuesto mientras la póliza siga vigente. Ejemplo: si empiezas a los 35 con $4,800 al año y llegas a los 50, tendrías $167,758.70 proyectados al 10% máximo. Un préstamo de $27,000 para el enganche de una casa de $300,000 es una fracción de eso, y el resto sigue creciendo hacia tus 60. Además, el valor en efectivo del seguro de vida no cuenta en la FAFSA.",
+ "datos": [
+  {
+   "dato": "Enganche mediano de compradores primerizos (NAR 2024)",
+   "valor": 9,
+   "unidad": "%",
+   "fuente": "https://virginiarealtors.org/2024/12/09/key-takeaways-from-nars-2024-profile-of-home-buyers-and-sellers/"
+  },
+  {
+   "dato": "Compradores primerizos que dijeron que juntar el enganche fue lo más difícil",
+   "valor": 32,
+   "unidad": "%",
+   "fuente": "https://virginiarealtors.org/2024/12/09/key-takeaways-from-nars-2024-profile-of-home-buyers-and-sellers/"
+  },
+  {
+   "dato": "Multa por retiro anticipado del 401(k) antes de 59½, además del impuesto sobre la renta (la excepción de $10,000 para primera casa es solo para IRAs)",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://www.irafinancial.com/blog/can-i-use-my-401k-to-buy-a-house/"
+  },
+  {
+   "dato": "Matrícula y cuotas promedio en universidad pública de 4 años, estudiante del estado, 2025-26",
+   "valor": 11950,
+   "unidad": "$",
+   "fuente": "https://newsroom.collegeboard.org/trends-college-pricing-and-student-aid-report-published-tuition-prices-public-institutions-and"
+  },
+  {
+   "dato": "Matrícula y cuotas promedio en universidad pública de 4 años, estudiante del estado, 2024-25",
+   "valor": 11610,
+   "unidad": "$",
+   "fuente": "https://research.collegeboard.org/media/pdf/Trends-in-College-Pricing-and-Student-Aid-2024-ADA.pdf"
+  },
+  {
+   "dato": "Las cuentas de retiro y el valor en efectivo del seguro de vida no se reportan como activos en la FAFSA",
+   "valor": 0,
+   "unidad": "$",
+   "fuente": "https://miserwealthpartners.com/cash-value-life-insurance-fafsa/"
+  },
+  {
+   "dato": "Préstamo contra el valor en efectivo del seguro de vida: sin revisión de crédito y no gravable mientras la póliza siga vigente",
+   "valor": 0,
+   "unidad": "$",
+   "fuente": "https://insurancy.com/life-insurance/can-you-borrow-from-a-life-insurance-policy/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Enganche de 9% en una casa de $300,000 (ejemplo)",
+   "expresion": "300000*0.09",
+   "resultado": 27000.0
+  },
+  {
+   "descripcion": "Monto bruto que hay que sacar del 401(k) para quedar con $27,000 netos (12% impuesto + 10% multa)",
+   "expresion": "round(27000/0.78,2)",
+   "resultado": 34615.38
+  },
+  {
+   "descripcion": "Multa del 10% sobre ese retiro",
+   "expresion": "round(27000/0.78*0.10,2)",
+   "resultado": 3461.54
+  },
+  {
+   "descripcion": "Impuesto sobre la renta al 12% sobre ese retiro",
+   "expresion": "round(27000/0.78*0.12,2)",
+   "resultado": 4153.85
+  },
+  {
+   "descripcion": "Multa más impuesto que se pierden",
+   "expresion": "round(27000/0.78*0.22,2)",
+   "resultado": 7615.38
+  },
+  {
+   "descripcion": "Lo que habrían crecido esos $34,615.38 en 25 años al 10% si no los sacas (ejemplo, no garantizado)",
+   "expresion": "round(27000/0.78*1.1**25,2)",
+   "resultado": 375047.51
+  },
+  {
+   "descripcion": "Aportes en 15 años ($4,800 al año, de los 35 a los 50)",
+   "expresion": "4800*15",
+   "resultado": 72000
+  },
+  {
+   "descripcion": "Valor proyectado a los 50 con $4,800 al año al inicio de cada año, 10% anual (máximo, sin costos de póliza)",
+   "expresion": "round(4800*((1.1**15-1)/0.1)*1.1,2)",
+   "resultado": 167758.7
+  },
+  {
+   "descripcion": "Valor proyectado a los 60 (25 años) sin tocar nada",
+   "expresion": "round(4800*((1.1**25-1)/0.1)*1.1,2)",
+   "resultado": 519272.47
+  },
+  {
+   "descripcion": "Valor en efectivo que queda a los 50 después de un préstamo de $27,000 (sin contar intereses del préstamo)",
+   "expresion": "round(4800*((1.1**15-1)/0.1)*1.1-27000,2)",
+   "resultado": 140758.7
+  },
+  {
+   "descripcion": "Cuatro años de matrícula en universidad pública (promedio 2024-25)",
+   "expresion": "11610*4",
+   "resultado": 46440
+  }
+ ],
+ "consejo": "Antes de sacar un solo dólar de tu 401(k) para el enganche o la universidad, pregunta qué te cobran de multa e impuesto. Pide a un agente con licencia una ilustración real del IUL: cuánto valor en efectivo tendrías en 10 o 15 años, qué cuesta la póliza, cuánto interés cobra el préstamo y qué pasa si no pagas. Lo ideal es empezar a ahorrar en el IUL años antes de necesitar el dinero.",
+ "que_no_decir": [
+  "No decir que el IUL gana 10% seguro cada año: el 10% es el máximo de un buen año y un mal año vale 0%.",
+  "No decir que el préstamo es gratis: la póliza cobra intereses y, si el préstamo crece más que el valor en efectivo, la póliza puede cancelarse y generar impuestos.",
+  "No decir que el IUL siempre es mejor que el 401(k): si tu patrón te pone aporte igual, ese dinero extra casi siempre conviene tomarlo primero.",
+  "No decir que no cuenta para la ayuda financiera de la universidad sin aclarar que solo el valor en efectivo no entra en la FAFSA. Los préstamos y retiros pueden afectar otras cosas.",
+  "No prometer que habrá dinero disponible en el primer año o a los pocos años: al inicio el valor en efectivo suele ser bajo por los costos de la póliza.",
+  "No presentar los $167,758.70 ni los $519,272.47 como cifras garantizadas: son proyecciones al máximo de 10%, sin costos.",
+  "No decir que el préstamo del IUL nunca paga impuestos: normalmente no, mientras la póliza siga vigente y no sea un MEC."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "Un IUL puede ayudar con el enganche de una casa o la universidad sin vaciar tu retiro.",
+ "gancho_pedido": "Un IUL puede ayudar con el enganche de una casa o la universidad sin vaciar tu retiro.",
+ "ganchos_recientes": [
+  "Tu casero te sube la renta cada año, / pero tu seguro de vida nunca sube. / Y ese seguro de hace 10 años / hoy le alcanza menos a tu familia.",
+  "Tu seguro de vida del trabajo / solo paga el día que mueres. / Si te enfermas, no te da nada. / Al final te digo las tres preguntas",
+  "Puedes deber miles de dólares / y tu reporte de crédito sale limpio. / Suena perfecto, pero tiene una trampa. / Al final te digo el papel exacto",
+  "Un seguro de $100,000 suena a fortuna. / Pero a tu familia le dura año y medio. / Al final te digo la cuenta de dos números / que dice cuánto seguro necesitas de verdad.",
+  "Hoy vives más años que tu papá, / pero más de 12 de ellos, enfermo. / Y en Estados Unidos es la peor. / Al final te digo la pregunta",
+  "Lo que ahorras en el banco, / la universidad de tu hijo sí lo cuenta. / Pero hay un ahorro que la FAFSA ni mira. / Al final te digo el otro formulario",
+  "Dejarle $500,000 a tus hijos / no es dejarles $500,000. / Una parte se la queda el IRS. / Al final te digo la pregunta de seis palabras",
+  "Los hispanos vivimos más que el promedio. / Pero más años son más años de cuidados. / Y ese cuidado no lo paga tu seguro médico. / Al final te digo cuántas de seis cosas"
+ ]
+}

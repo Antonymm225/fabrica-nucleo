@@ -1,0 +1,119 @@
+{
+ "titulo": "Más años, más cuidados",
+ "angulo": "Los hispanos vivimos más que el promedio, pero los años extra no vienen todos sanos: en los estudios, los hispanos mayores pasan buena parte de esos años necesitando ayuda para bañarse, vestirse o comer. Esa ayuda no la paga el seguro médico normal.",
+ "explicacion": "En 2023 los hispanos en Estados Unidos vivían 81.3 años. El promedio del país era 78.4. Son 2.9 años más. Pero vivir más no es vivir sano: los hispanos mayores tienen más Alzheimer (14% contra 10% en blancos mayores), y un estudio con mexicanos mayores encontró que pasan más de la mitad de sus años después de los 65 con una limitación física seria. Ayudar a alguien a bañarse, vestirse y comer cuesta en promedio $77,792 al año con un asistente en casa. Muchos seguros de vida con beneficios en vida te dejan adelantar una parte del dinero si no puedes hacer 2 de 6 actividades diarias por 90 días. Depende de la póliza.",
+ "datos": [
+  {
+   "dato": "Esperanza de vida de la población hispana en EE. UU., 2023",
+   "valor": 81.3,
+   "unidad": "años",
+   "fuente": "https://www.cdc.gov/nchs/data/nvsr/nvsr74/nvsr74-06.pdf"
+  },
+  {
+   "dato": "Esperanza de vida de toda la población de EE. UU., 2023",
+   "valor": 78.4,
+   "unidad": "años",
+   "fuente": "https://www.cdc.gov/nchs/data/nvsr/nvsr74/nvsr74-06.pdf"
+  },
+  {
+   "dato": "Porcentaje de hispanos de 65 años o más con Alzheimer",
+   "valor": 14,
+   "unidad": "%",
+   "fuente": "https://www.cnn.com/2023/10/10/us/hispanic-people-alzheimers-risk-reaj/index.html"
+  },
+  {
+   "dato": "Porcentaje de blancos de 65 años o más con Alzheimer (comparación)",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://www.cnn.com/2023/10/10/us/hispanic-people-alzheimers-risk-reaj/index.html"
+  },
+  {
+   "dato": "Los hispanos mayores tienen cerca de una vez y media más probabilidad de Alzheimer u otras demencias que los blancos mayores (Alzheimer's Association)",
+   "valor": 1.5,
+   "unidad": "veces",
+   "fuente": "https://www.alz.org/alzheimers-dementia/facts-figures"
+  },
+  {
+   "dato": "Costo anual mediano de un asistente de salud en casa (ayuda para bañarse, vestirse y comer), Genworth 2024",
+   "valor": 77792,
+   "unidad": "$",
+   "fuente": "https://investor.genworth.com/news-events/press-releases/detail/982/genworth-and-carescout-release-cost-of-care-survey-results"
+  },
+  {
+   "dato": "Estudio con mexicanos mayores de 65: viven más de la mitad de esos años con una limitación física seria",
+   "valor": 50,
+   "unidad": "% (más de)",
+   "fuente": "https://digitalcommons.unl.edu/cgi/viewcontent.cgi?article=1626&context=sociologyfacpub"
+  },
+  {
+   "dato": "Requisito común del adelanto por enfermedad crónica: no poder hacer 2 de 6 actividades diarias (bañarse, vestirse, comer, ir al baño, controlar esfínteres, pasar de la cama a la silla) por al menos 90 días",
+   "valor": 90,
+   "unidad": "días",
+   "fuente": "https://insurancebyheroes.com/life-insurance/how-to-chronic-illness-rider/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Años extra de vida de un hispano frente al promedio del país",
+   "expresion": "round(81.3-78.4,2)",
+   "resultado": 2.9
+  },
+  {
+   "descripcion": "Costo mensual de un asistente en casa",
+   "expresion": "round(77792/12,2)",
+   "resultado": 6482.67
+  },
+  {
+   "descripcion": "Costo de ese cuidado durante los 2.9 años extra",
+   "expresion": "round(77792*2.9,2)",
+   "resultado": 225596.8
+  },
+  {
+   "descripcion": "Cuántas veces más Alzheimer en hispanos mayores que en blancos mayores (14% contra 10%)",
+   "expresion": "round(14/10,2)",
+   "resultado": 1.4
+  },
+  {
+   "descripcion": "Diferencia en puntos porcentuales de Alzheimer (14% menos 10%)",
+   "expresion": "round(14-10,2)",
+   "resultado": 4.0
+  }
+ ],
+ "consejo": "Pregunta hoy qué beneficios en vida trae tu seguro de vida: enfermedad terminal, crónica o crítica. Revisa cómo define cada uno (por ejemplo, 2 de 6 actividades diarias por 90 días) y si tiene costo extra. Si no tienes seguro, pide a un agente con licencia que te cotice una póliza de vida indexada (IUL) con beneficios en vida. Hazlo mientras estás sano, porque después un diagnóstico puede cerrarte la puerta. Decide con tu familia quién te cuidaría y cómo se pagaría.",
+ "que_no_decir": [
+  "No digas que todos los hispanos van a necesitar cuidado ni que van a tener Alzheimer.",
+  "No digas que los 2.9 años extra son años de enfermedad. Son años extra de vida, y los datos de discapacidad son de estudios específicos.",
+  "No presentes los $225,596.80 como un costo seguro. Es una ilustración con la mediana nacional.",
+  "No prometas que el IUL paga ese cuidado completo ni que el beneficio crónico siempre viene incluido. Depende de la póliza, y un beneficio en vida resta del pago a tu familia.",
+  "No hables de retiro, de proyecciones de ahorro ni de cuánto se junta en el IUL.",
+  "No repitas las cifras de FF-126 (7 de cada 10 y 3 años), FF-120 ($9,000 de asilo) ni FF-123 (comparar el cuidador con el sueldo de un roofer).",
+  "No digas que Medicare o el seguro médico nunca pagan nada. Di que no pagan el cuidado diario de largo plazo."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "Los hispanos vivimos más que el promedio. Más años son más años de cuidados.",
+ "gancho_pedido": "Los hispanos vivimos más que el promedio. Más años son más años de cuidados.",
+ "ganchos_recientes": [
+  "Puedes pedirle prestado a tu propio dinero, / sin pedirle permiso a un banco. / Y sin que nadie revise tu crédito. / Al final te digo las tres preguntas",
+  "Tu casero te sube la renta cada año, / pero tu seguro de vida nunca sube. / Y ese seguro de hace 10 años / hoy le alcanza menos a tu familia.",
+  "Tu seguro de vida del trabajo / solo paga el día que mueres. / Si te enfermas, no te da nada. / Al final te digo las tres preguntas",
+  "Puedes deber miles de dólares / y tu reporte de crédito sale limpio. / Suena perfecto, pero tiene una trampa. / Al final te digo el papel exacto",
+  "Un seguro de $100,000 suena a fortuna. / Pero a tu familia le dura año y medio. / Al final te digo la cuenta de dos números / que dice cuánto seguro necesitas de verdad.",
+  "Hoy vives más años que tu papá, / pero más de 12 de ellos, enfermo. / Y en Estados Unidos es la peor. / Al final te digo la pregunta",
+  "Lo que ahorras en el banco, / la universidad de tu hijo sí lo cuenta. / Pero hay un ahorro que la FAFSA ni mira. / Al final te digo el otro formulario",
+  "Dejarle $500,000 a tus hijos / no es dejarles $500,000. / Una parte se la queda el IRS. / Al final te digo la pregunta de seis palabras"
+ ]
+}

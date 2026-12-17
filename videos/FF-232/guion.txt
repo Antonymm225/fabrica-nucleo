@@ -1,0 +1,54 @@
+# FF-232 · Finanzas Familiares · EST-01 · Diez años de cuidado
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Años que vive en promedio una persona con Alzheimer después del diagnóstico (mínimo del rango 4 a 8) = 4 años · https://www.alz.org/alzheimers-dementia/stages
+# Fuente: Años que vive en promedio una persona con Alzheimer después del diagnóstico (máximo del rango 4 a 8) = 8 años · https://www.alz.org/alzheimers-dementia/stages
+# Fuente: Años máximos que algunas personas viven con Alzheimer después del diagnóstico = 20 años · https://www.alz.org/alzheimers-dementia/stages
+# Fuente: Costo total de por vida de cuidar a una persona con demencia (dólares de 2024) = 405262 $ · https://www.alz.org/alzheimers-dementia/facts-figures
+# Fuente: Parte de ese costo que cargan las familias (gastos de bolsillo y cuidado sin paga) = 70 % · https://www.alz.org/alzheimers-dementia/facts-figures
+# Fuente: Personas en Estados Unidos que dan cuidado sin paga a alguien con Alzheimer u otra demencia (casi 13 millones) = 13000000 personas · https://www.alz.org/alzheimers-dementia/facts-figures
+# Fuente: Horas de cuidado por semana que da en promedio cada cuidador familiar = 31 horas por semana · https://www.alz.org/getmedia/76e51bb6-c003-4d84-8019-e0779d8c4e8d/alzheimers-facts-and-figures.pdf
+# Fuente: Horas de cuidado por año por cuidador familiar = 1612 horas por año · https://www.alz.org/getmedia/76e51bb6-c003-4d84-8019-e0779d8c4e8d/alzheimers-facts-and-figures.pdf
+# Fuente: Costo anual mediano en EE. UU. de un ayudante de salud en casa (baño, vestirse, comer), 2024 = 77792 $ · https://investor.genworth.com/news-events/press-releases/detail/982/genworth-and-carescout-release-cost-of-care-survey-results
+# Fuente: Medicare generalmente no paga el cuidado de todos los días (bañarse, vestirse, comer, supervisión) = 0 $ cubiertos · https://www.wellcare.com/en/resources/medicare-alzheimers-care-coverage
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+El *Alzheimer* puede durar [10|diez] años.
+Y alguien tiene que *cuidar* cada día.
+Casi siempre, esa persona eres *tú*.
+Al final te digo las *dos frases*
+que tienes que buscar en tu *póliza*.
+Se llama el *cuidado diario*.
+Medicare paga al *doctor* y las medicinas.
+Pero no paga quien *baña* a tu mamá.
+Y lo peor: nadie sabe cuánto *va a durar*.
+Después del diagnóstico, vive en promedio
+de [4|cuatro] a [8|ocho] años, a veces más.
+Un familiar que cuida da en promedio
+[31|treinta y uno] horas por semana.
+En [10|diez] años, son casi *ocho años*
+de trabajo de tiempo completo, *sin paga*.
+Y si contratas a un ayudante en casa,
+cuesta unos [$77,792|setenta y siete mil setecientos noventa y dos] al año.
+En [10|diez] años, casi [$778,000|setecientos setenta y ocho mil dólares].
+Por eso las familias cargan el [70%|setenta por ciento]
+del costo, con dinero o con tiempo.
+Es el [IUL|a yu el], un *seguro de vida indexado*,
+con *beneficios en vida*:
+si te da una enfermedad *crónica*,
+crítica o terminal,
+puede adelantarte una parte del dinero
+*mientras sigues vivo*, para el cuidador.
+Es tuyo, y crece *hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde* por eso.
+Tiene *piso cero*.
+Ahora sí, las *dos frases* de tu póliza:
+Busca *actividades diarias* y *deterioro cognitivo*.
+Pide por *escrito* cómo las define,
+y cuánto adelanta de lo que dejas.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien cuida a un *enfermo*.

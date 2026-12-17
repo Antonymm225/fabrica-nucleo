@@ -1,0 +1,79 @@
+{
+ "titulo": "El hijo mayor que deja la escuela",
+ "angulo": "Cuando el papá falta, el hijo mayor deja la escuela para ayudar, pero si ya cumplió 18 y sale de la high school, también pierde el cheque del Seguro Social que le tocaba hasta los 19.",
+ "explicacion": "Si el papá falta, el Seguro Social sí le paga al hijo, hasta 75% de lo que le tocaba al papá. Ese cheque se corta a los 18. Se extiende hasta los 19 solo si el hijo sigue en high school de tiempo completo, hasta 12º grado. Entonces el hijo de 17 o 18 que deja la escuela para trabajar y ayudar en la casa pierde hasta un año de cheque, además de su diploma. La salida es que la familia tenga un dinero propio, como un seguro de vida, para que el hijo no tenga que ser el seguro de la casa.",
+ "datos": [
+  {
+   "dato": "Porcentaje máximo del beneficio del padre que puede recibir un hijo menor como sobreviviente",
+   "valor": 75,
+   "unidad": "%",
+   "fuente": "https://www.thrivent.com/insights/social-security/social-security-benefits-for-the-child-of-a-deceased-parent"
+  },
+  {
+   "dato": "Pago mensual promedio del Seguro Social a un hijo sobreviviente (agosto 2025, según SSA citada por Thrivent)",
+   "valor": 1138,
+   "unidad": "$",
+   "fuente": "https://www.thrivent.com/insights/social-security/social-security-benefits-for-the-child-of-a-deceased-parent"
+  },
+  {
+   "dato": "Edad en que termina el cheque del hijo, salvo que siga en high school de tiempo completo",
+   "valor": 18,
+   "unidad": "años",
+   "fuente": "https://www.thrivent.com/insights/social-security/social-security-benefits-for-the-child-of-a-deceased-parent"
+  },
+  {
+   "dato": "Edad hasta la que puede seguir el cheque si el hijo sigue en high school de tiempo completo (hasta 12º grado)",
+   "valor": 19,
+   "unidad": "años",
+   "fuente": "https://www.thrivent.com/insights/social-security/social-security-benefits-for-the-child-of-a-deceased-parent"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Cheque promedio de un hijo sobreviviente en 12 meses (lo que se pierde si sale de la high school a los 18 y habría seguido un año más)",
+   "expresion": "round(1138*12, 2)",
+   "resultado": 13656.0
+  },
+  {
+   "descripcion": "Lo mismo, si el hijo habría recibido solo 6 meses más hasta graduarse",
+   "expresion": "round(1138*6, 2)",
+   "resultado": 6828.0
+  }
+ ],
+ "consejo": "Si tu familia depende de tu sueldo, no dejes que el plan sea que tu hijo mayor deje la escuela. Revisa cuánto le pagaría el Seguro Social a tus hijos y cuánto le falta a la casa. Ese hueco lo cubre un seguro de vida, como un IUL, que le deja a la familia un dinero propio para que el hijo termine la high school.",
+ "que_no_decir": [
+  "No decir que el hijo pierde el cheque por trabajar. La regla pide estar en la high school de tiempo completo, no tiene que ver con trabajar.",
+  "No decir que $1,138 es lo que cobrará tu hijo. Es un promedio y depende del historial de trabajo reportado del padre.",
+  "No prometer que el Seguro Social cubre a todos los hijos por igual. Existe un límite familiar que no verifiqué en esta búsqueda, así que no citar cifras de ese límite.",
+  "No dar el beneficio hasta los 19 como seguro. Termina en el mes de graduación o a los 19, lo que ocurra primero.",
+  "No usar cifras de abandono escolar por orfandad. No pude verificar ese dato en esta búsqueda.",
+  "No prometer rendimientos del IUL más allá de: crece hasta 10% al año con piso cero. El 10% es el máximo de un buen año."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "comenta",
+ "idea": "El hijo mayor que deja la escuela para trabajar: así se paga la falta de seguro.",
+ "gancho_pedido": "El hijo mayor que deja la escuela para trabajar: así se paga la falta de seguro.",
+ "ganchos_recientes": [
+  "Tu seguro de vida del trabajo / solo paga el día que mueres. / Si te enfermas, no te da nada. / Al final te digo las tres preguntas",
+  "Puedes deber miles de dólares / y tu reporte de crédito sale limpio. / Suena perfecto, pero tiene una trampa. / Al final te digo el papel exacto",
+  "Un seguro de $100,000 suena a fortuna. / Pero a tu familia le dura año y medio. / Al final te digo la cuenta de dos números / que dice cuánto seguro necesitas de verdad.",
+  "Hoy vives más años que tu papá, / pero más de 12 de ellos, enfermo. / Y en Estados Unidos es la peor. / Al final te digo la pregunta",
+  "Lo que ahorras en el banco, / la universidad de tu hijo sí lo cuenta. / Pero hay un ahorro que la FAFSA ni mira. / Al final te digo el otro formulario",
+  "Dejarle $500,000 a tus hijos / no es dejarles $500,000. / Una parte se la queda el IRS. / Al final te digo la pregunta de seis palabras",
+  "Los hispanos vivimos más que el promedio. / Pero más años son más años de cuidados. / Y ese cuidado no lo paga tu seguro médico. / Al final te digo cuántas de seis cosas",
+  "Si sacas de tu retiro para el enganche, / pagas multa por tocar tu propio dinero. / Hay una forma de comprar tu casa / sin vaciar tu retiro."
+ ]
+}

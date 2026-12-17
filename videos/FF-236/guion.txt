@@ -1,0 +1,52 @@
+# FF-236 · Finanzas Familiares · EST-01 · El certificado que paga impuesto cada año
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: El interés del CD es ingreso gravable en el año en que se gana, aunque no lo retires = 1 regla (1 = sí) · https://smartasset.com/taxes/cd-tax
+# Fuente: El banco emite la forma 1099-INT cuando pagó al menos $10 de interés en el año = 10 $ · https://smartasset.com/taxes/cd-tax
+# Fuente: CD de más de un año que paga todo al vencimiento: las reglas OID (Publicación 550 del IRS) obligan a declarar una parte del interés cada año = 1 regla (1 = sí) · https://q3adv.com/how-are-cds-taxed/
+# Fuente: Todo interés debe declararse, aunque no llegue la forma 1099-INT (Tax Topic 403 del IRS) = 1 regla (1 = sí) · https://startaxoffice.org/taxes/earned-interest-from-a-savings-account-in-2025-the-irs-expects-every-dollar-reported-on-the-2026-tax-return/
+# Fuente: Tasa nacional promedio de un CD a 12 meses según la FDIC (diciembre 2025) = 1.63 % · https://www.fdic.gov/national-rates-and-rate-caps/national-rates-and-rate-caps-december-2025
+# Fuente: Bracket 2025 de matrimonio que declara junto: 12% hasta $96,950 y 22% hasta $206,700 = 22 % · https://calculatorhub.com/us/federal-income-tax-calculator-2025/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Dejas tu dinero quieto en un *certificado*,
+pero el *IRS* te cobra impuesto cada año.
+Y al final te digo cuánto dinero
+se queda *en el camino* en tres décadas.
+Se llama el *interés gravable*.
+Tu certificado te paga el [4%|cuatro por ciento] al *año*.
+Eso te deja [$800|ochocientos dólares] de *interés*,
+y no sacaste ni un *centavo*.
+El banco te manda un *papel* con ese interés.
+Ese interés cuenta como *ingreso* ese año.
+Si estás en el [22%|veintidós por ciento] de impuesto,
+son [$176|ciento setenta y seis dólares] *de tu bolsillo*.
+Y lo peor: ganas [4%|cuatro por ciento],
+pero solo te quedas con [3.12%|tres punto doce por ciento].
+Ahorras lo mismo cada *año*,
+durante tres *décadas*.
+Son [$150,000|ciento cincuenta mil dólares] aportados.
+Con el *impuesto* cada año,
+llegas a unos [$250,000|doscientos cincuenta mil].
+Sin ese impuesto, serían [$291,000|doscientos noventa y un mil].
+Ahora sí: más de [$41,000|cuarenta y un mil]
+se quedan *en el camino*.
+Antes de abrir uno, *pregunta* cuánto declararás.
+Y hay otra forma de ahorrar para tu *retiro*:
+un [IUL|a yu el], un *seguro de vida indexado*.
+Es tuyo, y tu dinero puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde* por esa caída.
+Tiene *piso cero*.
+Si empiezas a los treinta, aportando lo mismo,
+y rinde *hasta* el [10%|diez por ciento] cada año,
+a los sesenta podrías llegar *hasta* unos
+[$904,000|novecientos cuatro mil] para tu retiro.
+Depende de *cuándo empieces*.
+Comenta la palabra [IUL|a yu el]
+y te mando el *link*.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien ahorra en un *certificado*.

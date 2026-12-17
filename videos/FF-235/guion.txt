@@ -1,0 +1,51 @@
+# FF-235 · Finanzas Familiares · EST-01 · La hija que deja su trabajo
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Pérdida promedio de una mujer de 50+ que deja de trabajar o reduce su trabajo por cuidar a un padre (sueldos, Seguro Social y pensión). Estudio MetLife de 2011, en dólares de esa fecha = 324044 $ · https://www.caregiving.org/wp-content/uploads/2011/06/mmi-caregiving-costs-working-caregivers.pdf
+# Fuente: Sueldo perdido por mujeres que salen antes del trabajo por cuidar (MetLife) = 142693 $ · https://www.caregiving.org/wp-content/uploads/2011/06/mmi-caregiving-costs-working-caregivers.pdf
+# Fuente: Seguro Social perdido por mujeres cuidadoras (MetLife) = 131351 $ · https://www.caregiving.org/wp-content/uploads/2011/06/mmi-caregiving-costs-working-caregivers.pdf
+# Fuente: Pérdida promedio de un hombre cuidador (MetLife), para comparar = 283716 $ · https://www.healthcarefinancenews.com/news/study-reveals-costs-caring-aging-parents
+# Fuente: Gasto de bolsillo anual de cuidadores hispanos/latinos (AARP) = 10684 $ · https://www.aarp.org/press/releases/2026-10-28-aarp-family-caregivers-out-of-pocket-costs-jump-almost-60-in-five-years-to-more-than-11500-annually/
+# Fuente: Parte del ingreso del hogar que ese gasto representa para cuidadores hispanos/latinos (AARP) = 29 % · https://www.aarp.org/press/releases/2026-10-28-aarp-family-caregivers-out-of-pocket-costs-jump-almost-60-in-five-years-to-more-than-11500-annually/
+# Fuente: Parte de los cuidadores que reporta al menos un impacto financiero negativo (AARP Caregiving in the US 2025) = 47 % · https://www.caregiving.org/wp-content/uploads/2025/07/CGUS-2025-Toolkit-Highligts-and-Key-Messages_July-2025.pdf
+# Fuente: Medicare por lo general no paga el cuidado de todos los días (custodial care: bañarse, vestirse, comer, ir al baño) = 0 $ · https://www.medicare.gov/coverage/long-term-care
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Si una hija deja su *trabajo*
+para cuidar a su papá,
+lo que más pierde no es el *sueldo*.
+Al final te digo la *pregunta*
+que casi nadie le hace al seguro.
+Se llama el *costo oculto* del cuidado.
+Medicare por lo general no paga el cuidado
+de *todos los días*:
+bañarse, vestirse y *comer*.
+Eso casi siempre lo cubre la *familia*.
+Y quien renuncia piensa que pierde
+unos meses de *sueldo*.
+Pero un estudio calculó que una mujer
+de [50|cincuenta] años o más que renuncia
+pierde, en promedio, unos [$324,000|trescientos veinticuatro mil dólares].
+Y aquí viene lo que *nadie* te dice:
+*más de la mitad* no es sueldo.
+Son unos [$181,000|ciento ochenta y un mil dólares] de retiro
+entre *Seguro Social* y *pensión*.
+Y nadie le manda esa *cuenta*.
+Antes de renunciar, suma *todo*:
+sueldo, *Seguro Social* y retiro.
+Y si papá se *enferma*,
+¿con qué se paga la *ayuda*?
+Ahí entra un [IUL|a yu el],
+un *seguro de vida indexado*.
+Si te da una enfermedad *crónica*, *crítica* o *terminal*,
+según tu póliza, usas parte *en vida*.
+Es *tuyo* y crece *hasta un* [10%|diez por ciento]
+al año, con *piso cero*.
+Ahora sí, la *pregunta*:
+¿Cómo define mi póliza cada *enfermedad*?
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien cuida a un *familiar*.

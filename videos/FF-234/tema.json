@@ -1,0 +1,100 @@
+{
+ "titulo": "La troca que sigue cobrando",
+ "angulo": "Crees que la deuda de la troca se va contigo, pero el banco no cancela nada: la deuda pasa a tu familia y a tu patrimonio, y si no pagan, la troca se vende barato y la familia todavía debe la diferencia.",
+ "explicacion": "Si faltas, el préstamo de la troca no se borra. Según MoneyFit, esa deuda puede pasar al patrimonio de quien falta, a un cosignatario o a un cónyuge, según cada caso, y si no se paga el banco puede recoger la troca. Tu familia se queda sin tu sueldo, pero el pago llega igual cada mes. Si la troca se vende en subasta por menos de lo que se debe, la familia sigue debiendo la diferencia. La CFPB encontró que 94% de las trocas y carros repossessed y vendidos dejaron una deuda pendiente, con un promedio de $11,340.",
+ "datos": [
+  {
+   "dato": "Porcentaje de repossessions vendidas que dejaron una deuda pendiente (deficiency), según la CFPB, enero 2025",
+   "valor": 94,
+   "unidad": "%",
+   "fuente": "https://www.consumerfinancialserviceslawmonitor.com/2025/01/cfpb-releases-report-on-auto-repossessions/"
+  },
+  {
+   "dato": "Deuda pendiente promedio después de la venta de la troca repossessed, diciembre 2022 (CFPB)",
+   "valor": 11340,
+   "unidad": "$",
+   "fuente": "https://www.americanbanker.com/news/auto-repos-by-third-parties-spiked-after-pandemic-cfpb"
+  },
+  {
+   "dato": "Parte del dinero que el prestamista recupera por cada dólar adeudado en una repossession (aprox.)",
+   "valor": 38,
+   "unidad": "%",
+   "fuente": "https://finance.yahoo.com/economy/articles/repo-man-car-t-subprime-173000342.html"
+  },
+  {
+   "dato": "Ejemplo oficial de la CFPB: se debe $10,000, el prestamista vende en $7,500 y se debe $2,500 más los cargos de repossession",
+   "valor": 2500,
+   "unidad": "$",
+   "fuente": "https://creditbooster.ai/learn/how-to-fix-your-credit-after-a-repossession/"
+  },
+  {
+   "dato": "La deuda del carro no desaparece al morir el dueño: puede pasar al patrimonio, al cosignatario o al cónyuge, y el prestamista puede recoger el vehículo si no se paga",
+   "valor": 1,
+   "unidad": "regla (sí aplica)",
+   "fuente": "https://www.moneyfit.org/navigating-auto-loans-after-death/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "EJEMPLO inventado: pago mensual de la troca $650, doce meses sin tu sueldo",
+   "expresion": "650*12",
+   "resultado": 7800
+  },
+  {
+   "descripcion": "EJEMPLO: seis meses de pagos de la troca",
+   "expresion": "650*6",
+   "resultado": 3900
+  },
+  {
+   "descripcion": "EJEMPLO: se debe $28,000, la subasta paga $17,000 y los cargos son $1,000; la familia sigue debiendo",
+   "expresion": "28000-17000+1000",
+   "resultado": 12000
+  },
+  {
+   "descripcion": "Cuántos pagos de $650 equivalen a la deuda promedio que queda tras la repossession ($11,340)",
+   "expresion": "round(11340/650, 2)",
+   "resultado": 17.45
+  },
+  {
+   "descripcion": "Ejemplo CFPB: deuda $10,000 menos venta $7,500",
+   "expresion": "10000-7500",
+   "resultado": 2500
+  }
+ ],
+ "consejo": "Haz la cuenta de lo que debes de la troca y súmala a lo que tu familia necesita si faltas. Ese dinero tiene que llegar en efectivo a un beneficiario que tú nombres, para que ellos decidan si pagan la troca o la dejan. Así no dependen de que el banco espere ni de una venta en subasta. Si alguien cosignó tu troca, díselo y cuéntalo en tu seguro. Revisa el contrato y la ley de tu estado, y pregunta a un profesional qué pasa con la deuda de tu troca.",
+ "que_no_decir": [
+  "Que el banco te va a quitar la troca de inmediato: MoneyFit dice que normalmente da tiempo a la familia o al patrimonio para arreglarlo.",
+  "Que la familia siempre paga con su dinero: depende del estado, de quién firmó y del patrimonio.",
+  "Que $11,340 es lo que va a deber tu familia: es un promedio de la CFPB de 2022, no una predicción.",
+  "Que el ejemplo de $28,000 y $650 al mes son cifras reales o de tu troca: son un ejemplo.",
+  "Promesas de que el IUL resuelve todo o de que el banco acepta el seguro como pago: el dinero llega al beneficiario y él decide.",
+  "Repetir cifras de otros videos: $7,214, $40,000 a 72 meses, el seguro de la hipoteca o los $255 del Seguro Social."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "Tu troca se sigue debiendo aunque tú ya no estés para manejarla.",
+ "gancho_pedido": "Tu troca se sigue debiendo aunque tú ya no estés para manejarla.",
+ "ganchos_recientes": [
+  "Hoy vives más años que tu papá, / pero más de 12 de ellos, enfermo. / Y en Estados Unidos es la peor. / Al final te digo la pregunta",
+  "Lo que ahorras en el banco, / la universidad de tu hijo sí lo cuenta. / Pero hay un ahorro que la FAFSA ni mira. / Al final te digo el otro formulario",
+  "Dejarle $500,000 a tus hijos / no es dejarles $500,000. / Una parte se la queda el IRS. / Al final te digo la pregunta de seis palabras",
+  "Los hispanos vivimos más que el promedio. / Pero más años son más años de cuidados. / Y ese cuidado no lo paga tu seguro médico. / Al final te digo cuántas de seis cosas",
+  "Si sacas de tu retiro para el enganche, / pagas multa por tocar tu propio dinero. / Hay una forma de comprar tu casa / sin vaciar tu retiro.",
+  "Si tú faltas, tu hijo mayor / deja la escuela para trabajar. / Y al salirse, pierde un cheque / que el gobierno ya le tenía listo.",
+  "El Alzheimer puede durar 10 años. / Y alguien tiene que cuidar cada día. / Casi siempre, esa persona eres tú. / Al final te digo las dos frases",
+  "Tu saldo en el banco sube cada año. / Y aun así, cada año compras menos. / Al final te enseño cuánto juntas / ahorrando una cantidad fija al mes."
+ ]
+}

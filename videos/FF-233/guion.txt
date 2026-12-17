@@ -1,0 +1,53 @@
+# FF-233 · Finanzas Familiares · EST-01 · Tu ahorro compra menos
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Tasa nacional promedio de ahorros FDIC, diciembre 2021 = 0.06 % · https://wealthvieu.com/banking/interest-rates/savings-rate-history/
+# Fuente: Tasa nacional promedio de ahorros FDIC, diciembre 2022 = 0.3 % · https://wealthvieu.com/banking/interest-rates/savings-rate-history/
+# Fuente: Tasa nacional promedio de ahorros FDIC, diciembre 2024 = 0.41 % · https://banksparency.com/high-yield-savings-accounts/resources/fdic-rates
+# Fuente: Inflación (CPI) diciembre 2020 a diciembre 2021 = 7.0 % · https://chartrow.com/inflation/by-year
+# Fuente: Inflación (CPI) diciembre 2021 a diciembre 2022 = 6.5 % · https://chartrow.com/inflation/by-year
+# Fuente: Inflación (CPI) diciembre 2023 a diciembre 2024 = 2.9 % · https://www.bls.gov/cpi/
+# Fuente: Tasa promedio de ahorros a inicios de 2010 (enero 2010) = 0.21 % · https://www.mybanktracker.com/savings/faq/average-interest-rate-savings-accounts-275138
+# Fuente: Inflación anual promedio 2021 (CPI) = 4.7 % · https://www.minneapolisfed.org/about-us/monetary-policy/inflation-calculator/consumer-price-index-1913-
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Tu saldo en el *banco* sube cada año.
+Y aun así, cada año compras *menos*.
+Al final te enseño cuánto juntas
+ahorrando una *cantidad fija* al mes.
+Se llama perder *poder de compra*.
+Piensa en diez mil dólares *ahorrados*.
+Ese año el banco te pagó solo [$6|seis dólares].
+Pero los precios subieron [7%|siete por ciento].
+Lo que comprabas ya costaba [$700|setecientos dólares] *más*.
+Y perdiste unos [$649|seiscientos cuarenta y nueve]
+de *poder de compra*.
+Casi una *semana* de trabajo.
+Pero aquí viene lo que nadie te dice.
+Años después, con esos mismos diez mil,
+el banco te pagó [$41|cuarenta y uno]
+y los precios subieron [$290|doscientos noventa].
+Otra vez, tu ahorro compró *menos*.
+Ahora ahorra unos doscientos dólares al mes
+durante veinticinco años en el *banco*.
+Pones [$60,000|sesenta mil dólares]; el banco te da unos [$63,000|sesenta y tres mil].
+Casi lo mismo que *pusiste*.
+Y con la inflación valen solo unos [$31,000|treinta y un mil dólares].
+Tu *fondo de emergencia* sí déjalo en el banco,
+pero el ahorro de *largo plazo*, no.
+Para ese ahorro existe el [IUL|a yu el],
+un *seguro de vida indexado*.
+Es tuyo. Puede crecer *hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierdes* por esa caída.
+Tiene *piso cero*.
+Ahora sí, el número que te dije:
+si empiezas hoy con doscientos dólares al mes,
+en veinticinco años podrías llegar a unos [$260,000|doscientos sesenta mil].
+Depende de *cuándo* empieces.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien ahorra en *el banco*.

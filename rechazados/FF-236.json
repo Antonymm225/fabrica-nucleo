@@ -1,0 +1,187 @@
+{
+ "ficha": {
+  "titulo": "El certificado que paga impuestos cada año",
+  "angulo": "Crees que el interés de tu certificado es tuyo hasta que lo cobras al final, pero el IRS te lo cobra cada año, aunque no lo toques, y ese impuesto lo pagas con otro dinero.",
+  "explicacion": "El interés de un certificado de depósito cuenta como ingreso en el año en que se acredita en tu cuenta, aunque el certificado no haya vencido. El banco te manda un formulario 1099-INT y el IRS recibe copia. Así que un certificado a 5 años no te deja pagar todo al final: pagas impuesto cada abril sobre una ganancia que no has tocado. Eso le quita al dinero parte del crecimiento cada año. La alternativa es un ahorro que crece con interés compuesto sin ese impuesto anual, como el IUL (hasta 10% al año en un buen año, piso cero).",
+  "datos": [
+   {
+    "dato": "El interés de un CD se paga como impuesto en el año en que se acredita en tu cuenta, aunque el CD no haya vencido (Form 1099-INT)",
+    "valor": 1,
+    "unidad": "año (impuesto anual)",
+    "fuente": "https://www.cdvalet.com/insights/taxes-certificates-of-deposit-what-you-need-to-know/"
+   },
+   {
+    "dato": "Tasa promedio nacional de un CD a 12 meses según el FDIC (abril 2025)",
+    "valor": 1.77,
+    "unidad": "%",
+    "fuente": "https://fdic.gov/national-rates-and-rate-caps/monthly-update-april-2025"
+   },
+   {
+    "dato": "Tramo federal de 22% para pareja casada que declara junta en 2025 (aprox. $96,950 a $206,700). Verificar en IRS.gov antes de publicar; no lo pude confirmar en esta sesión.",
+    "valor": 22,
+    "unidad": "%",
+    "fuente": "https://www.instead.com/resources/blog/2025-tax-brackets-married-filing-jointly-breakdown"
+   },
+   {
+    "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+    "valor": 10,
+    "unidad": "%",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   },
+   {
+    "dato": "Piso del IUL: no pierde por la caída del mercado",
+    "valor": 0,
+    "unidad": "%",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   },
+   {
+    "dato": "Retiro: 'podrías llegar hasta medio millón'",
+    "valor": 500000,
+    "unidad": "$",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   }
+  ],
+  "calculos": [
+   {
+    "descripcion": "Interés de un año de un CD de $10,000 al 4% (tasa del ejemplo, no es promedio nacional)",
+    "expresion": "10000*0.04",
+    "resultado": 400.0
+   },
+   {
+    "descripcion": "Impuesto federal de ese interés al 22%",
+    "expresion": "10000*0.04*0.22",
+    "resultado": 88.0
+   },
+   {
+    "descripcion": "Lo que te queda del interés después del impuesto",
+    "expresion": "10000*0.04*0.78",
+    "resultado": 312.0
+   },
+   {
+    "descripcion": "Tasa real después de impuestos (3.12%)",
+    "expresion": "0.04*0.78*100",
+    "resultado": 3.12
+   },
+   {
+    "descripcion": "Interés total en 5 años si el CD no pagara impuestos cada año (4%, $10,000)",
+    "expresion": "round(10000*(1.04**5)-10000,2)",
+    "resultado": 2166.53
+   },
+   {
+    "descripcion": "Ganancia en 5 años si cada año pagas el 22% y el resto sigue creciendo (3.12% neto)",
+    "expresion": "round(10000*(1.0312**5)-10000,2)",
+    "resultado": 1660.43
+   },
+   {
+    "descripcion": "Diferencia en 5 años por pagar el impuesto cada año",
+    "expresion": "round((10000*(1.04**5)-10000)-(10000*(1.0312**5)-10000),2)",
+    "resultado": 506.1
+   },
+   {
+    "descripcion": "Total aportado: $3,600 al año (unos $300 al mes) de los 30 a los 60 años",
+    "expresion": "3600*30",
+    "resultado": 108000
+   },
+   {
+    "descripcion": "Proyección a los 60 con un ahorro al 10% anual (máximo de un buen año, no garantizado), aporte al inicio de cada año, desde los 30",
+    "expresion": "round(3600*((1.1**30-1)/0.1)*1.1,2)",
+    "resultado": 651396.33
+   },
+   {
+    "descripcion": "Mismo aporte en un CD al 4% con 22% de impuesto cada año (3.12% neto), de los 30 a los 60",
+    "expresion": "round(3600*((1.0312**30-1)/0.0312)*1.0312,2)",
+    "resultado": 180088.89
+   },
+   {
+    "descripcion": "Mismo aporte al 4% si no hubiera impuesto anual (para mostrar cuánto pesa el impuesto)",
+    "expresion": "round(3600*((1.04**30-1)/0.04)*1.04,2)",
+    "resultado": 209982.01
+   }
+  ],
+  "consejo": "Si ya tienes un certificado, pregunta cuánto interés te reportó el banco en el 1099-INT y aparta ese impuesto antes de abril. Si vas a ahorrar para el retiro a 30 años, compara cuánto te queda después de impuestos y no solo la tasa que anuncia el banco. Habla con un agente licenciado sobre un IUL: crece hasta 10% en un buen año, tiene piso cero y no te manda un impuesto anual sobre el crecimiento.",
+  "que_no_decir": [
+   "Que el IUL siempre da 10% al año: es el máximo de un buen año, no una tasa fija.",
+   "Que un certificado es mala inversión: es seguro y sirve para metas cortas.",
+   "Que el IUL no tiene reglas o costos: tiene cargos y reglas de retiros y préstamos.",
+   "Que el 4% y el 22% son tu caso: son un ejemplo, y tu tramo depende de tu ingreso.",
+   "Que los $651,396 están garantizados: es una proyección al 10% cada año.",
+   "Que el CD y el IUL son lo mismo o que se comparan 1 a 1: la comparación de $180,088 contra $651,396 usa el máximo de un buen año para el IUL.",
+   "Prometer que nunca pagarás impuestos: no es cierto en todos los casos.",
+   "Dar consejo fiscal personal: se recomienda consultar a un preparador de impuestos."
+  ],
+  "con_iul": true,
+  "beneficio_iul": "ahorro para el retiro",
+  "cta_iul": "comenta",
+  "idea": "Los certificados del banco pagan impuestos cada año sobre lo que ganan.",
+  "gancho_pedido": "Los certificados del banco pagan impuestos cada año sobre lo que ganan.",
+  "ganchos_recientes": [
+   "Dejarle $500,000 a tus hijos / no es dejarles $500,000. / Una parte se la queda el IRS. / Al final te digo la pregunta de seis palabras",
+   "Los hispanos vivimos más que el promedio. / Pero más años son más años de cuidados. / Y ese cuidado no lo paga tu seguro médico. / Al final te digo cuántas de seis cosas",
+   "Si sacas de tu retiro para el enganche, / pagas multa por tocar tu propio dinero. / Hay una forma de comprar tu casa / sin vaciar tu retiro.",
+   "Si tú faltas, tu hijo mayor / deja la escuela para trabajar. / Y al salirse, pierde un cheque / que el gobierno ya le tenía listo.",
+   "El Alzheimer puede durar 10 años. / Y alguien tiene que cuidar cada día. / Casi siempre, esa persona eres tú. / Al final te digo las dos frases",
+   "Tu saldo en el banco sube cada año. / Y aun así, cada año compras menos. / Al final te enseño cuánto juntas / ahorrando una cantidad fija al mes.",
+   "Tu troca se sigue debiendo / aunque tú ya no estés para manejarla. / Si faltas, el banco no cancela nada. / Al final te digo los dos números",
+   "Si una hija deja su trabajo / para cuidar a su papá, / lo que más pierde no es el sueldo. / Al final te digo la pregunta"
+  ]
+ },
+ "video": {
+  "ganchos": [
+   "1 · El error de hoy: Tu certificado del banco paga impuestos cada año, / aunque no toques nada. / Al final te digo el papel de enero / y la pregunta exacta para tu banco.",
+   "2 · La contradicción: Tu certificado dice que ganas el 4%. / Pero ese 4% ya lo está cobrando el IRS cada año. / Al final te digo el papel de enero que lo prueba.",
+   "3 · El secreto del otro lado: El banco le avisa al IRS cuánto ganó tu certificado. / Y a ti no te dice nada. / Al final te digo el papel que lo delata.",
+   "4 · Dos personas: Dos roofers ahorran lo mismo, uno en certificado y otro en otra cosa. / Al retirarse, uno se queda con mucho menos. / Al final te digo por qué.",
+   "5 · El reloj: Cada abril el IRS te cobra por un dinero que ni has cobrado. / Al final te digo el papel que te llega en enero.",
+   "6 · La pregunta que pica: ¿Quién paga el impuesto de un certificado que no has tocado? / Tú, con otro dinero. / Al final te digo la pregunta para tu banco.",
+   "7 · Lo que te deben (lo que ya no es tuyo): Una parte del interés de tu certificado ya no es tuya. / Es del IRS, y tú no has cobrado nada. / Al final te digo el papel que lo muestra.",
+   "8 · La frase prohibida: Nunca digas 'mi certificado paga 4%' / sin hacerle esta pregunta a tu banco. / Al final te digo la pregunta exacta."
+  ],
+  "gancho_elegido": "Tu certificado del banco paga impuestos / cada año, aunque no toques nada. / Al final te digo el papel de enero / y la pregunta exacta para tu banco. — Frena el scroll porque habla de algo que él cree suyo (su ahorro) y le revela que ya le está costando dinero hoy, con un papel y una pregunta concretos que quiere saber.",
+  "titulo": "El certificado que paga impuestos",
+  "lineas": [
+   "Tu *certificado* del banco paga *impuestos*",
+   "cada año, aunque no *toques* nada.",
+   "Al final te digo el *papel* de enero",
+   "y la *pregunta* exacta para tu banco.",
+   "Se llama *interés gravado*.",
+   "Digamos que metiste diez mil dólares en un *certificado*.",
+   "Paga [4%|cuatro por ciento] de interés al *año*.",
+   "Eso son [$400|cuatrocientos dólares] de *ganancia*.",
+   "En Estados Unidos, el banco avisa al *IRS*.",
+   "Y si estás en el [22%|veintidós por ciento] de *impuesto*,",
+   "le debes [$88|ochenta y ocho dólares] cada *abril*.",
+   "Y lo peor: tu certificado sigue *encerrado*,",
+   "así que pagas con *otro dinero*.",
+   "Tu [4%|cuatro por ciento] se vuelve poco más de [3%|tres por ciento].",
+   "En [5|cinco] años, son [$506|quinientos seis dólares] que no *crecen*.",
+   "El certificado sirve para metas *cortas*.",
+   "Pero para el *retiro*, ese *impuesto anual* te frena.",
+   "Ahora sí, el *papel* de enero:",
+   "es el *formulario* [1099-INT|diez noventa y nueve I N T].",
+   "Y la *pregunta* para tu banco:",
+   "¿Cuánto *interés* me reportaron este año?",
+   "*Aparta* ese impuesto *antes de abril*.",
+   "Hay otra salida, sin *impuesto anual*:",
+   "el [IUL|a yu el], un *seguro de vida indexado*.",
+   "Es tuyo y puede crecer",
+   "*hasta un* [10%|diez por ciento] al año.",
+   "Si el mercado cae, *no pierdes* por esa caída.",
+   "Tiene *piso cero*.",
+   "Si empiezas a los treinta con [$300|trescientos dólares] al mes,",
+   "a los sesenta podrías llegar a más de",
+   "[$650,000|seiscientos cincuenta mil dólares] para tu *retiro*.",
+   "Depende de *cuándo empieces* y cuánto aportes.",
+   "Comenta la palabra [IUL|a yu el]",
+   "y te mando el *link*.",
+   "Un *asesor certificado* ve tu caso a detalle",
+   "y busca la mejor *opción* para tu familia.",
+   "*Sígueme* para más videos de finanzas,",
+   "y compártelo con quien ahorra en un *certificado*."
+  ],
+  "escenas_json": "[{\"tipo\":\"lienzo\",\"desde\":[0],\"capitulo\":\"tu certificado\",\"contador\":\"certificado |paga impuesto\",\"elementos\":[{\"id\":\"yo\",\"que\":\"persona\",\"x\":26,\"y\":93,\"tam\":34,\"cara\":\"neutro\",\"gorro\":\"casco\",\"cambia\":{\"en\":[1,\"nada\"],\"cara\":\"sorprendido\"}},{\"que\":\"objeto\",\"objeto\":\"banco\",\"x\":72,\"y\":35,\"tam\":32,\"etiqueta\":\"TU CERTIFICADO\",\"en\":[0,\"certificado\"]},{\"que\":\"sello\",\"texto\":\"IMPUESTO\",\"color\":\"rojo\",\"x\":72,\"y\":35,\"en\":[0,\"impuestos\"]}]},{\"tipo\":\"tablero\",\"desde\":[4],\"capitulo\":\"la trampa\",\"filas\":[\"INTERES\",\"GRAVADO\"],\"en\":[4,\"interés\"],\"entrada\":\"destello\"},{\"tipo\":\"lienzo\",\"desde\":[5],\"capitulo\":\"el ejemplo\",\"contador\":\"certificado |$10,000\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"recibo\",\"x\":50,\"y\":8,\"tam\":82,\"titulo\":\"Tu certificado\",\"en\":[5],\"renglones\":[{\"texto\":\"Metiste\",\"valor\":\"$10,000\",\"en\":[5,\"diez\"]},{\"texto\":\"Interés al año\",\"valor\":\"4%\",\"en\":[6,\"4%\"]},{\"texto\":\"Ganancia\",\"valor\":\"$400\",\"en\":[7,\"400\"]}],\"marca\":{\"fila\":2,\"en\":[7,\"ganancia\"],\"texto\":\"¡OJO!\"}},{\"que\":\"persona\",\"x\":50,\"y\":96,\"tam\":22,\"cara\":\"feliz\",\"gorro\":\"gorra\",\"ropa\":2,\"en\":[6,\"Paga\"]}]},{\"tipo\":\"lienzo\",\"desde\":[8],\"capitulo\":\"el IRS\",\"contador\":[{\"en\":[8],\"texto\":\"IRS |recibe copia\"},{\"en\":[9],\"texto\":\"tu tramo |22%\"},{\"en\":[10],\"texto\":\"debes |$88\"}],\"entrada\":\"corte\",\"elementos\":[{\"id\":\"b\",\"que\":\"objeto\",\"objeto\":\"banco\",\"x\":25,\"y\":25,\"tam\":28,\"etiqueta\":\"EL BANCO\"},{\"id\":\"irs\",\"que\":\"texto\",\"texto\":\"EL IRS\",\"color\":\"principal\",\"x\":75,\"y\":25,\"tam\":7,\"en\":[8,\"IRS\"]},{\"que\":\"flecha\",\"de\":\"b\",\"a\":\"irs\",\"en\":[8,\"IRS\"]},{\"que\":\"cifra\",\"texto\":\"-$88\",\"x\":50,\"y\":62,\"tam\":12,\"color\":\"principal\",\"etiqueta\":\"cada abril\",\"en\":[10,\"88\"]}]},{\"tipo\":\"lienzo\",\"desde\":[11],\"capitulo\":\"lo peor\",\"contador\":\"pagas con |otro dinero\",\"entrada\":\"ola\",\"elementos\":[{\"que\":\"persona\",\"x\":28,\"y\":93,\"tam\":34,\"cara\":\"preocupado\",\"gorro\":\"sombrero\",\"ropa\":3,\"cambia\":{\"en\":[12,\"pagas\"],\"cara\":\"enojado\"}},{\"que\":\"objeto\",\"objeto\":\"banco\",\"x\":72,\"y\":30,\"tam\":28,\"etiqueta\":\"CERTIFICADO\",\"en\":[11,\"certificado\"]},{\"que\":\"sello\",\"texto\":\"ENCERRADO\",\"color\":\"rojo\",\"x\":72,\"y\":30,\"en\":[11,\"encerrado\"]},{\"que\":\"objeto\",\"objeto\":\"cartera\",\"x\":72,\"y\":75,\"tam\":22,\"etiqueta\":\"OTRO DINERO\",\"en\":[12,\"otro\"]}]},{\"tipo\":\"lienzo\",\"desde\":[13],\"capitulo\":\"cinco años\",\"contador\":\"pierdes |$506\",\"entrada\":\"destello\",\"elementos\":[{\"que\":\"persona\",\"x\":14,\"y\":95,\"tam\":28,\"cara\":\"preocupado\",\"gorro\":\"gorra\",\"ropa\":1,\"etiqueta\":\"TÚ\"},{\"que\":\"texto\",\"texto\":\"4% → 3%\",\"color\":\"principal\",\"x\":50,\"y\":12,\"tam\":7,\"en\":[13,\"4%\"],\"sale\":[14,\"años\"]},{\"que\":\"torre\",\"x\":42,\"y\":95,\"tam\":48,\"valor\":2166,\"max\":2166,\"prefijo\":\"$\",\"color\":\"gris\",\"etiqueta\":\"SIN IMPUESTO\",\"en\":[14,\"años\"],\"hasta\":[14,\"son\"]},{\"que\":\"torre\",\"x\":76,\"y\":95,\"tam\":48,\"valor\":1660,\"max\":2166,\"prefijo\":\"$\",\"etiqueta\":\"CON IMPUESTO\",\"en\":[14,\"506\"],\"hasta\":[14,\"crecen\"]},{\"que\":\"texto\",\"texto\":\"Metas cortas\",\"color\":\"verde\",\"x\":50,\"y\":30,\"tam\":6,\"en\":[15,\"cortas\"]}]},{\"tipo\":\"lienzo\",\"desde\":[16],\"capitulo\":\"largo plazo\",\"contador\":\"papel |de enero\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"objeto\",\"objeto\":\"calendario\",\"x\":27,\"y\":38,\"tam\":30,\"etiqueta\":\"MUCHOS AÑOS\"},{\"que\":\"sello\",\"texto\":\"CADA AÑO\",\"color\":\"rojo\",\"x\":27,\"y\":38,\"en\":[16,\"anual\"]},{\"que\":\"celular\",\"modo\":\"mensaje\",\"texto\":\"Tu 1099-INT ya llegó\",\"x\":73,\"y\":42,\"en\":[17,\"papel\"]},{\"que\":\"texto\",\"texto\":\"1099-INT\",\"color\":\"principal\",\"x\":73,\"y\":82,\"tam\":6,\"en\":[18,\"1099\"]}]},{\"tipo\":\"lienzo\",\"desde\":[19],\"capitulo\":\"qué hacer\",\"contador\":[{\"en\":[19],\"texto\":\"paso |1 de 3\"},{\"en\":[20],\"texto\":\"paso |2 de 3\"},{\"en\":[21],\"texto\":\"paso |3 de 3\"}],\"entrada\":\"corte\",\"elementos\":[{\"que\":\"lista\",\"x\":50,\"y\":8,\"en\":[19,\"pregunta\"],\"items\":[{\"texto\":\"Pide tu 1099-INT al banco\",\"en\":[19,\"pregunta\"]},{\"texto\":\"¿Cuánto interés reportaron?\",\"en\":[20,\"interés\"]},{\"texto\":\"Aparta ese impuesto antes de abril\",\"en\":[21,\"antes\"]}]},{\"que\":\"persona\",\"x\":50,\"y\":96,\"tam\":22,\"cara\":\"feliz\",\"gorro\":\"casco\",\"ropa\":4,\"en\":[21,\"Aparta\"]}]},{\"tipo\":\"lienzo\",\"desde\":[22],\"capitulo\":\"otra salida\",\"contador\":\"ahorro |retiro\",\"entrada\":\"ola\",\"elementos\":[{\"que\":\"persona\",\"x\":26,\"y\":93,\"tam\":34,\"cara\":\"neutro\",\"gorro\":\"casco\",\"ropa\":2,\"cambia\":{\"en\":[24,\"tuyo\"],\"cara\":\"feliz\"}},{\"que\":\"objeto\",\"objeto\":\"alcancia\",\"x\":72,\"y\":36,\"tam\":30,\"etiqueta\":\"TU AHORRO\",\"en\":[22,\"salida\"]},{\"que\":\"texto\",\"texto\":\"IUL\",\"color\":\"principal\",\"x\":72,\"y\":72,\"tam\":8,\"en\":[23,\"IUL\"]}]},{\"tipo\":\"lienzo\",\"desde\":[25],\"capitulo\":\"cómo crece\",\"contador\":\"piso |cero\",\"entrada\":\"destello\",\"elementos\":[{\"que\":\"texto\",\"texto\":\"Hasta 10% al año\",\"color\":\"verde\",\"x\":50,\"y\":10,\"tam\":6,\"en\":[25,\"hasta\"]},{\"que\":\"grafica\",\"inicio\":100,\"final\":400,\"barras\":12,\"desdeTexto\":\"HOY\",\"hastaTexto\":\"CON LOS AÑOS\",\"etiqueta\":\"PISO CERO\",\"tam\":50,\"x\":50,\"y\":88,\"en\":[26,\"mercado\"],\"hasta\":[27,\"cero\"]}]},{\"tipo\":\"lienzo\",\"desde\":[28],\"capitulo\":\"tu retiro\",\"contador\":\"aportas |$300 al mes\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"persona\",\"x\":20,\"y\":93,\"tam\":32,\"cara\":\"feliz\",\"gorro\":\"gorra\",\"ropa\":1,\"etiqueta\":\"EMPIEZAS HOY\"},{\"id\":\"c\",\"que\":\"objeto\",\"objeto\":\"cartera\",\"x\":72,\"y\":26,\"tam\":24,\"etiqueta\":\"$300 AL MES\",\"en\":[28,\"300\"]},{\"id\":\"a\",\"que\":\"objeto\",\"objeto\":\"alcancia\",\"x\":72,\"y\":72,\"tam\":24,\"etiqueta\":\"TU RETIRO\",\"en\":[29,\"sesenta\"]},{\"que\":\"dinero\",\"de\":\"c\",\"a\":\"a\",\"en\":[28,\"mes\"],\"hasta\":[29,\"llegar\"]}]},{\"tipo\":\"oscura\",\"desde\":[30],\"capitulo\":\"tu retiro\",\"contador\":\"retiro |a largo plazo\",\"entrada\":\"corte\",\"cifra\":{\"texto\":\"+$650,000\",\"etiqueta\":\"para tu retiro\",\"en\":[30,\"650,000\"]},\"cae\":{\"objeto\":\"alcancia\",\"letrero\":\"RETIRO\",\"en\":[30,\"retiro\"]}},{\"tipo\":\"lienzo\",\"desde\":[32],\"capitulo\":\"da el paso\",\"contador\":\"palabra |IUL\",\"entrada\":\"ola\",\"elementos\":[{\"que\":\"celular\",\"modo\":\"mensaje\",\"texto\":\"Aquí está tu link\",\"x\":73,\"y\":66},{\"que\":\"globo\",\"texto\":\"IUL\",\"piensa\":false,\"cola\":-1,\"x\":73,\"y\":16,\"en\":[32,\"IUL\"]},{\"que\":\"objeto\",\"objeto\":\"familia\",\"x\":26,\"y\":55,\"tam\":34,\"etiqueta\":\"TU FAMILIA\",\"en\":[34,\"asesor\"]}]},{\"tipo\":\"cierre\",\"desde\":[36],\"capitulo\":\"síguenos\",\"contador\":\"finanzas |familiares\",\"entrada\":\"ola\",\"nombre\":\"Finanzas Familiares\",\"sub\":\"dinero claro para tu familia\",\"seguir\":[36,\"Sígueme\"],\"compartir\":[37,\"compártelo\"]}]",
+  "aviso": "Ejemplo: certificado de $10,000 al 4% con impuesto federal del 22%; ahorro de $300 al mes de los 30 a los 60 años con hasta 10% al año. Contenido educativo, no es asesoría financiera."
+ },
+ "errores": [
+  "línea 18: la cifra 1099-INT no sale de la ficha del tema (datos o cálculos)"
+ ]
+}

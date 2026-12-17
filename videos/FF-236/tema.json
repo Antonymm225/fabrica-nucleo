@@ -1,0 +1,143 @@
+{
+ "titulo": "El CD que paga impuesto cada año",
+ "angulo": "Tu certificado del banco no te deja crecer en paz: cada año el IRS cobra impuesto sobre lo que ganó, aunque no hayas sacado ni un centavo.",
+ "explicacion": "Mucha gente cree que el impuesto del certificado (CD) se paga hasta que cobras. No es así. El interés se cuenta como ingreso en el año en que se gana, aunque lo dejes adentro, y el banco te manda la forma 1099-INT. Si el CD es de más de un año y paga todo al final, las reglas de OID también te hacen declarar una parte cada año. Ese impuesto lo pagas de tu bolsillo, y por eso el dinero crece más despacio durante 30 años. En el ejemplo, $5,000 al año en un CD al 4% con impuesto del 22% llegan a unos $250,123. Un ahorro que crece hasta 10% al año con piso cero, aportando lo mismo desde los 30 hasta los 60, llegaría a unos $904,717 si todos los años rinde el máximo.",
+ "datos": [
+  {
+   "dato": "El interés del CD es ingreso gravable en el año en que se gana, aunque no lo retires",
+   "valor": 1,
+   "unidad": "regla (1 = sí)",
+   "fuente": "https://smartasset.com/taxes/cd-tax"
+  },
+  {
+   "dato": "El banco emite la forma 1099-INT cuando pagó al menos $10 de interés en el año",
+   "valor": 10,
+   "unidad": "$",
+   "fuente": "https://smartasset.com/taxes/cd-tax"
+  },
+  {
+   "dato": "CD de más de un año que paga todo al vencimiento: las reglas OID (Publicación 550 del IRS) obligan a declarar una parte del interés cada año",
+   "valor": 1,
+   "unidad": "regla (1 = sí)",
+   "fuente": "https://q3adv.com/how-are-cds-taxed/"
+  },
+  {
+   "dato": "Todo interés debe declararse, aunque no llegue la forma 1099-INT (Tax Topic 403 del IRS)",
+   "valor": 1,
+   "unidad": "regla (1 = sí)",
+   "fuente": "https://startaxoffice.org/taxes/earned-interest-from-a-savings-account-in-2025-the-irs-expects-every-dollar-reported-on-the-2026-tax-return/"
+  },
+  {
+   "dato": "Tasa nacional promedio de un CD a 12 meses según la FDIC (diciembre 2025)",
+   "valor": 1.63,
+   "unidad": "%",
+   "fuente": "https://www.fdic.gov/national-rates-and-rate-caps/national-rates-and-rate-caps-december-2025"
+  },
+  {
+   "dato": "Bracket 2025 de matrimonio que declara junto: 12% hasta $96,950 y 22% hasta $206,700",
+   "valor": 22,
+   "unidad": "%",
+   "fuente": "https://calculatorhub.com/us/federal-income-tax-calculator-2025/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Interés del primer año de un CD de $20,000 al 4%",
+   "expresion": "20000*0.04",
+   "resultado": 800.0
+  },
+  {
+   "descripcion": "Impuesto de ese interés si estás en el bracket del 22%",
+   "expresion": "round(20000*0.04*0.22,2)",
+   "resultado": 176.0
+  },
+  {
+   "descripcion": "Impuesto de ese interés si estás en el bracket del 12%",
+   "expresion": "round(20000*0.04*0.12,2)",
+   "resultado": 96.0
+  },
+  {
+   "descripcion": "Rendimiento neto del CD al 4% después del 22% de impuesto",
+   "expresion": "round(0.04*(1-0.22)*100,2)",
+   "resultado": 3.12
+  },
+  {
+   "descripcion": "Total aportado: $5,000 al año de los 30 a los 60 (30 años)",
+   "expresion": "5000*30",
+   "resultado": 150000
+  },
+  {
+   "descripcion": "CD al 4% sin descontar impuesto: $5,000 al inicio de cada año, 30 años (referencia, no es real)",
+   "expresion": "round(5000*(1.04)*((1.04**30-1)/0.04),2)",
+   "resultado": 291641.68
+  },
+  {
+   "descripcion": "CD al 4% con impuesto del 22% cada año (tasa neta 3.12%), $5,000 al año, de los 30 a los 60",
+   "expresion": "round(5000*(1.0312)*((1.0312**30-1)/0.0312),2)",
+   "resultado": 250123.46
+  },
+  {
+   "descripcion": "Lo que se pierde por pagar impuesto cada año en el CD",
+   "expresion": "round(291641.68-250123.46,2)",
+   "resultado": 41518.22
+  },
+  {
+   "descripcion": "Ahorro con crecimiento máximo de 10% al año, $5,000 al inicio de cada año, de los 30 a los 60 (escenario de máximo, no garantizado)",
+   "expresion": "round(5000*(1.10)*((1.10**30-1)/0.10),2)",
+   "resultado": 904717.12
+  },
+  {
+   "descripcion": "Diferencia entre el escenario de 10% y el CD después de impuesto",
+   "expresion": "round(904717.12-250123.46,2)",
+   "resultado": 654593.66
+  },
+  {
+   "descripcion": "Ganancia del CD después de impuesto sobre lo aportado",
+   "expresion": "round(250123.46-150000,2)",
+   "resultado": 100123.46
+  }
+ ],
+ "consejo": "Antes de abrir un CD para el retiro, pregunta cuánto interés vas a declarar cada año y con qué dinero vas a pagar ese impuesto. Haz la cuenta con tu bracket. Si quieres que tu ahorro de largo plazo crezca con piso cero y con tope de 10% al año, platica con un agente con licencia sobre un seguro de vida indexado (IUL). Pide que te explique cómo se trata el impuesto en tu caso y que te muestre una proyección sin garantías.",
+ "que_no_decir": [
+  "Que el IUL siempre crece 10% al año (el 10% es el máximo de un buen año; un mal año vale 0%).",
+  "Que el IUL no paga impuestos nunca (depende de cómo se use la póliza y de sus reglas).",
+  "Que los $904,717 están garantizados (es un escenario de máximo, no una promesa).",
+  "Que el CD es mala idea o una estafa (es seguro y asegurado por la FDIC; el punto es el impuesto anual).",
+  "Que todos pagan 22% (depende de tu ingreso y de cómo declaras).",
+  "Que el CD de menos de un año o de un año se declara igual en todos los casos (el momento del impuesto depende del plazo y del banco).",
+  "Dar consejo fiscal personalizado: es educación general, no asesoría de impuestos."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "comenta",
+ "idea": "Los certificados del banco pagan impuestos cada año sobre lo que ganan.",
+ "gancho_pedido": "Los certificados del banco pagan impuestos cada año sobre lo que ganan.",
+ "ganchos_recientes": [
+  "Dejarle $500,000 a tus hijos / no es dejarles $500,000. / Una parte se la queda el IRS. / Al final te digo la pregunta de seis palabras",
+  "Los hispanos vivimos más que el promedio. / Pero más años son más años de cuidados. / Y ese cuidado no lo paga tu seguro médico. / Al final te digo cuántas de seis cosas",
+  "Si sacas de tu retiro para el enganche, / pagas multa por tocar tu propio dinero. / Hay una forma de comprar tu casa / sin vaciar tu retiro.",
+  "Si tú faltas, tu hijo mayor / deja la escuela para trabajar. / Y al salirse, pierde un cheque / que el gobierno ya le tenía listo.",
+  "El Alzheimer puede durar 10 años. / Y alguien tiene que cuidar cada día. / Casi siempre, esa persona eres tú. / Al final te digo las dos frases",
+  "Tu saldo en el banco sube cada año. / Y aun así, cada año compras menos. / Al final te enseño cuánto juntas / ahorrando una cantidad fija al mes.",
+  "Tu troca se sigue debiendo / aunque tú ya no estés para manejarla. / Si faltas, el banco no cancela nada. / Al final te digo los dos números",
+  "Si una hija deja su trabajo / para cuidar a su papá, / lo que más pierde no es el sueldo. / Al final te digo la pregunta"
+ ]
+}

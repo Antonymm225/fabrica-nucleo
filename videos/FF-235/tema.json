@@ -1,0 +1,129 @@
+{
+ "titulo": "La hija que deja el trabajo para cuidar a papá",
+ "angulo": "Cuando una hija deja de trabajar para cuidar a su papá, la mayor pérdida no es el sueldo de hoy: el Seguro Social y la pensión que deja de acumular pesan casi igual (unos $181,000 de $324,000), y nadie le manda esa cuenta.",
+ "explicacion": "Medicare no paga el cuidado de todos los días (bañarse, vestirse, comer), así que casi siempre lo cubre la familia. Y casi siempre lo hace una hija. Ella piensa que solo pierde unos meses de sueldo. Pero MetLife calculó que una mujer de 50 años o más que deja de trabajar por cuidar a sus papás pierde en promedio unos $324,044 en sueldo, Seguro Social y pensión. Además, el que cuida gasta de su bolsillo: los cuidadores hispanos gastan unos $10,684 al año, cerca del 29% de lo que gana su casa. Si papá tuviera un dinero propio en vida (beneficio por enfermedad crónica, crítica o terminal), la familia podría pagar ayuda y la hija no tendría que renunciar a su trabajo.",
+ "datos": [
+  {
+   "dato": "Pérdida promedio de una mujer de 50+ que deja de trabajar o reduce su trabajo por cuidar a un padre (sueldos, Seguro Social y pensión). Estudio MetLife de 2011, en dólares de esa fecha",
+   "valor": 324044,
+   "unidad": "$",
+   "fuente": "https://www.caregiving.org/wp-content/uploads/2011/06/mmi-caregiving-costs-working-caregivers.pdf"
+  },
+  {
+   "dato": "Sueldo perdido por mujeres que salen antes del trabajo por cuidar (MetLife)",
+   "valor": 142693,
+   "unidad": "$",
+   "fuente": "https://www.caregiving.org/wp-content/uploads/2011/06/mmi-caregiving-costs-working-caregivers.pdf"
+  },
+  {
+   "dato": "Seguro Social perdido por mujeres cuidadoras (MetLife)",
+   "valor": 131351,
+   "unidad": "$",
+   "fuente": "https://www.caregiving.org/wp-content/uploads/2011/06/mmi-caregiving-costs-working-caregivers.pdf"
+  },
+  {
+   "dato": "Pérdida promedio de un hombre cuidador (MetLife), para comparar",
+   "valor": 283716,
+   "unidad": "$",
+   "fuente": "https://www.healthcarefinancenews.com/news/study-reveals-costs-caring-aging-parents"
+  },
+  {
+   "dato": "Gasto de bolsillo anual de cuidadores hispanos/latinos (AARP)",
+   "valor": 10684,
+   "unidad": "$",
+   "fuente": "https://www.aarp.org/press/releases/2026-10-28-aarp-family-caregivers-out-of-pocket-costs-jump-almost-60-in-five-years-to-more-than-11500-annually/"
+  },
+  {
+   "dato": "Parte del ingreso del hogar que ese gasto representa para cuidadores hispanos/latinos (AARP)",
+   "valor": 29,
+   "unidad": "%",
+   "fuente": "https://www.aarp.org/press/releases/2026-10-28-aarp-family-caregivers-out-of-pocket-costs-jump-almost-60-in-five-years-to-more-than-11500-annually/"
+  },
+  {
+   "dato": "Parte de los cuidadores que reporta al menos un impacto financiero negativo (AARP Caregiving in the US 2025)",
+   "valor": 47,
+   "unidad": "%",
+   "fuente": "https://www.caregiving.org/wp-content/uploads/2025/07/CGUS-2025-Toolkit-Highligts-and-Key-Messages_July-2025.pdf"
+  },
+  {
+   "dato": "Medicare por lo general no paga el cuidado de todos los días (custodial care: bañarse, vestirse, comer, ir al baño)",
+   "valor": 0,
+   "unidad": "$",
+   "fuente": "https://www.medicare.gov/coverage/long-term-care"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Pensión perdida (lo que queda del total de MetLife tras restar sueldo y Seguro Social; MetLife la llama estimación muy conservadora)",
+   "expresion": "324044-142693-131351",
+   "resultado": 50000
+  },
+  {
+   "descripcion": "Parte del total perdido que es Seguro Social (%)",
+   "expresion": "round(131351/324044*100,2)",
+   "resultado": 40.53
+  },
+  {
+   "descripcion": "Parte del total que NO es el sueldo de hoy, es decir, Seguro Social y pensión (%)",
+   "expresion": "round((131351+50000)/324044*100,2)",
+   "resultado": 55.96
+  },
+  {
+   "descripcion": "Dólares de retiro perdidos (Seguro Social y pensión)",
+   "expresion": "131351+50000",
+   "resultado": 181351
+  },
+  {
+   "descripcion": "Gasto de bolsillo mensual de un cuidador hispano",
+   "expresion": "round(10684/12,2)",
+   "resultado": 890.33
+  },
+  {
+   "descripcion": "Ingreso anual aproximado del hogar implícito en ese gasto (10,684 es el 29%)",
+   "expresion": "round(10684/0.29,2)",
+   "resultado": 36841.38
+  },
+  {
+   "descripcion": "Cuántas veces cabe el gasto anual de bolsillo dentro de la pérdida total de MetLife",
+   "expresion": "round(324044/10684,2)",
+   "resultado": 30.33
+  }
+ ],
+ "consejo": "Antes de que una hija o un hijo deje el trabajo, haz la cuenta completa: sueldo, Seguro Social y retiro, no solo el pago de este mes. Platica ahora con tu familia sobre quién cuidaría a quién. Revisa si el seguro de vida que tengas, o uno que abras mientras estás sano, incluye adelanto de beneficios en vida por enfermedad crónica, crítica o terminal. Así hay dinero para pagar ayuda y nadie tiene que renunciar a su trabajo. Pregunta qué incluye, qué cuesta y cómo define cada enfermedad.",
+ "que_no_decir": [
+  "No digas que el IUL paga siempre o que cubre toda la enfermedad: depende de la póliza y de cómo defina la enfermedad.",
+  "No presentes los $324,044 como cifra de hoy ni de cada caso: es un promedio de un estudio de 2011, en dólares de esa fecha, de mujeres de 50 años o más.",
+  "No digas que el cuidado de papá lo hace siempre la hija ni que dejar de trabajar siempre es un error: a veces es la mejor decisión de la familia.",
+  "No prometas que el beneficio en vida paga el sueldo de la hija ni que cubre todos los gastos.",
+  "No digas que Medicare no paga nada: sí paga lo médico y cuidados cortos con enfermera; lo que no paga es el cuidado de todos los días.",
+  "No calcules ni muestres cuánto se junta en el IUL ni proyecciones de retiro.",
+  "No uses cifras de la lista ya hecha (el 40% del Seguro Social, los 35 años, los $255, los cinco meses, etc.)."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "La hija que deja de trabajar para cuidar a su papá pierde sueldo y retiro.",
+ "gancho_pedido": "La hija que deja de trabajar para cuidar a su papá pierde sueldo y retiro.",
+ "ganchos_recientes": [
+  "Lo que ahorras en el banco, / la universidad de tu hijo sí lo cuenta. / Pero hay un ahorro que la FAFSA ni mira. / Al final te digo el otro formulario",
+  "Dejarle $500,000 a tus hijos / no es dejarles $500,000. / Una parte se la queda el IRS. / Al final te digo la pregunta de seis palabras",
+  "Los hispanos vivimos más que el promedio. / Pero más años son más años de cuidados. / Y ese cuidado no lo paga tu seguro médico. / Al final te digo cuántas de seis cosas",
+  "Si sacas de tu retiro para el enganche, / pagas multa por tocar tu propio dinero. / Hay una forma de comprar tu casa / sin vaciar tu retiro.",
+  "Si tú faltas, tu hijo mayor / deja la escuela para trabajar. / Y al salirse, pierde un cheque / que el gobierno ya le tenía listo.",
+  "El Alzheimer puede durar 10 años. / Y alguien tiene que cuidar cada día. / Casi siempre, esa persona eres tú. / Al final te digo las dos frases",
+  "Tu saldo en el banco sube cada año. / Y aun así, cada año compras menos. / Al final te enseño cuánto juntas / ahorrando una cantidad fija al mes.",
+  "Tu troca se sigue debiendo / aunque tú ya no estés para manejarla. / Si faltas, el banco no cancela nada. / Al final te digo los dos números"
+ ]
+}

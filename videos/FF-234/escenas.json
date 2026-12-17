@@ -1,0 +1,686 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: pagos mensuales de la troca sin tu sueldo; los $11,340 son un promedio de la CFPB, no una predicción. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 0,
+  "fondo": "liso",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu troca",
+   "contador": "deuda |sigue",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       1,
+       "manejarla"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "id": "t1",
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 72,
+     "y": 62,
+     "tam": 34,
+     "en": [
+      0,
+      "troca"
+     ]
+    },
+    {
+     "id": "b1",
+     "que": "objeto",
+     "objeto": "banco",
+     "x": 28,
+     "y": 22,
+     "tam": 26,
+     "en": [
+      2,
+      "banco"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "b1",
+     "a": "t1",
+     "en": [
+      2,
+      "cancela"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "la cuenta",
+   "contador": "suma |dos números",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 28,
+     "y": 45,
+     "tam": 28,
+     "etiqueta": "NÚMERO UNO"
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 45,
+     "tam": 28,
+     "etiqueta": "NÚMERO DOS",
+     "en": [
+      3,
+      "números"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "+",
+     "color": "principal",
+     "x": 50,
+     "y": 45,
+     "tam": 9,
+     "en": [
+      4,
+      "sumar"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "el nombre",
+   "contador": "deuda |que sobrevive",
+   "filas": [
+    "DEUDA",
+    "VIVA"
+   ],
+   "en": [
+    5,
+    "sobrevive"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "pago |mensual",
+   "elementos": [
+    {
+     "id": "c4",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 25,
+     "y": 22,
+     "tam": 28,
+     "etiqueta": "TU PAGO"
+    },
+    {
+     "id": "b4",
+     "que": "objeto",
+     "objeto": "banco",
+     "x": 75,
+     "y": 22,
+     "tam": 30,
+     "etiqueta": "EL BANCO",
+     "en": [
+      7,
+      "pago"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "c4",
+     "a": "b4",
+     "en": [
+      7,
+      "sigue"
+     ],
+     "hasta": [
+      9,
+      "año"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "en": [
+      7,
+      "faltas"
+     ]
+    },
+    {
+     "que": "cifra",
+     "contar": true,
+     "valor": 7800,
+     "prefijo": "$",
+     "x": 50,
+     "y": 52,
+     "tam": 10,
+     "color": "principal",
+     "etiqueta": "sin tu sueldo",
+     "en": [
+      8,
+      "Seis"
+     ],
+     "hasta": [
+      9,
+      "7,800"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "quién paga",
+   "contador": "deuda |pasa",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 18,
+     "y": 93,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "TU ESPOSA"
+    },
+    {
+     "que": "texto",
+     "texto": "LA DEUDA PASA A",
+     "color": "principal",
+     "x": 50,
+     "y": 18,
+     "tam": 5,
+     "en": [
+      10,
+      "deuda"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 93,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "QUIEN COSIGNÓ",
+     "en": [
+      11,
+      "cosignó"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 82,
+     "y": 62,
+     "tam": 26,
+     "etiqueta": "TU PATRIMONIO",
+     "en": [
+      11,
+      "patrimonio"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    12
+   ],
+   "capitulo": "la subasta",
+   "contador": "troca |recogida",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "b6",
+     "que": "objeto",
+     "objeto": "banco",
+     "x": 26,
+     "y": 30,
+     "tam": 28
+    },
+    {
+     "id": "t6",
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 72,
+     "y": 52,
+     "tam": 34,
+     "en": [
+      12,
+      "troca"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "b6",
+     "a": "t6",
+     "en": [
+      12,
+      "troca"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 95,
+     "tam": 28,
+     "cara": "preocupado",
+     "gorro": "sombrero",
+     "en": [
+      13,
+      "nadie"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "SUBASTA",
+     "color": "rojo",
+     "x": 72,
+     "y": 52,
+     "en": [
+      14,
+      "subasta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "la diferencia",
+   "contador": "deuda |pendiente",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "t7",
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 26,
+     "y": 22,
+     "tam": 24
+    },
+    {
+     "que": "tacha",
+     "sobre": "t7",
+     "en": [
+      18,
+      "troca"
+     ]
+    },
+    {
+     "que": "cifra",
+     "contar": true,
+     "valor": 11340,
+     "prefijo": "$",
+     "x": 50,
+     "y": 47,
+     "tam": 11,
+     "color": "principal",
+     "etiqueta": "deuda pendiente promedio",
+     "en": [
+      16,
+      "promedio"
+     ],
+     "hasta": [
+      17,
+      "11,340"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 26,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "ropa": 1,
+     "en": [
+      15,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    19
+   ],
+   "capitulo": "el dato",
+   "contador": "CFPB |94%",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "t8",
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 28,
+     "y": 20,
+     "tam": 24
+    },
+    {
+     "que": "tacha",
+     "sobre": "t8",
+     "en": [
+      19,
+      "trocas"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "94%",
+     "x": 50,
+     "y": 47,
+     "tam": 13,
+     "color": "principal",
+     "etiqueta": "dejaron deuda",
+     "en": [
+      19,
+      "94%"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 75,
+     "y": 95,
+     "tam": 30,
+     "cara": "sorprendido",
+     "gorro": "casco",
+     "ropa": 1,
+     "en": [
+      20,
+      "deuda"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "qué hacer",
+   "contador": [
+    {
+     "en": [
+      21
+     ],
+     "texto": "paso |1 de 2"
+    },
+    {
+     "en": [
+      23
+     ],
+     "texto": "paso |2 de 2"
+    }
+   ],
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      21
+     ],
+     "items": [
+      {
+       "texto": "Lo que debes de la troca",
+       "en": [
+        22,
+        "troca"
+       ]
+      },
+      {
+       "texto": "Lo que necesita tu familia",
+       "en": [
+        23,
+        "necesita"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "feliz",
+     "gorro": "casco",
+     "en": [
+      23,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    24
+   ],
+   "capitulo": "la salida",
+   "contador": "dinero |en efectivo",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "EN EFECTIVO",
+    "etiqueta": "para quien tú nombres",
+    "en": [
+     24,
+     "efectivo"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "A SALVO",
+    "en": [
+     26,
+     "beneficiario"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "ellos deciden",
+   "contador": "beneficiario |decide",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 94,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "pelo",
+     "ropa": 3,
+     "etiqueta": "TU FAMILIA"
+    },
+    {
+     "que": "globo",
+     "texto": "¿Pagamos la troca o la dejamos?",
+     "piensa": true,
+     "cola": 1,
+     "x": 30,
+     "y": 22,
+     "en": [
+      27,
+      "deciden"
+     ]
+    },
+    {
+     "id": "t11",
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 76,
+     "y": 45,
+     "tam": 26,
+     "en": [
+      27,
+      "troca"
+     ]
+    },
+    {
+     "id": "b11",
+     "que": "objeto",
+     "objeto": "banco",
+     "x": 76,
+     "y": 80,
+     "tam": 20,
+     "en": [
+      28,
+      "banco"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "b11",
+     "en": [
+      28,
+      "subasta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    29
+   ],
+   "capitulo": "el IUL",
+   "contador": "crece |hasta 10%",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 1,
+     "final": 10,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "hasta 10% al año",
+     "x": 50,
+     "y": 86
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "color": "verde",
+     "x": 50,
+     "y": 14,
+     "tam": 6,
+     "en": [
+      31,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "da el paso",
+   "contador": "link |en biografía",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "c13",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí está el link",
+     "x": 28,
+     "y": 48
+    },
+    {
+     "id": "f13",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 55,
+     "tam": 32,
+     "en": [
+      32,
+      "aplicar"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "c13",
+     "a": "f13",
+     "en": [
+      33,
+      "link"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    36
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    36,
+    "Sígueme"
+   ],
+   "compartir": [
+    37,
+    "compártelo"
+   ]
+  }
+ ]
+}

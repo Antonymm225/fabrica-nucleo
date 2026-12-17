@@ -1,0 +1,128 @@
+{
+ "titulo": "El retiro sin dueño",
+ "angulo": "Mandas cada mes más de lo que los expertos recomiendan ahorrar, pero al final de 30 años tienes $0 a tu nombre: todo lo que enviaste ya se gastó.",
+ "explicacion": "El envío a tu país es amor, y no se toca. Pero un envío no es un ahorro: el dinero llega, se gasta, y en tu nombre aquí no queda nada. El envío promedio a México es de unos $393 por transferencia, y según el BID los migrantes mandan entre 6% y 23% de su ingreso. En 30 años eso son más de $141,000 que salieron de tu bolsillo. Aun así, solo 28% de las familias hispanas tiene alguna cuenta de retiro, y 63% de los trabajadores hispanos no tiene plan en el trabajo. Con apenas $100 al mes apartados aquí, el retiro por fin tiene dueño: tú.",
+ "datos": [
+  {
+   "dato": "Remesa promedio por transferencia a México en 2024 (Banxico, vía BBVA Research)",
+   "valor": 393,
+   "unidad": "$",
+   "fuente": "https://www.bbvaresearch.com/en/publicaciones/mexico-record-in-remittances-64745-million-dollars-in-2024-and-dark-spots-for-2025/"
+  },
+  {
+   "dato": "Parte mínima del ingreso del migrante que se va en remesas (rango 6% a 23%)",
+   "valor": 6,
+   "unidad": "%",
+   "fuente": "https://www.iadb.org/en/news/remittances-latin-america-and-caribbean-moderate-their-growth-2024"
+  },
+  {
+   "dato": "Parte máxima del ingreso del migrante que se va en remesas",
+   "valor": 23,
+   "unidad": "%",
+   "fuente": "https://www.iadb.org/en/news/remittances-latin-america-and-caribbean-moderate-their-growth-2024"
+  },
+  {
+   "dato": "Familias hispanas con al menos una cuenta de retiro (401(k), 403(b) o IRA), Fed SCF 2022",
+   "valor": 28,
+   "unidad": "%",
+   "fuente": "https://www.pewresearch.org/short-reads/2024/03/06/a-booming-us-stock-market-doesnt-benefit-all-racial-and-ethnic-groups-equally/"
+  },
+  {
+   "dato": "Trabajadores hispanos sin acceso a un plan de retiro en el trabajo (AARP, dic. 2024)",
+   "valor": 63,
+   "unidad": "%",
+   "fuente": "https://www.aarp.org/money/retirement/latino-retirement-questions-answered/"
+  },
+  {
+   "dato": "Adultos hispanos no jubilados que creen ir bien para su retiro (AARP)",
+   "valor": 24,
+   "unidad": "%",
+   "fuente": "https://www.aarp.org/money/retirement/latino-retirement-questions-answered/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Lo que se envía al año con una remesa de $393 al mes",
+   "expresion": "393*12",
+   "resultado": 4716
+  },
+  {
+   "descripcion": "Lo enviado en 30 años (de los 30 a los 60), sin contar cargos",
+   "expresion": "393*12*30",
+   "resultado": 141480
+  },
+  {
+   "descripcion": "Qué parte de los $393 son $100 apartados aquí",
+   "expresion": "round(100/393*100,2)",
+   "resultado": 25.45
+  },
+  {
+   "descripcion": "Aportes propios en 30 años con $100 al mes",
+   "expresion": "100*12*30",
+   "resultado": 36000
+  },
+  {
+   "descripcion": "Proyección a los 60 si empiezas a los 30 con $1,200 al año al inicio de cada año, al 10% anual (máximo de un buen año, no garantizado)",
+   "expresion": "round(1200*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 217132.11
+  },
+  {
+   "descripcion": "Ganancia sobre lo aportado en esa proyección",
+   "expresion": "round(1200*((1.1**30-1)/0.1)*1.1-36000,2)",
+   "resultado": 181132.11
+  },
+  {
+   "descripcion": "Opción más chica: apartar 10% de la remesa ($39.30 al mes = $471.60 al año), mismo plan de 30 a 60 años al 10%",
+   "expresion": "round(471.6*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 85332.92
+  },
+  {
+   "descripcion": "Aportes propios con la opción chica en 30 años",
+   "expresion": "round(471.6*30,2)",
+   "resultado": 14148
+  }
+ ],
+ "consejo": "No dejes de mandar a tu familia: aparta primero una parte chica para ti. Empieza con 10% de lo que mandas (unos $39 al mes) y sube a $100 cuando puedas. Ponlo en automático el mismo día que cobras. Un IUL lo abres tú y no depende del patrón. Crece hasta 10% al año con piso en cero, pero el 10% es el máximo de un buen año, no una promesa. Pide a un agente con licencia que te muestre la ilustración con tus números reales.",
+ "que_no_decir": [
+  "No decir que dejes de mandar dinero a tu familia ni hacer sentir culpable al que envía.",
+  "No prometer que el IUL da 10% todos los años: es el máximo de un buen año, y el promedio real queda por debajo.",
+  "No decir que $217,132.11 está garantizado: es una proyección con el 10% cada año.",
+  "No decir que el 401(k) o el banco son malos: solo que el envío, por sí solo, no arma un retiro.",
+  "No usar cifras de remesa de otros países como si fueran el promedio de todos: $393 es el promedio a México.",
+  "No prometer que el IUL sustituye al Seguro Social ni que se saca sin costos o condiciones.",
+  "No repetir los temas de la casa de allá, regresarse a su país o quién le manda a mamá."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "Mandar todo a tu país y no guardar nada aquí: el retiro se queda sin dueño.",
+ "gancho_pedido": "Mandar todo a tu país y no guardar nada aquí: el retiro se queda sin dueño.",
+ "ganchos_recientes": [
+  "Tus teléfonos cuestan más al mes / que un seguro de vida para tu familia. / Y los pagas sin pensarlo. / Al final te digo las cuatro cosas",
+  "La enfermedad es de tu papá, / pero la cuenta te llega a ti. / Casi una renta cada mes, y nadie te avisa. / Al final te digo las tres palabras",
+  "El efectivo que guardas en tu casa / no lo cuida nadie. / Ni del robo, ni del incendio, / ni del tiempo.",
+  "Aseguraste la troca completa. / Pero a quien la maneja, no. / Hay una palabra en un papel / que decide quién cobra si faltas.",
+  "Nadie quiere ser una carga para sus hijos. / Casi nadie se prepara para no serlo. / Cuidar a un papá enfermo / es un segundo trabajo sin sueldo.",
+  "La tanda te obliga a ahorrar, / pero tu dinero no crece ni un dólar. / Al final te digo qué dos escenarios / tienes que pedir por escrito.",
+  "Aseguras tu teléfono contra caídas. / ¿Y a quien lo paga? / Al final te digo cuántos teléfonos / caben en lo que cobraría tu familia.",
+  "Medicare te paga la cama de hospital, / pero la rampa y el baño, ni un dólar. / Al final te digo la pregunta exacta / que le haces al doctor para que Medicare pague."
+ ]
+}

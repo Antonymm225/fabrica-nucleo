@@ -1,0 +1,133 @@
+{
+ "titulo": "El teléfono asegurado, el papá no",
+ "angulo": "Pagas un seguro con deducible para proteger un aparato de unos $1,000, y el que paga ese teléfono, la renta y la comida no tiene ninguno; y la protección de la persona cuesta casi lo mismo por mucho más cobertura.",
+ "explicacion": "Mucha gente paga cada mes un plan para que no le pase nada a su teléfono. Ese plan cuesta unos $13.49 al mes y aun así te cobra $149 si lo pierdes. El seguro de vida de $500,000 para un hombre sano de 35 años cuesta unos $30 al mes. Solo 40% de los hispanos tiene algún seguro de vida, el porcentaje más bajo de todos los grupos. Cuidamos el aparato y dejamos sin cuidar a quien lo paga.",
+ "datos": [
+  {
+   "dato": "Costo mensual de AppleCare+ con robo y pérdida para iPhone 16 Pro",
+   "valor": 13.49,
+   "unidad": "$",
+   "fuente": "https://tech.yahoo.com/phones/articles/applecare-worth-buying-iphone-145112231.html"
+  },
+  {
+   "dato": "Costo de AppleCare+ con robo y pérdida por dos años, iPhone 16 Pro",
+   "valor": 269,
+   "unidad": "$",
+   "fuente": "https://tech.yahoo.com/phones/articles/applecare-worth-buying-iphone-145112231.html"
+  },
+  {
+   "dato": "Deducible estándar por robo o pérdida en AppleCare+",
+   "valor": 149,
+   "unidad": "$",
+   "fuente": "https://tech.yahoo.com/phones/articles/applecare-worth-buying-iphone-145112231.html"
+  },
+  {
+   "dato": "Rango típico de planes de seguro de teléfono por mes: de $10 a $20",
+   "valor": 20,
+   "unidad": "$",
+   "fuente": "https://www.kiplinger.com/personal-finance/gadgets/what-to-know-about-smartphone-insurance"
+  },
+  {
+   "dato": "Costo mensual aproximado de seguro de vida a término de $500,000 a 20 años, hombre sano de 35 años (rango $25 a $35)",
+   "valor": 30,
+   "unidad": "$",
+   "fuente": "https://wealthvieu.com/insurance/life-insurance/average-life-insurance-rates/"
+  },
+  {
+   "dato": "Monto de cobertura del seguro de vida del ejemplo",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://accuquote.com/term-life-insurance-calculator/"
+  },
+  {
+   "dato": "Porcentaje de hispanos con seguro de vida en 2025 (era 51% en 2021)",
+   "valor": 40,
+   "unidad": "%",
+   "fuente": "https://www.limra.com/en/newsroom/industry-trends/2025/hispanic-americans-and-life-insurance-bring-family-to-the-conversation/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Seguro del teléfono al año (un teléfono, $13.49 al mes)",
+   "expresion": "round(13.49*12,2)",
+   "resultado": 161.88
+  },
+  {
+   "descripcion": "Seguro de cuatro teléfonos de la familia al mes",
+   "expresion": "round(13.49*4,2)",
+   "resultado": 53.96
+  },
+  {
+   "descripcion": "Seguro de cuatro teléfonos al año",
+   "expresion": "round(13.49*4*12,2)",
+   "resultado": 647.52
+  },
+  {
+   "descripcion": "Seguro de vida de $500,000 al año (a $30 al mes)",
+   "expresion": "round(30*12,2)",
+   "resultado": 360
+  },
+  {
+   "descripcion": "Cuánto más cuesta al mes asegurar cuatro teléfonos que al papá",
+   "expresion": "round(13.49*4-30,2)",
+   "resultado": 23.96
+  },
+  {
+   "descripcion": "Cuánto más cuesta al año asegurar cuatro teléfonos que al papá",
+   "expresion": "round((13.49*4-30)*12,2)",
+   "resultado": 287.52
+  },
+  {
+   "descripcion": "Teléfonos de $1,000 que caben en $500,000 de cobertura",
+   "expresion": "round(500000/1000,2)",
+   "resultado": 500
+  },
+  {
+   "descripcion": "Costo de reponer un teléfono perdido con el plan de dos años más el deducible",
+   "expresion": "round(269+149,2)",
+   "resultado": 418
+  },
+  {
+   "descripcion": "Dólares de cobertura de vida por cada dólar pagado al mes",
+   "expresion": "round(500000/30,2)",
+   "resultado": 16666.67
+  }
+ ],
+ "consejo": "Haz la cuenta de la casa: cuánto pagas al mes por proteger teléfonos, y cuánto por proteger a quien trae el dinero. Si el segundo número es cero, cotiza un seguro de vida a término (o un IUL, si quieres cobertura permanente) por el monto que cubra los gastos de tu familia por varios años. Pide la cotización antes de renovar el plan del teléfono, y nombra a tu familia como beneficiaria.",
+ "que_no_decir": [
+  "No digas que cancelen el seguro del teléfono; es decisión de cada quien.",
+  "No digas que el seguro de vida cuesta siempre $30; depende de edad, salud y si fumas.",
+  "No prometas que el IUL crece 10% cada año; el 10% es el máximo de un buen año y un año malo vale 0%.",
+  "No digas que el teléfono cuesta exactamente $1,000 como si fuera dato oficial; es un ejemplo.",
+  "No uses el 75% que adivina mal el precio del seguro de vida como gancho; ya se usó en FF-026 y FF-113.",
+  "No compares el recibo del plan de teléfonos de la familia; eso es de FF-237.",
+  "No hables de ahorro ni de retiro con el IUL; este video es solo de protección de la familia si tú faltas."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "Aseguras el teléfono contra caídas. ¿Y al que lo paga?",
+ "gancho_pedido": "Aseguras el teléfono contra caídas. ¿Y al que lo paga?",
+ "ganchos_recientes": [
+  "Si una hija deja su trabajo / para cuidar a su papá, / lo que más pierde no es el sueldo. / Al final te digo la pregunta",
+  "Dejas tu dinero quieto en un certificado, / pero el IRS te cobra impuesto cada año. / Y al final te digo cuánto dinero / se queda en el camino en tres décadas.",
+  "Tus teléfonos cuestan más al mes / que un seguro de vida para tu familia. / Y los pagas sin pensarlo. / Al final te digo las cuatro cosas",
+  "La enfermedad es de tu papá, / pero la cuenta te llega a ti. / Casi una renta cada mes, y nadie te avisa. / Al final te digo las tres palabras",
+  "El efectivo que guardas en tu casa / no lo cuida nadie. / Ni del robo, ni del incendio, / ni del tiempo.",
+  "Aseguraste la troca completa. / Pero a quien la maneja, no. / Hay una palabra en un papel / que decide quién cobra si faltas.",
+  "Nadie quiere ser una carga para sus hijos. / Casi nadie se prepara para no serlo. / Cuidar a un papá enfermo / es un segundo trabajo sin sueldo.",
+  "La tanda te obliga a ahorrar, / pero tu dinero no crece ni un dólar. / Al final te digo qué dos escenarios / tienes que pedir por escrito."
+ ]
+}

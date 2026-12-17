@@ -1,0 +1,88 @@
+{
+ "titulo": "Lo que vale la troca vs. lo que vale tu sueldo",
+ "angulo": "La ley te obliga a asegurar un aparato que vale $25,000 una sola vez, pero nadie te obliga a asegurar tu sueldo de $55,000 al año, que vale más de 40 veces eso.",
+ "explicacion": "Casi todos los estados te obligan a asegurar la troca, y la aseguras sin pensarlo. Pero la troca se compra una vez y tiene un precio fijo. Tu sueldo llega año tras año, así que en 20 años suma más de un millón. Si la troca se destruye, el seguro la repone. Si faltas tú, nada repone ese sueldo, y la familia pierde el ingreso con el que se paga la troca, la casa y la comida. Lo que la ley te obliga a proteger es lo más barato de reponer.",
+ "datos": [
+  {
+   "dato": "Costo promedio nacional anual de seguro de carro con cobertura completa en 2025 (Bankrate)",
+   "valor": 2638,
+   "unidad": "$",
+   "fuente": "https://autos.yahoo.com/policy-and-environment/articles/understanding-2025-auto-insurance-landscape-200007705.html"
+  },
+  {
+   "dato": "SUPUESTO de ejemplo, no verificado: valor de mercado de la troca",
+   "valor": 25000,
+   "unidad": "$",
+   "fuente": "https://www.kbb.com (supuesto, verificar)"
+  },
+  {
+   "dato": "SUPUESTO de ejemplo, no verificado: ingreso anual del trabajador",
+   "valor": 55000,
+   "unidad": "$",
+   "fuente": "https://www.bls.gov/oes/ (supuesto, verificar)"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Ingreso en 20 años de trabajo restantes",
+   "expresion": "55000*20",
+   "resultado": 1100000
+  },
+  {
+   "descripcion": "Cuántas veces el ingreso de 20 años es el valor de la troca",
+   "expresion": "round(55000*20/25000, 2)",
+   "resultado": 44.0
+  },
+  {
+   "descripcion": "Seguro de carro con cobertura completa en 20 años, al promedio de 2025",
+   "expresion": "2638*20",
+   "resultado": 52760
+  },
+  {
+   "descripcion": "Seguro de carro al mes, promedio 2025",
+   "expresion": "round(2638/12, 2)",
+   "resultado": 219.83
+  },
+  {
+   "descripcion": "Lo que pagas de seguro de carro en 20 años como porcentaje del ingreso de esos 20 años",
+   "expresion": "round(2638*20/(55000*20)*100, 2)",
+   "resultado": 4.8
+  }
+ ],
+ "consejo": "Haz la cuenta en tres pasos. Anota cuánto vale tu troca y cuánto ganas en un año. Multiplica tu sueldo por los años que te faltan para retirarte. Pide cotización de un seguro de vida que cubra varios años de tu sueldo, para comparar el precio con lo que ya pagas por la troca. Pon como beneficiario a tu esposa o a quien depende de ti. Para este video, el IUL entra como la forma de proteger ese sueldo con piso cero y hasta 10% de crecimiento en un año bueno.",
+ "que_no_decir": [
+  "No digas que la ley obliga a asegurar la troca en los 50 estados. Confirma el dato antes de decirlo, porque New Hampshire es la excepción conocida.",
+  "No des un precio del seguro de vida sin una cotización real.",
+  "No presentes los $25,000 de la troca ni los $55,000 de sueldo como datos oficiales. Son un ejemplo.",
+  "No prometas que el IUL crece 10% cada año. Es el máximo de un año bueno, y un año malo vale 0%.",
+  "No uses la comparación para decir que quien paga el seguro de la troca es irresponsable.",
+  "No repitas el gancho ni la cifra de FF-240 sobre cuánto cuesta la troca completa al año frente a proteger a la familia."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "comenta",
+ "idea": "El seguro de la troca es obligatorio. El de tu vida no, y vale más.",
+ "gancho_pedido": "El seguro de la troca es obligatorio. El de tu vida no, y vale más.",
+ "ganchos_recientes": [
+  "La enfermedad es de tu papá, / pero la cuenta te llega a ti. / Casi una renta cada mes, y nadie te avisa. / Al final te digo las tres palabras",
+  "El efectivo que guardas en tu casa / no lo cuida nadie. / Ni del robo, ni del incendio, / ni del tiempo.",
+  "Aseguraste la troca completa. / Pero a quien la maneja, no. / Hay una palabra en un papel / que decide quién cobra si faltas.",
+  "Nadie quiere ser una carga para sus hijos. / Casi nadie se prepara para no serlo. / Cuidar a un papá enfermo / es un segundo trabajo sin sueldo.",
+  "La tanda te obliga a ahorrar, / pero tu dinero no crece ni un dólar. / Al final te digo qué dos escenarios / tienes que pedir por escrito.",
+  "Aseguras tu teléfono contra caídas. / ¿Y a quien lo paga? / Al final te digo cuántos teléfonos / caben en lo que cobraría tu familia.",
+  "Medicare te paga la cama de hospital, / pero la rampa y el baño, ni un dólar. / Al final te digo la pregunta exacta / que le haces al doctor para que Medicare pague.",
+  "Mandas cada mes a tu familia, / y a los 60, aquí no tienes nada. / Al final te digo la parte exacta / de cada envío que debes apartar primero."
+ ]
+}

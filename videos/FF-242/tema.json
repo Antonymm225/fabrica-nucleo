@@ -1,0 +1,120 @@
+{
+ "titulo": "La tanda no crece",
+ "angulo": "La tanda te obliga a ahorrar y no te cobra intereses, pero tampoco te paga ninguno: entregas $180,000 en 30 años y recibes exactamente $180,000.",
+ "explicacion": "La tanda funciona por disciplina: todos ponen lo mismo y a cada quien le toca su turno. Como no cobra intereses, mucha gente la ve como algo seguro y barato. Pero el dinero solo da vueltas, no crece. Si pones $500 al mes, recibes los mismos $6,000 al año, hoy o en 30 años. Un ahorro con interés compuesto, con aporte al inicio de cada año, hace que tu mismo dinero trabaje para ti.",
+ "datos": [
+  {
+   "dato": "Según el estudio de NYC, la tanda es una herramienta común de ahorro informal entre inmigrantes mexicanos, y los participantes la ven como algo que no cobra intereses",
+   "valor": 0,
+   "unidad": "% de interés que paga la tanda",
+   "fuente": "https://www.nyc.gov/assets/dca/downloads/pdf/partners/Research-ImmigrantFinancialStudy-FullReport.pdf"
+  },
+  {
+   "dato": "Tasa promedio nacional de cuentas de ahorro (FDIC), finales de 2025",
+   "valor": 0.39,
+   "unidad": "%",
+   "fuente": "https://www.sofi.com/learn/content/average-savings-account-interest-rate/"
+  },
+  {
+   "dato": "Adultos hispanos sin cuenta bancaria en 2023 (encuesta de la Reserva Federal)",
+   "valor": 11,
+   "unidad": "%",
+   "fuente": "https://bankingjournal.aba.com/2024/05/fed-survey-unbanked-status-continues-to-vary-among-income-ethnic-groups/"
+  },
+  {
+   "dato": "Crecimiento máximo anual del IUL en un buen año (ficha del producto); un año malo vale 0%",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://www.fdic.gov/household-survey/2023-fdic-national-survey-unbanked-and-underbanked-households-executive-summary"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Aporte anual en la tanda ($500 al mes por 12 meses)",
+   "expresion": "500*12",
+   "resultado": 6000
+  },
+  {
+   "descripcion": "Total que pones en la tanda en 30 años (de los 30 a los 60)",
+   "expresion": "6000*30",
+   "resultado": 180000
+  },
+  {
+   "descripcion": "Total que recibes de la tanda en 30 años (ganancia cero)",
+   "expresion": "6000*30-180000",
+   "resultado": 0
+  },
+  {
+   "descripcion": "Intereses que ganan $6,000 en un año en cuenta normal al 0.39%",
+   "expresion": "round(6000*0.0039,2)",
+   "resultado": 23.4
+  },
+  {
+   "descripcion": "Saldo a los 60 con $6,000 al año al inicio de cada año, 30 años, al 0.39% anual",
+   "expresion": "round(6000*1.0039*((1.0039**30-1)/0.0039),2)",
+   "resultado": 191302.65
+  },
+  {
+   "descripcion": "Saldo a los 60 con $6,000 al año al inicio de cada año, 30 años, al 10% anual (escenario máximo)",
+   "expresion": "round(6000*1.1*((1.1**30-1)/0.1),2)",
+   "resultado": 1085660.55
+  },
+  {
+   "descripcion": "Ganancia máxima del escenario al 10% sobre lo aportado",
+   "expresion": "round(6000*1.1*((1.1**30-1)/0.1)-180000,2)",
+   "resultado": 905660.55
+  },
+  {
+   "descripcion": "Diferencia entre el escenario al 10% y la tanda",
+   "expresion": "round(6000*1.1*((1.1**30-1)/0.1)-180000,2)",
+   "resultado": 905660.55
+  },
+  {
+   "descripcion": "Diferencia entre el escenario al 10% y la cuenta normal del banco",
+   "expresion": "round(6000*1.1*((1.1**30-1)/0.1)-6000*1.0039*((1.0039**30-1)/0.0039),2)",
+   "resultado": 894357.9
+  }
+ ],
+ "consejo": "Quédate con lo bueno de la tanda, que es la disciplina de apartar siempre la misma cantidad. Pero ponle destino a ese hábito: haz tu aporte automático cada mes a un ahorro que sí crezca con interés compuesto para tu retiro, como un IUL. Pide que te muestren por escrito el escenario con crecimiento de 0% y el de 10%, y qué cargos tiene la póliza.",
+ "que_no_decir": [
+  "Que la tanda es mala o una estafa. Solo que no crece.",
+  "Que el IUL te da 10% garantizado cada año. El 10% es el máximo de un buen año, no una tasa fija.",
+  "Que vas a tener $1,085,660.55 seguro. Es el escenario máximo con 10% todos los años.",
+  "Que dejes la tanda de golpe sin entender cómo funciona el IUL.",
+  "Que en un año malo pierdes dinero por la caída del mercado. Con piso cero ese año vale 0%.",
+  "Cifras de cuánta gente usa tandas en EE. UU. sin fuente seria."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "La tanda no gana intereses. Te obliga a ahorrar, pero no crece.",
+ "gancho_pedido": "La tanda no gana intereses. Te obliga a ahorrar, pero no crece.",
+ "ganchos_recientes": [
+  "Tu troca se sigue debiendo / aunque tú ya no estés para manejarla. / Si faltas, el banco no cancela nada. / Al final te digo los dos números",
+  "Si una hija deja su trabajo / para cuidar a su papá, / lo que más pierde no es el sueldo. / Al final te digo la pregunta",
+  "Dejas tu dinero quieto en un certificado, / pero el IRS te cobra impuesto cada año. / Y al final te digo cuánto dinero / se queda en el camino en tres décadas.",
+  "Tus teléfonos cuestan más al mes / que un seguro de vida para tu familia. / Y los pagas sin pensarlo. / Al final te digo las cuatro cosas",
+  "La enfermedad es de tu papá, / pero la cuenta te llega a ti. / Casi una renta cada mes, y nadie te avisa. / Al final te digo las tres palabras",
+  "El efectivo que guardas en tu casa / no lo cuida nadie. / Ni del robo, ni del incendio, / ni del tiempo.",
+  "Aseguraste la troca completa. / Pero a quien la maneja, no. / Hay una palabra en un papel / que decide quién cobra si faltas.",
+  "Nadie quiere ser una carga para sus hijos. / Casi nadie se prepara para no serlo. / Cuidar a un papá enfermo / es un segundo trabajo sin sueldo."
+ ]
+}

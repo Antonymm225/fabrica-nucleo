@@ -1,0 +1,660 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: rampa y baño accesible juntos, entre $9,700 y $30,000 según tu casa y tu estado. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 4,
+  "fondo": "liso",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu casa",
+   "contador": "Medicare |sí y no",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 27,
+     "y": 36,
+     "tam": 30,
+     "etiqueta": "CAMA"
+    },
+    {
+     "que": "check",
+     "x": 27,
+     "y": 66,
+     "en": [
+      0,
+      "paga"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "id": "c",
+     "x": 73,
+     "y": 36,
+     "tam": 30,
+     "etiqueta": "RAMPA Y BAÑO",
+     "en": [
+      1,
+      "rampa"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "c",
+     "en": [
+      1,
+      "dólar"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 26,
+     "cara": "sorprendido",
+     "gorro": "casco",
+     "en": [
+      1,
+      "baño"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "la pregunta",
+   "contador": "una |pregunta",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué le pregunto al doctor?",
+     "piensa": true,
+     "cola": 1,
+     "x": 26,
+     "y": 24,
+     "en": [
+      2,
+      "pregunta"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 74,
+     "y": 54,
+     "tam": 30,
+     "etiqueta": "EL DOCTOR",
+     "en": [
+      3,
+      "doctor"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    4
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "GASTO",
+    "OCULTO"
+   ],
+   "en": [
+    4,
+    "gasto"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    5
+   ],
+   "capitulo": "la cama",
+   "contador": "tú pagas |20%",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 50,
+     "y": 26,
+     "tam": 26,
+     "etiqueta": "CAMA EN CASA"
+    },
+    {
+     "que": "cifra",
+     "texto": "80%",
+     "x": 26,
+     "y": 66,
+     "tam": 8,
+     "color": "verde",
+     "etiqueta": "Medicare",
+     "en": [
+      5,
+      "80"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "20%",
+     "x": 74,
+     "y": 66,
+     "tam": 8,
+     "color": "principal",
+     "etiqueta": "tú",
+     "en": [
+      6,
+      "20"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "lo que cuesta",
+   "contador": "rampa y baño |sin ayuda",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 6,
+     "tam": 82,
+     "titulo": "Lo que Medicare no paga",
+     "en": [
+      7
+     ],
+     "renglones": [
+      {
+       "texto": "Rampa desde",
+       "valor": "$1,700",
+       "en": [
+        8,
+        "1,700"
+       ]
+      },
+      {
+       "texto": "Rampa hasta",
+       "valor": "$5,000",
+       "en": [
+        8,
+        "5,000"
+       ]
+      },
+      {
+       "texto": "Baño desde",
+       "valor": "$8,000",
+       "en": [
+        9,
+        "8,000"
+       ]
+      },
+      {
+       "texto": "Baño hasta",
+       "valor": "$25,000",
+       "en": [
+        10,
+        "25,000"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 3,
+      "en": [
+       10,
+       "25,000"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "en": [
+      9,
+      "baño"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cifra",
+   "desde": [
+    11
+   ],
+   "capitulo": "el total",
+   "contador": "rampa y baño |juntos",
+   "entrada": "destello",
+   "objeto": "casa",
+   "valor": 30000,
+   "prefijo": "$",
+   "sufijo": "",
+   "etiqueta": "rampa y baño",
+   "hasta": [
+    12,
+    "30,000"
+   ],
+   "insignia": {
+    "texto": "desde $9,700",
+    "en": [
+     11,
+     "9,700"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "medicare",
+   "contador": "Medicare |$0",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 18,
+     "y": 93,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "nada",
+     "ropa": 3,
+     "etiqueta": "TU DOCTOR"
+    },
+    {
+     "que": "globo",
+     "texto": "Necesitas una rampa.",
+     "piensa": false,
+     "cola": 1,
+     "x": 30,
+     "y": 20,
+     "en": [
+      13,
+      "doctor"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "banco",
+     "id": "bk",
+     "x": 78,
+     "y": 46,
+     "tam": 22,
+     "etiqueta": "MEDICARE",
+     "en": [
+      14,
+      "Medicare"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "NO PAGA",
+     "color": "rojo",
+     "x": 78,
+     "y": 46,
+     "en": [
+      14,
+      "paga"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 78,
+     "y": 80,
+     "tam": 18,
+     "etiqueta": "TU BOLSILLO",
+     "en": [
+      15,
+      "bolsillo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    16
+   ],
+   "capitulo": "qué hacer",
+   "contador": [
+    {
+     "en": [
+      16
+     ],
+     "texto": "pide |ayuda"
+    },
+    {
+     "en": [
+      17
+     ],
+     "texto": "paso |1 de 2"
+    },
+    {
+     "en": [
+      19
+     ],
+     "texto": "paso |2 de 2"
+    }
+   ],
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      16
+     ],
+     "items": [
+      {
+       "texto": "Agencia local: rampas a veces gratis",
+       "en": [
+        17,
+        "Agencia"
+       ]
+      },
+      {
+       "texto": "Medicaid de tu estado",
+       "en": [
+        19,
+        "Medicaid"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "en": [
+      18,
+      "rampas"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "al doctor",
+   "contador": "equipo |médico",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 93,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "persona",
+     "x": 78,
+     "y": 93,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "nada",
+     "ropa": 2,
+     "etiqueta": "DOCTOR",
+     "en": [
+      20,
+      "doctor"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Puede recetarme la cama como equipo médico?",
+     "piensa": false,
+     "cola": 1,
+     "x": 30,
+     "y": 22,
+     "en": [
+      21,
+      "Puede"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 50,
+     "y": 62,
+     "en": [
+      21,
+      "equipo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    22
+   ],
+   "capitulo": "la salida",
+   "contador": "beneficio |en vida",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       25,
+       "enfermedad"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "color": "principal",
+     "x": 74,
+     "y": 14,
+     "tam": 9,
+     "en": [
+      23,
+      "IUL"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 74,
+     "y": 56,
+     "tam": 26,
+     "etiqueta": "ENFERMEDAD",
+     "en": [
+      25,
+      "enfermedad"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    26
+   ],
+   "capitulo": "el premio",
+   "contador": "te pagan |a ti",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "EN VIDA",
+    "etiqueta": "te lo pagan a ti",
+    "en": [
+     27,
+     "vida"
+    ]
+   },
+   "cae": {
+    "objeto": "casa",
+    "letrero": "TU CASA",
+    "en": [
+     29,
+     "casa"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "tu dinero",
+   "contador": "piso |cero",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "grafica",
+     "x": 50,
+     "y": 88,
+     "inicio": 100,
+     "final": 180,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "nunca baja",
+     "en": [
+      30
+     ],
+     "hasta": [
+      31,
+      "cero"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "color": "verde",
+     "x": 50,
+     "y": 14,
+     "tam": 6,
+     "en": [
+      31,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "tu familia",
+   "contador": "asesor |certificado",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "celular",
+     "id": "ph",
+     "modo": "mensaje",
+     "texto": "Aquí está tu link",
+     "x": 28,
+     "y": 50,
+     "en": [
+      32
+     ]
+    },
+    {
+     "que": "texto",
+     "id": "lk",
+     "texto": "TU LINK",
+     "color": "principal",
+     "x": 72,
+     "y": 30,
+     "tam": 6,
+     "en": [
+      33,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "ph",
+     "a": "lk",
+     "en": [
+      33,
+      "biografía"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 74,
+     "tam": 30,
+     "en": [
+      35,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    36
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    36,
+    "Sígueme"
+   ],
+   "compartir": [
+    37,
+    "compártelo"
+   ]
+  }
+ ]
+}

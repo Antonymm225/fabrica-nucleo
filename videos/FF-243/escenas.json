@@ -1,0 +1,675 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: plan de teléfono de $13.49 al mes y seguro de vida de $500,000 por unos $30 al mes para un hombre sano. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 3,
+  "fondo": "cuadricula",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu teléfono",
+   "contador": "plan |teléfono",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 92,
+     "tam": 32,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       1,
+       "paga"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Teléfono asegurado",
+     "x": 78,
+     "y": 60,
+     "tam": 24,
+     "en": [
+      0,
+      "teléfono"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "ASEGURADO",
+     "color": "verde",
+     "x": 78,
+     "y": 60,
+     "en": [
+      0,
+      "contra"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Y quién me cuida?",
+     "piensa": true,
+     "cola": -1,
+     "x": 24,
+     "y": 16,
+     "en": [
+      1,
+      "paga"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "la pregunta",
+   "contador": "teléfonos |¿cuántos?",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Teléfono",
+     "x": 25,
+     "y": 42,
+     "en": [
+      2
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 75,
+     "y": 42,
+     "tam": 34,
+     "en": [
+      3,
+      "familia"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "¿Cuántos caben?",
+     "color": "principal",
+     "x": 50,
+     "y": 80,
+     "tam": 6,
+     "en": [
+      3,
+      "caben"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    4
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "APARATO",
+    "PAPA"
+   ],
+   "en": [
+    4,
+    "aparato"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    5
+   ],
+   "capitulo": "el plan",
+   "contador": "plan |$13.49 al mes",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Plan del teléfono",
+     "en": [
+      5
+     ],
+     "renglones": [
+      {
+       "texto": "Plan por mes",
+       "valor": "$13.49",
+       "en": [
+        6,
+        "13.49"
+       ]
+      },
+      {
+       "texto": "Deducible si lo pierdes",
+       "valor": "$149",
+       "en": [
+        8,
+        "149"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       8,
+       "deducible"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 82,
+     "y": 95,
+     "tam": 24,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 2,
+     "en": [
+      7,
+      "pierdes"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "quien paga",
+   "contador": "tú |sin plan",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 93,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "piel": 2,
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       11,
+       "ningún"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Pagado por ti",
+     "x": 20,
+     "y": 55,
+     "tam": 26,
+     "en": [
+      9,
+      "teléfono"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 80,
+     "y": 55,
+     "tam": 26,
+     "etiqueta": "LA RENTA",
+     "en": [
+      10,
+      "renta"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Y mi plan?",
+     "piensa": true,
+     "cola": 1,
+     "x": 50,
+     "y": 14,
+     "en": [
+      11,
+      "ningún"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    12
+   ],
+   "capitulo": "hispanos",
+   "contador": "con seguro |40%",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 95,
+     "tam": 28,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "ropa": 4,
+     "piel": 1
+    },
+    {
+     "que": "cifra",
+     "texto": "40%",
+     "x": 50,
+     "y": 42,
+     "tam": 15,
+     "color": "principal",
+     "etiqueta": "seguro de vida",
+     "en": [
+      13,
+      "40%"
+     ]
+    },
+    {
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Asegurado",
+     "x": 80,
+     "y": 82,
+     "tam": 18,
+     "en": [
+      15,
+      "aparato"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    16
+   ],
+   "capitulo": "seguro de vida",
+   "contador": "seguro |$30 al mes",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "casco",
+     "ropa": 1,
+     "piel": 3,
+     "etiqueta": "HOMBRE SANO",
+     "cambia": {
+      "en": [
+       18,
+       "paga"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 30,
+     "tam": 26,
+     "en": [
+      19,
+      "seguro"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "$500,000",
+     "color": "verde",
+     "x": 72,
+     "y": 30,
+     "en": [
+      19,
+      "500,000"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "$30",
+     "x": 72,
+     "y": 68,
+     "tam": 9,
+     "color": "verde",
+     "etiqueta": "al mes",
+     "en": [
+      18,
+      "30"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "la cuenta",
+   "contador": "caben |500",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 93,
+     "tam": 28,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 5,
+     "piel": 0,
+     "cambia": {
+      "en": [
+       22,
+       "500"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "Depende de mi edad y mi salud",
+     "piensa": false,
+     "cola": 1,
+     "x": 50,
+     "y": 22,
+     "en": [
+      20,
+      "edad"
+     ],
+     "sale": [
+      21,
+      "Ahora"
+     ]
+    },
+    {
+     "que": "cifra",
+     "contar": true,
+     "valor": 500,
+     "x": 50,
+     "y": 45,
+     "tam": 15,
+     "color": "verde",
+     "etiqueta": "teléfonos",
+     "en": [
+      22,
+      "500"
+     ],
+     "hasta": [
+      22,
+      "teléfonos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    23
+   ],
+   "capitulo": "haz la cuenta",
+   "contador": "tu casa |la cuenta",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      23
+     ],
+     "items": [
+      {
+       "texto": "¿Cuánto pagas por teléfonos?",
+       "en": [
+        24,
+        "teléfonos"
+       ]
+      },
+      {
+       "texto": "¿Y cuánto por proteger al que paga?",
+       "en": [
+        25,
+        "quien"
+       ]
+      },
+      {
+       "texto": "Si el segundo es cero, hay un hueco",
+       "en": [
+        26,
+        "cero"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "neutro",
+     "gorro": "casco",
+     "ropa": 0,
+     "piel": 2,
+     "cambia": {
+      "en": [
+       26,
+       "cero"
+      ],
+      "cara": "preocupado"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "la salida",
+   "contador": "la salida |IUL",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 28,
+     "y": 52,
+     "tam": 36,
+     "en": [
+      27
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "color": "principal",
+     "x": 72,
+     "y": 38,
+     "tam": 11,
+     "en": [
+      28,
+      "IUL"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "seguro de vida indexado",
+     "color": "tinta",
+     "x": 72,
+     "y": 62,
+     "tam": 4.5,
+     "en": [
+      29,
+      "seguro"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    30
+   ],
+   "capitulo": "si faltas",
+   "contador": "familia |protegida",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "$500,000",
+    "etiqueta": "cobertura",
+    "en": [
+     30,
+     "faltas"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "FAMILIA",
+    "en": [
+     30,
+     "familia"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "piso cero",
+   "contador": "crece |hasta 10%",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 100,
+     "final": 400,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON EL TIEMPO",
+     "etiqueta": "hasta 10% al año",
+     "x": 50,
+     "y": 88,
+     "en": [
+      32
+     ],
+     "hasta": [
+      33,
+      "caída"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "color": "verde",
+     "x": 50,
+     "y": 14,
+     "tam": 6,
+     "en": [
+      34,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    35
+   ],
+   "capitulo": "el link",
+   "contador": "link |en biografía",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Link aquí",
+     "x": 22,
+     "y": 48,
+     "en": [
+      35
+     ]
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "color": "principal",
+     "x": 50,
+     "y": 48,
+     "tam": 7,
+     "en": [
+      36,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      36,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 80,
+     "y": 48,
+     "tam": 28,
+     "en": [
+      38,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    39
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    39,
+    "Sígueme"
+   ],
+   "compartir": [
+    40,
+    "compártelo"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,149 @@
+{
+ "titulo": "Adaptar la casa: lo que Medicare no paga",
+ "angulo": "Medicare sí ayuda con la cama de hospital (paga 80%), pero nunca paga la rampa ni el baño. Eso es lo que más cuesta, y casi nadie lo sabe antes de necesitarlo.",
+ "explicacion": "Si te enfermas o te lesionas, la casa también tiene que cambiar. Medicare Parte B puede cubrir una cama de hospital en casa como equipo médico, y tú pagas el 20%. Pero Medicare nunca cubre rampas, puertas más anchas ni remodelar el baño, aunque tu doctor lo pida. Una rampa y un baño adaptado juntos pueden costar entre unos $9,700 y $30,000. Ese dinero sale de tu bolsillo, justo cuando no estás cobrando.",
+ "datos": [
+  {
+   "dato": "Costo bajo de instalar una rampa para silla de ruedas",
+   "valor": 1700,
+   "unidad": "$",
+   "fuente": "https://www.fixr.com/costs/disability-remodeling"
+  },
+  {
+   "dato": "Costo alto de instalar una rampa para silla de ruedas",
+   "valor": 5000,
+   "unidad": "$",
+   "fuente": "https://www.fixr.com/costs/disability-remodeling"
+  },
+  {
+   "dato": "Costo bajo de un baño accesible completo",
+   "valor": 8000,
+   "unidad": "$",
+   "fuente": "https://www.costtorenovate.com/blog/aging-in-place-renovation-cost-2026/"
+  },
+  {
+   "dato": "Costo alto de un baño accesible completo",
+   "valor": 25000,
+   "unidad": "$",
+   "fuente": "https://www.costtorenovate.com/blog/aging-in-place-renovation-cost-2026/"
+  },
+  {
+   "dato": "Regadera sin escalón (curbless walk-in shower), costo bajo",
+   "valor": 6000,
+   "unidad": "$",
+   "fuente": "https://www.costtorenovate.com/blog/aging-in-place-renovation-cost-2026/"
+  },
+  {
+   "dato": "Regadera sin escalón (curbless walk-in shower), costo alto",
+   "valor": 10000,
+   "unidad": "$",
+   "fuente": "https://www.costtorenovate.com/blog/aging-in-place-renovation-cost-2026/"
+  },
+  {
+   "dato": "Remodelación completa de la casa para adaptarla, costo bajo",
+   "valor": 18000,
+   "unidad": "$",
+   "fuente": "https://www.costtorenovate.com/blog/aging-in-place-renovation-cost-2026/"
+  },
+  {
+   "dato": "Remodelación completa de la casa para adaptarla, costo alto",
+   "valor": 75000,
+   "unidad": "$",
+   "fuente": "https://www.costtorenovate.com/blog/aging-in-place-renovation-cost-2026/"
+  },
+  {
+   "dato": "Parte de la cama de hospital que paga Medicare Parte B (equipo médico duradero, tras el deducible)",
+   "valor": 80,
+   "unidad": "%",
+   "fuente": "https://slumbersource.com/pages/medicare-hospital-bed-coverage"
+  },
+  {
+   "dato": "Parte de la cama de hospital que pagas tú (coaseguro)",
+   "valor": 20,
+   "unidad": "%",
+   "fuente": "https://slumbersource.com/blogs/blog/does-medicare-cover-hospital-beds"
+  },
+  {
+   "dato": "Medicare no cubre rampas, puertas más anchas ni adaptaciones de la casa (Medicare Interactive, fuente oficial de ayuda sobre Medicare)",
+   "valor": 0,
+   "unidad": "% cubierto",
+   "fuente": "https://www.medicareinteractive.org/understanding-medicare/medicare-covered-services/limited-medicare-coverage-long-term-care-services/home-modifications-to-continue-living-at-home"
+  },
+  {
+   "dato": "Los gastos médicos deducibles de impuestos solo cuentan cuando pasan este porcentaje de tu ingreso bruto ajustado (AGI)",
+   "valor": 7.5,
+   "unidad": "%",
+   "fuente": "https://www.moneygeek.com/living/home/home-modification-for-disability/"
+  },
+  {
+   "dato": "Tope de ejemplo del programa Medicaid de Alaska para modificar la casa, cada 3 años (algunos estados ayudan con Medicaid, según tus ingresos y tu estado)",
+   "valor": 40000,
+   "unidad": "$",
+   "fuente": "https://steadyhomeguide.com/guides/grants-for-home-modifications-for-seniors/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Rampa + baño accesible, caso bajo",
+   "expresion": "1700+8000",
+   "resultado": 9700
+  },
+  {
+   "descripcion": "Rampa + baño accesible, caso alto",
+   "expresion": "5000+25000",
+   "resultado": 30000
+  },
+  {
+   "descripcion": "Ejemplo: 7.5% de un ingreso bruto ajustado de $60,000 (lo primero que no se deduce)",
+   "expresion": "60000*0.075",
+   "resultado": 4500
+  },
+  {
+   "descripcion": "Ejemplo: de $9,700 en gastos médicos, lo que pasa de ese 7.5% (solo si detallas deducciones y no hay otros gastos médicos)",
+   "expresion": "9700-60000*0.075",
+   "resultado": 5200
+  },
+  {
+   "descripcion": "Ejemplo: de $30,000 en gastos médicos, lo que pasa de ese 7.5%",
+   "expresion": "30000-60000*0.075",
+   "resultado": 25500
+  }
+ ],
+ "consejo": "Antes de necesitarlo, ten un colchón o un beneficio en vida pensado para esto. Si un día te enfermas, pide ayuda en este orden: 1) Pregunta si tu doctor puede recetar la cama de hospital como equipo médico, para que Medicare pague 80%. 2) Llama a tu Agencia de Envejecimiento local (Area Agency on Aging) y a Rebuilding Together, que a veces hacen rampas o barras gratis. 3) Pregunta en Medicaid de tu estado si tiene un programa que pague adaptaciones de la casa. 4) Guarda todas las facturas: si detallas deducciones, parte puede contar como gasto médico. El IUL entra como la salida: el beneficio en vida si te enfermas te paga a ti, no a un hospital, y ese dinero lo usas en lo que tu casa necesite, rampa o baño incluidos.",
+ "que_no_decir": [
+  "No digas que Medicare no paga nada. La cama de hospital sí la cubre en parte, con receta.",
+  "No digas que la rampa o el baño siempre cuestan lo mismo. Hay rangos que dependen de tu casa y tu estado.",
+  "No prometas que un programa gratis o una deducción de impuestos te va a cubrir todo.",
+  "No digas que el IUL paga la rampa por sí solo. Depende de la póliza y de que la enfermedad califique.",
+  "No hables de cuánto crece el IUL, de retiro ni de proyecciones de ahorro en este video.",
+  "No inventes el precio de la cama de hospital: no tenemos una cifra confiable.",
+  "No des consejo fiscal como si fuera seguro. Pide que consulten a un preparador de impuestos."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "Una rampa, un baño adaptado, una cama de hospital: adaptar la casa cuesta miles.",
+ "gancho_pedido": "Una rampa, un baño adaptado, una cama de hospital: adaptar la casa cuesta miles.",
+ "ganchos_recientes": [
+  "Dejas tu dinero quieto en un certificado, / pero el IRS te cobra impuesto cada año. / Y al final te digo cuánto dinero / se queda en el camino en tres décadas.",
+  "Tus teléfonos cuestan más al mes / que un seguro de vida para tu familia. / Y los pagas sin pensarlo. / Al final te digo las cuatro cosas",
+  "La enfermedad es de tu papá, / pero la cuenta te llega a ti. / Casi una renta cada mes, y nadie te avisa. / Al final te digo las tres palabras",
+  "El efectivo que guardas en tu casa / no lo cuida nadie. / Ni del robo, ni del incendio, / ni del tiempo.",
+  "Aseguraste la troca completa. / Pero a quien la maneja, no. / Hay una palabra en un papel / que decide quién cobra si faltas.",
+  "Nadie quiere ser una carga para sus hijos. / Casi nadie se prepara para no serlo. / Cuidar a un papá enfermo / es un segundo trabajo sin sueldo.",
+  "La tanda te obliga a ahorrar, / pero tu dinero no crece ni un dólar. / Al final te digo qué dos escenarios / tienes que pedir por escrito.",
+  "Aseguras tu teléfono contra caídas. / ¿Y a quien lo paga? / Al final te digo cuántos teléfonos / caben en lo que cobraría tu familia."
+ ]
+}

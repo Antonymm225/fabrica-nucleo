@@ -1,0 +1,56 @@
+# FF-244 · Finanzas Familiares · EST-01 · Lo que Medicare no paga de tu casa
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Costo bajo de instalar una rampa para silla de ruedas = 1700 $ · https://www.fixr.com/costs/disability-remodeling
+# Fuente: Costo alto de instalar una rampa para silla de ruedas = 5000 $ · https://www.fixr.com/costs/disability-remodeling
+# Fuente: Costo bajo de un baño accesible completo = 8000 $ · https://www.costtorenovate.com/blog/aging-in-place-renovation-cost-2026/
+# Fuente: Costo alto de un baño accesible completo = 25000 $ · https://www.costtorenovate.com/blog/aging-in-place-renovation-cost-2026/
+# Fuente: Regadera sin escalón (curbless walk-in shower), costo bajo = 6000 $ · https://www.costtorenovate.com/blog/aging-in-place-renovation-cost-2026/
+# Fuente: Regadera sin escalón (curbless walk-in shower), costo alto = 10000 $ · https://www.costtorenovate.com/blog/aging-in-place-renovation-cost-2026/
+# Fuente: Remodelación completa de la casa para adaptarla, costo bajo = 18000 $ · https://www.costtorenovate.com/blog/aging-in-place-renovation-cost-2026/
+# Fuente: Remodelación completa de la casa para adaptarla, costo alto = 75000 $ · https://www.costtorenovate.com/blog/aging-in-place-renovation-cost-2026/
+# Fuente: Parte de la cama de hospital que paga Medicare Parte B (equipo médico duradero, tras el deducible) = 80 % · https://slumbersource.com/pages/medicare-hospital-bed-coverage
+# Fuente: Parte de la cama de hospital que pagas tú (coaseguro) = 20 % · https://slumbersource.com/blogs/blog/does-medicare-cover-hospital-beds
+# Fuente: Medicare no cubre rampas, puertas más anchas ni adaptaciones de la casa (Medicare Interactive, fuente oficial de ayuda sobre Medicare) = 0 % cubierto · https://www.medicareinteractive.org/understanding-medicare/medicare-covered-services/limited-medicare-coverage-long-term-care-services/home-modifications-to-continue-living-at-home
+# Fuente: Los gastos médicos deducibles de impuestos solo cuentan cuando pasan este porcentaje de tu ingreso bruto ajustado (AGI) = 7.5 % · https://www.moneygeek.com/living/home/home-modification-for-disability/
+# Fuente: Tope de ejemplo del programa Medicaid de Alaska para modificar la casa, cada 3 años (algunos estados ayudan con Medicaid, según tus ingresos y tu estado) = 40000 $ · https://steadyhomeguide.com/guides/grants-for-home-modifications-for-seniors/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Medicare te paga la *cama de hospital*,
+pero la *rampa* y el baño, ni un dólar.
+Al final te digo la *pregunta* exacta
+que le haces al *doctor* para que Medicare pague.
+Se llama el *gasto oculto* de enfermarte.
+Medicare paga el [80%|ochenta por ciento] de la *cama*,
+con receta, y tú pones el [20%|veinte por ciento].
+Pero una *rampa* para silla de ruedas
+cuesta entre [$1,700|mil setecientos dólares] y [$5,000|cinco mil dólares].
+Un *baño accesible* cuesta entre [$8,000|ocho mil dólares]
+y [$25,000|veinticinco mil dólares].
+Rampa y baño juntos: desde [$9,700|nueve mil setecientos dólares]
+hasta [$30,000|treinta mil dólares].
+Aunque tu *doctor* lo pida,
+en *Estados Unidos*, Medicare *no paga* ni un centavo.
+Y lo peor: sale *de tu bolsillo* sin cobrar.
+Si un día te enfermas, pide *ayuda* así:
+Llama a tu *Agencia de Envejecimiento* local.
+A veces hacen *rampas* o barras gratis.
+Pregunta también en *Medicaid* de tu estado.
+Ahora sí, la *pregunta* para tu doctor:
+¿Puede recetarme la cama como *equipo médico*?
+Para lo que Medicare no paga,
+existe el [IUL|a yu el],
+un *seguro de vida indexado*.
+Si te da una enfermedad *crónica*,
+*crítica* o terminal,
+te puede pagar *en vida*.
+Te lo pagan a *ti*, no al hospital,
+y lo usas en lo que *tu casa* necesite.
+Es tuyo, puede crecer *hasta un* [10%|diez por ciento] al año,
+y si el mercado cae, tiene *piso cero*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien cuida a alguien *enfermo*.

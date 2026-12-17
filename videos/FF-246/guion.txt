@@ -1,0 +1,47 @@
+# FF-246 · Finanzas Familiares · EST-01 · El seguro al revés
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Costo promedio nacional anual de seguro de carro con cobertura completa en 2025 (Bankrate) = 2638 $ · https://autos.yahoo.com/policy-and-environment/articles/understanding-2025-auto-insurance-landscape-200007705.html
+# Fuente: SUPUESTO de ejemplo, no verificado: valor de mercado de la troca = 25000 $ · https://www.kbb.com (supuesto, verificar)
+# Fuente: SUPUESTO de ejemplo, no verificado: ingreso anual del trabajador = 55000 $ · https://www.bls.gov/oes/ (supuesto, verificar)
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+El seguro de la *troca* es obligatorio.
+El de tu *vida* no, y vale más.
+Al final te digo cuántas *trocas*
+vale lo que ganas hasta tu *retiro*.
+Se llama el *seguro al revés*.
+En Estados Unidos, casi todos los estados
+te obligan a asegurar la *troca*.
+Y la aseguras *sin pensarlo*.
+Pero una troca de [$25,000|veinticinco mil dólares]
+se compra *una sola vez*.
+Tu sueldo, de [$55,000|cincuenta y cinco mil dólares] al año,
+llega *año tras año*.
+Hasta tu retiro suma [$1,100,000|un millón cien mil dólares].
+Si la troca se *destruye*,
+el seguro te la *repone*.
+Pero aquí viene lo que nadie te dice:
+si faltas tú, *nadie repone* ese sueldo.
+Con ese cheque se paga la *renta*,
+y hasta la *troca* que tanto cuidas.
+Ahora sí, la cuenta que te dije:
+Divide [$1,100,000|un millón cien mil dólares] entre [$25,000|veinticinco mil dólares]:
+Son [44|cuarenta y cuatro] *trocas* como la tuya.
+Y a ese sueldo, la ley no lo *cuida*.
+Para eso existe el [IUL|a yu el],
+un *seguro de vida indexado*.
+Si tú faltas, tu *familia* cobra,
+y tus hijos no pierden la *casa*.
+Es *tuyo*, y tu dinero puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde*
+por esa caída. Tiene *piso cero*.
+Pon de *beneficiario* a tu esposa,
+o a quien depende de *ti*.
+Comenta la palabra [IUL|a yu el]
+y te mando el *link*.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien asegura *solo la troca*.

@@ -1,0 +1,659 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo supuesto: tratamiento que cruza dos años, con el deducible promedio más una parte de las cuentas. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 1,
+  "fondo": "liso",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu deducible",
+   "contador": "deducible |cada año",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 93,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "cambia": {
+      "en": [
+       2,
+       "cero"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 74,
+     "y": 28,
+     "tam": 26,
+     "en": [
+      0,
+      "enfermedad"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "2 O 3 VECES",
+     "x": 74,
+     "y": 60,
+     "tam": 4.5,
+     "color": "principal",
+     "en": [
+      1,
+      "tres"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "tu patrón",
+   "contador": "preguntas |3",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "en": [
+      3
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué le pregunto?",
+     "piensa": true,
+     "cola": -1,
+     "x": 24,
+     "y": 25,
+     "en": [
+      3,
+      "tres"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 74,
+     "y": 93,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 2,
+     "etiqueta": "TU PATRÓN",
+     "en": [
+      4,
+      "patrón"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "PAGO",
+    "ANUAL"
+   ],
+   "en": [
+    5,
+    "deducible"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "qué es",
+   "contador": "deducible |lo pagas tú",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 26,
+     "y": 30,
+     "tam": 26,
+     "en": [
+      6,
+      "pagas"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 74,
+     "y": 30,
+     "tam": 28,
+     "etiqueta": "UN AÑO",
+     "en": [
+      8,
+      "año"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "el promedio",
+   "contador": "promedio |$1,886",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "EN ESTADOS UNIDOS",
+     "x": 50,
+     "y": 10,
+     "tam": 4.5,
+     "color": "tinta",
+     "en": [
+      9
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "$1,886",
+     "x": 50,
+     "y": 42,
+     "tam": 13,
+     "color": "principal",
+     "etiqueta": "promedio",
+     "en": [
+      10,
+      "1,886"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "en": [
+      10,
+      "1,886"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    11
+   ],
+   "capitulo": "año uno",
+   "contador": "tú pagas |$4,500",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Año uno",
+     "en": [
+      11
+     ],
+     "renglones": [
+      {
+       "texto": "Tu deducible",
+       "valor": "$1,886",
+       "en": [
+        12,
+        "deducible"
+       ]
+      },
+      {
+       "texto": "Parte del resto",
+       "valor": "más",
+       "en": [
+        12,
+        "parte"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       12,
+       "resto"
+      ],
+      "texto": "¡OJO!"
+     },
+     "total": {
+      "texto": "Tú pagas",
+      "valor": "$4,500",
+      "en": [
+       13,
+       "4,500"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    14
+   ],
+   "capitulo": "año dos",
+   "contador": "tú pagas |$7,500",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 50,
+     "y": 20,
+     "tam": 20,
+     "etiqueta": "ENERO",
+     "en": [
+      14,
+      "enero"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 24,
+     "y": 95,
+     "tam": 50,
+     "valor": 4500,
+     "max": 7500,
+     "prefijo": "$",
+     "color": "gris",
+     "etiqueta": "AÑO 1",
+     "en": [
+      14,
+      "Llega"
+     ],
+     "hasta": [
+      14,
+      "enero"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 76,
+     "y": 95,
+     "tam": 50,
+     "valor": 7500,
+     "max": 7500,
+     "prefijo": "$",
+     "etiqueta": "AÑO 2",
+     "en": [
+      15,
+      "pagas"
+     ],
+     "hasta": [
+      16,
+      "7,500"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    17
+   ],
+   "capitulo": "el hueco",
+   "contador": "sueldo |$0",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "$0",
+    "etiqueta": "de tu sueldo",
+    "en": [
+     18,
+     "sueldo"
+    ]
+   },
+   "cae": {
+    "objeto": "casa",
+    "letrero": "LA RENTA",
+    "en": [
+     20,
+     "renta"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "tres preguntas",
+   "contador": [
+    {
+     "en": [
+      21
+     ],
+     "texto": "preguntas |3"
+    },
+    {
+     "en": [
+      22
+     ],
+     "texto": "pregunta |1 de 3"
+    },
+    {
+     "en": [
+      23
+     ],
+     "texto": "pregunta |2 de 3"
+    },
+    {
+     "en": [
+      24
+     ],
+     "texto": "pregunta |3 de 3"
+    }
+   ],
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      21
+     ],
+     "items": [
+      {
+       "texto": "¿Cuándo se reinicia mi deducible?",
+       "en": [
+        22,
+        "fecha"
+       ]
+      },
+      {
+       "texto": "¿Cuánto pago yo de bolsillo al año?",
+       "en": [
+        23,
+        "bolsillo"
+       ]
+      },
+      {
+       "texto": "¿Qué pasa si cruza de año?",
+       "en": [
+        24,
+        "cruza"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 2,
+     "etiqueta": "TU PATRÓN"
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    25
+   ],
+   "capitulo": "qué hacer",
+   "contador": "pide |plan de pagos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "globo",
+     "texto": "¿Me dan un plan de pagos?",
+     "piensa": false,
+     "cola": -1,
+     "x": 28,
+     "y": 22,
+     "en": [
+      25,
+      "plan"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 74,
+     "y": 48,
+     "tam": 32,
+     "etiqueta": "EL HOSPITAL",
+     "en": [
+      25,
+      "pide"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 74,
+     "y": 82,
+     "en": [
+      25,
+      "pagos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "en vida",
+   "contador": "IUL |en vida",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 50,
+     "y": 93,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       29,
+       "pagarte"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 76,
+     "y": 33,
+     "tam": 26,
+     "etiqueta": "IUL",
+     "en": [
+      27,
+      "IUL"
+     ]
+    },
+    {
+     "id": "h",
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 22,
+     "y": 33,
+     "tam": 28,
+     "en": [
+      28,
+      "diagnostican"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "c",
+     "a": "yo",
+     "en": [
+      29,
+      "pagarte"
+     ],
+     "hasta": [
+      30,
+      "póliza"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "h",
+     "en": [
+      29,
+      "hospital"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    31
+   ],
+   "capitulo": "piso cero",
+   "contador": "piso |cero",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "HASTA 10% AL AÑO",
+     "x": 50,
+     "y": 10,
+     "tam": 4.5,
+     "color": "principal",
+     "en": [
+      31,
+      "crece"
+     ]
+    },
+    {
+     "que": "grafica",
+     "inicio": 5,
+     "final": 10,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "DESPUÉS",
+     "etiqueta": "piso cero",
+     "x": 50,
+     "y": 88,
+     "en": [
+      31,
+      "hasta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    34
+   ],
+   "capitulo": "tu siguiente paso",
+   "contador": "asesor |certificado",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí está el link",
+     "x": 28,
+     "y": 45,
+     "en": [
+      34
+     ]
+    },
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 55,
+     "tam": 34,
+     "en": [
+      35,
+      "dejo"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "fam",
+     "en": [
+      35,
+      "link"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    38
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    38,
+    "Sígueme"
+   ],
+   "compartir": [
+    39,
+    "compártelo"
+   ]
+  }
+ ]
+}

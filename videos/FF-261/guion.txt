@@ -1,0 +1,46 @@
+# FF-261 · Finanzas Familiares · EST-01 · El número que no sube
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Equivalencia en poder de compra de $100,000 de 2005 en dólares de 2025 (según el índice de precios al consumidor del BLS) = 164967.51 $ · https://officialdata.org/2005-dollars-in-2025?amount=100
+# Fuente: Inflación promedio anual de 2005 a 2025 = 2.53 % · https://officialdata.org/2005-dollars-in-2025?amount=100
+# Fuente: Meta de inflación a largo plazo de la Reserva Federal = 2 % · https://www.federalreserve.gov/newsevents/pressreleases/monetary20260318a.htm
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Los cien mil dólares de hace veinte años
+hoy *compran solo* unos [$60,000|sesenta mil].
+Y tu *seguro de vida* fijo
+tiene ese mismo *problema*.
+Al final te digo el *número*
+que tu póliza debería decir en veinte años.
+Se llama el *número fijo*.
+Tu *póliza* dice cien mil dólares hoy,
+y dice lo *mismo* el día que *faltas*,
+sea en cinco años o en veinticinco.
+Pero los *precios* suben cada año.
+La *Reserva Federal* misma quiere que suban [2%|dos por ciento].
+Ejemplo inventado: en dos mil cinco,
+cien mil dólares cubrían veinticinco *meses* de gastos.
+Hoy, con esos mismos gastos, cubren [15|quince] *meses*.
+Y aquí viene lo que *nadie te dice*:
+si los precios suben [3.5%|tres punto cinco por ciento] al año,
+en veinte años, el mismo número compra *la mitad*.
+Ahora sí, el *número*:
+con ese [2%|dos por ciento] anual, para comprar lo mismo,
+dentro de veinte años, tu *póliza*
+tendría que decir casi [$150,000|ciento cincuenta mil].
+Suma los *gastos fijos* de tu casa,
+y revisa tu *cobertura* cada pocos años.
+Tu protección tiene que *crecer*, no quedarse *congelada*.
+Por eso existe el [IUL|a yu el],
+un *seguro de vida indexado*.
+Es tuyo, y crece *hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde* por esa caída.
+Tiene *piso cero*.
+Así, si tú faltas, la *protección de tu familia*
+tiene con qué *moverse* si los precios suben.
+Comenta la palabra [IUL|a yu el]
+y te mando el *link*.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien tiene un *seguro de vida*.

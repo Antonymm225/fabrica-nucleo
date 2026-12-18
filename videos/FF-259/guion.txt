@@ -1,0 +1,48 @@
+# FF-259 · Finanzas Familiares · EST-01 · El deducible que se reinicia
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Deducible promedio en planes del trabajo con deducible anual, cobertura individual, 2025 (KFF) = 1886 $ · https://www.kff.org/health-costs/2025-employer-health-benefits-survey/
+# Fuente: En la mayoría de los planes de salud el deducible se reinicia cada año, normalmente el 1 de enero (el tope de gasto de bolsillo también se reinicia) = 1 veces por año · https://www.goodrx.com/insurance/health-insurance/annual-deductible-reset
+# Fuente: El contador del deducible y del tope de gasto de bolsillo vuelve a cero al inicio de cada año del plan = 0 $ acumulado al reiniciar · https://www.anthembluecross.com/blog/how-an-out-of-pocket-maximum-works-for-you
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Una enfermedad larga te cobra el *deducible*,
+dos, y hasta *tres veces*.
+Porque en enero, el contador vuelve a *cero*.
+Al final te digo las *tres preguntas*
+que tienes que hacerle a tu *patrón*.
+Se llama el *deducible* que se reinicia.
+Es lo que *pagas* tú
+antes de que el seguro *ayude*.
+No es por enfermedad. Es por *año*.
+Aquí en Estados Unidos, el *promedio*
+es de [$1,886|mil ochocientos ochenta y seis dólares].
+Supón que el *tratamiento* empieza en octubre.
+Año uno: deducible y una parte del *resto*,
+casi [$4,500|cuatro mil quinientos dólares].
+Llega *enero* y el contador vuelve a cero.
+Año dos: pagas el deducible *otra vez*,
+y ahora son más de [$7,500|siete mil quinientos dólares].
+Y aquí viene lo que nadie te dice:
+el seguro médico no te paga *el sueldo*
+de los días que no *trabajas*.
+Ahí se te va la *renta* del mes.
+Ahora sí, las *tres preguntas* para tu patrón.
+Uno: ¿en qué *fecha* se reinicia?
+Dos: ¿cuánto pago de *bolsillo* al año?
+Tres: ¿qué pasa si *cruza de año*?
+Si es algo largo, pide un *plan de pagos*.
+Para el hueco del *sueldo* que no cobras,
+existe el [IUL|a yu el], un *seguro de vida indexado*.
+Si te diagnostican algo *crónico*, *crítico* o *terminal*,
+puede pagarte *a ti*, no al hospital,
+según lo que defina tu *póliza*.
+Es tuyo, crece *hasta un* [10%|diez por ciento] al año,
+y si el mercado cae, *no pierde*.
+Tiene *piso cero*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien tiene un *tratamiento largo*.

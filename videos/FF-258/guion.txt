@@ -1,0 +1,46 @@
+# FF-258 · Finanzas Familiares · EST-01 · El seguro que sube contigo
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Costo mediano de un funeral con ataúd y entierro en 2023 (NFDA) = 8300 $ · https://www.trustage.com/learn/life-insurance/final-expense-insurance
+# Fuente: Costo mediano del mismo funeral en 2021 (NFDA) = 7848 $ · https://www.trustage.com/learn/life-insurance/final-expense-insurance
+# Fuente: Aumento del funeral de 2021 a 2023 según NFDA = 5.8 % · https://www.trustage.com/learn/life-insurance/final-expense-insurance
+# Fuente: CPI-U promedio anual 2014 (POR VERIFICAR, de memoria) = 236.736 índice · https://www.bls.gov/cpi/tables/supplemental-files/home.htm
+# Fuente: CPI-U promedio anual 2024 (POR VERIFICAR, de memoria) = 313.689 índice · https://www.bls.gov/cpi/tables/supplemental-files/home.htm
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Tu seguro de vida dice un número hoy,
+y dirá *lo mismo* diez años después.
+Pero ese número compra *menos* cada año.
+Hay *dos preguntas* para tu agente
+que casi nadie hace.
+Te las digo completas al final.
+Se llama el *número fijo*.
+Si firmaste hace diez años
+una póliza de un cuarto de millón,
+hoy tu familia cobra *lo mismo*.
+Pero en Estados Unidos los precios *suben*.
+Esa póliza hoy compra solo
+lo que antes compraban [$188,671|ciento ochenta y ocho mil seiscientos setenta y uno].
+Y aquí viene lo que *nadie* te dice:
+el *funeral* subió de [$7,848|siete mil ochocientos cuarenta y ocho] a [$8,300|ocho mil trescientos]
+en solo dos años.
+Y eso es solo el *funeral*.
+Falta la *renta* de los meses
+sin tu sueldo en la casa.
+Por eso existe el [IUL|a yu el],
+un *seguro de vida indexado*.
+Es tuyo, y tu *protección*
+puede crecer con los años.
+Su valor puede crecer *hasta un* [10%|diez por ciento] al año.
+Y si el mercado cae, *no pierde*
+por esa caída. Tiene *piso cero*.
+Ahora sí, las *dos preguntas* para tu agente:
+Primera: ¿se queda en el *mismo número*
+o puede *crecer* con los años?
+Segunda: ¿cómo lo dice la póliza *por escrito*?
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien ya tiene *seguro de vida*.

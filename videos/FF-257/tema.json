@@ -1,0 +1,142 @@
+{
+ "titulo": "La regla del 10%",
+ "angulo": "La regla más vieja de ahorro es apartar el 10%, y casi nadie la cumple: el promedio en planes del trabajo es 7.6%, y hoy los expertos ya piden 15%.",
+ "explicacion": "Apartar el 10% de lo que ganas suena fácil, pero casi nadie lo hace. En planes del trabajo, el promedio es 7.6% del sueldo. En todo el país, la gente aparta apenas 4.6% de su ingreso. Hoy Fidelity dice que lo ideal es 15% incluyendo lo que pone el patrón. Con un sueldo de $50,000, de los 30 a los 60 años, la diferencia entre apartar 7.6% y 10% es más de $217,000 a 10% de crecimiento anual. Solo 24% de los hispanos adultos que aún trabajan sienten que su retiro va bien encaminado.",
+ "datos": [
+  {
+   "dato": "Promedio de lo que aparta el trabajador en su plan del trabajo (401k) en 2025, según Vanguard",
+   "valor": 7.6,
+   "unidad": "%",
+   "fuente": "https://workplace.vanguard.com/content/dam/inst/iig-transformation/has/2026/pdf/HowAmericaSaves2026.pdf"
+  },
+  {
+   "dato": "Tasa de ahorro personal de EE. UU. (ahorro como % del ingreso disponible), enero 2025",
+   "valor": 4.6,
+   "unidad": "%",
+   "fuente": "https://www.bea.gov/taxonomy/term/746?page=2"
+  },
+  {
+   "dato": "Porcentaje del ingreso que Fidelity sugiere ahorrar al año para el retiro, incluyendo lo que pone el patrón",
+   "valor": 15,
+   "unidad": "%",
+   "fuente": "https://www.fidelity.com/learning-center/personal-finance/retirement/how-to-plan-for-retirement"
+  },
+  {
+   "dato": "Meta de Fidelity: veces tu sueldo ahorradas a los 67 años",
+   "valor": 10,
+   "unidad": "veces el sueldo",
+   "fuente": "https://www.fidelity.com/viewpoints/retirement/how-much-do-i-need-to-retire"
+  },
+  {
+   "dato": "Hispanos adultos que aún trabajan y creen que su ahorro para el retiro va bien encaminado (SHED de la Reserva Federal, citado por AARP)",
+   "valor": 24,
+   "unidad": "%",
+   "fuente": "https://aarp.org/retirement/planning-for-retirement/info-2024/latino-retirement-questions-answered.html"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "10% de un sueldo de $50,000 al año (aporte anual)",
+   "expresion": "50000*0.10",
+   "resultado": 5000.0
+  },
+  {
+   "descripcion": "Aporte mensual equivalente a 10% de $50,000",
+   "expresion": "round(50000*0.10/12,2)",
+   "resultado": 416.67
+  },
+  {
+   "descripcion": "Total aportado en 30 años (30 a 60 años) con 10%",
+   "expresion": "5000*30",
+   "resultado": 150000
+  },
+  {
+   "descripcion": "Valor a los 60 años con $5,000 al inicio de cada año, 30 años, 10% anual",
+   "expresion": "round(5000*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 904717.12
+  },
+  {
+   "descripcion": "Intereses ganados con 10% de aporte",
+   "expresion": "round(5000*((1.1**30-1)/0.1)*1.1-150000,2)",
+   "resultado": 754717.12
+  },
+  {
+   "descripcion": "Aporte anual si apartas el promedio de 7.6% de $50,000",
+   "expresion": "50000*0.076",
+   "resultado": 3800.0
+  },
+  {
+   "descripcion": "Total aportado en 30 años con 7.6%",
+   "expresion": "3800*30",
+   "resultado": 114000
+  },
+  {
+   "descripcion": "Valor a los 60 años con $3,800 al año, 30 años, 10% anual",
+   "expresion": "round(3800*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 687585.01
+  },
+  {
+   "descripcion": "Diferencia a los 60 años entre apartar 10% y 7.6%",
+   "expresion": "round(5000*((1.1**30-1)/0.1)*1.1-3800*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 217132.11
+  },
+  {
+   "descripcion": "Aporte extra por mes para pasar de 7.6% a 10%",
+   "expresion": "round((5000-3800)/12,2)",
+   "resultado": 100.0
+  },
+  {
+   "descripcion": "Aporte anual con 15% de $50,000",
+   "expresion": "50000*0.15",
+   "resultado": 7500.0
+  },
+  {
+   "descripcion": "Valor a los 60 años con $7,500 al año, 30 años, 10% anual",
+   "expresion": "round(7500*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 1357075.69
+  }
+ ],
+ "consejo": "Calcula el 10% de tu cheque, y que se aparte solo el día que cobras, antes de gastarlo. Si hoy no puedes con 10%, empieza con lo que sí puedas y súbelo 1% cada año. El IUL es una forma de apartarlo: lo abres tú, no depende del patrón, tiene piso cero y puede crecer hasta 10% en un buen año (no está garantizado). La meta final es llegar a 15% cuando se pueda.",
+ "que_no_decir": [
+  "No prometer que el IUL da 10% todos los años: 10% es el máximo de un buen año, y un año malo vale 0%",
+  "No decir que $904,717 está garantizado: es una proyección ilustrativa con 10% cada año",
+  "No decir que con 10% basta para retirarte: Fidelity sugiere 15% incluyendo lo que pone el patrón",
+  "No mezclar 'ahorro nacional 4.6%' con 'promedio del plan 7.6%': son medidas distintas",
+  "No usar la cifra de 24% como si fuera de todos los hispanos: es de adultos hispanos que aún no se retiran",
+  "No comparar empezar a los 30 contra empezar tarde (ya está en videos hechos)",
+  "No presentar el IUL como un plan sin costos ni reglas: depende de la póliza"
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "Apartar el 10% de lo que ganas: la regla más vieja y la menos seguida.",
+ "gancho_pedido": "Apartar el 10% de lo que ganas: la regla más vieja y la menos seguida.",
+ "ganchos_recientes": [
+  "Pagas tu seguro de vida 10 años, / si lo sueltas, no te devuelven ni un dólar. / Al final te digo la pregunta del año 10. / Se llama el seguro rentado.",
+  "Un derrame se recupera en meses. / Tu seguro paga la terapia en semanas. / Al final te digo la línea exacta / que buscas hoy en el papel de tu seguro.",
+  "Tu ganado, tu terreno y tu casa allá / solo valen si alguien los cuida cada día. / Hay una pregunta que separa lo tuyo / de lo que solo parece tuyo.",
+  "Un seguro te deja pagar más unos meses / y menos otros. El temporal no. / Y hay dos números en tu póliza / que deciden si tu familia sigue protegida.",
+  "La ambulancia sola / puede costar más de $1,400. / Y aunque tengas seguro médico, / la mitad de las veces te llega otro cobro.",
+  "Si ganas más, gastas más. / Por eso el ahorro tiene que salir solo. / Al final te digo qué parte / de cada aumento tienes que apartar.",
+  "Si compraste un seguro por veinte años, / se acaba justo cuando más se necesita. / Y hay uno sin fecha de vencimiento. / Al final te digo las seis palabras",
+  "Una noche de hospital cuesta miles, / antes de que te hagan nada. / Y hay algo que tu seguro médico / no te paga: tu sueldo."
+ ]
+}

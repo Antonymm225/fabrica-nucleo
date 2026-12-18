@@ -1,0 +1,98 @@
+{
+ "titulo": "El deducible que se reinicia",
+ "angulo": "Crees que el deducible es un pago único por tu enfermedad, pero es un contador que regresa a cero cada año: si el tratamiento cruza de diciembre a enero, lo pagas otra vez.",
+ "explicacion": "El deducible es lo que pagas tú antes de que el seguro empiece a ayudar. No es por enfermedad. Es por año del plan, y en la mayoría de los planes se reinicia el 1 de enero. Una enfermedad larga, como un cáncer, un derrame o la diabetes, cruza de un año a otro. Cada año vuelves a pagar el deducible completo, y el seguro médico no te paga el sueldo que dejas de cobrar mientras tanto.",
+ "datos": [
+  {
+   "dato": "Deducible promedio en planes del trabajo con deducible anual, cobertura individual, 2025 (KFF)",
+   "valor": 1886,
+   "unidad": "$",
+   "fuente": "https://www.kff.org/health-costs/2025-employer-health-benefits-survey/"
+  },
+  {
+   "dato": "En la mayoría de los planes de salud el deducible se reinicia cada año, normalmente el 1 de enero (el tope de gasto de bolsillo también se reinicia)",
+   "valor": 1,
+   "unidad": "veces por año",
+   "fuente": "https://www.goodrx.com/insurance/health-insurance/annual-deductible-reset"
+  },
+  {
+   "dato": "El contador del deducible y del tope de gasto de bolsillo vuelve a cero al inicio de cada año del plan",
+   "valor": 0,
+   "unidad": "$ acumulado al reiniciar",
+   "fuente": "https://www.anthembluecross.com/blog/how-an-out-of-pocket-maximum-works-for-you"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Deducible promedio pagado en 2 años seguidos de tratamiento",
+   "expresion": "1886*2",
+   "resultado": 3772
+  },
+  {
+   "descripcion": "Deducible promedio pagado en 3 años seguidos de tratamiento",
+   "expresion": "1886*3",
+   "resultado": 5658
+  },
+  {
+   "descripcion": "Deducible extra por el segundo año (frente a pagarlo una sola vez)",
+   "expresion": "1886*2-1886",
+   "resultado": 1886
+  },
+  {
+   "descripcion": "Deducible extra si la enfermedad toca 3 años del plan (frente a pagarlo una sola vez)",
+   "expresion": "1886*3-1886",
+   "resultado": 3772
+  },
+  {
+   "descripcion": "Deducible repartido por mes, como si fuera una cuota fija",
+   "expresion": "round(1886/12,2)",
+   "resultado": 157.17
+  },
+  {
+   "descripcion": "Ejemplo supuesto, año 1: cuentas de $15,000, deducible más 20% del resto",
+   "expresion": "round(1886+0.2*(15000-1886),2)",
+   "resultado": 4508.8
+  },
+  {
+   "descripcion": "Ejemplo supuesto, año 2: cuentas de $30,000, deducible otra vez más 20% del resto",
+   "expresion": "round(1886+0.2*(30000-1886),2)",
+   "resultado": 7508.8
+  }
+ ],
+ "consejo": "Pregunta hoy a tu patrón o a tu aseguradora tres cosas: 1) en qué fecha se reinicia tu deducible, 2) cuánto es tu deducible y tu tope de gasto de bolsillo, 3) qué pasa si una enfermedad cruza de un año a otro. Si te diagnostican algo largo, pide un plan de pagos al hospital y ayuda financiera. Ten un colchón aparte para pagar el deducible varias veces. Para ese hueco, y para el sueldo que no cobras, existe el beneficio en vida de un seguro de vida IUL. Te puede pagar a ti, no al hospital, si te diagnostican una enfermedad crónica, crítica o terminal, según lo que defina tu póliza.",
+ "que_no_decir": [
+  "Que todos los planes reinician el 1 de enero. Algunos planes del trabajo tienen otra fecha de inicio.",
+  "Que el seguro médico no sirve. Sí paga lo grande; lo que falta es el hueco del deducible y del sueldo.",
+  "Que el deducible siempre se paga tres veces. Es un ejemplo de enfermedad larga, no una regla.",
+  "Que el IUL cubre el deducible automáticamente o que toda póliza adelanta dinero. Depende de la póliza y de cómo defina la enfermedad.",
+  "Prometer rendimientos, proyecciones de ahorro o cuánto se junta en el IUL.",
+  "Presentar las cuentas de $15,000 y $30,000 como cifras promedio. Son un ejemplo supuesto."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "El deducible se paga cada año. Una enfermedad larga lo cobra dos o tres veces.",
+ "gancho_pedido": "El deducible se paga cada año. Una enfermedad larga lo cobra dos o tres veces.",
+ "ganchos_recientes": [
+  "Tu ganado, tu terreno y tu casa allá / solo valen si alguien los cuida cada día. / Hay una pregunta que separa lo tuyo / de lo que solo parece tuyo.",
+  "Un seguro te deja pagar más unos meses / y menos otros. El temporal no. / Y hay dos números en tu póliza / que deciden si tu familia sigue protegida.",
+  "La ambulancia sola / puede costar más de $1,400. / Y aunque tengas seguro médico, / la mitad de las veces te llega otro cobro.",
+  "Si ganas más, gastas más. / Por eso el ahorro tiene que salir solo. / Al final te digo qué parte / de cada aumento tienes que apartar.",
+  "Si compraste un seguro por veinte años, / se acaba justo cuando más se necesita. / Y hay uno sin fecha de vencimiento. / Al final te digo las seis palabras",
+  "Una noche de hospital cuesta miles, / antes de que te hagan nada. / Y hay algo que tu seguro médico / no te paga: tu sueldo.",
+  "Apartar la décima parte de tu cheque / es la regla más vieja, y la menos seguida. / Hoy los expertos piden otro número, más alto. / Al final te digo el número exacto.",
+  "Tu seguro de vida dice un número hoy, / y dirá lo mismo diez años después. / Pero ese número compra menos cada año. / Hay dos preguntas para tu agente"
+ ]
+}

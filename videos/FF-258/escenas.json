@@ -1,0 +1,594 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: una póliza fija de un cuarto de millón firmada hace diez años, comparada con el costo de vida de hoy. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 0,
+  "fondo": "cuadricula",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu seguro",
+   "contador": "seguro |fijo",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 94,
+     "tam": 34,
+     "etiqueta": "TÚ",
+     "cara": "neutro",
+     "gorro": "casco",
+     "cambia": {
+      "en": [
+       2,
+       "menos"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 70,
+     "y": 30,
+     "tam": 30,
+     "etiqueta": "TU SEGURO",
+     "en": [
+      0,
+      "seguro"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 76,
+     "tam": 22,
+     "etiqueta": "10 AÑOS",
+     "en": [
+      1,
+      "diez"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "dos preguntas",
+   "contador": "preguntas |dos",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 94,
+     "tam": 34,
+     "etiqueta": "TÚ",
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 1
+    },
+    {
+     "que": "persona",
+     "x": 76,
+     "y": 94,
+     "tam": 34,
+     "etiqueta": "TU AGENTE",
+     "cara": "neutro",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 2,
+     "en": [
+      3,
+      "agente"
+     ],
+     "cambia": {
+      "en": [
+       4,
+       "nadie"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "Tengo dos preguntas para usted",
+     "piensa": false,
+     "cola": -1,
+     "x": 30,
+     "y": 24,
+     "en": [
+      3,
+      "dos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    6
+   ],
+   "capitulo": "el problema",
+   "contador": "problema |fijo",
+   "entrada": "destello",
+   "filas": [
+    "NUMERO",
+    "FIJO"
+   ],
+   "en": [
+    6,
+    "número"
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "la póliza",
+   "contador": "póliza |fija",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 6,
+     "tam": 82,
+     "titulo": "Tu póliza",
+     "en": [
+      7
+     ],
+     "renglones": [
+      {
+       "texto": "Firmaste hace diez años",
+       "valor": "FIJO",
+       "en": [
+        8,
+        "cuarto"
+       ]
+      },
+      {
+       "texto": "Hoy cobra tu familia",
+       "valor": "IGUAL",
+       "en": [
+        9,
+        "familia"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       9,
+       "mismo"
+      ],
+      "texto": "¡IGUAL!"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 50,
+     "y": 84,
+     "tam": 22,
+     "en": [
+      9,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "los precios",
+   "contador": "compra |$188,671",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "Los precios suben",
+     "x": 50,
+     "y": 12,
+     "tam": 5,
+     "color": "principal",
+     "en": [
+      10
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 94,
+     "tam": 30,
+     "etiqueta": "TÚ",
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 2,
+     "en": [
+      11,
+      "hoy"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "$188,671",
+     "x": 50,
+     "y": 42,
+     "tam": 13,
+     "color": "principal",
+     "etiqueta": "compra hoy",
+     "en": [
+      12,
+      "188,671"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "el funeral",
+   "contador": "funeral |dos años",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 7848,
+     "final": 8300,
+     "barras": 5,
+     "desdeTexto": "2021",
+     "hastaTexto": "2023",
+     "etiqueta": "EL FUNERAL",
+     "en": [
+      13
+     ],
+     "hasta": [
+      15,
+      "años"
+     ],
+     "x": 50,
+     "y": 86
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    16
+   ],
+   "capitulo": "sin tu sueldo",
+   "contador": "falta |la renta",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "f",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 50,
+     "y": 80,
+     "tam": 28,
+     "en": [
+      16
+     ]
+    },
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 24,
+     "y": 30,
+     "tam": 30,
+     "etiqueta": "LA RENTA",
+     "en": [
+      17,
+      "renta"
+     ]
+    },
+    {
+     "id": "w",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 76,
+     "y": 30,
+     "tam": 28,
+     "etiqueta": "TU SUELDO",
+     "en": [
+      18,
+      "sueldo"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "w",
+     "en": [
+      18,
+      "casa"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    19
+   ],
+   "capitulo": "la salida",
+   "contador": "protección |familia",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 94,
+     "tam": 34,
+     "etiqueta": "TÚ",
+     "cara": "feliz",
+     "gorro": "casco",
+     "en": [
+      19
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 70,
+     "tam": 30,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      20,
+      "seguro"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 50,
+     "y": 28,
+     "en": [
+      20,
+      "indexado"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "hasta 10%",
+   "contador": "crece |hasta 10%",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 10,
+     "final": 30,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "TU PROTECCIÓN",
+     "en": [
+      21
+     ],
+     "hasta": [
+      23,
+      "año"
+     ],
+     "x": 50,
+     "y": 86
+    },
+    {
+     "que": "texto",
+     "texto": "hasta 10% al año",
+     "x": 50,
+     "y": 12,
+     "tam": 5,
+     "color": "verde",
+     "en": [
+      23,
+      "10%"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    24
+   ],
+   "capitulo": "piso cero",
+   "contador": "mercado |cae",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "0%",
+    "etiqueta": "pierdes por la caída",
+    "en": [
+     24,
+     "pierde"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "SEGURA",
+    "en": [
+     25,
+     "piso"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    26
+   ],
+   "capitulo": "qué preguntar",
+   "contador": [
+    {
+     "en": [
+      26
+     ],
+     "texto": "preguntas |dos"
+    },
+    {
+     "en": [
+      27
+     ],
+     "texto": "pregunta |1 de 2"
+    },
+    {
+     "en": [
+      29
+     ],
+     "texto": "pregunta |2 de 2"
+    }
+   ],
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      26
+     ],
+     "items": [
+      {
+       "texto": "¿Se queda igual o puede crecer?",
+       "en": [
+        27,
+        "Primera"
+       ]
+      },
+      {
+       "texto": "¿Cómo lo dice la póliza por escrito?",
+       "en": [
+        29,
+        "Segunda"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 88,
+     "tam": 22,
+     "etiqueta": "TÚ",
+     "cara": "neutro",
+     "gorro": "casco",
+     "en": [
+      26,
+      "agente"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 74,
+     "y": 88,
+     "tam": 22,
+     "etiqueta": "TU AGENTE",
+     "cara": "neutro",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 2,
+     "en": [
+      26,
+      "agente"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "aplica",
+   "contador": "paso |final",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Link para aplicar al IUL",
+     "x": 28,
+     "y": 45,
+     "en": [
+      30
+     ]
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "x": 72,
+     "y": 22,
+     "tam": 6,
+     "color": "principal",
+     "en": [
+      31,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      31,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 72,
+     "tam": 30,
+     "en": [
+      33,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    34
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    34,
+    "Sígueme"
+   ],
+   "compartir": [
+    35,
+    "compártelo"
+   ]
+  }
+ ]
+}

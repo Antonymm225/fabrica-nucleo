@@ -1,0 +1,104 @@
+{
+ "titulo": "El número que no sube",
+ "angulo": "Tu póliza siempre dice $100,000, pero la inflación le quita cada año una parte de lo que esos $100,000 le compran a tu familia; en 20 años de la vida real ya perdieron casi 40%.",
+ "explicacion": "Un seguro de vida fijo paga el mismo número el día que faltas, sea en 5 años o en 25. Pero los precios suben cada año, y la propia Reserva Federal tiene como meta que suban 2% al año, no 0%. Entre 2005 y 2025, lo que costaba $100,000 pasó a costar casi $165,000. Eso quiere decir que $100,000 de 2005 hoy compran solo como $60,600. Si la inflación llega a 3.5%, en 20 años el mismo número compra la mitad. La salida es pensar en la cobertura como algo que debe crecer con los años, no quedarse congelada.",
+ "datos": [
+  {
+   "dato": "Equivalencia en poder de compra de $100,000 de 2005 en dólares de 2025 (según el índice de precios al consumidor del BLS)",
+   "valor": 164967.51,
+   "unidad": "$",
+   "fuente": "https://officialdata.org/2005-dollars-in-2025?amount=100"
+  },
+  {
+   "dato": "Inflación promedio anual de 2005 a 2025",
+   "valor": 2.53,
+   "unidad": "%",
+   "fuente": "https://officialdata.org/2005-dollars-in-2025?amount=100"
+  },
+  {
+   "dato": "Meta de inflación a largo plazo de la Reserva Federal",
+   "valor": 2,
+   "unidad": "%",
+   "fuente": "https://www.federalreserve.gov/newsevents/pressreleases/monetary20260318a.htm"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Cuánto compran hoy los $100,000 de una póliza de 2005 (dólares de 2025)",
+   "expresion": "round(100000/1.649675,2)",
+   "resultado": 60618.0
+  },
+  {
+   "descripcion": "Cuánto poder de compra perdieron esos $100,000 entre 2005 y 2025",
+   "expresion": "round(100000-100000/1.649675,2)",
+   "resultado": 39382.0
+  },
+  {
+   "descripcion": "Con inflación de 2% (la meta de la Fed) por 20 años, lo que compran $100,000",
+   "expresion": "round(100000/1.02**20,2)",
+   "resultado": 67297.13
+  },
+  {
+   "descripcion": "Con inflación de 3.5% por 20 años, lo que compran $100,000 (casi la mitad)",
+   "expresion": "round(100000/1.035**20,2)",
+   "resultado": 50256.59
+  },
+  {
+   "descripcion": "Ejemplo hipotético: lo que costaría hoy un mes de gastos de $4,000 de 2005",
+   "expresion": "round(4000*1.649675,2)",
+   "resultado": 6598.7
+  },
+  {
+   "descripcion": "Meses de gastos que cubren hoy $100,000 si el gasto de 2005 era $4,000 al mes (en 2005 eran 25 meses)",
+   "expresion": "round(100000/(4000*1.649675),2)",
+   "resultado": 15.15
+  },
+  {
+   "descripcion": "Cuánto tendría que decir la póliza dentro de 20 años a 2% para comprar lo mismo que $100,000 hoy",
+   "expresion": "round(100000*1.02**20,2)",
+   "resultado": 148594.74
+  },
+  {
+   "descripcion": "Cuánto tendría que decir la póliza dentro de 20 años a 3.5% para comprar lo mismo que $100,000 hoy",
+   "expresion": "round(100000*1.035**20,2)",
+   "resultado": 198978.89
+  }
+ ],
+ "consejo": "Al revisar tu seguro, no preguntes solo «¿de cuánto es?». Pregunta «¿qué va a comprar ese número en 20 años?». Calcula las cuentas fijas de tu casa (renta, troca, comida) y revisa tu cobertura cada pocos años. Considera una póliza que pueda crecer, como un IUL (crece hasta 10% al año, piso cero), para que la protección de tu familia no se quede congelada. Habla con un agente con licencia para ver cuál te conviene.",
+ "que_no_decir": [
+  "No decir que en 20 años el dinero vale exactamente la mitad como si ya hubiera pasado: la historia real de 2005 a 2025 es una pérdida de cerca de 39%; la mitad es lo que pasa a 3.5% anual.",
+  "No prometer que la inflación seguirá igual: nadie sabe cuánto subirán los precios.",
+  "No decir que un IUL gana siempre 10%: es un máximo de un buen año, y un mal año vale 0%.",
+  "No decir que la póliza fija es mala ni que no sirve: protege, pero su número no se ajusta solo.",
+  "No inventar cuánto gasta tu familia: el ejemplo de $4,000 al mes es hipotético y hay que decirlo así.",
+  "No prometer que el IUL garantiza que la cobertura le gane a la inflación.",
+  "No usar el ejemplo de $10,000 en efectivo ni la cifra de 3.5% como dato único, para no repetir FF-124."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "comenta",
+ "idea": "La inflación le quita valor a un seguro fijo: lo que hoy son cien mil, en veinte años compra la mitad.",
+ "gancho_pedido": "La inflación le quita valor a un seguro fijo: lo que hoy son cien mil, en veinte años compra la mitad.",
+ "ganchos_recientes": [
+  "La ambulancia sola / puede costar más de $1,400. / Y aunque tengas seguro médico, / la mitad de las veces te llega otro cobro.",
+  "Si ganas más, gastas más. / Por eso el ahorro tiene que salir solo. / Al final te digo qué parte / de cada aumento tienes que apartar.",
+  "Si compraste un seguro por veinte años, / se acaba justo cuando más se necesita. / Y hay uno sin fecha de vencimiento. / Al final te digo las seis palabras",
+  "Una noche de hospital cuesta miles, / antes de que te hagan nada. / Y hay algo que tu seguro médico / no te paga: tu sueldo.",
+  "Apartar la décima parte de tu cheque / es la regla más vieja, y la menos seguida. / Hoy los expertos piden otro número, más alto. / Al final te digo el número exacto.",
+  "Tu seguro de vida dice un número hoy, / y dirá lo mismo diez años después. / Pero ese número compra menos cada año. / Hay dos preguntas para tu agente",
+  "Una enfermedad larga te cobra el deducible, / dos, y hasta tres veces. / Porque en enero, el contador vuelve a cero. / Al final te digo las tres preguntas",
+  "Tus $5 de cada día parecen nada. / Mira en qué se convierten en 25 años. / Y la mayor parte no la pones tú. / Al final te digo cuánto crece el último año."
+ ]
+}

@@ -1,0 +1,138 @@
+{
+ "titulo": "Cinco dólares al día, veinticinco años",
+ "angulo": "$5 al día parecen nada: son $45,000 de tu bolsillo en 25 años. Con 10% de crecimiento llegan a unos $194,727, y casi tres cuartas partes de ese dinero es ganancia, no aporte tuyo.",
+ "explicacion": "Un gasto de $5 al día se siente chico, y por eso nadie lo cuenta. Pero son $150 al mes y $1,800 al año. Si esos $1,800 van a un ahorro que crece hasta 10% al año (piso cero), a los 25 años pasan de $194,000. Tú pusiste $45,000 y el interés compuesto puso el resto. El problema real: solo 27.5% de las familias hispanas tiene una cuenta de retiro. Muchas veces el dinero pequeño se va en el día a día, no por falta de ingreso sino porque nadie lo aparta primero.",
+ "datos": [
+  {
+   "dato": "Porcentaje de familias hispanas con alguna cuenta de retiro en 2022 (contra 61.8% de familias blancas no hispanas)",
+   "valor": 27.5,
+   "unidad": "%",
+   "fuente": "https://www.richmondfed.org/publications/research/econ_focus/2024/q3_feature1"
+  },
+  {
+   "dato": "Porcentaje de familias blancas no hispanas con cuenta de retiro en 2022 (SCF de la Reserva Federal)",
+   "valor": 61.8,
+   "unidad": "%",
+   "fuente": "https://www.morningstar.com/sustainable-investing/11-charts-examining-racial-wealth-gap"
+  },
+  {
+   "dato": "Ahorro de retiro mediano de las familias en EE. UU. (SCF 2022, publicada en 2023)",
+   "valor": 87000,
+   "unidad": "$",
+   "fuente": "https://nerdwallet.com/retirement/learn/the-average-retirement-savings-by-age-and-why-you-need-more"
+  },
+  {
+   "dato": "Saldo mediano en cuentas de cheques o ahorros de familias hispanas (SCF 2022)",
+   "valor": 2100,
+   "unidad": "$",
+   "fuente": "https://www.usnews.com/banking/articles/the-average-savings-account-balance"
+  },
+  {
+   "dato": "Gasto típico en café y almuerzo reportado en encuestas de trabajadores en EE. UU. (cerca de $3,000 al año). Es una encuesta de mercado, no una cifra oficial; úsala solo como ejemplo de gasto diario pequeño.",
+   "valor": 3000,
+   "unidad": "$",
+   "fuente": "https://www.foxbusiness.com/features/workers-spend-3000-a-year-on-coffee-lunch"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Aporte mensual: $5 al día × 30 días",
+   "expresion": "5*30",
+   "resultado": 150
+  },
+  {
+   "descripcion": "Aporte por año: $150 × 12",
+   "expresion": "150*12",
+   "resultado": 1800
+  },
+  {
+   "descripcion": "Total que pones de tu bolsillo en 25 años (de los 35 a los 60)",
+   "expresion": "1800*25",
+   "resultado": 45000
+  },
+  {
+   "descripcion": "Valor a los 60 con $1,800 al inicio de cada año, 10% anual, 25 años",
+   "expresion": "round(1800*((1.1**25-1)/0.1)*1.1,2)",
+   "resultado": 194727.18
+  },
+  {
+   "descripcion": "Ganancia por interés compuesto: valor final menos lo aportado",
+   "expresion": "round(1800*((1.1**25-1)/0.1)*1.1-45000,2)",
+   "resultado": 149727.18
+  },
+  {
+   "descripcion": "Cuántas veces es lo aportado: valor final entre aportes",
+   "expresion": "round(1800*((1.1**25-1)/0.1)*1.1/45000,2)",
+   "resultado": 4.33
+  },
+  {
+   "descripcion": "Valor a los 10 años (a los 45)",
+   "expresion": "round(1800*((1.1**10-1)/0.1)*1.1,2)",
+   "resultado": 31556.1
+  },
+  {
+   "descripcion": "Valor a los 20 años (a los 55)",
+   "expresion": "round(1800*((1.1**20-1)/0.1)*1.1,2)",
+   "resultado": 113404.5
+  },
+  {
+   "descripcion": "Valor a los 24 años (a los 59)",
+   "expresion": "round(1800*((1.1**24-1)/0.1)*1.1,2)",
+   "resultado": 175224.71
+  },
+  {
+   "descripcion": "Lo que crece el último año (de los 59 a los 60)",
+   "expresion": "round(1800*((1.1**25-1)/0.1)*1.1-1800*((1.1**24-1)/0.1)*1.1,2)",
+   "resultado": 19502.47
+  },
+  {
+   "descripcion": "Gasto real de $5 al día en un año de 365 días",
+   "expresion": "5*365",
+   "resultado": 1825
+  }
+ ],
+ "consejo": "Haz la cuenta de tus $5 diarios: son $150 al mes. Decide cuáles de esos gastos sí valen la pena y cuáles no. Aparta ese dinero el día que cobras, antes de gastar, y mándalo automático a un ahorro que crezca con interés compuesto, como un IUL. Empieza con lo que puedas, aunque sea menos de $150. Lo importante es que salga solo, porque lo que sobra casi nunca sobra.",
+ "que_no_decir": [
+  "No prometas que el 10% es seguro cada año: es el máximo de un buen año, no una tasa fija, y un año malo vale 0%.",
+  "No digas que tienes que dejar el café o la comida: no es una crítica a su gasto, es mostrar lo que pasa con el dinero chico.",
+  "No digas que $194,727 es una garantía ni que alcanza para retirarse: es una proyección con 10% todos los años.",
+  "No digas que el IUL es como una cuenta de banco ni que se saca sin reglas: tiene costos, límites y condiciones.",
+  "No prometas que no paga impuestos ni que no tiene multa sin explicar las reglas: eso es otro video.",
+  "No compares con empezar tarde ni con empezar a otra edad: ya está en la lista de videos hechos.",
+  "No uses cifras de encuestas de mercado (el café de $3,000) como si fueran datos oficiales.",
+  "No des cifras de impuestos ni de rendimientos pasados de la bolsa."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "Cinco dólares al día son ciento cincuenta al mes. Mira en qué se convierten en veinticinco años.",
+ "gancho_pedido": "Cinco dólares al día son ciento cincuenta al mes. Mira en qué se convierten en veinticinco años.",
+ "ganchos_recientes": [
+  "Un seguro te deja pagar más unos meses / y menos otros. El temporal no. / Y hay dos números en tu póliza / que deciden si tu familia sigue protegida.",
+  "La ambulancia sola / puede costar más de $1,400. / Y aunque tengas seguro médico, / la mitad de las veces te llega otro cobro.",
+  "Si ganas más, gastas más. / Por eso el ahorro tiene que salir solo. / Al final te digo qué parte / de cada aumento tienes que apartar.",
+  "Si compraste un seguro por veinte años, / se acaba justo cuando más se necesita. / Y hay uno sin fecha de vencimiento. / Al final te digo las seis palabras",
+  "Una noche de hospital cuesta miles, / antes de que te hagan nada. / Y hay algo que tu seguro médico / no te paga: tu sueldo.",
+  "Apartar la décima parte de tu cheque / es la regla más vieja, y la menos seguida. / Hoy los expertos piden otro número, más alto. / Al final te digo el número exacto.",
+  "Tu seguro de vida dice un número hoy, / y dirá lo mismo diez años después. / Pero ese número compra menos cada año. / Hay dos preguntas para tu agente",
+  "Una enfermedad larga te cobra el deducible, / dos, y hasta tres veces. / Porque en enero, el contador vuelve a cero. / Al final te digo las tres preguntas"
+ ]
+}

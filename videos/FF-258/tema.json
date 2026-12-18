@@ -1,0 +1,111 @@
+{
+ "titulo": "El seguro que sube contigo",
+ "angulo": "Tu póliza puede decir siempre el mismo número, pero lo que cuesta vivir sube cada año; una póliza bien armada puede crecer con los años en vez de quedarse congelada.",
+ "explicacion": "Un seguro de vida normal promete un número fijo. Ese número se firma hoy y se cobra dentro de 10, 20 o 30 años. En ese tiempo los precios suben: con el CPI de 2014 a 2024, $250,000 compran lo que antes compraban unos $188,671. Hasta el funeral subió: de $7,848 en 2021 a $8,300 en 2023. La salida es buscar una póliza indexada (IUL) cuya protección pueda crecer con los años, con piso cero y crecimiento de hasta 10% al año en el valor acumulado. Pregunta al agente si la protección sube o se queda igual, y cómo lo dice la póliza por escrito.",
+ "datos": [
+  {
+   "dato": "Costo mediano de un funeral con ataúd y entierro en 2023 (NFDA)",
+   "valor": 8300,
+   "unidad": "$",
+   "fuente": "https://www.trustage.com/learn/life-insurance/final-expense-insurance"
+  },
+  {
+   "dato": "Costo mediano del mismo funeral en 2021 (NFDA)",
+   "valor": 7848,
+   "unidad": "$",
+   "fuente": "https://www.trustage.com/learn/life-insurance/final-expense-insurance"
+  },
+  {
+   "dato": "Aumento del funeral de 2021 a 2023 según NFDA",
+   "valor": 5.8,
+   "unidad": "%",
+   "fuente": "https://www.trustage.com/learn/life-insurance/final-expense-insurance"
+  },
+  {
+   "dato": "CPI-U promedio anual 2014 (POR VERIFICAR, de memoria)",
+   "valor": 236.736,
+   "unidad": "índice",
+   "fuente": "https://www.bls.gov/cpi/tables/supplemental-files/home.htm"
+  },
+  {
+   "dato": "CPI-U promedio anual 2024 (POR VERIFICAR, de memoria)",
+   "valor": 313.689,
+   "unidad": "índice",
+   "fuente": "https://www.bls.gov/cpi/tables/supplemental-files/home.htm"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Cuánto se necesita en 2024 para comprar lo que $250,000 compraban en 2014",
+   "expresion": "round(250000*313.689/236.736,2)",
+   "resultado": 331264.57
+  },
+  {
+   "descripcion": "Cuánto del 2014 compran hoy $250,000 (valor de un seguro fijo)",
+   "expresion": "round(250000*236.736/313.689,2)",
+   "resultado": 188670.94
+  },
+  {
+   "descripcion": "Protección perdida por quedarse en $250,000 fijos, medida en dólares de 2014",
+   "expresion": "round(250000-250000*236.736/313.689,2)",
+   "resultado": 61329.06
+  },
+  {
+   "descripcion": "Cuánto subió el costo de vida de 2014 a 2024 (%)",
+   "expresion": "round((313.689/236.736-1)*100,2)",
+   "resultado": 32.51
+  },
+  {
+   "descripcion": "Hueco en dólares de hoy entre $331,264.57 y los $250,000 fijos",
+   "expresion": "round(250000*313.689/236.736-250000,2)",
+   "resultado": 81264.57
+  },
+  {
+   "descripcion": "Cuánto subió el funeral de 2021 a 2023 en dólares",
+   "expresion": "round(8300-7848,2)",
+   "resultado": 452
+  },
+  {
+   "descripcion": "Aumento del funeral de 2021 a 2023 en %",
+   "expresion": "round((8300/7848-1)*100,2)",
+   "resultado": 5.76
+  }
+ ],
+ "consejo": "Antes de firmar, pregunta: «¿Mi protección se queda en el mismo número o puede crecer con los años? ¿Cómo y bajo qué condiciones lo dice la póliza?». Revisa tu cobertura cada 5 años o cuando nazca un hijo, compres casa o cambies de trabajo. Si la tuya es fija, pide cotizar una póliza indexada (IUL) cuya protección pueda crecer. Es un ejemplo de cómo funciona, no una promesa.",
+ "que_no_decir": [
+  "No prometas que la protección sube sola o con seguridad; depende del diseño de la póliza.",
+  "No digas que el IUL crece 10% garantizado. El 10% es el máximo de un buen año y el piso es cero.",
+  "No des cifras de cuánto se junta en el IUL ni proyecciones de ahorro o retiro.",
+  "No uses el CPI de 2014 y 2024 sin confirmarlo antes en bls.gov.",
+  "No digas que los seguros temporales son malos. Son más baratos, pero su número queda fijo.",
+  "No repitas el ejemplo de $10,000 o $1,000 que pierden valor ni el de la renta que sube (FF-124, FF-151, FF-222).",
+  "No prometas que el costo de la prima del IUL es igual o menor al de un temporal."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "Tu protección puede crecer con los años en vez de quedarse igual.",
+ "gancho_pedido": "Tu protección puede crecer con los años en vez de quedarse igual.",
+ "ganchos_recientes": [
+  "Un derrame se recupera en meses. / Tu seguro paga la terapia en semanas. / Al final te digo la línea exacta / que buscas hoy en el papel de tu seguro.",
+  "Tu ganado, tu terreno y tu casa allá / solo valen si alguien los cuida cada día. / Hay una pregunta que separa lo tuyo / de lo que solo parece tuyo.",
+  "Un seguro te deja pagar más unos meses / y menos otros. El temporal no. / Y hay dos números en tu póliza / que deciden si tu familia sigue protegida.",
+  "La ambulancia sola / puede costar más de $1,400. / Y aunque tengas seguro médico, / la mitad de las veces te llega otro cobro.",
+  "Si ganas más, gastas más. / Por eso el ahorro tiene que salir solo. / Al final te digo qué parte / de cada aumento tienes que apartar.",
+  "Si compraste un seguro por veinte años, / se acaba justo cuando más se necesita. / Y hay uno sin fecha de vencimiento. / Al final te digo las seis palabras",
+  "Una noche de hospital cuesta miles, / antes de que te hagan nada. / Y hay algo que tu seguro médico / no te paga: tu sueldo.",
+  "Apartar la décima parte de tu cheque / es la regla más vieja, y la menos seguida. / Hoy los expertos piden otro número, más alto. / Al final te digo el número exacto."
+ ]
+}

@@ -1,0 +1,53 @@
+# FF-262 · Finanzas Familiares · EST-01 · El seguro que se va con tu trabajo
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Prima anual promedio del seguro médico del trabajo, cobertura individual (2025) = 9325 $ · https://www.kff.org/health-costs/2025-employer-health-benefits-survey/
+# Fuente: Lo que el trabajador paga en promedio al año por cobertura individual (2025) = 1440 $ · https://www.kff.org/health-costs/2025-employer-health-benefits-survey/
+# Fuente: COBRA: el plan completo cuesta hasta el 100% de la prima más 2% de cargo administrativo = 102 % · https://merebenefits.com/answers/how-long-do-i-have-to-get-coverage-after-losing-job-based-insurance/
+# Fuente: Duración máxima habitual de COBRA = 18 meses · https://www.jobfinder-ai.com/blog/how-long-after-leaving-a-job-does-insurance-last
+# Fuente: Plazo mínimo para elegir COBRA desde el aviso o desde la pérdida del plan (lo que sea más tarde) = 60 días · https://americafirsthealthcare.com/who-we-help/losing-employer-coverage
+# Fuente: Plazo para pagar la primera prima de COBRA; si pagas, cubre desde el día que terminó el plan = 45 días · https://247wallst.com/personal-finance/2026/12/18/she-lost-her-jobs-health-plan-and-thought-cobra-had-to-start-right-away-she-had-60-days-to-decide-and-coverage-would-have-reached-back-to-day-one/
+# Fuente: Plazo para inscribirte en un plan de HealthCare.gov después de perder el seguro del trabajo (periodo especial) = 60 días · https://michalekhealthsolutions.com/health-insurance-between-jobs/
+# Fuente: COBRA federal aplica generalmente a empresas con 20 o más empleados = 20 empleados · https://americafirsthealthcare.com/who-we-help/losing-employer-coverage
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Si pierdes el trabajo por *enfermedad*,
+pierdes también tu *seguro médico*.
+Y conservarlo cuesta casi *siete veces* más.
+Al final te digo las *dos fechas*
+de [60|sesenta] días que tienes que *anotar*.
+Se llama *COBRA*.
+En *Estados Unidos*, una ley federal
+te deja quedarte con tu plan hasta [18|dieciocho] *meses*.
+Suena bien, ¿verdad?
+Pero ya no entra la parte del *patrón*.
+Pagas el plan *completo*, más [2%|dos por ciento].
+Hoy te descuentan unos [$120|ciento veinte dólares] al mes.
+Con *COBRA* son unos [$793|setecientos noventa y tres dólares].
+En los [18|dieciocho] meses, más de [$14,000|catorce mil dólares].
+Y eso sin *cobrar* un solo cheque.
+Pero aquí viene lo que *nadie* te dice.
+COBRA federal es para empresas de
+[20|veinte] *empleados* o más.
+Y muchas empresas de oficios son *más chicas*.
+Ahora sí, las *dos fechas* de [60|sesenta] días:
+una para decidir si tomas *COBRA*,
+otra para buscar plan en *HealthCare.gov*.
+Compara los dos, el *mercado* puede costar menos.
+Y si eliges COBRA, paga la primera
+dentro de [45|cuarenta y cinco] *días*.
+Pero COBRA solo paga al *médico*.
+No paga tu *renta* mientras no trabajas.
+Existe el [IUL|a yu el], un *seguro de vida indexado*.
+Si te da una enfermedad *crónica*, *crítica* o terminal,
+puedes usar parte de tu seguro *en vida*,
+para la *renta* y los biles.
+Es tuyo y crece *hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde* por esa caída.
+Tiene *piso cero*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien tiene *seguro del trabajo*.

@@ -1,0 +1,656 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: troca nueva cada 5 años con pago de $787 al mes; ahorro de casi $400 al mes de los 30 a los 60, con crecimiento anual de hasta 10%. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 5,
+  "fondo": "cuadricula",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu troca",
+   "contador": "pago |troca nueva",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 92,
+     "tam": 36,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "en": [
+      0,
+      "Si"
+     ],
+     "cambia": {
+      "en": [
+       1,
+       "retiro"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "id": "tr",
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 72,
+     "y": 45,
+     "tam": 36,
+     "en": [
+      0,
+      "troca"
+     ]
+    },
+    {
+     "id": "al",
+     "que": "objeto",
+     "objeto": "alcancia",
+     "x": 28,
+     "y": 25,
+     "tam": 24,
+     "etiqueta": "tu retiro",
+     "en": [
+      1,
+      "retiro"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "al",
+     "en": [
+      1,
+      "abriste"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "la cuenta",
+   "contador": "cuenta |30 años",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 18,
+     "y": 16,
+     "tam": 16,
+     "etiqueta": "30 AÑOS",
+     "en": [
+      2,
+      "Hice"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 76,
+     "y": 92,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "etiqueta": "TÚ",
+     "en": [
+      2,
+      "cuenta"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Cuánto sería?",
+     "piensa": true,
+     "cola": 1,
+     "x": 72,
+     "y": 32,
+     "en": [
+      3,
+      "cuánto"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 27,
+     "y": 70,
+     "tam": 24,
+     "etiqueta": "contigo",
+     "en": [
+      4,
+      "contigo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "PAGO",
+    "ETERNO"
+   ],
+   "en": [
+    5,
+    "pago"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "el pago",
+   "contador": "troca |$787 al mes",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Troca nueva",
+     "en": [
+      6
+     ],
+     "renglones": [
+      {
+       "texto": "Pago al mes",
+       "valor": "$787",
+       "en": [
+        7,
+        "787"
+       ]
+      },
+      {
+       "texto": "Duración",
+       "valor": "5 años",
+       "en": [
+        8,
+        "cinco"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       8,
+       "años"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "en": [
+      7,
+      "cuesta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "otra troca",
+   "contador": "pagaste |$47,220",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "v",
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 26,
+     "y": 32,
+     "tam": 32,
+     "etiqueta": "la vieja",
+     "en": [
+      9,
+      "Apenas"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "v",
+     "en": [
+      9,
+      "cambias"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 74,
+     "y": 32,
+     "tam": 32,
+     "etiqueta": "la nueva",
+     "en": [
+      9,
+      "troca"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "$47,220",
+     "etiqueta": "en 5 años",
+     "x": 50,
+     "y": 70,
+     "tam": 11,
+     "color": "principal",
+     "en": [
+      10,
+      "47,220"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    11
+   ],
+   "capitulo": "lo que no dicen",
+   "contador": "troca |13 años",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 76,
+     "y": 92,
+     "tam": 34,
+     "cara": "sorprendido",
+     "gorro": "casco",
+     "ropa": 2,
+     "etiqueta": "TÚ",
+     "en": [
+      11,
+      "Pero"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Tanto dura?",
+     "piensa": true,
+     "cola": -1,
+     "x": 76,
+     "y": 14,
+     "en": [
+      11,
+      "nadie"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 24,
+     "y": 46,
+     "tam": 30,
+     "etiqueta": "casi 13 años",
+     "en": [
+      12,
+      "vehículo"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "MÁS DEL DOBLE",
+     "color": "principal",
+     "x": 28,
+     "y": 82,
+     "tam": 4.5,
+     "en": [
+      13,
+      "doble"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cifra",
+   "desde": [
+    14
+   ],
+   "capitulo": "30 años",
+   "contador": "6 trocas |30 años",
+   "entrada": "destello",
+   "objeto": "troca",
+   "valor": 283320,
+   "prefijo": "$",
+   "etiqueta": "en 30 años",
+   "hasta": [
+    15,
+    "283,320"
+   ],
+   "insignia": {
+    "texto": "6 trocas",
+    "en": [
+     15,
+     "trocas"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    17
+   ],
+   "capitulo": "conservarla",
+   "contador": "ahorras |$141,660",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "torre",
+     "x": 28,
+     "y": 95,
+     "tam": 52,
+     "valor": 283320,
+     "max": 283320,
+     "prefijo": "$",
+     "color": "gris",
+     "etiqueta": "CADA 5 AÑOS",
+     "en": [
+      17,
+      "si"
+     ],
+     "hasta": [
+      17,
+      "conservas"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 72,
+     "y": 95,
+     "tam": 52,
+     "valor": 141660,
+     "max": 283320,
+     "prefijo": "$",
+     "etiqueta": "CADA 10 AÑOS",
+     "en": [
+      18,
+      "Pagas"
+     ],
+     "hasta": [
+      19,
+      "141,660"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "$141,660",
+     "etiqueta": "que no pagas",
+     "x": 50,
+     "y": 22,
+     "tam": 8,
+     "color": "verde",
+     "en": [
+      19,
+      "141,660"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "qué hacer",
+   "contador": "tu retiro |empieza",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 27,
+     "y": 24,
+     "tam": 28,
+     "etiqueta": "tu dinero",
+     "en": [
+      21,
+      "Pero"
+     ]
+    },
+    {
+     "id": "a",
+     "que": "objeto",
+     "objeto": "alcancia",
+     "x": 73,
+     "y": 66,
+     "tam": 30,
+     "etiqueta": "tu retiro",
+     "en": [
+      21,
+      "retiro"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "c",
+     "a": "a",
+     "en": [
+      21,
+      "retiro"
+     ],
+     "hasta": [
+      22,
+      "IUL"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    23
+   ],
+   "capitulo": "el IUL",
+   "contador": "IUL |piso cero",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 92,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "ropa": 1,
+     "etiqueta": "TÚ",
+     "en": [
+      23,
+      "un"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "alcancia",
+     "x": 72,
+     "y": 26,
+     "tam": 28,
+     "etiqueta": "TU DINERO",
+     "en": [
+      23,
+      "seguro"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "hasta 10%",
+     "etiqueta": "al año",
+     "x": 72,
+     "y": 64,
+     "tam": 7,
+     "color": "verde",
+     "en": [
+      24,
+      "10%"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "PISO CERO",
+     "color": "verde",
+     "x": 72,
+     "y": 26,
+     "en": [
+      25,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "a los 30",
+   "contador": "empiezas |a los 30",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "grafica",
+     "x": 50,
+     "y": 86,
+     "inicio": 0,
+     "final": 850000,
+     "barras": 10,
+     "desdeTexto": "A LOS 30",
+     "hastaTexto": "A LOS 60",
+     "etiqueta": "tu retiro",
+     "en": [
+      27,
+      "Ahora"
+     ],
+     "hasta": [
+      28,
+      "años"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    29
+   ],
+   "capitulo": "a los 60",
+   "contador": "retiro |$850,000",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "+$850,000",
+    "etiqueta": "para tu retiro",
+    "en": [
+     31,
+     "850,000"
+    ]
+   },
+   "cae": {
+    "objeto": "alcancia",
+    "letrero": "RETIRO",
+    "en": [
+     31,
+     "retiro"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    33
+   ],
+   "capitulo": "tu familia",
+   "contador": "paso |final",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí está tu link",
+     "x": 27,
+     "y": 36,
+     "en": [
+      33,
+      "Si"
+     ]
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK EN MI BIOGRAFÍA",
+     "color": "principal",
+     "x": 72,
+     "y": 36,
+     "tam": 4,
+     "en": [
+      34,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      34,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 50,
+     "y": 80,
+     "tam": 32,
+     "en": [
+      35,
+      "asesor"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    37
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    37,
+    "Sígueme"
+   ],
+   "compartir": [
+    38,
+    "compártelo"
+   ]
+  }
+ ]
+}

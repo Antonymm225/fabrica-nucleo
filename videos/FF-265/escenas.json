@@ -1,0 +1,717 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: promedios nacionales de 2025 para un plan familiar y COBRA a 102% por 18 meses; tu plan puede variar. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 1,
+  "fondo": "cruces",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu seguro",
+   "contador": "seguro |médico",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 20,
+     "y": 93,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       2,
+       "cobran"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 32,
+     "y": 32,
+     "tam": 26,
+     "en": [
+      0,
+      "seguro"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 80,
+     "y": 93,
+     "tam": 32,
+     "cara": "feliz",
+     "gorro": "sombrero",
+     "ropa": 2,
+     "etiqueta": "EL PATRÓN",
+     "en": [
+      1,
+      "otro"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 50,
+     "y": 74,
+     "tam": 16,
+     "en": [
+      2,
+      "cobran"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 68,
+     "y": 32,
+     "tam": 26,
+     "etiqueta": "LA FECHA",
+     "en": [
+      3,
+      "fecha"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    4
+   ],
+   "capitulo": "la trampa",
+   "contador": "seguro |COBRA",
+   "filas": [
+    "COBRA",
+    "SEGURO"
+   ],
+   "en": [
+    4,
+    "COBRA"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    5
+   ],
+   "capitulo": "el plan",
+   "contador": "plan |$26,993",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Seguro médico familiar",
+     "en": [
+      5
+     ],
+     "renglones": [
+      {
+       "texto": "Plan completo",
+       "valor": "$26,993",
+       "en": [
+        6,
+        "26,993"
+       ]
+      },
+      {
+       "texto": "Tu parte en el cheque",
+       "valor": "$6,850",
+       "en": [
+        7,
+        "6,850"
+       ]
+      },
+      {
+       "texto": "Lo paga tu patrón",
+       "valor": "3/4",
+       "en": [
+        8,
+        "patrón"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 2,
+      "en": [
+       8,
+       "partes"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "en": [
+      7,
+      "cheque"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "con cobra",
+   "contador": "pagas |102%",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "cifra",
+     "texto": "100%",
+     "x": 28,
+     "y": 42,
+     "tam": 12,
+     "color": "principal",
+     "en": [
+      9,
+      "100%"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "+2%",
+     "x": 72,
+     "y": 42,
+     "tam": 12,
+     "color": "tinta",
+     "en": [
+      10,
+      "2%"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    11
+   ],
+   "capitulo": "18 meses",
+   "contador": "cobra |$41,299",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 13,
+     "y": 95,
+     "tam": 28,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       13,
+       "cuatro"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "torre",
+     "x": 42,
+     "y": 95,
+     "tam": 50,
+     "valor": 41299,
+     "max": 41299,
+     "prefijo": "$",
+     "color": "gris",
+     "etiqueta": "CON COBRA",
+     "en": [
+      11,
+      "meses"
+     ],
+     "hasta": [
+      11,
+      "41,299"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 76,
+     "y": 95,
+     "tam": 50,
+     "valor": 10275,
+     "max": 41299,
+     "prefijo": "$",
+     "etiqueta": "TU PARTE",
+     "en": [
+      12,
+      "contra"
+     ],
+     "hasta": [
+      12,
+      "10,275"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "CUATRO VECES MÁS",
+     "x": 60,
+     "y": 18,
+     "tam": 4.5,
+     "color": "principal",
+     "en": [
+      13,
+      "cuatro"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    14
+   ],
+   "capitulo": "tu plazo",
+   "contador": "plazo |60 días",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 22,
+     "y": 50,
+     "tam": 26,
+     "etiqueta": "60 DÍAS"
+    },
+    {
+     "que": "persona",
+     "x": 76,
+     "y": 93,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "en": [
+      14,
+      "nadie"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿COBRA o no?",
+     "piensa": true,
+     "cola": 1,
+     "x": 76,
+     "y": 20,
+     "en": [
+      15,
+      "decidir"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 22,
+     "y": 84,
+     "en": [
+      17,
+      "perdiste"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    18
+   ],
+   "capitulo": "primer pago",
+   "contador": [
+    {
+     "en": [
+      18
+     ],
+     "texto": "primer pago |45 días"
+    },
+    {
+     "en": [
+      19
+     ],
+     "texto": "recibos |desde el día 1"
+    }
+   ],
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      18
+     ],
+     "items": [
+      {
+       "texto": "45 días para el primer pago",
+       "en": [
+        18,
+        "45"
+       ]
+      },
+      {
+       "texto": "Los recibos cuentan desde el día uno",
+       "en": [
+        19,
+        "recibos"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "preocupado",
+     "gorro": "sombrero",
+     "en": [
+      19,
+      "recibos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "tu fecha",
+   "contador": "apunta |la fecha",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "pelo",
+     "cambia": {
+      "en": [
+       23,
+       "termina"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 72,
+     "y": 24,
+     "tam": 26,
+     "etiqueta": "TUS DOCTORES",
+     "en": [
+      21,
+      "doctores"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 62,
+     "tam": 26,
+     "etiqueta": "LA FECHA",
+     "en": [
+      22,
+      "fecha"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 48,
+     "y": 62,
+     "en": [
+      23,
+      "termina"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    24
+   ],
+   "capitulo": "el hueco",
+   "contador": "nadie paga |la renta",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 28,
+     "y": 42,
+     "tam": 34
+    },
+    {
+     "id": "casa1",
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 72,
+     "y": 42,
+     "tam": 32,
+     "etiqueta": "LA RENTA",
+     "en": [
+      25,
+      "renta"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "casa1",
+     "en": [
+      25,
+      "renta"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "en": [
+      25,
+      "recuperas"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    26
+   ],
+   "capitulo": "en vida",
+   "contador": "beneficio |en vida",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "A TI",
+    "etiqueta": "te pagan en vida",
+    "en": [
+     26,
+     "vida"
+    ]
+   },
+   "cae": {
+    "objeto": "hospital",
+    "letrero": "EN VIDA",
+    "en": [
+     27,
+     "IUL"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    28
+   ],
+   "capitulo": "si te enfermas",
+   "contador": "te pagan |a ti",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 72,
+     "y": 93,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       29,
+       "paga"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 26,
+     "y": 28,
+     "tam": 26,
+     "en": [
+      28,
+      "enfermedad"
+     ]
+    },
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 28,
+     "y": 66,
+     "tam": 24,
+     "etiqueta": "EN VIDA",
+     "en": [
+      29,
+      "paga"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "c",
+     "a": "yo",
+     "en": [
+      29,
+      "paga"
+     ],
+     "hasta": [
+      29,
+      "vida"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "tu dinero",
+   "contador": "piso |cero",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 1,
+     "final": 2,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "SUBE, NUNCA BAJA",
+     "x": 50,
+     "y": 85,
+     "en": [
+      30,
+      "Es"
+     ],
+     "hasta": [
+      31,
+      "cero"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "HASTA 10%",
+     "x": 50,
+     "y": 18,
+     "tam": 8,
+     "color": "verde",
+     "en": [
+      30,
+      "hasta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "qué hacer",
+   "contador": "tu familia |primero",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí está el link",
+     "x": 26,
+     "y": 45
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "x": 74,
+     "y": 28,
+     "tam": 6,
+     "color": "principal",
+     "en": [
+      33,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      33,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 66,
+     "tam": 28,
+     "en": [
+      35,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    36
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    36,
+    "Sígueme"
+   ],
+   "compartir": [
+    37,
+    "compártelo"
+   ]
+  }
+ ]
+}

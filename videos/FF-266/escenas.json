@@ -1,0 +1,759 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: préstamo a 72 meses al 6.7%, ahorrando la diferencia de $567 al mes durante 20 años, con crecimiento de hasta 10% anual. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 2,
+  "fondo": "puntos",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "dos roofers",
+   "contador": "mismo día |dos trocas",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 93,
+     "tam": 28,
+     "etiqueta": "ROOFER A",
+     "cara": "neutro",
+     "gorro": "casco",
+     "cambia": {
+      "en": [
+       1,
+       "400,000"
+      ],
+      "cara": "preocupado"
+     },
+     "en": [
+      0,
+      "Dos"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 22,
+     "y": 28,
+     "tam": 26,
+     "etiqueta": "DE LUJO",
+     "en": [
+      0,
+      "troca"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 78,
+     "y": 93,
+     "tam": 28,
+     "etiqueta": "ROOFER B",
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "cambia": {
+      "en": [
+       1,
+       "400,000"
+      ],
+      "cara": "feliz"
+     },
+     "en": [
+      0,
+      "roofers"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 78,
+     "y": 28,
+     "tam": 26,
+     "etiqueta": "NORMAL",
+     "en": [
+      0,
+      "mismo"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "+$400,000",
+     "x": 50,
+     "y": 52,
+     "tam": 7,
+     "color": "verde",
+     "en": [
+      1,
+      "400,000"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "la pregunta",
+   "contador": "pregunta |4 palabras",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 93,
+     "tam": 32,
+     "etiqueta": "ROOFER B",
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "cambia": {
+      "en": [
+       3,
+       "palabras"
+      ],
+      "cara": "sorprendido"
+     },
+     "en": [
+      2,
+      "Los"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué le preguntó?",
+     "piensa": true,
+     "cola": -1,
+     "x": 28,
+     "y": 22,
+     "en": [
+      3,
+      "final"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "CUATRO PALABRAS",
+     "color": "principal",
+     "x": 72,
+     "y": 45,
+     "tam": 4,
+     "en": [
+      3,
+      "cuatro"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 74,
+     "y": 93,
+     "tam": 32,
+     "etiqueta": "EL VENDEDOR",
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "piel": 2,
+     "ropa": 3,
+     "en": [
+      4,
+      "vendedor"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "el problema",
+   "contador": "pago |de lujo",
+   "entrada": "destello",
+   "filas": [
+    "PAGO",
+    "LUJO"
+   ],
+   "en": [
+    5,
+    "pago"
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "lujo y normal",
+   "contador": "troca |lujo vs normal",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 24,
+     "y": 25,
+     "tam": 34,
+     "etiqueta": "DE LUJO"
+    },
+    {
+     "que": "cifra",
+     "texto": "$100,000",
+     "x": 72,
+     "y": 25,
+     "tam": 8,
+     "color": "principal",
+     "en": [
+      7,
+      "100,000"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 24,
+     "y": 62,
+     "tam": 34,
+     "etiqueta": "NORMAL",
+     "en": [
+      8,
+      "normal"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "$66,000",
+     "x": 72,
+     "y": 62,
+     "tam": 8,
+     "color": "verde",
+     "en": [
+      8,
+      "66,000"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "el pago",
+   "contador": "pago extra |$567",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Pago mensual",
+     "en": [
+      9
+     ],
+     "renglones": [
+      {
+       "texto": "Troca normal",
+       "valor": "$1,118",
+       "en": [
+        9,
+        "igual"
+       ]
+      },
+      {
+       "texto": "Troca de lujo",
+       "valor": "$1,685",
+       "en": [
+        9,
+        "lujo"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       10,
+       "más"
+      ],
+      "texto": "¡ojo!"
+     },
+     "total": {
+      "texto": "Diferencia",
+      "valor": "$567",
+      "en": [
+       10,
+       "567"
+      ]
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 20,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "cambia": {
+      "en": [
+       11,
+       "chico"
+      ],
+      "cara": "preocupado"
+     },
+     "en": [
+      11,
+      "Suena"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    12
+   ],
+   "capitulo": "lo que pierdes",
+   "contador": "se pierde |el retiro",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 30,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "cambia": {
+      "en": [
+       14,
+       "armaste"
+      ],
+      "cara": "preocupado"
+     },
+     "en": [
+      12,
+      "Pero"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 24,
+     "y": 32,
+     "tam": 32,
+     "en": [
+      13,
+      "troca"
+     ]
+    },
+    {
+     "id": "alc",
+     "que": "objeto",
+     "objeto": "alcancia",
+     "x": 76,
+     "y": 32,
+     "tam": 28,
+     "etiqueta": "TU RETIRO",
+     "en": [
+      14,
+      "retiro"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "alc",
+     "en": [
+      14,
+      "armaste"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "el otro roofer",
+   "contador": "aportas |$136,000",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 18,
+     "y": 93,
+     "tam": 30,
+     "etiqueta": "ROOFER B",
+     "cara": "feliz",
+     "gorro": "casco",
+     "en": [
+      15,
+      "otro"
+     ]
+    },
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 25,
+     "y": 28,
+     "tam": 26,
+     "en": [
+      15,
+      "aparta"
+     ]
+    },
+    {
+     "id": "a",
+     "que": "objeto",
+     "objeto": "alcancia",
+     "x": 75,
+     "y": 28,
+     "tam": 28,
+     "en": [
+      16,
+      "durante"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "c",
+     "a": "a",
+     "en": [
+      16,
+      "Cada"
+     ],
+     "hasta": [
+      17,
+      "pone"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "$136,000",
+     "x": 72,
+     "y": 62,
+     "tam": 8,
+     "color": "verde",
+     "en": [
+      17,
+      "136,000"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    18
+   ],
+   "capitulo": "la salida",
+   "contador": "IUL |hasta 10%",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 93,
+     "tam": 30,
+     "etiqueta": "TÚ",
+     "cara": "feliz",
+     "gorro": "casco",
+     "en": [
+      18,
+      "Los"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "alcancia",
+     "x": 72,
+     "y": 30,
+     "tam": 30,
+     "etiqueta": "IUL",
+     "en": [
+      18,
+      "IUL"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "HASTA 10% AL AÑO",
+     "color": "verde",
+     "x": 72,
+     "y": 64,
+     "tam": 4.5,
+     "en": [
+      21,
+      "10%"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    22
+   ],
+   "capitulo": "piso cero",
+   "contador": "piso |cero",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "grafica",
+     "x": 50,
+     "y": 86,
+     "inicio": 6804,
+     "final": 428684,
+     "barras": 20,
+     "desdeTexto": "HOY",
+     "hastaTexto": "EN 20 AÑOS",
+     "etiqueta": "PISO CERO",
+     "en": [
+      22,
+      "Si"
+     ],
+     "hasta": [
+      23,
+      "cero"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    24
+   ],
+   "capitulo": "tu retiro",
+   "contador": "retiro |$428,684",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "+$428,684",
+    "etiqueta": "podrías llegar a",
+    "en": [
+     25,
+     "428,684"
+    ]
+   },
+   "cae": {
+    "objeto": "alcancia",
+    "letrero": "RETIRO",
+    "en": [
+     26,
+     "cuándo"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "las palabras",
+   "contador": "pregunta |4 palabras",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 93,
+     "tam": 32,
+     "etiqueta": "EL VENDEDOR",
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "piel": 2,
+     "ropa": 3,
+     "cambia": {
+      "en": [
+       28,
+       "normal"
+      ],
+      "cara": "sorprendido"
+     },
+     "en": [
+      27,
+      "Ahora"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "CUATRO PALABRAS",
+     "color": "principal",
+     "x": 28,
+     "y": 45,
+     "tam": 4,
+     "en": [
+      27,
+      "cuatro"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 75,
+     "y": 93,
+     "tam": 32,
+     "etiqueta": "TÚ",
+     "cara": "feliz",
+     "gorro": "casco",
+     "en": [
+      28,
+      "Cuánto"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Cuánto sale la normal?",
+     "piensa": false,
+     "cola": 1,
+     "x": 72,
+     "y": 22,
+     "en": [
+      28,
+      "Cuánto"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    29
+   ],
+   "capitulo": "qué hacer",
+   "contador": [
+    {
+     "en": [
+      29
+     ],
+     "texto": "paso |1 de 2"
+    },
+    {
+     "en": [
+      30
+     ],
+     "texto": "paso |2 de 2"
+    }
+   ],
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 10,
+     "en": [
+      29
+     ],
+     "items": [
+      {
+       "texto": "Pide el pago de las dos",
+       "en": [
+        29,
+        "Pide"
+       ]
+      },
+      {
+       "texto": "Aparta la diferencia cada mes",
+       "en": [
+        30,
+        "diferencia"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 94,
+     "tam": 26,
+     "cara": "feliz",
+     "gorro": "casco",
+     "en": [
+      29,
+      "Pide"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 72,
+     "y": 75,
+     "en": [
+      30,
+      "cada"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    31
+   ],
+   "capitulo": "tu familia",
+   "contador": "comenta |IUL",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "IUL",
+     "x": 28,
+     "y": 58,
+     "en": [
+      31,
+      "Comenta"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "IUL",
+     "piensa": false,
+     "cola": 1,
+     "x": 28,
+     "y": 14,
+     "en": [
+      31,
+      "IUL"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 75,
+     "y": 55,
+     "tam": 34,
+     "en": [
+      34,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    35
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    35,
+    "Sígueme"
+   ],
+   "compartir": [
+    36,
+    "compártelo"
+   ]
+  }
+ ]
+}

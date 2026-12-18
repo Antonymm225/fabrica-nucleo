@@ -1,0 +1,49 @@
+# FF-263 · Finanzas Familiares · EST-01 · La troca nueva cada cinco años
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Pago mensual promedio de un vehículo nuevo financiado (Edmunds, Q3 2026) = 787 $ · https://www.click2houston.com/news/local/2026/10/19/new-car-payments-hit-record-787-a-month-as-buyers-take-on-longer-loans-report-finds/
+# Fuente: Monto financiado promedio de un vehículo nuevo (Edmunds, Q3 2026) = 44664 $ · https://www.click2houston.com/news/local/2026/10/19/new-car-payments-hit-record-787-a-month-as-buyers-take-on-longer-loans-report-finds/
+# Fuente: Tasa (APR) promedio de un vehículo nuevo (Edmunds, Q3 2026) = 7.0 % · https://www.realestatenewscurrents.com/article/946721219-new-car-financing-records-pile-up-in-q3-as-buyers-borrow-more-and-stretch-loans-longer-according-to-edmunds
+# Fuente: Edad promedio de los vehículos ligeros en Estados Unidos (S&P Global Mobility, 2025) = 12.8 años · https://finance.yahoo.com/news/u-vehicle-age-rises-again-120000391.html
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Si cambias de *troca* cada [5|cinco] años,
+estás pagando un *retiro* que nunca abriste.
+Hice la cuenta de *treinta años*.
+Al final te digo *cuánto sería*
+si ese dinero se quedara *contigo*.
+Se llama el *pago eterno*.
+En Estados Unidos, la *troca nueva*
+ya cuesta [$787|setecientos ochenta y siete] al *mes*.
+Y el préstamo dura *cinco años*.
+Apenas lo terminas, cambias de *troca*.
+En [5|cinco] años pagaste [$47,220|cuarenta y siete mil doscientos veinte].
+Pero aquí viene lo que *nadie* te dice.
+El vehículo promedio tiene casi [13|trece] *años*.
+O sea, aguanta *más del doble* de tu ciclo.
+Si cambias cada [5|cinco], en *treinta años*
+son [6|seis] trocas: [$283,320|doscientos ochenta y tres mil trescientos veinte].
+Seis préstamos pagados, y *cero* ahorro.
+¿Y si la conservas [10|diez] años?
+Pagas [3|tres] trocas, no [6|seis].
+Y dejas de pagar [$141,660|ciento cuarenta y un mil seiscientos sesenta].
+No digo que *nunca* la cambies.
+Pero ese dinero puede ir a tu *retiro*.
+Una forma de hacerlo es un [IUL|a yu el],
+un *seguro de vida indexado*.
+Tu dinero puede crecer *hasta un* [10%|diez por ciento] al año.
+Es *tuyo*, y tiene *piso cero*.
+Si el mercado cae, *no pierdes* por esa caída.
+Ahora sí, lo que pasaría con ese dinero:
+si empiezas a los *treinta años*
+con casi [$400|cuatrocientos] al *mes*,
+a los *sesenta* podrías llegar a unos
+[$850,000|ochocientos cincuenta mil] para tu *retiro*.
+Depende de *cuándo empieces*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien vive con *pago de troca*.

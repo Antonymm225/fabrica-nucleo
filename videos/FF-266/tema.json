@@ -1,0 +1,132 @@
+{
+ "titulo": "El pago de lujo, puesto a crecer",
+ "angulo": "La troca de lujo no cuesta solo los $34,000 de más: la diferencia de pago ($567 al mes) ahorrada 20 años al 10% se vuelve unos $428,684 para tu retiro.",
+ "explicacion": "La troca grande de lujo promedia casi $100,000 y la normal unos $66,000. Financiadas igual, la de lujo tiene un pago de unos $567 más al mes. Ese dinero parece un gusto chico, pero es dinero que dejas de ahorrar. Si lo apartas desde los 40 hasta los 60, con un crecimiento de hasta 10% al año como el de un IUL, pones $136,085 y puede llegar a unos $428,684. La diferencia de pago no se pierde en la troca: se pierde en el retiro que no armaste.",
+ "datos": [
+  {
+   "dato": "Precio promedio de una pickup de lujo grande en EE.UU.",
+   "valor": 99698,
+   "unidad": "$",
+   "fuente": "https://www.carscoops.com/2026/03/truck-car-prices-surging-atp/"
+  },
+  {
+   "dato": "Precio promedio de una pickup grande normal en EE.UU.",
+   "valor": 66157,
+   "unidad": "$",
+   "fuente": "https://www.carscoops.com/2026/03/truck-car-prices-surging-atp/"
+  },
+  {
+   "dato": "Aumento anual del precio promedio de la pickup de lujo",
+   "valor": 13.9,
+   "unidad": "%",
+   "fuente": "https://www.carscoops.com/2026/03/truck-car-prices-surging-atp/"
+  },
+  {
+   "dato": "Tasa promedio (APR) de préstamos de vehículo nuevo, 4T 2025",
+   "valor": 6.7,
+   "unidad": "%",
+   "fuente": "https://www.edmunds.com/press/more-than-1-in-5-new-car-shoppers-committed-to-1000-monthly-payments-in-q4-2025-according-to-edmunds.html"
+  },
+  {
+   "dato": "Compradores de vehículo nuevo financiado con pago de $1,000 o más al mes, 4T 2025",
+   "valor": 20.3,
+   "unidad": "%",
+   "fuente": "https://www.edmunds.com/press/more-than-1-in-5-new-car-shoppers-committed-to-1000-monthly-payments-in-q4-2025-according-to-edmunds.html"
+  },
+  {
+   "dato": "Pago mensual promedio de vehículo nuevo financiado, 4T 2025",
+   "valor": 772,
+   "unidad": "$",
+   "fuente": "https://www.edmunds.com/press/more-than-1-in-5-new-car-shoppers-committed-to-1000-monthly-payments-in-q4-2025-according-to-edmunds.html"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Pago mensual de la troca de lujo ($99,698, 6.7%, 72 meses; plazo supuesto)",
+   "expresion": "round(99698*(0.067/12)/(1-(1+0.067/12)**-72),2)",
+   "resultado": 1685.43
+  },
+  {
+   "descripcion": "Pago mensual de la troca grande normal ($66,157, 6.7%, 72 meses)",
+   "expresion": "round(66157*(0.067/12)/(1-(1+0.067/12)**-72),2)",
+   "resultado": 1118.41
+  },
+  {
+   "descripcion": "Diferencia de pago mensual entre lujo y normal",
+   "expresion": "round(1685.43-1118.41,2)",
+   "resultado": 567.02
+  },
+  {
+   "descripcion": "Diferencia de pago al año (aporte anual)",
+   "expresion": "round(567.02*12,2)",
+   "resultado": 6804.24
+  },
+  {
+   "descripcion": "Diferencia de precio de compra entre lujo y normal",
+   "expresion": "99698-66157",
+   "resultado": 33541
+  },
+  {
+   "descripcion": "Total que aportas en 20 años (de los 40 a los 60) ahorrando la diferencia",
+   "expresion": "round(6804.24*20,2)",
+   "resultado": 136084.8
+  },
+  {
+   "descripcion": "Valor a los 60 al 10% anual, aporte al inicio de cada año, 20 años",
+   "expresion": "round(6804.24*((1.1)**20-1)/0.1*1.1,2)",
+   "resultado": 428684.13
+  },
+  {
+   "descripcion": "Interés ganado sobre lo aportado",
+   "expresion": "round(428684.13-136084.8,2)",
+   "resultado": 292599.33
+  },
+  {
+   "descripcion": "Escenario extremo: ahorrar el pago completo de la troca de lujo cada año (aporte $20,225.16) por 20 años al 10%",
+   "expresion": "round(20225.16*((1.1)**20-1)/0.1*1.1,2)",
+   "resultado": 1274235.63
+  }
+ ],
+ "consejo": "Antes de firmar la troca, calcula el pago de la que quieres y el de una normal. Aparta la diferencia cada mes, de forma automática, en un ahorro para el retiro que crezca con interés compuesto, como un IUL. Si te gusta la troca de lujo, ya sabes cuánto cuesta de verdad: no son $567 al mes, es lo que ese dinero habría crecido en 20 años.",
+ "que_no_decir": [
+  "Que el 10% está garantizado: es el máximo de un buen año, y un año malo vale 0%, sin pérdida.",
+  "Que comprar una troca normal te hace rico o que la troca de lujo es un error para todos.",
+  "Que los $428,684 son una promesa: es una proyección con 10% todos los años.",
+  "Que tendrás la troca de lujo y el retiro a la vez sin sacrificar nada.",
+  "Que el plazo de 72 meses y la tasa de 6.7% son los de todos: son supuestos para el ejemplo.",
+  "Repetir las cifras de troca a 72 meses con $40,000 ni la troca nueva cada 5 años de videos anteriores."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "comenta",
+ "idea": "El pago de una troca de lujo, puesto a crecer veinte años.",
+ "gancho_pedido": "El pago de una troca de lujo, puesto a crecer veinte años.",
+ "ganchos_recientes": [
+  "Tu seguro de vida dice un número hoy, / y dirá lo mismo diez años después. / Pero ese número compra menos cada año. / Hay dos preguntas para tu agente",
+  "Una enfermedad larga te cobra el deducible, / dos, y hasta tres veces. / Porque en enero, el contador vuelve a cero. / Al final te digo las tres preguntas",
+  "Tus $5 de cada día parecen nada. / Mira en qué se convierten en 25 años. / Y la mayor parte no la pones tú. / Al final te digo cuánto crece el último año.",
+  "Los cien mil dólares de hace veinte años / hoy compran solo unos $60,000. / Y tu seguro de vida fijo / tiene ese mismo problema.",
+  "Si pierdes el trabajo por enfermedad, / pierdes también tu seguro médico. / Y conservarlo cuesta casi siete veces más. / Al final te digo las dos fechas",
+  "Si cambias de troca cada 5 años, / estás pagando un retiro que nunca abriste. / Hice la cuenta de treinta años. / Al final te digo cuánto sería",
+  "Si faltas mañana, tu familia tiene horas, / no días, para contestar tres preguntas. / La tercera casi nadie la ve venir. / Al final te digo cuál es,",
+  "Tu seguro médico nunca fue barato. / Solo que otro pagaba casi todo. / Cuando sales del trabajo, te lo cobran todo. / Al final te digo la fecha que debes apuntar."
+ ]
+}

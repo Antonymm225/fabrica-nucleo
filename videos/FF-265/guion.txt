@@ -1,0 +1,50 @@
+# FF-265 · Finanzas Familiares · EST-01 · La cuenta completa de COBRA
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Prima anual promedio de seguro médico familiar del trabajo, 2025 (patrón + trabajador) = 26993 $ · https://www.kff.org/health-costs/2025-employer-health-benefits-survey/
+# Fuente: Aporte anual promedio del trabajador por cobertura familiar, 2025 = 6850 $ · https://www.kff.org/health-costs/what-your-employer-based-health-coverage-really-costs/
+# Fuente: Máximo que puede cobrar el plan por COBRA (100% de la prima + 2% de cargo) = 102 % · https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/cobra-continuation-health-coverage-workers
+# Fuente: Plazo para elegir COBRA, contado desde que termina el seguro o llega el aviso = 2 meses (60 días) · https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/cobra-continuation-health-coverage-workers
+# Fuente: Plazo para hacer el primer pago después de elegir COBRA (la cobertura es retroactiva al día en que terminó tu seguro) = 45 días · https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/cobra-continuation-health-coverage-workers
+# Fuente: Duración normal de COBRA tras perder el trabajo = 18 meses · https://www.healthcare.gov/unemployed/cobra-coverage/
+# Fuente: Plazo para inscribirte en el Mercado de Seguros (Marketplace) tras perder el seguro del trabajo, como alternativa a COBRA = 60 días · https://www.healthcare.gov/have-job-based-coverage/if-you-lose-job-based-coverage/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Tu seguro médico nunca fue barato.
+Solo que *otro* pagaba casi todo.
+Cuando sales del trabajo, te lo cobran *todo*.
+Al final te digo la *fecha* que debes apuntar.
+Se llama *COBRA*.
+Aquí en Estados Unidos, un plan familiar
+cuesta en promedio [$26,993|veintiséis mil novecientos noventa y tres] al *año*.
+En tu cheque ves *solo* [$6,850|seis mil ochocientos cincuenta].
+El *patrón* pone el resto: tres cuartas partes.
+Con *COBRA* pagas el [100%|cien por ciento],
+más hasta [2%|dos por ciento] de *cargo*.
+En [18|dieciocho] meses, son [$41,299|cuarenta y un mil doscientos noventa y nueve],
+contra [$10,275|diez mil doscientos setenta y cinco] de tu parte *normal*.
+Eso es *cuatro veces* más por lo mismo.
+Pero aquí viene lo que *nadie* te dice:
+tienes [60|sesenta] días para *decidir*.
+Y si eliges COBRA, cubre desde
+el día que perdiste el *seguro*.
+Tienes otros [45|cuarenta y cinco] días para el *primer pago*,
+pero debes todos los recibos desde *ese día*.
+Si ya estás en *tratamiento*, COBRA te deja
+seguir con tus *mismos doctores*.
+Ahora sí, la *fecha* que debes apuntar:
+el día que *termina* tu seguro.
+Pero el seguro médico paga al *hospital*.
+Nadie paga tu *renta* mientras te recuperas.
+Para eso están los *beneficios en vida*
+de un [IUL|a yu el], un *seguro de vida indexado*.
+Si te diagnostican una enfermedad *crónica, crítica o terminal*,
+el seguro te paga *a ti*, en vida.
+Es tuyo, crece *hasta un* [10%|diez por ciento] al año
+y tiene *piso cero*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien acaba de perder su *seguro*.

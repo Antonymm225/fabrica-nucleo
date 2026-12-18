@@ -1,0 +1,134 @@
+{
+ "titulo": "El seguro médico que se va con el trabajo",
+ "angulo": "Cuando te enfermas y pierdes el trabajo, conservar el mismo seguro médico (COBRA) te cuesta unas 6.6 veces más de lo que pagabas, justo cuando no cobras nada.",
+ "explicacion": "Tu seguro médico es del trabajo. Si la enfermedad te saca del trabajo, el seguro se acaba también. La ley federal (COBRA) te deja quedarte con el mismo plan hasta 18 meses, pero ya sin la parte que ponía el patrón: pagas el plan completo más 2%. Para un plan individual, eso pasa de unos $120 al mes descontados de tu cheque a unos $793 al mes que sacas de tu bolsillo. Además, COBRA federal normalmente aplica solo a empresas con 20 o más empleados, y muchas empresas de oficios son más chicas. Tienes 60 días para decidir, y también 60 días para buscar un plan en el mercado de HealthCare.gov.",
+ "datos": [
+  {
+   "dato": "Prima anual promedio del seguro médico del trabajo, cobertura individual (2025)",
+   "valor": 9325,
+   "unidad": "$",
+   "fuente": "https://www.kff.org/health-costs/2025-employer-health-benefits-survey/"
+  },
+  {
+   "dato": "Lo que el trabajador paga en promedio al año por cobertura individual (2025)",
+   "valor": 1440,
+   "unidad": "$",
+   "fuente": "https://www.kff.org/health-costs/2025-employer-health-benefits-survey/"
+  },
+  {
+   "dato": "COBRA: el plan completo cuesta hasta el 100% de la prima más 2% de cargo administrativo",
+   "valor": 102,
+   "unidad": "%",
+   "fuente": "https://merebenefits.com/answers/how-long-do-i-have-to-get-coverage-after-losing-job-based-insurance/"
+  },
+  {
+   "dato": "Duración máxima habitual de COBRA",
+   "valor": 18,
+   "unidad": "meses",
+   "fuente": "https://www.jobfinder-ai.com/blog/how-long-after-leaving-a-job-does-insurance-last"
+  },
+  {
+   "dato": "Plazo mínimo para elegir COBRA desde el aviso o desde la pérdida del plan (lo que sea más tarde)",
+   "valor": 60,
+   "unidad": "días",
+   "fuente": "https://americafirsthealthcare.com/who-we-help/losing-employer-coverage"
+  },
+  {
+   "dato": "Plazo para pagar la primera prima de COBRA; si pagas, cubre desde el día que terminó el plan",
+   "valor": 45,
+   "unidad": "días",
+   "fuente": "https://247wallst.com/personal-finance/2026/12/18/she-lost-her-jobs-health-plan-and-thought-cobra-had-to-start-right-away-she-had-60-days-to-decide-and-coverage-would-have-reached-back-to-day-one/"
+  },
+  {
+   "dato": "Plazo para inscribirte en un plan de HealthCare.gov después de perder el seguro del trabajo (periodo especial)",
+   "valor": 60,
+   "unidad": "días",
+   "fuente": "https://michalekhealthsolutions.com/health-insurance-between-jobs/"
+  },
+  {
+   "dato": "COBRA federal aplica generalmente a empresas con 20 o más empleados",
+   "valor": 20,
+   "unidad": "empleados",
+   "fuente": "https://americafirsthealthcare.com/who-we-help/losing-employer-coverage"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Costo anual de COBRA individual (prima completa más 2%)",
+   "expresion": "round(9325*1.02, 2)",
+   "resultado": 9511.5
+  },
+  {
+   "descripcion": "Costo mensual de COBRA individual",
+   "expresion": "round(9325*1.02/12, 2)",
+   "resultado": 792.63
+  },
+  {
+   "descripcion": "Lo que pagabas al mes con el patrón (parte del trabajador)",
+   "expresion": "round(1440/12, 2)",
+   "resultado": 120.0
+  },
+  {
+   "descripcion": "Cuántas veces más pagas al mes con COBRA",
+   "expresion": "round((9325*1.02/12)/(1440/12), 1)",
+   "resultado": 6.6
+  },
+  {
+   "descripcion": "Diferencia mensual: COBRA menos lo que pagabas",
+   "expresion": "round(9325*1.02/12 - 1440/12, 2)",
+   "resultado": 672.63
+  },
+  {
+   "descripcion": "Diferencia en un año",
+   "expresion": "round(9325*1.02 - 1440, 2)",
+   "resultado": 8071.5
+  },
+  {
+   "descripcion": "Costo de COBRA durante los 18 meses completos",
+   "expresion": "round(9325*1.02/12*18, 2)",
+   "resultado": 14267.25
+  },
+  {
+   "descripcion": "Lo que habrías pagado esos 18 meses con el patrón",
+   "expresion": "round(1440/12*18, 2)",
+   "resultado": 2160.0
+  }
+ ],
+ "consejo": "Antes de que se acabe el seguro, pregunta en recursos humanos o a tu patrón la fecha exacta en que termina y si tu empresa tiene COBRA. Cuando llegue el aviso, anota la fecha de 60 días. En esos mismos 60 días compara COBRA contra un plan en HealthCare.gov, porque el mercado puede costar menos según tu ingreso, que ahora será bajo. Si eliges COBRA, paga la primera prima dentro de los 45 días. Si dejas de pagar COBRA por tu cuenta, no te abre otro periodo para inscribirte. Si tu empresa es chica y no hay COBRA federal, pregunta si tu estado tiene continuación de cobertura propia, y busca el plan del mercado de inmediato.",
+ "que_no_decir": [
+  "No prometas que COBRA siempre sea la peor opción: es el mismo plan y la misma red, y eso a veces vale la pena.",
+  "No digas que todos tienen COBRA: las empresas de menos de 20 empleados normalmente quedan fuera del COBRA federal.",
+  "No des cifras de subsidios o de cuánto costaría el plan del mercado: dependen del ingreso y del estado.",
+  "No digas que COBRA cubre el sueldo que dejas de cobrar: solo mantiene el seguro médico.",
+  "No uses las cifras del plan familiar de FF-209 ($571 y $2,294).",
+  "No des asesoría legal ni migratoria: invita a revisar su caso en HealthCare.gov o con el Departamento del Trabajo.",
+  "No menciones cifras de crecimiento del IUL más allá de la ficha."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "Si pierdes el trabajo por enfermedad, pierdes también el seguro médico del trabajo.",
+ "gancho_pedido": "Si pierdes el trabajo por enfermedad, pierdes también el seguro médico del trabajo.",
+ "ganchos_recientes": [
+  "Si ganas más, gastas más. / Por eso el ahorro tiene que salir solo. / Al final te digo qué parte / de cada aumento tienes que apartar.",
+  "Si compraste un seguro por veinte años, / se acaba justo cuando más se necesita. / Y hay uno sin fecha de vencimiento. / Al final te digo las seis palabras",
+  "Una noche de hospital cuesta miles, / antes de que te hagan nada. / Y hay algo que tu seguro médico / no te paga: tu sueldo.",
+  "Apartar la décima parte de tu cheque / es la regla más vieja, y la menos seguida. / Hoy los expertos piden otro número, más alto. / Al final te digo el número exacto.",
+  "Tu seguro de vida dice un número hoy, / y dirá lo mismo diez años después. / Pero ese número compra menos cada año. / Hay dos preguntas para tu agente",
+  "Una enfermedad larga te cobra el deducible, / dos, y hasta tres veces. / Porque en enero, el contador vuelve a cero. / Al final te digo las tres preguntas",
+  "Tus $5 de cada día parecen nada. / Mira en qué se convierten en 25 años. / Y la mayor parte no la pones tú. / Al final te digo cuánto crece el último año.",
+  "Los cien mil dólares de hace veinte años / hoy compran solo unos $60,000. / Y tu seguro de vida fijo / tiene ese mismo problema."
+ ]
+}

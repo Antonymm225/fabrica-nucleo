@@ -1,0 +1,69 @@
+{
+ "titulo": "Tres preguntas en el funeral",
+ "angulo": "La ley federal te da derecho a pedir precios por teléfono y a pagar solo lo que eliges, pero ese derecho casi no se usa porque la familia decide en horas, con dolor y sin dinero listo; con el dinero del seguro ya en mano, esas tres preguntas se contestan con calma.",
+ "explicacion": "Cuando alguien falta, la familia se sienta con el director de la funeraria y se hace tres preguntas: ¿cuánto cuesta?, ¿quién lo paga? y ¿qué hacemos con el mes que sigue? La regla federal (FTC) dice que puedes pedir los precios por teléfono, recibir una lista de precios por escrito y comprar solo lo que quieras. Pero casi nadie compara precios en ese momento. En una revisión de la FTC de casi 200 sitios web de funerarias, solo cerca de 24% parecía mostrar una lista de precios detallada. Un seguro de vida con beneficiario nombrado le deja a tu familia el dinero listo para contestar esas tres preguntas sin prisa.",
+ "datos": [
+  {
+   "dato": "Porcentaje de casi 200 sitios web de funerarias (revisión del personal de la FTC) que parecía incluir una lista de precios detallada",
+   "valor": 24,
+   "unidad": "%",
+   "fuente": "https://jambandgraveyard.org/know-your-rights/"
+  },
+  {
+   "dato": "Derecho federal (Funeral Rule): la funeraria debe dar precios por teléfono si los pides, entregar una lista de precios por escrito y dejarte comprar solo lo que quieras. No aplica a vendedores externos de ataúdes ni a cementerios sin funeraria propia.",
+   "valor": 3,
+   "unidad": "derechos clave",
+   "fuente": "https://consumer.ftc.gov/articles/ftc-funeral-rule"
+  },
+  {
+   "dato": "Ninguna ley estatal ni local exige ataúd para una cremación (se puede usar un contenedor alternativo)",
+   "valor": 0,
+   "unidad": "ataúdes exigidos",
+   "fuente": "https://consumer.ftc.gov/articles/ftc-funeral-rule"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Porcentaje de sitios que no parecían mostrar lista de precios detallada",
+   "expresion": "100-24",
+   "resultado": 76
+  }
+ ],
+ "consejo": "Haz tres cosas hoy. Uno: llama a una funeraria de tu zona y pide el precio por teléfono; es tu derecho y no tienes que dar tu nombre. Dos: dile a tu familia dónde está tu póliza y quién es el beneficiario. Tres: ve si tu protección alcanza para contestar las tres preguntas (funeral, deudas y el mes que sigue). Si no alcanza, pide cotizar un seguro de vida con beneficiario nombrado y usa el IUL como la salida: protege a tu familia, tiene piso cero y crece hasta 10% en un buen año. Así tu familia decide con dinero listo, no bajo presión.",
+ "que_no_decir": [
+  "No decir que las funerarias engañan o abusan; muchas cumplen la regla.",
+  "No dar el costo del funeral ni los $255 del Seguro Social: ya están en videos anteriores.",
+  "No afirmar que quien firma el contrato del funeral es responsable legalmente de la cuenta; no se pudo verificar.",
+  "No prometer que el IUL crece 10% cada año: es el máximo de un buen año y un mal año vale 0%.",
+  "No calcular cuánto se junta en el IUL ni proyecciones de ahorro o retiro.",
+  "No decir que el 24% aplica a todas las funerarias del país: viene de una revisión de casi 200 sitios web.",
+  "No dar consejo legal; recomendar verificar las reglas de su estado."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "Tres preguntas que tu familia no debería tener que hacerse en un funeral.",
+ "gancho_pedido": "Tres preguntas que tu familia no debería tener que hacerse en un funeral.",
+ "ganchos_recientes": [
+  "Una noche de hospital cuesta miles, / antes de que te hagan nada. / Y hay algo que tu seguro médico / no te paga: tu sueldo.",
+  "Apartar la décima parte de tu cheque / es la regla más vieja, y la menos seguida. / Hoy los expertos piden otro número, más alto. / Al final te digo el número exacto.",
+  "Tu seguro de vida dice un número hoy, / y dirá lo mismo diez años después. / Pero ese número compra menos cada año. / Hay dos preguntas para tu agente",
+  "Una enfermedad larga te cobra el deducible, / dos, y hasta tres veces. / Porque en enero, el contador vuelve a cero. / Al final te digo las tres preguntas",
+  "Tus $5 de cada día parecen nada. / Mira en qué se convierten en 25 años. / Y la mayor parte no la pones tú. / Al final te digo cuánto crece el último año.",
+  "Los cien mil dólares de hace veinte años / hoy compran solo unos $60,000. / Y tu seguro de vida fijo / tiene ese mismo problema.",
+  "Si pierdes el trabajo por enfermedad, / pierdes también tu seguro médico. / Y conservarlo cuesta casi siete veces más. / Al final te digo las dos fechas",
+  "Si cambias de troca cada 5 años, / estás pagando un retiro que nunca abriste. / Hice la cuenta de treinta años. / Al final te digo cuánto sería"
+ ]
+}

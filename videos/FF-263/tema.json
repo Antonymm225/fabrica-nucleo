@@ -1,0 +1,131 @@
+{
+ "titulo": "La troca nueva cada cinco años",
+ "angulo": "Un pago de troca nueva de $787 al mes parece un gasto normal, pero repetido cada 5 años durante 30 años suma $283,320. Es una cuenta de retiro que nunca abriste.",
+ "explicacion": "El pago promedio de una troca o carro nuevo financiado ya es de $787 al mes, y se paga durante 60 meses o más. Si cambias de troca cada 5 años, ese pago no se acaba nunca. En 30 años son 6 trucas y $283,320. Los vehículos en Estados Unidos tienen en promedio 12.8 años de edad, o sea que muchos aguantan el doble del ciclo. Si la mitad de esos pagos se hubiera ido a un ahorro con interés compuesto, a los 60 habrías juntado un retiro, en vez de seis préstamos pagados.",
+ "datos": [
+  {
+   "dato": "Pago mensual promedio de un vehículo nuevo financiado (Edmunds, Q3 2026)",
+   "valor": 787,
+   "unidad": "$",
+   "fuente": "https://www.click2houston.com/news/local/2026/10/19/new-car-payments-hit-record-787-a-month-as-buyers-take-on-longer-loans-report-finds/"
+  },
+  {
+   "dato": "Monto financiado promedio de un vehículo nuevo (Edmunds, Q3 2026)",
+   "valor": 44664,
+   "unidad": "$",
+   "fuente": "https://www.click2houston.com/news/local/2026/10/19/new-car-payments-hit-record-787-a-month-as-buyers-take-on-longer-loans-report-finds/"
+  },
+  {
+   "dato": "Tasa (APR) promedio de un vehículo nuevo (Edmunds, Q3 2026)",
+   "valor": 7.0,
+   "unidad": "%",
+   "fuente": "https://www.realestatenewscurrents.com/article/946721219-new-car-financing-records-pile-up-in-q3-as-buyers-borrow-more-and-stretch-loans-longer-according-to-edmunds"
+  },
+  {
+   "dato": "Edad promedio de los vehículos ligeros en Estados Unidos (S&P Global Mobility, 2025)",
+   "valor": 12.8,
+   "unidad": "años",
+   "fuente": "https://finance.yahoo.com/news/u-vehicle-age-rises-again-120000391.html"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Pago anual de la troca nueva",
+   "expresion": "787*12",
+   "resultado": 9444
+  },
+  {
+   "descripcion": "Pagos de una troca en 5 años (60 meses)",
+   "expresion": "787*60",
+   "resultado": 47220
+  },
+  {
+   "descripcion": "Total pagado cambiando cada 5 años durante 30 años (6 trucas, de los 30 a los 60)",
+   "expresion": "787*60*6",
+   "resultado": 283320
+  },
+  {
+   "descripcion": "Total pagado si cada troca se conserva 10 años (3 trucas)",
+   "expresion": "787*60*3",
+   "resultado": 141660
+  },
+  {
+   "descripcion": "Dinero que dejas de pagar por conservar cada troca 10 años",
+   "expresion": "283320-141660",
+   "resultado": 141660
+  },
+  {
+   "descripcion": "Ahorro mensual promedio de esa diferencia repartida en 30 años",
+   "expresion": "141660/360",
+   "resultado": 393.5
+  },
+  {
+   "descripcion": "Aporte anual al ahorro (393.50 por 12)",
+   "expresion": "393.5*12",
+   "resultado": 4722
+  },
+  {
+   "descripcion": "Valor a los 60 si empiezas a los 30: $4,722 al inicio de cada año, 30 años, al 10% anual (máximo de un buen año, no garantizado)",
+   "expresion": "round(4722*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 854414.85
+  },
+  {
+   "descripcion": "Lo que tú pusiste en esos 30 años",
+   "expresion": "4722*30",
+   "resultado": 141660
+  },
+  {
+   "descripcion": "Ganancia por interés compuesto a los 60",
+   "expresion": "round(4722*((1.1**30-1)/0.1)*1.1-4722*30,2)",
+   "resultado": 712754.85
+  },
+  {
+   "descripcion": "Veces que el valor a los 60 supera lo que pagarías por las 6 trucas",
+   "expresion": "round(854414.85/283320,2)",
+   "resultado": 3.02
+  }
+ ],
+ "consejo": "Antes de cambiar de troca, haz la cuenta de cuántos años más te puede dar la que ya tienes. Esos meses sin pago no los gastes. Pon una parte en un ahorro automático para el retiro desde el primer mes, por ejemplo $393.50 al mes. Un IUL con piso cero es una forma de hacerlo. Como mucho crece 10% en un buen año y en un año malo no pierde por la bolsa. Pide a un agente con licencia que te muestre la proyección real y sus costos.",
+ "que_no_decir": [
+  "No prometas que el IUL da 10% cada año. El 10% es el máximo de un buen año, y el promedio real casi siempre queda por debajo.",
+  "No digas que $854,414.85 está garantizado. Es una proyección al 10% y funciona como techo, no como promesa.",
+  "No digas que nadie debe comprar troca nueva. Muchos oficios necesitan una troca confiable para trabajar.",
+  "No presentes el ciclo de 5 años como dato oficial del promedio. Es un escenario del video. El dato real es que el pago promedio es $787 y la edad promedio de los vehículos es 12.8 años.",
+  "No ignores que la proyección omite lo que vale la troca vieja al venderla y los gastos de reparación de una troca más vieja.",
+  "No digas que el seguro de vida es solo una inversión. Tiene costos y cargos que el agente debe explicar.",
+  "No repitas las cifras de FF-002 ($40,000 a 72 meses y $12,000 extra), de FF-014 ni de FF-036, ni el ejemplo de $300 al mes de FF-079."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "La troca nueva cada cinco años es el retiro que no estás haciendo.",
+ "gancho_pedido": "La troca nueva cada cinco años es el retiro que no estás haciendo.",
+ "ganchos_recientes": [
+  "Si compraste un seguro por veinte años, / se acaba justo cuando más se necesita. / Y hay uno sin fecha de vencimiento. / Al final te digo las seis palabras",
+  "Una noche de hospital cuesta miles, / antes de que te hagan nada. / Y hay algo que tu seguro médico / no te paga: tu sueldo.",
+  "Apartar la décima parte de tu cheque / es la regla más vieja, y la menos seguida. / Hoy los expertos piden otro número, más alto. / Al final te digo el número exacto.",
+  "Tu seguro de vida dice un número hoy, / y dirá lo mismo diez años después. / Pero ese número compra menos cada año. / Hay dos preguntas para tu agente",
+  "Una enfermedad larga te cobra el deducible, / dos, y hasta tres veces. / Porque en enero, el contador vuelve a cero. / Al final te digo las tres preguntas",
+  "Tus $5 de cada día parecen nada. / Mira en qué se convierten en 25 años. / Y la mayor parte no la pones tú. / Al final te digo cuánto crece el último año.",
+  "Los cien mil dólares de hace veinte años / hoy compran solo unos $60,000. / Y tu seguro de vida fijo / tiene ese mismo problema.",
+  "Si pierdes el trabajo por enfermedad, / pierdes también tu seguro médico. / Y conservarlo cuesta casi siete veces más. / Al final te digo las dos fechas"
+ ]
+}

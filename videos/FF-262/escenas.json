@@ -1,0 +1,703 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: plan individual promedio, unos $793 al mes con COBRA contra unos $120 que te descontaban. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 4,
+  "fondo": "rayas",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu seguro",
+   "contador": "tu seguro |médico",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 24,
+     "y": 92,
+     "tam": 36,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 72,
+     "y": 28,
+     "tam": 28,
+     "en": [
+      0,
+      "enfermedad"
+     ]
+    },
+    {
+     "id": "seg",
+     "que": "objeto",
+     "objeto": "tarjeta",
+     "x": 72,
+     "y": 62,
+     "tam": 28,
+     "etiqueta": "SEGURO",
+     "en": [
+      1,
+      "seguro"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "seg",
+     "en": [
+      1,
+      "médico"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "dos fechas",
+   "contador": "plazo |60 días",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 28,
+     "y": 34,
+     "tam": 30,
+     "etiqueta": "FECHA 1",
+     "en": [
+      3,
+      "final"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 34,
+     "tam": 30,
+     "etiqueta": "FECHA 2",
+     "en": [
+      3,
+      "fechas"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "60 DÍAS CADA UNA",
+     "x": 50,
+     "y": 72,
+     "tam": 6,
+     "color": "principal",
+     "en": [
+      4,
+      "60"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "el nombre",
+   "filas": [
+    "SEGURO",
+    "COBRA"
+   ],
+   "en": [
+    5,
+    "COBRA"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "la ley",
+   "contador": "plan |hasta 18 meses",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 93,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "cambia": {
+      "en": [
+       8,
+       "bien"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "tarjeta",
+     "x": 62,
+     "y": 34,
+     "tam": 34,
+     "etiqueta": "MISMO PLAN",
+     "en": [
+      7,
+      "plan"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "HASTA 18 MESES",
+     "x": 68,
+     "y": 74,
+     "tam": 5,
+     "color": "verde",
+     "en": [
+      7,
+      "18"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "el cambio",
+   "contador": "con COBRA |$793 al mes",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 6,
+     "tam": 84,
+     "titulo": "Tu seguro médico",
+     "en": [
+      9
+     ],
+     "renglones": [
+      {
+       "texto": "Parte del patrón",
+       "valor": "ya no",
+       "en": [
+        9,
+        "patrón"
+       ]
+      },
+      {
+       "texto": "Plan completo + 2%",
+       "valor": "102%",
+       "en": [
+        10,
+        "completo"
+       ]
+      },
+      {
+       "texto": "Hoy te descuentan",
+       "valor": "$120",
+       "en": [
+        11,
+        "120"
+       ]
+      },
+      {
+       "texto": "Con COBRA pagas",
+       "valor": "$793",
+       "en": [
+        12,
+        "793"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 3,
+      "en": [
+       12,
+       "793"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 20,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "cambia": {
+      "en": [
+       12,
+       "793"
+      ],
+      "cara": "sorprendido"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "18 meses",
+   "contador": "en 18 meses |$14,000",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "cifra",
+     "contar": true,
+     "valor": 14267,
+     "prefijo": "$",
+     "x": 50,
+     "y": 40,
+     "tam": 13,
+     "color": "principal",
+     "etiqueta": "en 18 meses",
+     "en": [
+      13,
+      "En"
+     ],
+     "hasta": [
+      13,
+      "14,000"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 95,
+     "tam": 28,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "SIN SUELDO",
+     "en": [
+      14,
+      "Y"
+     ]
+    },
+    {
+     "id": "w",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 80,
+     "tam": 22,
+     "en": [
+      14,
+      "cobrar"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "w",
+     "en": [
+      14,
+      "cheque"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "letra chica",
+   "contador": "COBRA |20 o más",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 28,
+     "cara": "sorprendido",
+     "gorro": "sombrero",
+     "ropa": 4,
+     "piel": 2
+    },
+    {
+     "id": "emp",
+     "que": "objeto",
+     "objeto": "tienda",
+     "x": 24,
+     "y": 32,
+     "tam": 28,
+     "etiqueta": "20 O MÁS",
+     "en": [
+      16,
+      "empresas"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 24,
+     "y": 58,
+     "en": [
+      17,
+      "empleados"
+     ]
+    },
+    {
+     "id": "chica",
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 76,
+     "y": 32,
+     "tam": 28,
+     "etiqueta": "EMPRESA CHICA",
+     "en": [
+      18,
+      "oficios"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "chica",
+     "en": [
+      18,
+      "chicas"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    19
+   ],
+   "capitulo": "qué hacer",
+   "contador": [
+    {
+     "en": [
+      19
+     ],
+     "texto": "dos fechas |60 días"
+    },
+    {
+     "en": [
+      20
+     ],
+     "texto": "fecha |1 de 2"
+    },
+    {
+     "en": [
+      21
+     ],
+     "texto": "fecha |2 de 2"
+    }
+   ],
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 10,
+     "en": [
+      19
+     ],
+     "items": [
+      {
+       "texto": "60 días para decidir COBRA",
+       "en": [
+        20,
+        "decidir"
+       ]
+      },
+      {
+       "texto": "60 días para buscar otro plan",
+       "en": [
+        21,
+        "buscar"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 24,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 1,
+     "piel": 3,
+     "cambia": {
+      "en": [
+       21,
+       "plan"
+      ],
+      "cara": "feliz"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    22
+   ],
+   "capitulo": "compara",
+   "contador": "primer pago |45 días",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 20,
+     "y": 93,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "casco",
+     "ropa": 3,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "globo",
+     "texto": "¿COBRA o el mercado?",
+     "piensa": true,
+     "cola": -1,
+     "x": 32,
+     "y": 16,
+     "en": [
+      22,
+      "Compara"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 80,
+     "y": 44,
+     "tam": 22,
+     "etiqueta": "PRIMER PAGO",
+     "en": [
+      23,
+      "paga"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 80,
+     "y": 76,
+     "tam": 20,
+     "etiqueta": "45 DÍAS",
+     "en": [
+      24,
+      "45"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    25
+   ],
+   "capitulo": "el hueco",
+   "contador": "COBRA |solo el médico",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 76,
+     "y": 92,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 5,
+     "piel": 1,
+     "etiqueta": "SIN SUELDO"
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 26,
+     "y": 30,
+     "tam": 28,
+     "etiqueta": "COBRA",
+     "en": [
+      25,
+      "médico"
+     ]
+    },
+    {
+     "id": "rent",
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 26,
+     "y": 68,
+     "tam": 26,
+     "etiqueta": "TU RENTA",
+     "en": [
+      26,
+      "renta"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "rent",
+     "en": [
+      26,
+      "trabajas"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    27
+   ],
+   "capitulo": "en vida",
+   "contador": "beneficio |en vida",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "EN VIDA",
+    "etiqueta": "si te enfermas",
+    "en": [
+     27,
+     "IUL"
+    ]
+   },
+   "cae": {
+    "objeto": "casa",
+    "letrero": "TU RENTA",
+    "en": [
+     30,
+     "renta"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    31
+   ],
+   "capitulo": "piso cero",
+   "contador": "tu seguro |nunca baja",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 1,
+     "final": 5,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "hasta 10% al año",
+     "x": 50,
+     "y": 88,
+     "en": [
+      31,
+      "Es"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO: NO BAJA",
+     "x": 50,
+     "y": 14,
+     "tam": 5,
+     "color": "verde",
+     "en": [
+      33,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    34
+   ],
+   "capitulo": "último paso",
+   "contador": "tu caso |a detalle",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí está tu link",
+     "x": 28,
+     "y": 50
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK AQUÍ",
+     "x": 72,
+     "y": 26,
+     "tam": 6,
+     "color": "principal",
+     "en": [
+      35,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      35,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 70,
+     "tam": 30,
+     "en": [
+      37,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    38
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    38,
+    "Sígueme"
+   ],
+   "compartir": [
+    39,
+    "compártelo"
+   ]
+  }
+ ]
+}

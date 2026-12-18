@@ -1,0 +1,133 @@
+{
+ "titulo": "La cuenta completa de COBRA",
+ "angulo": "Crees que pagabas $6,850 al año por el seguro médico de tu familia, pero ese plan cuesta $26,993; tu patrón pagaba tres cuartas partes y COBRA te las cobra todas, más 2%. Casi nadie sabe que tienes 60 días para decidir y que COBRA cubre desde el día que perdiste el seguro.",
+ "explicacion": "Tú ves en tu cheque solo tu parte del seguro médico. El resto lo paga el patrón, y no lo ves. En 2025 el plan familiar promedio cuesta $26,993 al año y los trabajadores aportan en promedio $6,850. Con COBRA pagas el 100% de la prima más hasta 2% de cargo administrativo. En 18 meses de COBRA, una familia promedio paga unos $41,299, contra unos $10,275 de su parte normal. Lo que casi nadie sabe: tienes 60 días para decidir y otros 45 para el primer pago, y si eliges COBRA cubre desde el día que perdiste el seguro. Así que no tienes que pagar de inmediato, pero tampoco puedes dejarlo pasar.",
+ "datos": [
+  {
+   "dato": "Prima anual promedio de seguro médico familiar del trabajo, 2025 (patrón + trabajador)",
+   "valor": 26993,
+   "unidad": "$",
+   "fuente": "https://www.kff.org/health-costs/2025-employer-health-benefits-survey/"
+  },
+  {
+   "dato": "Aporte anual promedio del trabajador por cobertura familiar, 2025",
+   "valor": 6850,
+   "unidad": "$",
+   "fuente": "https://www.kff.org/health-costs/what-your-employer-based-health-coverage-really-costs/"
+  },
+  {
+   "dato": "Máximo que puede cobrar el plan por COBRA (100% de la prima + 2% de cargo)",
+   "valor": 102,
+   "unidad": "%",
+   "fuente": "https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/cobra-continuation-health-coverage-workers"
+  },
+  {
+   "dato": "Plazo para elegir COBRA, contado desde que termina el seguro o llega el aviso",
+   "valor": 2,
+   "unidad": "meses (60 días)",
+   "fuente": "https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/cobra-continuation-health-coverage-workers"
+  },
+  {
+   "dato": "Plazo para hacer el primer pago después de elegir COBRA (la cobertura es retroactiva al día en que terminó tu seguro)",
+   "valor": 45,
+   "unidad": "días",
+   "fuente": "https://www.dol.gov/agencies/ebsa/about-ebsa/our-activities/resource-center/faqs/cobra-continuation-health-coverage-workers"
+  },
+  {
+   "dato": "Duración normal de COBRA tras perder el trabajo",
+   "valor": 18,
+   "unidad": "meses",
+   "fuente": "https://www.healthcare.gov/unemployed/cobra-coverage/"
+  },
+  {
+   "dato": "Plazo para inscribirte en el Mercado de Seguros (Marketplace) tras perder el seguro del trabajo, como alternativa a COBRA",
+   "valor": 60,
+   "unidad": "días",
+   "fuente": "https://www.healthcare.gov/have-job-based-coverage/if-you-lose-job-based-coverage/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Porcentaje de la prima familiar que paga el trabajador",
+   "expresion": "round(6850/26993*100, 2)",
+   "resultado": 25.38
+  },
+  {
+   "descripcion": "Dólares al año que pone el patrón por la prima familiar",
+   "expresion": "26993-6850",
+   "resultado": 20143
+  },
+  {
+   "descripcion": "Porcentaje que paga el patrón",
+   "expresion": "round((26993-6850)/26993*100, 2)",
+   "resultado": 74.62
+  },
+  {
+   "descripcion": "COBRA familiar por un año (102% de la prima)",
+   "expresion": "round(26993*1.02, 2)",
+   "resultado": 27532.86
+  },
+  {
+   "descripcion": "Dólares extra al año de COBRA frente a tu aporte normal",
+   "expresion": "round(26993*1.02-6850, 2)",
+   "resultado": 20682.86
+  },
+  {
+   "descripcion": "COBRA familiar por 18 meses",
+   "expresion": "round(26993*1.02*1.5, 2)",
+   "resultado": 41299.29
+  },
+  {
+   "descripcion": "Tu aporte normal por 18 meses",
+   "expresion": "round(6850*1.5, 2)",
+   "resultado": 10275
+  },
+  {
+   "descripcion": "Diferencia en 18 meses entre COBRA y tu aporte normal",
+   "expresion": "round(26993*1.02*1.5-6850*1.5, 2)",
+   "resultado": 31024.29
+  },
+  {
+   "descripcion": "Días máximos entre perder el seguro y tener que pagar el primer recibo (60 para elegir + 45 para pagar)",
+   "expresion": "60+45",
+   "resultado": 105
+  }
+ ],
+ "consejo": "Si pierdes el trabajo o no puedes trabajar por enfermedad, no firmes COBRA el primer día ni lo ignores. Apunta la fecha en que termina tu seguro. Tienes 60 días para decidir y 45 más para el primer pago. En ese tiempo compara el recibo de COBRA con los planes del Mercado de Seguros en healthcare.gov, donde tienes 60 días para inscribirte. Ahí también puedes ver si calificas para ayuda o para Medicaid. Si ya estás enfermo y el tratamiento sigue, COBRA te deja seguir con tus mismos doctores. Aun así, haz la cuenta de lo que pagarías en 18 meses antes de decidir. Y piensa en tu plan para el hueco de sueldo: si te enfermas, el seguro médico paga al hospital, pero nadie paga la renta ni el recibo del seguro. Ahí entran los beneficios en vida de un seguro de vida indexado (IUL), que te pagan a ti si te diagnostican una enfermedad crónica, crítica o terminal. Varían según la póliza.",
+ "que_no_decir": [
+  "No digas que COBRA es una estafa o siempre una mala idea: puede convenir si ya estás en tratamiento o quieres conservar tus doctores.",
+  "No prometas que el Mercado de Seguros siempre sale más barato: depende del ingreso, el estado y el plan.",
+  "No digas que el 'seguro de vida paga tu COBRA' ni que cualquier póliza incluye beneficios en vida: depende de la póliza y de cómo defina la enfermedad.",
+  "No uses la cifra mensual de $2,294 ni la de 6.6 veces, porque ya salieron en FF-209 y FF-262.",
+  "No digas que no pagas nada durante 105 días: si eliges COBRA, debes los recibos desde el primer día sin seguro.",
+  "No presentes $26,993 ni $6,850 como lo que pagará tu familia: son promedios nacionales de 2025 y tu plan puede variar.",
+  "No hables de proyecciones de ahorro ni de cuánto crece un IUL en este video."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "Seguir con el seguro médico del trabajo después de salir (COBRA) cuesta varias veces más.",
+ "gancho_pedido": "Seguir con el seguro médico del trabajo después de salir (COBRA) cuesta varias veces más.",
+ "ganchos_recientes": [
+  "Apartar la décima parte de tu cheque / es la regla más vieja, y la menos seguida. / Hoy los expertos piden otro número, más alto. / Al final te digo el número exacto.",
+  "Tu seguro de vida dice un número hoy, / y dirá lo mismo diez años después. / Pero ese número compra menos cada año. / Hay dos preguntas para tu agente",
+  "Una enfermedad larga te cobra el deducible, / dos, y hasta tres veces. / Porque en enero, el contador vuelve a cero. / Al final te digo las tres preguntas",
+  "Tus $5 de cada día parecen nada. / Mira en qué se convierten en 25 años. / Y la mayor parte no la pones tú. / Al final te digo cuánto crece el último año.",
+  "Los cien mil dólares de hace veinte años / hoy compran solo unos $60,000. / Y tu seguro de vida fijo / tiene ese mismo problema.",
+  "Si pierdes el trabajo por enfermedad, / pierdes también tu seguro médico. / Y conservarlo cuesta casi siete veces más. / Al final te digo las dos fechas",
+  "Si cambias de troca cada 5 años, / estás pagando un retiro que nunca abriste. / Hice la cuenta de treinta años. / Al final te digo cuánto sería",
+  "Si faltas mañana, tu familia tiene horas, / no días, para contestar tres preguntas. / La tercera casi nadie la ve venir. / Al final te digo cuál es,"
+ ]
+}

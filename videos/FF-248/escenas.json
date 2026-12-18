@@ -1,0 +1,623 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: terreno de $30,000 que sube 5% al año por 25 años (supuesto) y ahorro de $300 al mes de los 30 a los 60 con crecimiento de hasta 10% anual. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 2,
+  "fondo": "cuadricula",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu terreno",
+   "contador": "terreno |allá",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "TU TERRENO ALLÁ",
+     "x": 50,
+     "y": 14,
+     "tam": 6,
+     "color": "principal",
+     "en": [
+      0,
+      "terreno"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 93,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "sombrero",
+     "cambia": {
+      "en": [
+       1,
+       "come"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 76,
+     "y": 55,
+     "tam": 24,
+     "etiqueta": "EL TIEMPO",
+     "en": [
+      3,
+      "tiempo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    4
+   ],
+   "capitulo": "la trampa",
+   "contador": "se llama |valor en papel",
+   "filas": [
+    "VALOR",
+    "PAPEL"
+   ],
+   "en": [
+    4,
+    "valor"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    5
+   ],
+   "capitulo": "tu retiro",
+   "contador": "terreno |allá",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 93,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "sombrero"
+    },
+    {
+     "que": "globo",
+     "texto": "Este terreno es mi retiro",
+     "piensa": true,
+     "cola": 1,
+     "x": 28,
+     "y": 22,
+     "en": [
+      6,
+      "retiro"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "TERRENO ALLÁ",
+     "x": 72,
+     "y": 50,
+     "color": "tinta",
+     "en": [
+      5,
+      "terreno"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "en papel",
+   "contador": "vale |en papel",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "grafica",
+     "x": 50,
+     "y": 85,
+     "inicio": 30000,
+     "final": 101000,
+     "barras": 10,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "vale en papel",
+     "en": [
+      7,
+      "Digamos"
+     ],
+     "hasta": [
+      8,
+      "100,000"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "SOLO EN PAPEL",
+     "x": 50,
+     "y": 12,
+     "color": "principal",
+     "en": [
+      8,
+      "valer"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "no te paga",
+   "contador": "paga |$0 al mes",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 20,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "gorra"
+    },
+    {
+     "id": "bk",
+     "que": "objeto",
+     "objeto": "banco",
+     "x": 80,
+     "y": 42,
+     "tam": 16,
+     "en": [
+      10,
+      "Pero"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "$0 AL MES",
+     "x": 80,
+     "y": 60,
+     "color": "principal",
+     "en": [
+      10,
+      "0"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "bk",
+     "en": [
+      11,
+      "depósito"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "TODO O NADA",
+     "x": 80,
+     "y": 75,
+     "color": "tinta",
+     "en": [
+      12,
+      "completo"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Vendo un pedacito?",
+     "piensa": false,
+     "cola": 1,
+     "x": 26,
+     "y": 20,
+     "en": [
+      13,
+      "pedacito"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    14
+   ],
+   "capitulo": "cuánto tarda",
+   "contador": "días |60 a 180",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 50,
+     "y": 17,
+     "tam": 20,
+     "en": [
+      14,
+      "terreno"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "60 a 180",
+     "etiqueta": "días en venderse",
+     "x": 50,
+     "y": 42,
+     "tam": 11,
+     "color": "principal",
+     "en": [
+      15,
+      "180"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 86,
+     "tam": 24,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "etiqueta": "EL COMPRADOR",
+     "en": [
+      17,
+      "comprador"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    18
+   ],
+   "capitulo": "qué hacer",
+   "contador": [
+    {
+     "en": [
+      18
+     ],
+     "texto": "paso |1 de 2"
+    },
+    {
+     "en": [
+      20
+     ],
+     "texto": "paso |2 de 2"
+    }
+   ],
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 74,
+     "y": 93,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "casco"
+    },
+    {
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 26,
+     "y": 24,
+     "tam": 24,
+     "etiqueta": "EXTRA",
+     "en": [
+      18,
+      "extra"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "alcancia",
+     "x": 26,
+     "y": 62,
+     "tam": 24,
+     "etiqueta": "AHORRO AQUÍ",
+     "en": [
+      20,
+      "ahorro"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    22
+   ],
+   "capitulo": "el IUL",
+   "contador": "seguro |IUL",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "x": 50,
+     "y": 14,
+     "tam": 8,
+     "color": "principal",
+     "en": [
+      22,
+      "Una"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "SEGURO DE VIDA INDEXADO",
+     "x": 50,
+     "y": 32,
+     "tam": 4,
+     "color": "tinta",
+     "en": [
+      23,
+      "seguro"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "gorra"
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    24
+   ],
+   "capitulo": "piso cero",
+   "contador": "crece |hasta 10%",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "grafica",
+     "x": 50,
+     "y": 88,
+     "inicio": 3600,
+     "final": 651000,
+     "barras": 10,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "hasta 10% al año",
+     "en": [
+      24,
+      "dinero"
+     ],
+     "hasta": [
+      24,
+      "año"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO: NO BAJA",
+     "x": 50,
+     "y": 12,
+     "color": "verde",
+     "en": [
+      26,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "la cuenta",
+   "contador": "ahorras |cada mes",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 93,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "objeto",
+     "objeto": "moneda",
+     "x": 80,
+     "y": 42,
+     "tam": 24,
+     "etiqueta": "CADA MES",
+     "en": [
+      28,
+      "cada"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 20,
+     "y": 42,
+     "tam": 24,
+     "etiqueta": "TRES DÉCADAS",
+     "en": [
+      29,
+      "décadas"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    30
+   ],
+   "capitulo": "el premio",
+   "contador": "retiro |$651,000",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "+$651,000",
+    "etiqueta": "para tu retiro",
+    "en": [
+     30,
+     "651,000"
+    ]
+   },
+   "cae": {
+    "objeto": "alcancia",
+    "letrero": "RETIRO",
+    "en": [
+     30,
+     "retiro"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    31
+   ],
+   "capitulo": "tú pones",
+   "contador": "pones |$108,000",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "torre",
+     "x": 28,
+     "y": 93,
+     "tam": 45,
+     "valor": 108000,
+     "max": 651396,
+     "prefijo": "$",
+     "color": "gris",
+     "etiqueta": "TÚ PONES",
+     "en": [
+      31,
+      "Tú"
+     ],
+     "hasta": [
+      31,
+      "108,000"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 72,
+     "y": 93,
+     "tam": 45,
+     "valor": 651396,
+     "max": 651396,
+     "prefijo": "$",
+     "etiqueta": "PODRÍAS TENER",
+     "en": [
+      31,
+      "Tú"
+     ],
+     "hasta": [
+      32,
+      "resto"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "DEPENDE DE CUÁNDO EMPIECES",
+     "x": 50,
+     "y": 16,
+     "color": "principal",
+     "en": [
+      33,
+      "Depende"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    34
+   ],
+   "capitulo": "aplica",
+   "contador": "siguiente |paso",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aplica aquí",
+     "x": 22,
+     "y": 50
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "x": 50,
+     "y": 50,
+     "tam": 6,
+     "color": "principal",
+     "en": [
+      35,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      35,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 80,
+     "y": 50,
+     "tam": 28,
+     "en": [
+      37,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    38
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "destello",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    38,
+    "Sígueme"
+   ],
+   "compartir": [
+    39,
+    "compártelo"
+   ]
+  }
+ ]
+}

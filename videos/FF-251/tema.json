@@ -1,0 +1,83 @@
+{
+ "titulo": "El patrimonio que tiene encargado",
+ "angulo": "Tu ganado, tu terreno y tu casa allá parecen tuyos, pero trabajan solo si otra persona los cuida cada día; un ahorro en un IUL crece sin que nadie lo vigile.",
+ "explicacion": "Tú vives aquí y tu patrimonio está allá. Alguien tiene que dar de comer al ganado, vigilar el terreno y abrir la casa. Si esa persona se cansa, se enferma o falla, el valor se pierde y tú no te enteras a tiempo. Tu ahorro para el retiro no debería depender de la salud ni de las ganas de otra persona. Un IUL crece solo, con interés anual y piso cero, sin que nadie lo cuide por ti.",
+ "datos": [
+  {
+   "dato": "Casos de abigeato (robo de ganado) registrados en Colombia en 2023, según Fedegán. Es un dato de Colombia y solo ilustra que el ganado se roba; no es una cifra de EE. UU. ni de México. Verificar si se usa en el video.",
+   "valor": 1574,
+   "unidad": "casos",
+   "fuente": "https://www.agronegocios.co/finca/en-los-ultimos-15-anos-se-han-registrado-casi-40-000-casos-de-abigeato-de-ganado-4513143"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Aporte anual: $250 al mes durante 12 meses",
+   "expresion": "250*12",
+   "resultado": 3000
+  },
+  {
+   "descripcion": "Total aportado de los 35 a los 60 años (25 años)",
+   "expresion": "3000*25",
+   "resultado": 75000
+  },
+  {
+   "descripcion": "Valor a los 60 años con 10% anual, aporte al inicio de cada año (escenario máximo, no garantizado)",
+   "expresion": "round(3000*1.1*((1.1**25-1)/0.1),2)",
+   "resultado": 324545.3
+  },
+  {
+   "descripcion": "Ganancia por interés sobre lo aportado",
+   "expresion": "round(3000*1.1*((1.1**25-1)/0.1)-75000,2)",
+   "resultado": 249545.3
+  },
+  {
+   "descripcion": "Valor después de 10 años (para mostrar que crece sin que nadie lo cuide)",
+   "expresion": "round(3000*1.1*((1.1**10-1)/0.1),2)",
+   "resultado": 52594.4
+  }
+ ],
+ "consejo": "Haz una lista de todo lo que tienes allá y apunta quién lo cuida y qué pasa si esa persona deja de hacerlo. Lo que depende de otra persona, no lo cuentes como tu retiro. Empieza un ahorro propio que crezca solo, como un IUL, aunque sea con $250 al mes. Pide a un agente con licencia que te muestre las cifras reales de tu póliza.",
+ "que_no_decir": [
+  "No digas que el ganado, el terreno o la casa son mala inversión; solo que dependen de otra persona.",
+  "No acuses a los familiares que cuidan tus cosas de robar o abandonar.",
+  "No prometas que el IUL da 10% todos los años; es el máximo de un buen año y un mal año vale 0%.",
+  "No presentes $324,545 como garantizado; es una proyección con el máximo.",
+  "No uses la cifra de abigeato de Colombia como si fuera de México o de EE. UU.",
+  "No repitas que la casa de allá no paga cada mes ni que el terreno es todo o nada; esos ángulos ya se hicieron.",
+  "No digas que el IUL no tiene ningún costo, reglas ni límites."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "comenta",
+ "idea": "Ganado, terreno, casa allá: todo depende de que alguien lo cuide por ti.",
+ "gancho_pedido": "Ganado, terreno, casa allá: todo depende de que alguien lo cuide por ti.",
+ "ganchos_recientes": [
+  "Aseguras tu teléfono contra caídas. / ¿Y a quien lo paga? / Al final te digo cuántos teléfonos / caben en lo que cobraría tu familia.",
+  "Medicare te paga la cama de hospital, / pero la rampa y el baño, ni un dólar. / Al final te digo la pregunta exacta / que le haces al doctor para que Medicare pague.",
+  "Mandas cada mes a tu familia, / y a los 60, aquí no tienes nada. / Al final te digo la parte exacta / de cada envío que debes apartar primero.",
+  "El seguro de la troca es obligatorio. / El de tu vida no, y vale más. / Al final te digo cuántas trocas / vale lo que ganas hasta tu retiro.",
+  "Una silla de ruedas eléctrica / puede costar como una troca usada. / Y mientras la pagas, tu sueldo se para. / Al final te digo las tres preguntas",
+  "Tu terreno allá sube de valor cada año. / Pero un terreno no se come. / Al final te hago la cuenta exacta: / cuánto pones tú y cuánto pone el tiempo.",
+  "Pagas tu seguro de vida 10 años, / si lo sueltas, no te devuelven ni un dólar. / Al final te digo la pregunta del año 10. / Se llama el seguro rentado.",
+  "Un derrame se recupera en meses. / Tu seguro paga la terapia en semanas. / Al final te digo la línea exacta / que buscas hoy en el papel de tu seguro."
+ ]
+}

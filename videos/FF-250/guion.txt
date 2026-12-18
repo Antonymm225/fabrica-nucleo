@@ -1,0 +1,50 @@
+# FF-250 · Finanzas Familiares · EST-01 · El cupo de visitas de la terapia
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Visitas de terapia física que paga un plan típico al año (ejemplo de un plan de UnitedHealthcare en Kansas City, reportado por KFF Health News) = 30 visitas al año · https://www.kcur.org/health/2025-04-01/unitedhealthcare-cut-off-kansas-city-woman-physical-therapy-before-walk-prior-authorization-pt
+# Fuente: Tope mínimo que KFF Health News encontró en seguros: tan bajo como 20 sesiones al año, incluso para derrames y lesiones de columna = 20 visitas al año · https://www.kcur.org/health/2025-04-01/unitedhealthcare-cut-off-kansas-city-woman-physical-therapy-before-walk-prior-authorization-pt
+# Fuente: Sobrevivientes de derrame limitados en la cantidad o tipo de trabajo que pueden hacer (NHANES 2011-2018) = 66.8 % · https://www.ahajournals.org/doi/10.1161/JAHA.123.030869
+# Fuente: Sobrevivientes de derrame que habían regresado al trabajo a los 90 días (estudio en Corpus Christi, Texas) = 40 % · https://pubmed.ncbi.nlm.nih.gov/27132488/
+# Fuente: Los mexicoamericanos tuvieron menos probabilidad de volver al trabajo que los blancos no hispanos (odds ratio) = 0.45 razón de probabilidades · https://pubmed.ncbi.nlm.nih.gov/27132488/
+# Fuente: Sobrevivientes de derrame que viven en Estados Unidos = 6000000 personas · https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6433337/
+# Fuente: Aumento de la prevalencia de derrame entre hispanos de 2011-2013 a 2020-2022 = 16.1 % · https://www.cdc.gov/mmwr/volumes/73/wr/mm7320a1.htm
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Un *derrame* se recupera en meses.
+Tu seguro paga la *terapia* en semanas.
+Al final te digo la *línea exacta*
+que buscas hoy en el papel de tu *seguro*.
+Se llama el *cupo de visitas*.
+Muchos planes pagan solo [30|treinta] visitas al año,
+y algunos, tan pocas como [20|veinte].
+Digamos que haces terapia [3|tres] veces por semana.
+[30|treinta] visitas se acaban en [10|diez] semanas.
+[20|veinte] visitas, en menos de [7|siete].
+Pero un derrame pide como [6|seis] *meses* de terapia.
+Eso son [78|setenta y ocho] visitas.
+Con [30|treinta], te faltan [48|cuarenta y ocho].
+Y lo peor: el cupo *no depende*
+de cuánto te falta por *recuperar*.
+El seguro cree que ya hiciste *suficiente*.
+Tu cuerpo todavía *no*.
+Y [2|dos] de cada [3|tres] sobrevivientes de derrame
+quedan limitados para *trabajar*.
+Ahora sí: pide el *resumen de beneficios*.
+Busca la línea de *terapia* física y del habla.
+Anota cuántas *visitas* te da al año.
+Y si te cortan, *apela por escrito*.
+Para esos meses sin cheque existe el [IUL|a yu el],
+un *seguro de vida indexado*.
+Si te da una enfermedad crónica, crítica o *terminal*,
+te puede pagar *en vida*, a ti.
+Ese dinero lo decides *tú*,
+y no depende de un cupo de visitas.
+Es tuyo, crece *hasta un* [10%|diez por ciento] al año,
+y si el mercado cae, *no pierde*.
+Tiene *piso cero*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien nunca leyó su *seguro médico*.

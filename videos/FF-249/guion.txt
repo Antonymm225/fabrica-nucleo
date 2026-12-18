@@ -1,0 +1,49 @@
+# FF-249 · Finanzas Familiares · EST-01 · Lo pagado que se pierde
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Costo típico de un seguro temporal de $500,000 a 20 años para un hombre sano de 35 años (dato de referencia, las fuentes dan rangos de $22 a $47 al mes) = 30 $ al mes · https://wealthvieu.com/insurance/life-insurance/average-life-insurance-rates/
+# Fuente: Días de gracia mínimos en la mayoría de los estados antes de que un seguro temporal se cancele por falta de pago = 30 días · https://www.moneygeek.com/insurance/life/life-insurance-grace-period/
+# Fuente: El seguro temporal no tiene valor en efectivo: al cancelarse no recibes dinero (Prudential) = 0 $ · https://www.prudential.com/financial-education/does-term-life-insurance-have-cash-value
+# Fuente: Tasa de lapso total de seguros temporales, todos los años de póliza combinados (estudio LIMRA y Society of Actuaries) = 10.2 % · https://www.soa.org/globalassets/assets/files/research/exp-study/us-indiv-life-persistency-report-final.pdf
+# Fuente: En un IUL, el valor de rescate al inicio queda por debajo del valor de la cuenta por los cargos de rescate, que bajan con los años; los retiros y préstamos reducen el valor y la protección = 0 $ (sin cifra fija; depende de la póliza) · https://www.capitalforlife.com/glossary/cash-surrender-value
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Pagas tu *seguro de vida* [10|diez] años,
+si lo sueltas, no te devuelven *ni un dólar*.
+Al final te digo la *pregunta* del año [10|diez].
+Se llama el *seguro rentado*.
+Un seguro temporal es *rentar* protección.
+Pagas cada mes, y mientras pagas, *te cubre*.
+Digamos que pagas [$30|treinta dólares] al mes
+por una cobertura de [$500,000|quinientos mil dólares].
+Pasan [10|diez] años y llevas [$3,600|tres mil seiscientos dólares].
+Si sueltas la *póliza* ese día,
+recuperas [$0|cero dólares].
+Y tu familia pierde los [$500,000|quinientos mil dólares].
+Pero aquí viene lo que *nadie* te dice:
+Sin *valor en efectivo*, no hay nada que cobrar.
+Si te atrasas, tienes unos [30|treinta] días
+y la póliza se *cancela*.
+El temporal no es malo: protege *mientras pagas*.
+Existe el [IUL|a yu el], un *seguro de vida indexado*.
+Una parte de lo que pagas se *acumula*
+como dinero *tuyo* dentro de la póliza.
+Ese dinero puede ayudar a *mantenerla viva*,
+aunque algún mes se te complique.
+Al inicio se acumula poco, por los *cargos*.
+Puede crecer *hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde* por esa caída.
+Tiene *piso cero*.
+Y si tú faltas, tu familia *queda protegida*.
+Ahora sí, la *pregunta* del año [10|diez]:
+Si dejo de pagar, ¿cuánto me devuelven
+y qué *cobertura* me queda?
+Con el temporal: cero dinero, cero *cobertura*.
+Con un [IUL|a yu el], pide todo *por escrito*.
+Y no saques préstamos que la dejen *sin fondos*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien paga un *seguro temporal*.

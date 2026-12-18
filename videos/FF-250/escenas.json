@@ -1,0 +1,671 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: 3 sesiones por semana durante 6 meses con un plan de 30 visitas. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 4,
+  "fondo": "cruces",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu seguro",
+   "contador": "derrame |meses",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 25,
+     "y": 38,
+     "tam": 30,
+     "etiqueta": "DERRAME",
+     "en": [
+      0,
+      "derrame"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 75,
+     "y": 38,
+     "tam": 30,
+     "etiqueta": "SEMANAS",
+     "en": [
+      1,
+      "semanas"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       1,
+       "semanas"
+      ],
+      "cara": "sorprendido"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "la pista",
+   "contador": "falta |una línea",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "titulo": "Tu seguro médico",
+     "en": [
+      2
+     ],
+     "renglones": [
+      {
+       "texto": "Terapia",
+       "valor": "???",
+       "en": [
+        2,
+        "línea"
+       ]
+      },
+      {
+       "texto": "Visitas al año",
+       "valor": "???",
+       "en": [
+        3,
+        "papel"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       3,
+       "seguro"
+      ],
+      "texto": "¡AQUÍ!"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    4
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "CUPO",
+    "VISITAS"
+   ],
+   "en": [
+    4,
+    "cupo"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    5
+   ],
+   "capitulo": "tu plan",
+   "contador": "visitas |al año",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "c1",
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 27,
+     "y": 48,
+     "tam": 34,
+     "etiqueta": "30 VISITAS"
+    },
+    {
+     "id": "c2",
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 73,
+     "y": 48,
+     "tam": 34,
+     "etiqueta": "20 VISITAS",
+     "en": [
+      6,
+      "20"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "terapia |3 por semana",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 94,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       10,
+       "meses"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "3 veces por semana",
+     "cola": -1,
+     "x": 24,
+     "y": 14,
+     "en": [
+      7,
+      "terapia"
+     ]
+    },
+    {
+     "id": "cal",
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 78,
+     "y": 48,
+     "tam": 26,
+     "etiqueta": "10 SEMANAS",
+     "en": [
+      8,
+      "visitas"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "SE ACABÓ",
+     "color": "rojo",
+     "x": 78,
+     "y": 48,
+     "en": [
+      8,
+      "acaban"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "NECESITAS 6 MESES",
+     "color": "principal",
+     "x": 68,
+     "y": 84,
+     "tam": 4,
+     "en": [
+      10,
+      "meses"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    11
+   ],
+   "capitulo": "la cuenta",
+   "contador": "faltan |48 visitas",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "cifra",
+     "texto": "78",
+     "etiqueta": "VISITAS",
+     "color": "gris",
+     "x": 50,
+     "y": 38,
+     "tam": 13,
+     "en": [
+      11,
+      "78"
+     ],
+     "sale": [
+      12,
+      "Con"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "-48",
+     "etiqueta": "TE FALTAN",
+     "color": "principal",
+     "x": 50,
+     "y": 38,
+     "tam": 13,
+     "en": [
+      12,
+      "faltan"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "el seguro",
+   "contador": "cupo |no depende",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 94,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "nada",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "EL SEGURO",
+     "en": [
+      13
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 76,
+     "y": 94,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      14,
+      "cuánto"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "Ya hiciste suficiente",
+     "cola": -1,
+     "x": 24,
+     "y": 12,
+     "en": [
+      15,
+      "suficiente"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "Mi cuerpo todavía no",
+     "cola": 1,
+     "x": 76,
+     "y": 34,
+     "en": [
+      16,
+      "todavía"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    17
+   ],
+   "capitulo": "el golpe",
+   "contador": "sobrevivientes |2 de 3",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "2 de 3",
+    "etiqueta": "limitados",
+    "en": [
+     17,
+     "3"
+    ]
+   },
+   "cae": {
+    "objeto": "cartera",
+    "letrero": "VACÍA",
+    "en": [
+     18,
+     "trabajar"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    19
+   ],
+   "capitulo": "qué hacer",
+   "contador": [
+    {
+     "en": [
+      19
+     ],
+     "texto": "paso |1 de 4"
+    },
+    {
+     "en": [
+      20
+     ],
+     "texto": "paso |2 de 4"
+    },
+    {
+     "en": [
+      21
+     ],
+     "texto": "paso |3 de 4"
+    },
+    {
+     "en": [
+      22
+     ],
+     "texto": "paso |4 de 4"
+    }
+   ],
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      19
+     ],
+     "items": [
+      {
+       "texto": "Pide el resumen de beneficios",
+       "en": [
+        19,
+        "resumen"
+       ]
+      },
+      {
+       "texto": "Busca terapia física y del habla",
+       "en": [
+        20,
+        "terapia"
+       ]
+      },
+      {
+       "texto": "Anota las visitas al año",
+       "en": [
+        21,
+        "visitas"
+       ]
+      },
+      {
+       "texto": "Si te cortan, apela por escrito",
+       "en": [
+        22,
+        "apela"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    23
+   ],
+   "capitulo": "en vida",
+   "contador": "en vida |te paga a ti",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "p",
+     "que": "persona",
+     "x": 28,
+     "y": 94,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       26,
+       "ti"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 28,
+     "y": 34,
+     "tam": 28,
+     "en": [
+      25,
+      "enfermedad"
+     ]
+    },
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 75,
+     "y": 55,
+     "tam": 30,
+     "etiqueta": "IUL",
+     "en": [
+      23,
+      "IUL"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "c",
+     "a": "p",
+     "en": [
+      26,
+      "pagar"
+     ],
+     "hasta": [
+      26,
+      "ti"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "tu dinero",
+   "contador": "decides |tú",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 94,
+     "tam": 32,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 26,
+     "y": 40,
+     "tam": 22,
+     "en": [
+      27,
+      "dinero"
+     ]
+    },
+    {
+     "id": "cal2",
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 74,
+     "y": 52,
+     "tam": 30,
+     "etiqueta": "CUPO",
+     "en": [
+      28,
+      "cupo"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "cal2",
+     "en": [
+      28,
+      "visitas"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    29
+   ],
+   "capitulo": "piso cero",
+   "contador": "crece |hasta 10%",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "grafica",
+     "x": 50,
+     "y": 85,
+     "inicio": 100,
+     "final": 110,
+     "barras": 3,
+     "desdeTexto": "HOY",
+     "hastaTexto": "EN UN AÑO",
+     "etiqueta": "hasta 10% al año",
+     "en": [
+      29
+     ],
+     "hasta": [
+      30,
+      "mercado"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "color": "verde",
+     "x": 50,
+     "y": 14,
+     "tam": 6,
+     "en": [
+      31,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "el link",
+   "contador": "te dejo |el link",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí está tu link",
+     "x": 28,
+     "y": 50
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "color": "principal",
+     "x": 74,
+     "y": 22,
+     "tam": 8,
+     "en": [
+      33,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      33,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 68,
+     "tam": 30,
+     "en": [
+      35,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    36
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    36,
+    "Sígueme"
+   ],
+   "compartir": [
+    37,
+    "compártelo"
+   ]
+  }
+ ]
+}

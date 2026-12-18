@@ -1,0 +1,106 @@
+{
+ "titulo": "Lo pagado que se pierde",
+ "angulo": "Pagas años de seguro temporal creyendo que acumulas algo, pero la prima solo compra cobertura: el día que sueltas la póliza, tu familia y tú quedan con $0 y sin protección.",
+ "explicacion": "Un seguro temporal es como rentar protección: pagas cada mes y, si dejas de pagar, se acaba. No tiene valor en efectivo, así que no hay nada que cobrar ni nada que cubra los pagos que se te pasen. Solo tienes unos 30 días de gracia en la mayoría de los estados, y después la póliza se cancela. Si pagaste 10 años y la sueltas, esos $3,600 no vuelven y tu familia queda sin los $500,000. Un IUL es distinto porque una parte de lo que pagas se acumula como dinero dentro de la póliza. Ese dinero puede ayudar a mantenerla viva. Pero al inicio el dinero acumulado es menor que lo pagado por los cargos, y los retiros o préstamos lo reducen.",
+ "datos": [
+  {
+   "dato": "Costo típico de un seguro temporal de $500,000 a 20 años para un hombre sano de 35 años (dato de referencia, las fuentes dan rangos de $22 a $47 al mes)",
+   "valor": 30,
+   "unidad": "$ al mes",
+   "fuente": "https://wealthvieu.com/insurance/life-insurance/average-life-insurance-rates/"
+  },
+  {
+   "dato": "Días de gracia mínimos en la mayoría de los estados antes de que un seguro temporal se cancele por falta de pago",
+   "valor": 30,
+   "unidad": "días",
+   "fuente": "https://www.moneygeek.com/insurance/life/life-insurance-grace-period/"
+  },
+  {
+   "dato": "El seguro temporal no tiene valor en efectivo: al cancelarse no recibes dinero (Prudential)",
+   "valor": 0,
+   "unidad": "$",
+   "fuente": "https://www.prudential.com/financial-education/does-term-life-insurance-have-cash-value"
+  },
+  {
+   "dato": "Tasa de lapso total de seguros temporales, todos los años de póliza combinados (estudio LIMRA y Society of Actuaries)",
+   "valor": 10.2,
+   "unidad": "%",
+   "fuente": "https://www.soa.org/globalassets/assets/files/research/exp-study/us-indiv-life-persistency-report-final.pdf"
+  },
+  {
+   "dato": "En un IUL, el valor de rescate al inicio queda por debajo del valor de la cuenta por los cargos de rescate, que bajan con los años; los retiros y préstamos reducen el valor y la protección",
+   "valor": 0,
+   "unidad": "$ (sin cifra fija; depende de la póliza)",
+   "fuente": "https://www.capitalforlife.com/glossary/cash-surrender-value"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Prima anual del temporal a $30 al mes",
+   "expresion": "30*12",
+   "resultado": 360
+  },
+  {
+   "descripcion": "Total pagado en 10 años",
+   "expresion": "30*12*10",
+   "resultado": 3600
+  },
+  {
+   "descripcion": "Total pagado en 20 años",
+   "expresion": "30*12*20",
+   "resultado": 7200
+  },
+  {
+   "descripcion": "Dinero que te devuelven del temporal si lo sueltas en el año 10",
+   "expresion": "3600*0",
+   "resultado": 0
+  },
+  {
+   "descripcion": "Protección que pierde tu familia al soltar la póliza en el año 10 (cobertura de $500,000)",
+   "expresion": "500000-0",
+   "resultado": 500000
+  },
+  {
+   "descripcion": "Gasto al mes por semana de gracia perdida: lo que debes para no perderlo todo si te atrasas un mes",
+   "expresion": "30*1",
+   "resultado": 30
+  }
+ ],
+ "consejo": "Antes de comprar, pregunta: «Si dejo de pagar en el año 10, ¿cuánto me devuelven y qué cobertura me queda?». Con un temporal la respuesta es cero y cero. Pide cotizar también una póliza permanente tipo IUL y que te muestren por escrito el valor de rescate año por año, los cargos y los límites. Si la compras, paga lo suficiente para que la póliza no se cancele y no saques préstamos que la dejen sin fondos.",
+ "que_no_decir": [
+  "Que el IUL es mejor que el temporal para todos",
+  "Que en un IUL recuperas todo lo que pagaste desde el primer año",
+  "Que el seguro temporal es una mala compra o un engaño (protege bien mientras lo pagas)",
+  "Que el 10% es lo que ganas cada año (es el máximo de un buen año; un mal año vale 0%)",
+  "Que en un IUL no se puede cancelar la póliza: también se cancela si no tiene fondos suficientes",
+  "Cifras de cuánto se junta en el IUL o proyecciones de ahorro o retiro",
+  "Repetir que casi 9 de cada 10 seguros temporales terminan sin pagar (ya está en otro video)"
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "Si dejas de pagar un seguro temporal, pierdes todo lo pagado. En un IUL hay dinero acumulado.",
+ "gancho_pedido": "Si dejas de pagar un seguro temporal, pierdes todo lo pagado. En un IUL hay dinero acumulado.",
+ "ganchos_recientes": [
+  "Nadie quiere ser una carga para sus hijos. / Casi nadie se prepara para no serlo. / Cuidar a un papá enfermo / es un segundo trabajo sin sueldo.",
+  "La tanda te obliga a ahorrar, / pero tu dinero no crece ni un dólar. / Al final te digo qué dos escenarios / tienes que pedir por escrito.",
+  "Aseguras tu teléfono contra caídas. / ¿Y a quien lo paga? / Al final te digo cuántos teléfonos / caben en lo que cobraría tu familia.",
+  "Medicare te paga la cama de hospital, / pero la rampa y el baño, ni un dólar. / Al final te digo la pregunta exacta / que le haces al doctor para que Medicare pague.",
+  "Mandas cada mes a tu familia, / y a los 60, aquí no tienes nada. / Al final te digo la parte exacta / de cada envío que debes apartar primero.",
+  "El seguro de la troca es obligatorio. / El de tu vida no, y vale más. / Al final te digo cuántas trocas / vale lo que ganas hasta tu retiro.",
+  "Una silla de ruedas eléctrica / puede costar como una troca usada. / Y mientras la pagas, tu sueldo se para. / Al final te digo las tres preguntas",
+  "Tu terreno allá sube de valor cada año. / Pero un terreno no se come. / Al final te hago la cuenta exacta: / cuánto pones tú y cuánto pone el tiempo."
+ ]
+}

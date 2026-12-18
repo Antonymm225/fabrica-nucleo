@@ -1,0 +1,128 @@
+{
+ "titulo": "El tope de visitas de la terapia",
+ "angulo": "Un derrame se recupera en meses, pero muchos seguros médicos solo pagan 20 o 30 visitas de terapia al año, y ese tope no depende de cuánto te falta por recuperar.",
+ "explicacion": "Después de un derrame, la terapia no es una cita. Se hace varias veces por semana durante meses. Una investigación de KFF Health News encontró que los seguros suelen limitar la terapia a 20 o 30 sesiones al año, incluso en derrames y lesiones graves. Con 3 sesiones por semana (un ejemplo, no un dato), 30 visitas se acaban en 10 semanas y 20 visitas en menos de 7. El seguro cree que ya hiciste suficiente, pero tu cuerpo todavía no. Mientras tanto, 2 de cada 3 sobrevivientes de derrame quedan limitados en el tipo o la cantidad de trabajo que pueden hacer.",
+ "datos": [
+  {
+   "dato": "Visitas de terapia física que paga un plan típico al año (ejemplo de un plan de UnitedHealthcare en Kansas City, reportado por KFF Health News)",
+   "valor": 30,
+   "unidad": "visitas al año",
+   "fuente": "https://www.kcur.org/health/2025-04-01/unitedhealthcare-cut-off-kansas-city-woman-physical-therapy-before-walk-prior-authorization-pt"
+  },
+  {
+   "dato": "Tope mínimo que KFF Health News encontró en seguros: tan bajo como 20 sesiones al año, incluso para derrames y lesiones de columna",
+   "valor": 20,
+   "unidad": "visitas al año",
+   "fuente": "https://www.kcur.org/health/2025-04-01/unitedhealthcare-cut-off-kansas-city-woman-physical-therapy-before-walk-prior-authorization-pt"
+  },
+  {
+   "dato": "Sobrevivientes de derrame limitados en la cantidad o tipo de trabajo que pueden hacer (NHANES 2011-2018)",
+   "valor": 66.8,
+   "unidad": "%",
+   "fuente": "https://www.ahajournals.org/doi/10.1161/JAHA.123.030869"
+  },
+  {
+   "dato": "Sobrevivientes de derrame que habían regresado al trabajo a los 90 días (estudio en Corpus Christi, Texas)",
+   "valor": 40,
+   "unidad": "%",
+   "fuente": "https://pubmed.ncbi.nlm.nih.gov/27132488/"
+  },
+  {
+   "dato": "Los mexicoamericanos tuvieron menos probabilidad de volver al trabajo que los blancos no hispanos (odds ratio)",
+   "valor": 0.45,
+   "unidad": "razón de probabilidades",
+   "fuente": "https://pubmed.ncbi.nlm.nih.gov/27132488/"
+  },
+  {
+   "dato": "Sobrevivientes de derrame que viven en Estados Unidos",
+   "valor": 6000000,
+   "unidad": "personas",
+   "fuente": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC6433337/"
+  },
+  {
+   "dato": "Aumento de la prevalencia de derrame entre hispanos de 2011-2013 a 2020-2022",
+   "valor": 16.1,
+   "unidad": "%",
+   "fuente": "https://www.cdc.gov/mmwr/volumes/73/wr/mm7320a1.htm"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Semanas que duran 30 visitas si haces 3 sesiones por semana (ejemplo hipotético)",
+   "expresion": "round(30/3, 2)",
+   "resultado": 10.0
+  },
+  {
+   "descripcion": "Semanas que duran 20 visitas si haces 3 sesiones por semana (ejemplo hipotético)",
+   "expresion": "round(20/3, 2)",
+   "resultado": 6.67
+  },
+  {
+   "descripcion": "Visitas que necesitarías en 6 meses (26 semanas) a 3 por semana (ejemplo hipotético)",
+   "expresion": "26*3",
+   "resultado": 78
+  },
+  {
+   "descripcion": "Visitas que faltan en un plan de 30 visitas",
+   "expresion": "26*3-30",
+   "resultado": 48
+  },
+  {
+   "descripcion": "Visitas que faltan en un plan de 20 visitas",
+   "expresion": "26*3-20",
+   "resultado": 58
+  },
+  {
+   "descripcion": "Semanas de terapia que te quedas sin cobertura de las 26 semanas, con tope de 30 visitas",
+   "expresion": "round(26-30/3, 2)",
+   "resultado": 16.0
+  },
+  {
+   "descripcion": "Porcentaje de la terapia de 6 meses que cubre un tope de 30 visitas",
+   "expresion": "round(30/78*100, 2)",
+   "resultado": 38.46
+  },
+  {
+   "descripcion": "Porcentaje de la terapia de 6 meses que cubre un tope de 20 visitas",
+   "expresion": "round(20/78*100, 2)",
+   "resultado": 25.64
+  }
+ ],
+ "consejo": "Antes de que pase algo, pide a tu seguro médico el resumen de beneficios y busca la línea de terapia física, ocupacional y del habla. Anota el tope de visitas por año y si cuenta por año calendario. Si ya estás en terapia, pregunta al terapeuta cuántas visitas llevas. Pide que el doctor documente por escrito que necesitas más, y apela por escrito si te cortan. Ten un colchón y una protección que te pague a ti, como el beneficio en vida del IUL (por enfermedad crónica o crítica), para los meses en que la terapia sigue y el cheque no. Ese dinero lo decides tú, y no depende de un tope de visitas.",
+ "que_no_decir": [
+  "No decir que todos los seguros tienen tope de 20 o 30 visitas. Varía según el plan, y algunos no tienen tope.",
+  "No decir que el seguro nunca pagará más. Hay apelaciones y excepciones por necesidad médica.",
+  "No dar una cifra de dólares por visita ni de costo total sin fuente (no pude verificarla).",
+  "No prometer que con terapia completa vuelves al techo. Muchos sobrevivientes siguen limitados para trabajar.",
+  "No decir que el IUL paga automáticamente con cualquier derrame. Depende de la póliza y de cómo define la enfermedad.",
+  "No presentar '3 sesiones por semana' ni '6 meses' como datos oficiales. Son un ejemplo para la cuenta.",
+  "No hablar de proyecciones de ahorro ni de cuánto crece el IUL en este video."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "La terapia después de un derrame dura meses. El seguro médico pone límite de visitas.",
+ "gancho_pedido": "La terapia después de un derrame dura meses. El seguro médico pone límite de visitas.",
+ "ganchos_recientes": [
+  "La tanda te obliga a ahorrar, / pero tu dinero no crece ni un dólar. / Al final te digo qué dos escenarios / tienes que pedir por escrito.",
+  "Aseguras tu teléfono contra caídas. / ¿Y a quien lo paga? / Al final te digo cuántos teléfonos / caben en lo que cobraría tu familia.",
+  "Medicare te paga la cama de hospital, / pero la rampa y el baño, ni un dólar. / Al final te digo la pregunta exacta / que le haces al doctor para que Medicare pague.",
+  "Mandas cada mes a tu familia, / y a los 60, aquí no tienes nada. / Al final te digo la parte exacta / de cada envío que debes apartar primero.",
+  "El seguro de la troca es obligatorio. / El de tu vida no, y vale más. / Al final te digo cuántas trocas / vale lo que ganas hasta tu retiro.",
+  "Una silla de ruedas eléctrica / puede costar como una troca usada. / Y mientras la pagas, tu sueldo se para. / Al final te digo las tres preguntas",
+  "Tu terreno allá sube de valor cada año. / Pero un terreno no se come. / Al final te hago la cuenta exacta: / cuánto pones tú y cuánto pone el tiempo.",
+  "Pagas tu seguro de vida 10 años, / si lo sueltas, no te devuelven ni un dólar. / Al final te digo la pregunta del año 10. / Se llama el seguro rentado."
+ ]
+}

@@ -1,0 +1,98 @@
+{
+ "titulo": "El terreno que no se come",
+ "angulo": "Tu terreno allá puede subir de valor en papel, pero un terreno es todo o nada: no paga cada mes, no lo vendes por pedacitos y venderlo toma meses.",
+ "explicacion": "Mucha gente compra un terreno allá pensando que es su retiro, porque el precio sube. Pero subir de valor no es lo mismo que tener dinero para vivir. Un terreno vacío no te deposita nada cada mes. Para convertirlo en efectivo lo tienes que vender completo, y un terreno suele tardar entre 60 y 180 días en venderse. Un ahorro que crece con interés compuesto, como el IUL, se va armando cada año. Por ejemplo, $300 al mes desde los 30 hasta los 60, con el 10% como máximo de un buen año, llegaría a unos $651,396.",
+ "datos": [
+  {
+   "dato": "Mínimo de días que suele tardar en venderse un terreno vacío (dato de blog de la industria; confirmar con otra fuente)",
+   "valor": 60,
+   "unidad": "días",
+   "fuente": "https://seriousland.capital/land-financing-investment/how-to-find-buyers-for-vacant-land/"
+  },
+  {
+   "dato": "Máximo de días que suele tardar en venderse un terreno vacío (mismo blog)",
+   "valor": 180,
+   "unidad": "días",
+   "fuente": "https://seriousland.capital/land-financing-investment/how-to-find-buyers-for-vacant-land/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Aporte total de $300 al mes (=$3,600 al año) durante 30 años, de los 30 a los 60",
+   "expresion": "3600*30",
+   "resultado": 108000
+  },
+  {
+   "descripcion": "Proyección al 10% anual máximo, aporte al inicio de cada año, empezando a los 30 y llegando a los 60",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 651396.33
+  },
+  {
+   "descripcion": "Ganancia de esa proyección sobre lo aportado",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1-108000,2)",
+   "resultado": 543396.33
+  },
+  {
+   "descripcion": "Hipotético: terreno de $30,000 que sube 5% al año por 25 años (supuesto, no dato)",
+   "expresion": "round(30000*1.05**25,2)",
+   "resultado": 101590.65
+  },
+  {
+   "descripcion": "Ganancia en papel de ese terreno hipotético",
+   "expresion": "round(30000*(1.05**25-1),2)",
+   "resultado": 71590.65
+  },
+  {
+   "descripcion": "Ingreso mensual que ese terreno paga mientras no lo vendes",
+   "expresion": "0*12",
+   "resultado": 0
+  },
+  {
+   "descripcion": "Promedio mensual de la proyección a 30 años dividida entre 12 (solo ilustrativo)",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1/12,2)",
+   "resultado": 54283.03
+  }
+ ],
+ "consejo": "Si tienes un terreno allá, no lo cuentes como tu retiro. Cuéntalo como un extra. Además, empieza un ahorro aquí que crezca y que puedas ir usando poco a poco. Aparta una cantidad fija cada mes y pregunta por un seguro de vida indexado (IUL) con piso cero.",
+ "que_no_decir": [
+  "No digas que el terreno es mala inversión: puede subir de valor.",
+  "No prometas que el IUL da 10% cada año: es el máximo de un buen año, y un año malo vale 0%.",
+  "No presentes los $651,396 como garantizados: es una proyección con el máximo del 10%.",
+  "No presentes el 5% del terreno como dato real: es un supuesto.",
+  "No digas que el terreno 'siempre tarda' 60 a 180 días: es un rango típico de una fuente de la industria.",
+  "No prometas que sacarás el dinero del IUL sin impuestos ni reglas."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "El terreno allá sube de valor, pero no lo puedes comer.",
+ "gancho_pedido": "El terreno allá sube de valor, pero no lo puedes comer.",
+ "ganchos_recientes": [
+  "Aseguraste la troca completa. / Pero a quien la maneja, no. / Hay una palabra en un papel / que decide quién cobra si faltas.",
+  "Nadie quiere ser una carga para sus hijos. / Casi nadie se prepara para no serlo. / Cuidar a un papá enfermo / es un segundo trabajo sin sueldo.",
+  "La tanda te obliga a ahorrar, / pero tu dinero no crece ni un dólar. / Al final te digo qué dos escenarios / tienes que pedir por escrito.",
+  "Aseguras tu teléfono contra caídas. / ¿Y a quien lo paga? / Al final te digo cuántos teléfonos / caben en lo que cobraría tu familia.",
+  "Medicare te paga la cama de hospital, / pero la rampa y el baño, ni un dólar. / Al final te digo la pregunta exacta / que le haces al doctor para que Medicare pague.",
+  "Mandas cada mes a tu familia, / y a los 60, aquí no tienes nada. / Al final te digo la parte exacta / de cada envío que debes apartar primero.",
+  "El seguro de la troca es obligatorio. / El de tu vida no, y vale más. / Al final te digo cuántas trocas / vale lo que ganas hasta tu retiro.",
+  "Una silla de ruedas eléctrica / puede costar como una troca usada. / Y mientras la pagas, tu sueldo se para. / Al final te digo las tres preguntas"
+ ]
+}

@@ -1,0 +1,604 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: $3,000 al año durante veinticinco años, empezando a los treinta y cinco, con crecimiento de hasta 10% al año. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 5,
+  "fondo": "puntos",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu patrimonio",
+   "contador": "tu patrimonio |allá",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 92,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "texto",
+     "texto": "GANADO Y TERRENO",
+     "x": 30,
+     "y": 36,
+     "tam": 4.5,
+     "en": [
+      0,
+      "terreno"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 76,
+     "y": 50,
+     "tam": 28,
+     "etiqueta": "TU CASA",
+     "en": [
+      0,
+      "casa"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "la pregunta",
+   "contador": "lo tuyo |¿o no?",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 92,
+     "tam": 36,
+     "cara": "sorprendido",
+     "gorro": "sombrero"
+    },
+    {
+     "que": "globo",
+     "texto": "¿Es mío o solo lo parece?",
+     "piensa": true,
+     "cola": 1,
+     "x": 50,
+     "y": 22,
+     "en": [
+      3,
+      "parece"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "el problema",
+   "filas": [
+    "DINERO",
+    "ENCARGO"
+   ],
+   "en": [
+    5,
+    "encargado"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "allá y aquí",
+   "contador": "tú |aquí",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 14,
+     "y": 92,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ AQUÍ"
+    },
+    {
+     "que": "persona",
+     "x": 46,
+     "y": 92,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 2,
+     "piel": 2,
+     "etiqueta": "ALGUIEN",
+     "en": [
+      7,
+      "Alguien"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 82,
+     "y": 50,
+     "tam": 26,
+     "etiqueta": "ALLÁ",
+     "en": [
+      6,
+      "allá"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "si falla",
+   "contador": "valor |se pierde",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 18,
+     "y": 92,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 2,
+     "piel": 2,
+     "etiqueta": "QUIEN CUIDA",
+     "cambia": {
+      "en": [
+       11,
+       "enferma"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 50,
+     "y": 48,
+     "tam": 24,
+     "en": [
+      11,
+      "enferma"
+     ]
+    },
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 82,
+     "y": 48,
+     "tam": 24,
+     "en": [
+      12,
+      "valor"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "c",
+     "en": [
+      12,
+      "pierde"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    14
+   ],
+   "capitulo": "tu retiro",
+   "contador": "tu retiro |¿de quién?",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 14,
+     "y": 92,
+     "tam": 32,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "ropa": 1,
+     "etiqueta": "TÚ"
+    },
+    {
+     "id": "r",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 50,
+     "y": 50,
+     "tam": 26,
+     "etiqueta": "TU RETIRO",
+     "en": [
+      15,
+      "retiro"
+     ]
+    },
+    {
+     "id": "p",
+     "que": "persona",
+     "x": 86,
+     "y": 92,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "piel": 3,
+     "etiqueta": "OTRA PERSONA",
+     "en": [
+      17,
+      "otra"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "r",
+     "a": "p",
+     "en": [
+      16,
+      "depende"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    18
+   ],
+   "capitulo": "la salida",
+   "contador": "ahorro |que crece solo",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 1,
+     "final": 10,
+     "barras": 10,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "IUL: crece solo",
+     "x": 50,
+     "y": 88
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "cómo funciona",
+   "contador": "crece |hasta 10%",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 20,
+     "y": 92,
+     "tam": 28,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "ES TUYO"
+    },
+    {
+     "que": "cifra",
+     "texto": "hasta 10%",
+     "x": 50,
+     "y": 20,
+     "tam": 11,
+     "color": "verde",
+     "etiqueta": "al año",
+     "en": [
+      21,
+      "10"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "0%",
+     "x": 50,
+     "y": 45,
+     "tam": 11,
+     "color": "tinta",
+     "etiqueta": "piso cero",
+     "en": [
+      23,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    24
+   ],
+   "capitulo": "el ejemplo",
+   "contador": [
+    {
+     "en": [
+      24
+     ],
+     "texto": "empiezas |joven"
+    },
+    {
+     "en": [
+      25
+     ],
+     "texto": "aportas |$3,000 al año"
+    },
+    {
+     "en": [
+      26
+     ],
+     "texto": "pones |$75,000"
+    },
+    {
+     "en": [
+      27
+     ],
+     "texto": "al retiro |$324,000"
+    }
+   ],
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 15,
+     "y": 95,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "EMPIEZAS"
+    },
+    {
+     "que": "torre",
+     "x": 46,
+     "y": 95,
+     "tam": 52,
+     "valor": 75000,
+     "max": 324545,
+     "prefijo": "$",
+     "etiqueta": "TÚ PONES",
+     "color": "gris",
+     "en": [
+      26,
+      "pones"
+     ],
+     "hasta": [
+      26,
+      "75,000"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 82,
+     "y": 95,
+     "tam": 52,
+     "valor": 324545,
+     "max": 324545,
+     "prefijo": "$",
+     "etiqueta": "AL RETIRO",
+     "en": [
+      27,
+      "podrías"
+     ],
+     "hasta": [
+      27,
+      "324,000"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    28
+   ],
+   "capitulo": "sin vigilar",
+   "contador": "nadie |lo cuida",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 28,
+     "y": 40,
+     "tam": 28,
+     "etiqueta": "CUÁNDO EMPIEZAS"
+    },
+    {
+     "que": "persona",
+     "x": 72,
+     "y": 92,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TÚ",
+     "en": [
+      29,
+      "nadie"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 72,
+     "y": 45,
+     "en": [
+      29,
+      "cuidarlo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    30
+   ],
+   "capitulo": "la pregunta",
+   "contador": "retiro |$324,000",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "$324,000",
+    "etiqueta": "sin que nadie lo cuide",
+    "en": [
+     30,
+     "pregunta"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "RETIRO",
+    "en": [
+     31,
+     "nadie"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "qué hacer",
+   "contador": "haz tu |lista",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      32
+     ],
+     "items": [
+      {
+       "texto": "¿Quién la cuida cada día?",
+       "en": [
+        32,
+        "cosa"
+       ]
+      },
+      {
+       "texto": "¿Qué pasa si esa persona falla?",
+       "en": [
+        33,
+        "detiene"
+       ]
+      },
+      {
+       "texto": "Si se detiene, no es tu retiro",
+       "en": [
+        34,
+        "retiro"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "neutro",
+     "gorro": "casco",
+     "cambia": {
+      "en": [
+       34,
+       "retiro"
+      ],
+      "cara": "feliz"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    35
+   ],
+   "capitulo": "tu paso",
+   "contador": "comenta |IUL",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "IUL",
+     "x": 28,
+     "y": 62
+    },
+    {
+     "que": "globo",
+     "texto": "IUL",
+     "piensa": false,
+     "cola": 1,
+     "x": 28,
+     "y": 20,
+     "en": [
+      35,
+      "IUL"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 58,
+     "tam": 32,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      38,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    39
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    39,
+    "Sígueme"
+   ],
+   "compartir": [
+    40,
+    "compártelo"
+   ]
+  }
+ ]
+}

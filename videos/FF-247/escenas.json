@@ -1,0 +1,702 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: una silla eléctrica a tu medida de hasta $40,000 frente a una mediana de $2,500 a $5,000. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 1,
+  "fondo": "rayas",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "la silla",
+   "contador": "cuesta |como troca",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 36,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       2,
+       "sueldo"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "texto",
+     "texto": "SILLA ELÉCTRICA",
+     "x": 26,
+     "y": 28,
+     "color": "principal",
+     "en": [
+      0,
+      "silla"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 72,
+     "y": 44,
+     "tam": 36,
+     "etiqueta": "TROCA USADA",
+     "en": [
+      1,
+      "troca"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "las preguntas",
+   "contador": "preguntas |tres",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 94,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué le pregunto a mi agente?",
+     "piensa": false,
+     "cola": 1,
+     "x": 26,
+     "y": 20,
+     "en": [
+      3,
+      "preguntas"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "TRES PREGUNTAS",
+     "x": 50,
+     "y": 46,
+     "color": "principal",
+     "en": [
+      3,
+      "tres"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 76,
+     "y": 94,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 2,
+     "etiqueta": "TU AGENTE",
+     "en": [
+      4,
+      "agente"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "el problema",
+   "contador": "costo |oculto",
+   "filas": [
+    "COSTO",
+    "OCULTO"
+   ],
+   "en": [
+    5,
+    "oculto"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "la silla",
+   "contador": "desde |$10,000",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "p",
+     "que": "persona",
+     "x": 24,
+     "y": 94,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 1,
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       8,
+       "cuesta"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "Una silla es algo sencillo",
+     "piensa": true,
+     "cola": -1,
+     "x": 30,
+     "y": 20,
+     "en": [
+      6,
+      "silla"
+     ],
+     "sale": [
+      7,
+      "cuerpo"
+     ]
+    },
+    {
+     "que": "cifra",
+     "contar": true,
+     "valor": 40000,
+     "prefijo": "$",
+     "x": 50,
+     "y": 46,
+     "tam": 13,
+     "color": "principal",
+     "etiqueta": "a tu medida",
+     "en": [
+      8,
+      "cuesta"
+     ],
+     "hasta": [
+      9,
+      "40,000"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "comparación",
+   "contador": "mediana |$2,500 a $5,000",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "torre",
+     "x": 72,
+     "y": 95,
+     "tam": 55,
+     "valor": 40000,
+     "max": 40000,
+     "prefijo": "$",
+     "color": "gris",
+     "etiqueta": "A TU MEDIDA",
+     "en": [
+      10
+     ],
+     "hasta": [
+      10,
+      "ronda"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 28,
+     "y": 95,
+     "tam": 55,
+     "valor": 5000,
+     "max": 40000,
+     "prefijo": "$",
+     "etiqueta": "MEDIANA",
+     "en": [
+      10,
+      "mediana"
+     ],
+     "hasta": [
+      11,
+      "5,000"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    12
+   ],
+   "capitulo": "quién paga",
+   "contador": "te toca |el resto",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Cuenta de la silla",
+     "en": [
+      12
+     ],
+     "renglones": [
+      {
+       "texto": "Silla a tu medida",
+       "valor": "$40,000",
+       "en": [
+        12,
+        "viene"
+       ]
+      },
+      {
+       "texto": "Paga el seguro",
+       "valor": "una parte",
+       "en": [
+        13,
+        "parte"
+       ]
+      },
+      {
+       "texto": "Pagas tú",
+       "valor": "el resto",
+       "en": [
+        14,
+        "resto"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 2,
+      "en": [
+       14,
+       "bolsillo"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "en": [
+      14,
+      "bolsillo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "sin sueldo",
+   "contador": "sueldo |parado",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 94,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "ROOFER"
+    },
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 78,
+     "y": 28,
+     "tam": 26,
+     "etiqueta": "TU SUELDO",
+     "en": [
+      15,
+      "sueldo"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "c",
+     "en": [
+      16,
+      "cobrar"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 56,
+     "y": 66,
+     "tam": 24,
+     "en": [
+      17,
+      "lesiona"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    19
+   ],
+   "capitulo": "el mes",
+   "contador": "un solo |mes",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "items": [
+      {
+       "texto": "La silla",
+       "en": [
+        19,
+        "silla"
+       ]
+      },
+      {
+       "texto": "La rampa",
+       "en": [
+        19,
+        "rampa"
+       ]
+      },
+      {
+       "texto": "La renta",
+       "en": [
+        19,
+        "renta"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 24,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "cambia": {
+      "en": [
+       20,
+       "todas"
+      ],
+      "cara": "preocupado"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "el IUL",
+   "contador": "seguro |de vida",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 94,
+     "tam": 32,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       23,
+       "enfermedad"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "x": 72,
+     "y": 24,
+     "tam": 9,
+     "color": "principal",
+     "en": [
+      21,
+      "IUL"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 72,
+     "y": 62,
+     "tam": 28,
+     "etiqueta": "ENFERMEDAD",
+     "en": [
+      23,
+      "enfermedad"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    25
+   ],
+   "capitulo": "en vida",
+   "contador": "beneficio |en vida",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "EN VIDA",
+    "etiqueta": "dinero para ti",
+    "en": [
+     25,
+     "vida"
+    ]
+   },
+   "cae": {
+    "objeto": "cartera",
+    "letrero": "PARA TI",
+    "en": [
+     26,
+     "llega"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    29
+   ],
+   "capitulo": "tu dinero",
+   "contador": "crece |hasta 10%",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "check",
+     "x": 26,
+     "y": 14,
+     "en": [
+      30,
+      "cero"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "x": 64,
+     "y": 16,
+     "tam": 5,
+     "color": "verde",
+     "en": [
+      30,
+      "piso"
+     ]
+    },
+    {
+     "que": "grafica",
+     "x": 50,
+     "y": 92,
+     "tam": 60,
+     "inicio": 100,
+     "final": 260,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "hasta 10% al año",
+     "en": [
+      29,
+      "crece"
+     ],
+     "hasta": [
+      29,
+      "año"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "qué preguntar",
+   "contador": "preguntas |a tu agente",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 94,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "persona",
+     "x": 76,
+     "y": 94,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 2,
+     "etiqueta": "TU AGENTE",
+     "en": [
+      32,
+      "agente"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Cuánto me pagaría en vida?",
+     "piensa": false,
+     "cola": 1,
+     "x": 28,
+     "y": 20,
+     "en": [
+      33,
+      "cuánto"
+     ],
+     "sale": [
+      34,
+      "Dos"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿En qué enfermedades aplica?",
+     "piensa": false,
+     "cola": 1,
+     "x": 28,
+     "y": 20,
+     "en": [
+      34,
+      "enfermedades"
+     ],
+     "sale": [
+      35,
+      "Tres"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿El dinero llega a mí?",
+     "piensa": false,
+     "cola": 1,
+     "x": 28,
+     "y": 20,
+     "en": [
+      35,
+      "dinero"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    36
+   ],
+   "capitulo": "aplica",
+   "contador": "link |en biografía",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aplica a un IUL",
+     "x": 26,
+     "y": 44
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "x": 56,
+     "y": 40,
+     "color": "principal",
+     "en": [
+      37,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      37,
+      "link"
+     ]
+    },
+    {
+     "id": "f",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 80,
+     "y": 74,
+     "tam": 28,
+     "en": [
+      39,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    40
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    40,
+    "Sígueme"
+   ],
+   "compartir": [
+    41,
+    "compártelo"
+   ]
+  }
+ ]
+}

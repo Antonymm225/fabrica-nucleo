@@ -1,0 +1,46 @@
+# FF-255 · Finanzas Familiares · EST-01 · El hueco del seguro
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Hombres vivos a los 35 años (de cada 100,000 nacidos), EE. UU. 2021 = 95472 personas · https://www.cdc.gov/nchs/data/nvsr/nvsr72/nvsr72-12.pdf
+# Fuente: Hombres vivos a los 55 años (de cada 100,000 nacidos), EE. UU. 2021 = 86044 personas · https://www.cdc.gov/nchs/data/nvsr/nvsr72/nvsr72-12.pdf
+# Fuente: Hombres vivos a los 75 años (de cada 100,000 nacidos), EE. UU. 2021 = 57001 personas · https://www.cdc.gov/nchs/data/nvsr/nvsr72/nvsr72-12.pdf
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Si compraste un seguro por veinte años,
+se acaba justo cuando más se necesita.
+Y hay uno sin *fecha de vencimiento*.
+Al final te digo las *seis palabras*
+que le preguntas al agente antes de firmar.
+Se llama el *hueco* del seguro.
+Compras tu seguro *temporal* a los [35|treinta y cinco].
+Te cubre hasta los cincuenta y cinco.
+Pero según las tablas de vida de Estados Unidos,
+de cada cien hombres de [35|treinta y cinco],
+unos [10|diez] mueren *antes* de los cincuenta y cinco.
+Ese tramo sí lo cubre tu seguro.
+Pero aquí viene lo que *nadie te dice*.
+De ahí hasta los setenta y cinco,
+mueren unos [30|treinta]. *Tres veces más*.
+Y ahí tu seguro ya *venció*.
+Un temporal no es malo: cubre años concretos.
+Pero quizá todavía estés pagando la *casa*.
+Existe el [IUL|a yu el], un *seguro de vida indexado*.
+Es *permanente*: no trae fecha de vencimiento
+*mientras lo mantengas* al corriente.
+La *protección* sigue después de los cincuenta y cinco,
+y sigue pasados los setenta y cinco.
+Es tuyo y crece *hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde* por esa caída.
+Tiene *piso cero*.
+Ahora sí, las *seis palabras*:
+¿Qué pasa el día que *vence*?
+Si te dicen una fecha, ya sabes el hueco.
+Y pregunta cuánto pagas al mes
+para *mantenerlo vivo*.
+Así tu familia sigue protegida todos tus años.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien compró un seguro *temporal*.

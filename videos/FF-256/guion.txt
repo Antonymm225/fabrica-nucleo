@@ -1,0 +1,49 @@
+# FF-256 · Finanzas Familiares · EST-01 · La noche de hospital ya viene cargada
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Gasto promedio nacional del hospital por día de internación ajustado, 2024 (KFF, datos AHA). Es gasto del hospital, no factura al paciente = 3297.26 $ · https://www.kff.org/health-costs/state-indicator/expenses-per-inpatient-day/
+# Fuente: Estado con el gasto por día más bajo (Mississippi), 2024, según KFF = 1400.53 $ · https://www.thepricer.org/how-much-does-a-hospital-stay-cost-per-day/
+# Fuente: Estado con el gasto por día más alto (California), 2024, según KFF = 4744.25 $ · https://www.thepricer.org/how-much-does-a-hospital-stay-cost-per-day/
+# Fuente: Deducible de Medicare Parte A por periodo de beneficio, 2026 (solo para mayores de 65 o con Medicare) = 1736 $ · https://www.mutualofomaha.com/advice/medicare/medicare-costs/medicare-deductibles
+# Fuente: Tope federal de gasto de bolsillo ACA para una persona, 2026 (las primas van aparte) = 10600 $ · https://www.healthinsurance.org/glossary/out-of-pocket-maximum/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Una noche de *hospital* cuesta miles,
+antes de que te hagan *nada*.
+Y hay algo que tu seguro médico
+*no* te paga: tu sueldo.
+Al final te digo las *tres preguntas*
+para el dinero que sí *te paga a ti*.
+Se llama la *noche cargada*.
+No *cobran* por lo que te hacen.
+Cobran por *tenerte* ahí:
+la cama, las enfermeras y el *edificio*.
+En promedio, al hospital le cuesta
+[$3,297|tres mil doscientos noventa y siete dólares] cada *noche*.
+Ojo: ese es su *gasto*, no tu factura.
+En [3|tres] noches, son casi [$9,900|nueve mil novecientos dólares] de *gasto*.
+Pero aquí viene lo que *nadie te dice*.
+Tu seguro médico *ayuda* con la factura.
+Pero ningún seguro médico
+te devuelve los *días* que no cobraste.
+Tu cuadrilla sigue *trabajando* sin ti,
+pero la *renta* de octubre no espera.
+Para eso existe el *beneficio en vida*.
+Lo tiene el [IUL|a yu el], un *seguro de vida indexado*.
+Si te da una enfermedad *crónica*, *crítica* o *terminal*,
+puedes usar parte del dinero *en vida*.
+Y te lo pagan *a ti*, no al hospital.
+Es *tuyo* y crece *hasta un* [10%|diez por ciento] al año,
+y tiene *piso cero*:
+si el mercado cae, *no pierde* por eso.
+Ahora sí, las *tres preguntas* antes de firmar:
+Uno: ¿qué enfermedades *cubre*?
+Dos: ¿cuánto puedes *adelantar*?
+Tres: ¿cómo cambia lo que recibe *tu familia*?
+Y si ya te internaron, pide la *factura detallada*.
+Comenta la palabra [IUL|a yu el]
+y te mando el *link*.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien no puede *dejar de trabajar*.

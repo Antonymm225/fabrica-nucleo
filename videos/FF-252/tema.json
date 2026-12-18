@@ -1,0 +1,101 @@
+{
+ "titulo": "El pago que no se dobla",
+ "angulo": "Un seguro temporal cobra lo mismo el mes que no cobraste que el mes que sí, y si dejas de pagar, la protección de tu familia se cae.",
+ "explicacion": "Tu trabajo no paga igual cada mes: hay semanas de lluvia, de poco trabajo o de lesión. Pero el seguro temporal con prima nivelada cobra la misma cantidad siempre. Si te saltas el pago, solo tienes unos 30 días de gracia antes de que la póliza se caiga. Según un estudio de Wharton, cerca de 1 de cada 14 clientes deja de pagar cada año. Un IUL tiene prima flexible: si hay valor en efectivo suficiente, puedes pagar menos algunos meses sin perder la protección. Pero la flexibilidad tiene condición: si el valor en efectivo no alcanza para los costos internos, el IUL también se puede caer.",
+ "datos": [
+  {
+   "dato": "Días de gracia típicos tras un pago perdido (de 30 a 31 días; el máximo del rango)",
+   "valor": 31,
+   "unidad": "días",
+   "fuente": "https://blog.massmutual.com/insurance/lapse-life-insurance"
+  },
+  {
+   "dato": "Clientes que dejan de pagar su póliza cada año: cerca de 1 de cada 14 (estudio de Wharton con datos de la industria)",
+   "valor": 14,
+   "unidad": "clientes (1 de cada N)",
+   "fuente": "https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/Insurance41.pdf"
+  },
+  {
+   "dato": "Adultos que no cubrirían $400 de emergencia solo con efectivo o su equivalente (Fed, SHED)",
+   "valor": 37,
+   "unidad": "%",
+   "fuente": "https://www.minneapolisfed.org/article/2024/amid-a-resilient-economy-many-americans-arent-ready-for-a-rainy-day"
+  },
+  {
+   "dato": "El temporal con prima nivelada mantiene el pago fijo todo el plazo",
+   "valor": 100,
+   "unidad": "% fijo (sin cambios)",
+   "fuente": "https://www.policygenius.com/life-insurance/level-term-life-insurance/"
+  },
+  {
+   "dato": "En una póliza de vida universal, si el valor en efectivo es muy bajo, la póliza puede caerse si te saltas pagos",
+   "valor": 1,
+   "unidad": "condición (riesgo de caída)",
+   "fuente": "https://insure.us.org/universal-life/flexible-premium-payments-in-universal-life-insurance.php"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Porcentaje aproximado que deja de pagar cada año (1 de cada 14)",
+   "expresion": "round(1/14*100, 2)",
+   "resultado": 7.14
+  },
+  {
+   "descripcion": "Ejemplo ilustrativo: prima fija de $60 al mes, costo en un año",
+   "expresion": "round(60*12, 2)",
+   "resultado": 720.0
+  },
+  {
+   "descripcion": "Ejemplo ilustrativo: lo que debes poner al día si pasan 2 meses sin trabajo y no pagaste",
+   "expresion": "round(60*2, 2)",
+   "resultado": 120.0
+  },
+  {
+   "descripcion": "Ejemplo ilustrativo: lo que debes poner al día tras 3 meses sin pagar",
+   "expresion": "round(60*3, 2)",
+   "resultado": 180.0
+  },
+  {
+   "descripcion": "Ejemplo ilustrativo: cuánto cobra el temporal en los 3 meses de poco trabajo (sin bajar ni un dólar)",
+   "expresion": "round(60*3, 2)",
+   "resultado": 180.0
+  }
+ ],
+ "consejo": "Antes de comprar, pregúntate: ¿qué pasa si un par de meses no entra el cheque? Si tu ingreso sube y baja, pídele a un agente con licencia que te muestre las dos opciones, temporal e IUL. Pregunta cuánto valor en efectivo necesitas para poder bajar o saltarte un pago, y cuál es el pago mínimo que mantiene la póliza viva. Aparta también un colchón chico para no depender de saltarte pagos.",
+ "que_no_decir": [
+  "Que con un IUL puedes dejar de pagar cuando quieras sin consecuencias",
+  "Que el IUL nunca se cae",
+  "Que el temporal es malo o una mala compra: es más barato y sirve si el pago fijo te cabe",
+  "Prometer cuánto valor en efectivo vas a tener o cuándo podrás saltarte pagos",
+  "Calcular cuánto se junta en el IUL o proyecciones de ahorro o retiro",
+  "Presentar los $60 al mes como precio real de una póliza",
+  "Decir que el 10% es una tasa fija: es el máximo de un buen año, y el piso es 0%"
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "Un IUL te deja pagar más unos meses y menos otros. El temporal no.",
+ "gancho_pedido": "Un IUL te deja pagar más unos meses y menos otros. El temporal no.",
+ "ganchos_recientes": [
+  "Medicare te paga la cama de hospital, / pero la rampa y el baño, ni un dólar. / Al final te digo la pregunta exacta / que le haces al doctor para que Medicare pague.",
+  "Mandas cada mes a tu familia, / y a los 60, aquí no tienes nada. / Al final te digo la parte exacta / de cada envío que debes apartar primero.",
+  "El seguro de la troca es obligatorio. / El de tu vida no, y vale más. / Al final te digo cuántas trocas / vale lo que ganas hasta tu retiro.",
+  "Una silla de ruedas eléctrica / puede costar como una troca usada. / Y mientras la pagas, tu sueldo se para. / Al final te digo las tres preguntas",
+  "Tu terreno allá sube de valor cada año. / Pero un terreno no se come. / Al final te hago la cuenta exacta: / cuánto pones tú y cuánto pone el tiempo.",
+  "Pagas tu seguro de vida 10 años, / si lo sueltas, no te devuelven ni un dólar. / Al final te digo la pregunta del año 10. / Se llama el seguro rentado.",
+  "Un derrame se recupera en meses. / Tu seguro paga la terapia en semanas. / Al final te digo la línea exacta / que buscas hoy en el papel de tu seguro.",
+  "Tu ganado, tu terreno y tu casa allá / solo valen si alguien los cuida cada día. / Hay una pregunta que separa lo tuyo / de lo que solo parece tuyo."
+ ]
+}

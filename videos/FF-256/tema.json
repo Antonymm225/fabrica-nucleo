@@ -1,0 +1,105 @@
+{
+ "titulo": "La noche de hospital ya viene cargada",
+ "angulo": "Antes de que te hagan un solo estudio, cada noche de hospital ya cuesta unos $3,300 solo por tener la cama y el personal: ese costo corre aunque nadie te opere, y el seguro médico no te paga el sueldo que dejas de cobrar.",
+ "explicacion": "Una noche en el hospital no se cobra por lo que te hacen, sino por tenerte ahí: la cama, las enfermeras y el edificio. KFF calcula que al hospital le cuesta unos $3,297 operar cada día de internación, y cambia mucho por estado. Ese número es el gasto del hospital, no tu factura. Tu seguro médico pone un tope a lo que pagas tú, pero ningún tope te devuelve los días que no cobras. Un beneficio en vida del seguro de vida (enfermedad crónica, crítica o terminal) te paga a ti, para cubrir eso.",
+ "datos": [
+  {
+   "dato": "Gasto promedio nacional del hospital por día de internación ajustado, 2024 (KFF, datos AHA). Es gasto del hospital, no factura al paciente",
+   "valor": 3297.26,
+   "unidad": "$",
+   "fuente": "https://www.kff.org/health-costs/state-indicator/expenses-per-inpatient-day/"
+  },
+  {
+   "dato": "Estado con el gasto por día más bajo (Mississippi), 2024, según KFF",
+   "valor": 1400.53,
+   "unidad": "$",
+   "fuente": "https://www.thepricer.org/how-much-does-a-hospital-stay-cost-per-day/"
+  },
+  {
+   "dato": "Estado con el gasto por día más alto (California), 2024, según KFF",
+   "valor": 4744.25,
+   "unidad": "$",
+   "fuente": "https://www.thepricer.org/how-much-does-a-hospital-stay-cost-per-day/"
+  },
+  {
+   "dato": "Deducible de Medicare Parte A por periodo de beneficio, 2026 (solo para mayores de 65 o con Medicare)",
+   "valor": 1736,
+   "unidad": "$",
+   "fuente": "https://www.mutualofomaha.com/advice/medicare/medicare-costs/medicare-deductibles"
+  },
+  {
+   "dato": "Tope federal de gasto de bolsillo ACA para una persona, 2026 (las primas van aparte)",
+   "valor": 10600,
+   "unidad": "$",
+   "fuente": "https://www.healthinsurance.org/glossary/out-of-pocket-maximum/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Gasto del hospital en 1 noche al promedio nacional",
+   "expresion": "round(3297.26*1, 2)",
+   "resultado": 3297.26
+  },
+  {
+   "descripcion": "Gasto del hospital en 3 noches",
+   "expresion": "round(3297.26*3, 2)",
+   "resultado": 9891.78
+  },
+  {
+   "descripcion": "Gasto del hospital en 5 noches",
+   "expresion": "round(3297.26*5, 2)",
+   "resultado": 16486.3
+  },
+  {
+   "descripcion": "Una noche en California contra una en Mississippi (veces más)",
+   "expresion": "round(4744.25/1400.53, 2)",
+   "resultado": 3.39
+  },
+  {
+   "descripcion": "Diferencia por noche entre California y Mississippi",
+   "expresion": "round(4744.25-1400.53, 2)",
+   "resultado": 3343.72
+  },
+  {
+   "descripcion": "Cuánto del tope de bolsillo de 2026 ($10,600) equivalen 3 noches de gasto del hospital, en %",
+   "expresion": "round(9891.78/10600*100, 2)",
+   "resultado": 93.32
+  }
+ ],
+ "consejo": "Pide un seguro de vida con beneficio en vida (IUL, que crece hasta 10% al año con piso cero) para que, si una enfermedad crónica, crítica o terminal te deja sin trabajar, puedas usar parte del dinero en vida y que te lo paguen a ti. Antes de comprar, pregunta qué enfermedades cubre, cuánto puedes adelantar y cómo cambia lo que recibe tu familia. Y si ya te internaron, pide la factura detallada y la ayuda financiera del hospital.",
+ "que_no_decir": [
+  "Que el hospital te va a cobrar $3,297 por noche: es su gasto promedio, no tu factura.",
+  "Que 3 o 5 noches es la estadía normal: son ejemplos, no un promedio verificado.",
+  "Que el seguro médico no cubre nada: sí cubre, con deducible, copagos y un tope anual.",
+  "Que el IUL paga siempre que te enfermes: depende de la póliza y de cómo defina cada enfermedad.",
+  "Cifras de ahorro, retiro o cuánto se junta en el IUL.",
+  "Repetir el tope de $9,200 o el deducible de $1,886 como gancho: ya salieron en FF-114."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "comenta",
+ "idea": "Una noche de hospital cuesta miles, antes de que te hagan nada.",
+ "gancho_pedido": "Una noche de hospital cuesta miles, antes de que te hagan nada.",
+ "ganchos_recientes": [
+  "Tu terreno allá sube de valor cada año. / Pero un terreno no se come. / Al final te hago la cuenta exacta: / cuánto pones tú y cuánto pone el tiempo.",
+  "Pagas tu seguro de vida 10 años, / si lo sueltas, no te devuelven ni un dólar. / Al final te digo la pregunta del año 10. / Se llama el seguro rentado.",
+  "Un derrame se recupera en meses. / Tu seguro paga la terapia en semanas. / Al final te digo la línea exacta / que buscas hoy en el papel de tu seguro.",
+  "Tu ganado, tu terreno y tu casa allá / solo valen si alguien los cuida cada día. / Hay una pregunta que separa lo tuyo / de lo que solo parece tuyo.",
+  "Un seguro te deja pagar más unos meses / y menos otros. El temporal no. / Y hay dos números en tu póliza / que deciden si tu familia sigue protegida.",
+  "La ambulancia sola / puede costar más de $1,400. / Y aunque tengas seguro médico, / la mitad de las veces te llega otro cobro.",
+  "Si ganas más, gastas más. / Por eso el ahorro tiene que salir solo. / Al final te digo qué parte / de cada aumento tienes que apartar.",
+  "Si compraste un seguro por veinte años, / se acaba justo cuando más se necesita. / Y hay uno sin fecha de vencimiento. / Al final te digo las seis palabras"
+ ]
+}

@@ -1,0 +1,642 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: un pago fijo que suma $180 en tres meses de poco trabajo. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 0,
+  "fondo": "rayas",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "dos seguros",
+   "contador": "tu cheque |sube y baja",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 28,
+     "y": 36,
+     "tam": 30,
+     "etiqueta": "tu cheque",
+     "en": [
+      0,
+      "Un"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 72,
+     "y": 92,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      0,
+      "seguro"
+     ],
+     "cambia": {
+      "en": [
+       1,
+       "temporal"
+      ],
+      "cara": "enojado"
+     }
+    },
+    {
+     "que": "texto",
+     "texto": "El temporal no",
+     "x": 28,
+     "y": 68,
+     "color": "gris",
+     "en": [
+      1,
+      "temporal"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "dos números",
+   "contador": "póliza |dos números",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 92,
+     "tam": 34,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "globo",
+     "texto": "¿Cuáles son los dos números?",
+     "piensa": true,
+     "cola": -1,
+     "x": 30,
+     "y": 22,
+     "en": [
+      2,
+      "dos"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 55,
+     "tam": 32,
+     "etiqueta": "tu familia",
+     "en": [
+      3,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "el nombre",
+   "contador": "pago |fijo",
+   "filas": [
+    "PAGO",
+    "FIJO"
+   ],
+   "en": [
+    5,
+    "fijo"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "tu trabajo",
+   "contador": "semana |floja",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 92,
+     "tam": 36,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      6,
+      "Tu"
+     ],
+     "cambia": {
+      "en": [
+       7,
+       "poco"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 24,
+     "tam": 26,
+     "etiqueta": "lluvia",
+     "en": [
+      7,
+      "lluvia"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 72,
+     "y": 66,
+     "tam": 26,
+     "etiqueta": "lesión",
+     "en": [
+      8,
+      "lesión"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "el temporal",
+   "contador": "cobra |lo mismo",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Seguro temporal",
+     "en": [
+      9
+     ],
+     "renglones": [
+      {
+       "texto": "Mes de lluvia",
+       "valor": "fijo",
+       "en": [
+        10,
+        "mismo"
+       ]
+      },
+      {
+       "texto": "Mes sin trabajo",
+       "valor": "fijo",
+       "en": [
+        11,
+        "Tres"
+       ]
+      },
+      {
+       "texto": "Mes de poco trabajo",
+       "valor": "fijo",
+       "en": [
+        11,
+        "poco"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 2,
+      "en": [
+       12,
+       "igual"
+      ],
+      "texto": "¡IGUAL!"
+     },
+     "total": {
+      "texto": "Tres meses",
+      "valor": "$180",
+      "en": [
+       12,
+       "180"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "si te saltas",
+   "contador": "gracia |30 días",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "pg",
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 72,
+     "y": 30,
+     "tam": 26,
+     "etiqueta": "tu pago",
+     "en": [
+      13,
+      "Si"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "pg",
+     "en": [
+      13,
+      "saltas"
+     ]
+    },
+    {
+     "id": "cal",
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 28,
+     "y": 30,
+     "tam": 28,
+     "etiqueta": "30 días",
+     "en": [
+      14,
+      "30"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "SE CAE",
+     "color": "rojo",
+     "x": 28,
+     "y": 30,
+     "en": [
+      15,
+      "cae"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 93,
+     "tam": 28,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 3,
+     "en": [
+      14,
+      "tienes"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    16
+   ],
+   "capitulo": "sin nada",
+   "contador": "tu familia |$0",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "$0",
+    "etiqueta": "para tu familia",
+    "en": [
+     16,
+     "faltas"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "SIN NADA",
+    "en": [
+     16,
+     "nada"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    17
+   ],
+   "capitulo": "pasa seguido",
+   "contador": "cada año |1 de 14",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 28,
+     "cara": "sorprendido",
+     "gorro": "sombrero",
+     "ropa": 1,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "cifra",
+     "texto": "1 de cada 14",
+     "x": 50,
+     "y": 36,
+     "tam": 11,
+     "etiqueta": "dejan de pagar",
+     "color": "principal",
+     "en": [
+      18,
+      "cerca"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "otra opción",
+   "contador": "pago |flexible",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 92,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "ropa": 4,
+     "etiqueta": "TÚ",
+     "en": [
+      20,
+      "Un"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 28,
+     "tam": 28,
+     "etiqueta": "pago flexible",
+     "en": [
+      21,
+      "flexible"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "moneda",
+     "x": 72,
+     "y": 68,
+     "tam": 20,
+     "etiqueta": "efectivo",
+     "en": [
+      22,
+      "valor"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    24
+   ],
+   "capitulo": "tu familia",
+   "contador": "hasta |10% al año",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 50,
+     "y": 72,
+     "tam": 30,
+     "en": [
+      24,
+      "y"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "hasta 10%",
+     "x": 50,
+     "y": 28,
+     "tam": 11,
+     "etiqueta": "al año",
+     "color": "verde",
+     "en": [
+      25,
+      "10%"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "PISO CERO",
+     "color": "verde",
+     "x": 50,
+     "y": 72,
+     "en": [
+      26,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "la condición",
+   "contador": "ojo |condición",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Tu póliza",
+     "en": [
+      27
+     ],
+     "renglones": [
+      {
+       "texto": "Valor en efectivo",
+       "valor": "bajo",
+       "en": [
+        28,
+        "valor"
+       ]
+      },
+      {
+       "texto": "Costos internos",
+       "valor": "se cobran",
+       "en": [
+        29,
+        "costos"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 0,
+      "en": [
+       28,
+       "alcanza"
+      ],
+      "texto": "¡OJO!"
+     },
+     "total": {
+      "texto": "La póliza",
+      "valor": "se cae",
+      "en": [
+       29,
+       "cae"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "qué pedir",
+   "contador": "pide |dos números",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      30
+     ],
+     "items": [
+      {
+       "texto": "Pago mínimo que mantiene viva la póliza",
+       "en": [
+        31,
+        "mínimo"
+       ]
+      },
+      {
+       "texto": "Valor en efectivo para poder bajar",
+       "en": [
+        32,
+        "valor"
+       ]
+      },
+      {
+       "texto": "Un colchón chico para emergencias",
+       "en": [
+        33,
+        "colchón"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 20,
+     "cara": "feliz",
+     "gorro": "casco",
+     "en": [
+      32,
+      "cuánto"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    34
+   ],
+   "capitulo": "tu familia",
+   "contador": "asesor |certificado",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí está el link",
+     "x": 28,
+     "y": 42,
+     "en": [
+      34
+     ]
+    },
+    {
+     "id": "fam2",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 50,
+     "tam": 30,
+     "en": [
+      37,
+      "mejor"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "fam2",
+     "en": [
+      37,
+      "opción"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    38
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    38,
+    "Sígueme"
+   ],
+   "compartir": [
+    39,
+    "compártelo"
+   ]
+  }
+ ]
+}

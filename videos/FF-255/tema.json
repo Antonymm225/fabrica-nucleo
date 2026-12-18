@@ -1,0 +1,83 @@
+{
+ "titulo": "El riesgo que llega después del vencimiento",
+ "angulo": "Un seguro temporal de 20 años cubre justo los años de menos riesgo: la mayor parte de las muertes de un hombre ocurre después de los 55, cuando el seguro ya venció.",
+ "explicacion": "Compras un seguro temporal a los 35 y te cubre hasta los 55. Pero según las tablas de vida de EE. UU., de cada 100 hombres de 35 años, unos 10 mueren antes de los 55. Entre los 55 y los 75 mueren unos 30, o sea tres veces más, y ahí ya no hay seguro. Un IUL no trae fecha de vencimiento mientras lo mantengas, así que la protección sigue en esos años. Eso sí, hay que mantenerlo al corriente.",
+ "datos": [
+  {
+   "dato": "Hombres vivos a los 35 años (de cada 100,000 nacidos), EE. UU. 2021",
+   "valor": 95472,
+   "unidad": "personas",
+   "fuente": "https://www.cdc.gov/nchs/data/nvsr/nvsr72/nvsr72-12.pdf"
+  },
+  {
+   "dato": "Hombres vivos a los 55 años (de cada 100,000 nacidos), EE. UU. 2021",
+   "valor": 86044,
+   "unidad": "personas",
+   "fuente": "https://www.cdc.gov/nchs/data/nvsr/nvsr72/nvsr72-12.pdf"
+  },
+  {
+   "dato": "Hombres vivos a los 75 años (de cada 100,000 nacidos), EE. UU. 2021",
+   "valor": 57001,
+   "unidad": "personas",
+   "fuente": "https://www.cdc.gov/nchs/data/nvsr/nvsr72/nvsr72-12.pdf"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Porcentaje de hombres de 35 que mueren antes de los 55 (lo que cubre un temporal de 20 años)",
+   "expresion": "round((95472-86044)/95472*100,2)",
+   "resultado": 9.88
+  },
+  {
+   "descripcion": "Porcentaje de hombres de 35 que mueren entre los 55 y los 75 (cuando el temporal ya venció)",
+   "expresion": "round((86044-57001)/95472*100,2)",
+   "resultado": 30.42
+  },
+  {
+   "descripcion": "Porcentaje de los que llegan vivos a los 55 que mueren antes de los 75",
+   "expresion": "round((86044-57001)/86044*100,2)",
+   "resultado": 33.75
+  },
+  {
+   "descripcion": "Cuántas veces más muertes hay entre 55 y 75 que entre 35 y 55",
+   "expresion": "round((86044-57001)/(95472-86044),2)",
+   "resultado": 3.08
+  }
+ ],
+ "consejo": "Antes de comprar seguro de vida, pregunta hasta qué edad dura y qué pasa el día que vence. Si quieres que la protección siga después de los 55, pide cotizar un IUL (seguro permanente) y compáralo con uno temporal. Pregunta cuánto tienes que pagar cada mes para mantenerlo vivo, porque la protección sigue solo mientras la mantengas al corriente.",
+ "que_no_decir": [
+  "No digas que el IUL «nunca vence» sin añadir «mientras lo mantengas al corriente».",
+  "No digas que 30 de cada 100 asegurados mueren entre 55 y 75: son cifras de toda la población, no de gente aprobada para un seguro.",
+  "No prometas que el IUL siempre crece 10%: es el máximo de un buen año, y un año malo vale 0%.",
+  "No digas que el seguro temporal es malo o una mala compra: sirve para cubrir años concretos.",
+  "No des cifras de cuánto se junta en el IUL ni hables de retiro en este video.",
+  "No asustes con la muerte: el tono es de papá a papá, calmado y directo."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "Con un IUL, la protección no tiene fecha de vencimiento mientras lo mantengas.",
+ "gancho_pedido": "Con un IUL, la protección no tiene fecha de vencimiento mientras lo mantengas.",
+ "ganchos_recientes": [
+  "Una silla de ruedas eléctrica / puede costar como una troca usada. / Y mientras la pagas, tu sueldo se para. / Al final te digo las tres preguntas",
+  "Tu terreno allá sube de valor cada año. / Pero un terreno no se come. / Al final te hago la cuenta exacta: / cuánto pones tú y cuánto pone el tiempo.",
+  "Pagas tu seguro de vida 10 años, / si lo sueltas, no te devuelven ni un dólar. / Al final te digo la pregunta del año 10. / Se llama el seguro rentado.",
+  "Un derrame se recupera en meses. / Tu seguro paga la terapia en semanas. / Al final te digo la línea exacta / que buscas hoy en el papel de tu seguro.",
+  "Tu ganado, tu terreno y tu casa allá / solo valen si alguien los cuida cada día. / Hay una pregunta que separa lo tuyo / de lo que solo parece tuyo.",
+  "Un seguro te deja pagar más unos meses / y menos otros. El temporal no. / Y hay dos números en tu póliza / que deciden si tu familia sigue protegida.",
+  "La ambulancia sola / puede costar más de $1,400. / Y aunque tengas seguro médico, / la mitad de las veces te llega otro cobro.",
+  "Si ganas más, gastas más. / Por eso el ahorro tiene que salir solo. / Al final te digo qué parte / de cada aumento tienes que apartar."
+ ]
+}

@@ -1,0 +1,50 @@
+# FF-252 · Finanzas Familiares · EST-01 · El pago que no se dobla
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Días de gracia típicos tras un pago perdido (de 30 a 31 días; el máximo del rango) = 31 días · https://blog.massmutual.com/insurance/lapse-life-insurance
+# Fuente: Clientes que dejan de pagar su póliza cada año: cerca de 1 de cada 14 (estudio de Wharton con datos de la industria) = 14 clientes (1 de cada N) · https://faculty.wharton.upenn.edu/wp-content/uploads/2016/11/Insurance41.pdf
+# Fuente: Adultos que no cubrirían $400 de emergencia solo con efectivo o su equivalente (Fed, SHED) = 37 % · https://www.minneapolisfed.org/article/2024/amid-a-resilient-economy-many-americans-arent-ready-for-a-rainy-day
+# Fuente: El temporal con prima nivelada mantiene el pago fijo todo el plazo = 100 % fijo (sin cambios) · https://www.policygenius.com/life-insurance/level-term-life-insurance/
+# Fuente: En una póliza de vida universal, si el valor en efectivo es muy bajo, la póliza puede caerse si te saltas pagos = 1 condición (riesgo de caída) · https://insure.us.org/universal-life/flexible-premium-payments-in-universal-life-insurance.php
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Un seguro te deja pagar *más* unos meses
+y *menos* otros. El *temporal* no.
+Y hay *dos números* en tu póliza
+que deciden si tu *familia* sigue protegida.
+Al final te digo cuáles pedirle al *agente*.
+Se llama el *pago fijo*.
+Tu trabajo no paga igual cada mes.
+Hay semanas de *lluvia*, de poco trabajo
+o de *lesión*.
+Pero el seguro *temporal* cobra lo mismo.
+Imagina que pagas lo *mismo* cada mes.
+Tres meses de poco trabajo,
+y te cobra [$180|ciento ochenta dólares] *igual*.
+Si te saltas el *pago*,
+tienes unos [30|treinta] días de *gracia*.
+Después, la póliza se *cae*,
+y si faltas, tu familia no recibe *nada*.
+Y pasa más de lo que crees:
+cerca de [1|uno] de cada [14|catorce] clientes
+deja de pagar *cada año*.
+Un [IUL|a yu el], un *seguro de vida indexado*,
+tiene pago *flexible*.
+Si hay *valor en efectivo* suficiente,
+puedes pagar menos algunos meses
+y tu familia sigue *protegida*.
+Es tuyo, crece *hasta un* [10%|diez por ciento] al año
+y tiene *piso cero*.
+Pero ojo, aquí viene la *condición*:
+si el valor en efectivo no alcanza
+para los costos internos, el [IUL|a yu el] también se *cae*.
+Ahora sí, los *dos números* que pides:
+el *pago mínimo* que mantiene viva la póliza,
+y cuánto *valor en efectivo* necesitas para bajar.
+Y aparta un *colchón* chico para emergencias.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien su cheque *sube y baja*.

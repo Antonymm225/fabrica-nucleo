@@ -1,0 +1,131 @@
+{
+ "titulo": "La ambulancia que la ley olvidó",
+ "angulo": "La ley federal que prohíbe las facturas sorpresa excluyó a la ambulancia de tierra, así que aun con seguro médico la mitad de los viajes de emergencia terminan con un cobro fuera de red.",
+ "explicacion": "Mucha gente cree que, si tiene seguro médico, la ambulancia queda cubierta. Pero el cobro promedio de una ambulancia privada ronda los $1,413. Además, cerca de la mitad de los viajes de emergencia con seguro de trabajo tuvo un cobro fuera de red. La ley federal que frena las facturas sorpresa no cubre la ambulancia de tierra. Solo unos 22 estados tienen su propia protección. Y ese es el primer cobro de una enfermedad seria, antes de las semanas sin cheque.",
+ "datos": [
+  {
+   "dato": "Cargo promedio estandarizado de las ambulancias de tierra privadas (Health Affairs)",
+   "valor": 1413,
+   "unidad": "$",
+   "fuente": "https://www.healthaffairs.org/doi/full/10.1377/hlthaff.2022.00738"
+  },
+  {
+   "dato": "Cargo promedio facturado por una ambulancia de emergencia con soporte vital avanzado en 2020, sin contar millas (según er.com)",
+   "valor": 1277,
+   "unidad": "$",
+   "fuente": "https://er.com/guides/ambulance-cost"
+  },
+  {
+   "dato": "Pago mediano de seguros de trabajo por el viaje base de ambulancia de tierra en 2022",
+   "valor": 718,
+   "unidad": "$",
+   "fuente": "https://healthcostinstitute.org/all-hcci-reports/commercial-prices-for-ground-ambulance-are-double-medicare-rates/"
+  },
+  {
+   "dato": "Pago mediano de seguros de trabajo por milla en 2022",
+   "valor": 17,
+   "unidad": "$",
+   "fuente": "https://healthcostinstitute.org/all-hcci-reports/commercial-prices-for-ground-ambulance-are-double-medicare-rates/"
+  },
+  {
+   "dato": "Tarifa base de Medicare en 2022",
+   "valor": 365,
+   "unidad": "$",
+   "fuente": "https://healthcostinstitute.org/all-hcci-reports/commercial-prices-for-ground-ambulance-are-double-medicare-rates/"
+  },
+  {
+   "dato": "Tarifa por milla de Medicare en 2022",
+   "valor": 8,
+   "unidad": "$",
+   "fuente": "https://healthcostinstitute.org/all-hcci-reports/commercial-prices-for-ground-ambulance-are-double-medicare-rates/"
+  },
+  {
+   "dato": "Viajes de ambulancia de emergencia con seguro privado que tuvieron un cobro fuera de red (2018)",
+   "valor": 51,
+   "unidad": "%",
+   "fuente": "https://www.kff.org/health-costs/analysis-half-of-emergency-ambulance-rides-lead-to-out-of-network-bills-for-privately-insured-patients/"
+  },
+  {
+   "dato": "Mediana de la factura sorpresa por ambulancia de tierra fuera de red",
+   "valor": 450,
+   "unidad": "$",
+   "fuente": "https://www.mossadams.com/articles/2022/08/no-surprises-act-for-ground-ambulance-billing"
+  },
+  {
+   "dato": "Parte que paga el paciente en Medicare Original por ambulancia (sin tope anual)",
+   "valor": 20,
+   "unidad": "%",
+   "fuente": "https://www.medicalnewstoday.com/articles/does-medicare-cover-ambulances"
+  },
+  {
+   "dato": "Estados con alguna protección contra cobros sorpresa de ambulancia de tierra (la ley federal No Surprises Act no la cubre)",
+   "valor": 22,
+   "unidad": "estados",
+   "fuente": "https://getoutofdebt.org/266584/ambulance-bill-cant-pay-what-to-do-right-now"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Lo que pagó el seguro de trabajo por un viaje de 10 millas (base + millas)",
+   "expresion": "718+17*10",
+   "resultado": 888
+  },
+  {
+   "descripcion": "Ejemplo: diferencia entre un cargo promedio de $1,413 y lo que la aseguradora reconoce por 10 millas, que podría llegar como cobro fuera de red",
+   "expresion": "1413-(718+17*10)",
+   "resultado": 525
+  },
+  {
+   "descripcion": "Precio de Medicare por un viaje de 10 millas",
+   "expresion": "365+8*10",
+   "resultado": 445
+  },
+  {
+   "descripcion": "El 20% que pagaría el paciente de Medicare en ese viaje",
+   "expresion": "(365+8*10)*0.20",
+   "resultado": 89
+  },
+  {
+   "descripcion": "Cuántas veces es el cargo promedio de $1,413 comparado con la base de Medicare de $365",
+   "expresion": "round(1413/365,2)",
+   "resultado": 3.87
+  }
+ ],
+ "consejo": "Antes de que pase: revisa si tu estado protege contra cobros sorpresa de ambulancia de tierra y guarda un colchón para los primeros cobros de una enfermedad. Si te llega la factura, no la pagues de inmediato: pide la cuenta detallada, pide que tu aseguradora la reprocese y negocia o pide ayuda financiera. Y para lo que viene después del primer cobro, cuando no puedes trabajar y la casa sigue gastando, pregunta por un seguro de vida indexado (IUL) con beneficios en vida: si te diagnostican una enfermedad crónica, crítica o terminal, puedes usar parte del beneficio mientras estás vivo. Ese dinero te llega a ti, no al hospital, y lo gastas en lo que la casa necesite.",
+ "que_no_decir": [
+  "No decir que la ambulancia siempre cuesta más de $1,000: es un promedio, y varía por estado, millas y tipo de servicio.",
+  "No decir que el seguro médico nunca paga la ambulancia: la paga, el riesgo es el cobro fuera de red.",
+  "No decir que la ley no protege a nadie: unos 22 estados sí tienen protecciones y la ley federal sí cubre la ambulancia aérea.",
+  "No presentar los $525 como un cobro seguro: es un ejemplo ilustrativo.",
+  "No prometer que el IUL paga la ambulancia ni que el beneficio en vida es automático: depende de la póliza, del diagnóstico y de cómo lo defina.",
+  "No prometer un rendimiento fijo del IUL ni hablar de proyecciones de ahorro o retiro.",
+  "No dar consejo legal sobre disputar la factura: solo decir que se pide el detalle y se negocia."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "La ambulancia sola puede costar más de mil dólares.",
+ "gancho_pedido": "La ambulancia sola puede costar más de mil dólares.",
+ "ganchos_recientes": [
+  "Mandas cada mes a tu familia, / y a los 60, aquí no tienes nada. / Al final te digo la parte exacta / de cada envío que debes apartar primero.",
+  "El seguro de la troca es obligatorio. / El de tu vida no, y vale más. / Al final te digo cuántas trocas / vale lo que ganas hasta tu retiro.",
+  "Una silla de ruedas eléctrica / puede costar como una troca usada. / Y mientras la pagas, tu sueldo se para. / Al final te digo las tres preguntas",
+  "Tu terreno allá sube de valor cada año. / Pero un terreno no se come. / Al final te hago la cuenta exacta: / cuánto pones tú y cuánto pone el tiempo.",
+  "Pagas tu seguro de vida 10 años, / si lo sueltas, no te devuelven ni un dólar. / Al final te digo la pregunta del año 10. / Se llama el seguro rentado.",
+  "Un derrame se recupera en meses. / Tu seguro paga la terapia en semanas. / Al final te digo la línea exacta / que buscas hoy en el papel de tu seguro.",
+  "Tu ganado, tu terreno y tu casa allá / solo valen si alguien los cuida cada día. / Hay una pregunta que separa lo tuyo / de lo que solo parece tuyo.",
+  "Un seguro te deja pagar más unos meses / y menos otros. El temporal no. / Y hay dos números en tu póliza / que deciden si tu familia sigue protegida."
+ ]
+}

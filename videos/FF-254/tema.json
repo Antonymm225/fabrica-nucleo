@@ -1,0 +1,124 @@
+{
+ "titulo": "El aumento que se gasta solo",
+ "angulo": "Casi nadie decide gastar el aumento: se va solo, mes a mes, y el ahorro que depende de 'lo que sobre' nunca sobra, pero el que sale automático sí se junta.",
+ "explicacion": "Cuando ganas más, casi nunca ahorras más: el gasto sube igual o más que el sueldo. En 2024, 32% de los adultos dijo que su ingreso mensual subió, pero 37% dijo que su gasto subió. Ahorrar 'lo que sobre' falla porque no sobra nada. En un estudio famoso (Save More Tomorrow), cuando el ahorro salía solo de cada aumento, la gente pasó de ahorrar 3.5% a 13.6% de su sueldo, y 80% siguió en el plan. La salida es que el ahorro salga automático el mismo día que cae el cheque, antes de que lo veas. Ejemplo: $300 al mes desde los 30 hasta los 60, con un IUL a 10% de crecimiento máximo (piso cero), pueden volverse unos $651,396.",
+ "datos": [
+  {
+   "dato": "Adultos que dijeron que su ingreso mensual subió en 2024 (Fed SHED)",
+   "valor": 32,
+   "unidad": "%",
+   "fuente": "https://finance.yahoo.com/markets/articles/simone-biles-says-shes-staying-153500141.html"
+  },
+  {
+   "dato": "Adultos que dijeron que su gasto subió en 2024 (Fed SHED)",
+   "valor": 37,
+   "unidad": "%",
+   "fuente": "https://finance.yahoo.com/markets/articles/simone-biles-says-shes-staying-153500141.html"
+  },
+  {
+   "dato": "Tasa de ahorro promedio antes del programa Save More Tomorrow",
+   "valor": 3.5,
+   "unidad": "%",
+   "fuente": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=489693"
+  },
+  {
+   "dato": "Tasa de ahorro promedio después de 40 meses con ahorro automático ligado a los aumentos",
+   "valor": 13.6,
+   "unidad": "%",
+   "fuente": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=489693"
+  },
+  {
+   "dato": "Participantes que se quedaron en el plan hasta el cuarto aumento",
+   "valor": 80,
+   "unidad": "%",
+   "fuente": "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=489693"
+  },
+  {
+   "dato": "Participación en planes de retiro con inscripción automática (Vanguard)",
+   "valor": 94,
+   "unidad": "%",
+   "fuente": "https://www.fa-mag.com/news/new-401-k--auto-enrollment-regs-could-add-billions-to-savings-89271.html"
+  },
+  {
+   "dato": "Participación en planes donde el trabajador tiene que inscribirse él mismo (Vanguard)",
+   "valor": 64,
+   "unidad": "%",
+   "fuente": "https://www.fa-mag.com/news/new-401-k--auto-enrollment-regs-could-add-billions-to-savings-89271.html"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Aporte al año con $300 al mes",
+   "expresion": "300*12",
+   "resultado": 3600
+  },
+  {
+   "descripcion": "Total aportado de los 30 a los 60 (30 años)",
+   "expresion": "3600*30",
+   "resultado": 108000
+  },
+  {
+   "descripcion": "Valor a los 60 con 10% anual, aporte al inicio de cada año",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 651396.33
+  },
+  {
+   "descripcion": "Crecimiento ganado sobre lo aportado (máximo de un buen año; un año malo vale 0%, así que el promedio real suele quedar abajo)",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1-108000,2)",
+   "resultado": 543396.33
+  },
+  {
+   "descripcion": "Diferencia entre adultos cuyo gasto subió y cuyo ingreso subió",
+   "expresion": "37-32",
+   "resultado": 5
+  },
+  {
+   "descripcion": "Salto en la tasa de ahorro del estudio, en puntos porcentuales",
+   "expresion": "round(13.6-3.5,2)",
+   "resultado": 10.1
+  }
+ ],
+ "consejo": "Haz que el ahorro salga solo el mismo día que te pagan, antes de que el dinero llegue a tu mano. Empieza con $300 al mes, y cada vez que te suban el sueldo o te salga una chamba mejor, aumenta el ahorro automático antes de acostumbrarte al dinero nuevo (por ejemplo, la mitad del aumento). Pide una cotización de IUL para que ese aporte mensual tenga a dónde ir.",
+ "que_no_decir": [
+  "No prometas que el IUL da 10% seguro cada año: 10% es el máximo de un buen año, y un mal año vale 0%.",
+  "No digas que los $651,396 están garantizados: es una proyección ilustrativa con 10% todos los años.",
+  "No culpes ni regañes a la persona por gastar: es un patrón de todos, no un defecto personal.",
+  "No digas que el estudio Save More Tomorrow es del IUL: era un plan de ahorro del trabajo, y solo demuestra que lo automático funciona.",
+  "No digas que el gasto sube 'siempre': la encuesta de la Fed mostró 37% con más gasto contra 32% con más ingreso, no el 100%.",
+  "No uses cifras de ingresos como 'ganas $100,000' que no representen a la audiencia de oficios.",
+  "No hagas la comparación de empezar antes contra empezar después, porque ya existe en videos anteriores."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "Si ganas más, gastas más. Por eso el ahorro tiene que salir solo cada mes.",
+ "gancho_pedido": "Si ganas más, gastas más. Por eso el ahorro tiene que salir solo cada mes.",
+ "ganchos_recientes": [
+  "El seguro de la troca es obligatorio. / El de tu vida no, y vale más. / Al final te digo cuántas trocas / vale lo que ganas hasta tu retiro.",
+  "Una silla de ruedas eléctrica / puede costar como una troca usada. / Y mientras la pagas, tu sueldo se para. / Al final te digo las tres preguntas",
+  "Tu terreno allá sube de valor cada año. / Pero un terreno no se come. / Al final te hago la cuenta exacta: / cuánto pones tú y cuánto pone el tiempo.",
+  "Pagas tu seguro de vida 10 años, / si lo sueltas, no te devuelven ni un dólar. / Al final te digo la pregunta del año 10. / Se llama el seguro rentado.",
+  "Un derrame se recupera en meses. / Tu seguro paga la terapia en semanas. / Al final te digo la línea exacta / que buscas hoy en el papel de tu seguro.",
+  "Tu ganado, tu terreno y tu casa allá / solo valen si alguien los cuida cada día. / Hay una pregunta que separa lo tuyo / de lo que solo parece tuyo.",
+  "Un seguro te deja pagar más unos meses / y menos otros. El temporal no. / Y hay dos números en tu póliza / que deciden si tu familia sigue protegida.",
+  "La ambulancia sola / puede costar más de $1,400. / Y aunque tengas seguro médico, / la mitad de las veces te llega otro cobro."
+ ]
+}

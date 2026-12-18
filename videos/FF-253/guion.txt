@@ -1,0 +1,53 @@
+# FF-253 · Finanzas Familiares · EST-01 · La ambulancia que la ley olvidó
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Cargo promedio estandarizado de las ambulancias de tierra privadas (Health Affairs) = 1413 $ · https://www.healthaffairs.org/doi/full/10.1377/hlthaff.2022.00738
+# Fuente: Cargo promedio facturado por una ambulancia de emergencia con soporte vital avanzado en 2020, sin contar millas (según er.com) = 1277 $ · https://er.com/guides/ambulance-cost
+# Fuente: Pago mediano de seguros de trabajo por el viaje base de ambulancia de tierra en 2022 = 718 $ · https://healthcostinstitute.org/all-hcci-reports/commercial-prices-for-ground-ambulance-are-double-medicare-rates/
+# Fuente: Pago mediano de seguros de trabajo por milla en 2022 = 17 $ · https://healthcostinstitute.org/all-hcci-reports/commercial-prices-for-ground-ambulance-are-double-medicare-rates/
+# Fuente: Tarifa base de Medicare en 2022 = 365 $ · https://healthcostinstitute.org/all-hcci-reports/commercial-prices-for-ground-ambulance-are-double-medicare-rates/
+# Fuente: Tarifa por milla de Medicare en 2022 = 8 $ · https://healthcostinstitute.org/all-hcci-reports/commercial-prices-for-ground-ambulance-are-double-medicare-rates/
+# Fuente: Viajes de ambulancia de emergencia con seguro privado que tuvieron un cobro fuera de red (2018) = 51 % · https://www.kff.org/health-costs/analysis-half-of-emergency-ambulance-rides-lead-to-out-of-network-bills-for-privately-insured-patients/
+# Fuente: Mediana de la factura sorpresa por ambulancia de tierra fuera de red = 450 $ · https://www.mossadams.com/articles/2022/08/no-surprises-act-for-ground-ambulance-billing
+# Fuente: Parte que paga el paciente en Medicare Original por ambulancia (sin tope anual) = 20 % · https://www.medicalnewstoday.com/articles/does-medicare-cover-ambulances
+# Fuente: Estados con alguna protección contra cobros sorpresa de ambulancia de tierra (la ley federal No Surprises Act no la cubre) = 22 estados · https://getoutofdebt.org/266584/ambulance-bill-cant-pay-what-to-do-right-now
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+La *ambulancia* sola
+puede costar más de [$1,400|mil cuatrocientos dólares].
+Y aunque tengas *seguro médico*,
+la mitad de las veces te llega *otro cobro*.
+Al final te digo la *frase exacta*
+que dices cuando llega la *factura*.
+Se llama el *cobro oculto*.
+En Estados Unidos hay una *ley*
+que frena las *facturas sorpresa*.
+Pero dejó fuera a la *ambulancia de tierra*.
+Solo unos [22|veintidós] estados la protegen.
+Piensa en un viaje de [10|diez] millas.
+El cargo promedio: [$1,413|mil cuatrocientos trece].
+Tu seguro paga unos [$888|ochocientos ochenta y ocho].
+La diferencia, [$525|quinientos veinticinco],
+te puede llegar como *cobro fuera de red*.
+Y lo peor: este es solo el *primer cobro*.
+Después vienen semanas sin *cheque*,
+y la renta no *espera*.
+Cuando llegue la factura, *no pagues* de inmediato.
+Ahora sí, la *frase exacta*:
+«Necesito la *cuenta detallada*
+y que mi aseguradora la *reprocese*.»
+Después negocias, o pides *ayuda financiera*.
+Para lo que sigue, pregunta por un [IUL|a yu el],
+un *seguro de vida indexado*.
+Si te diagnostican una enfermedad *crónica, crítica o terminal*,
+puedes usar parte del beneficio *en vida*.
+Ese dinero te llega *a ti*, no al hospital.
+Lo gastas en lo que tu *casa* necesite.
+Es tuyo, puede crecer *hasta un* [10%|diez por ciento] al año,
+y si el mercado cae, tiene *piso cero*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien confía en su *seguro*.

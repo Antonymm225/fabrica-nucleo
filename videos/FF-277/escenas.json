@@ -1,0 +1,717 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: 12 semanas sin poder trabajar con un sueldo de $1,100 a la semana. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 1,
+  "fondo": "rayas",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "el choque",
+   "contador": "sin cobrar |3 meses",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 92,
+     "tam": 34,
+     "cara": "sorprendido",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       1,
+       "meses"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 72,
+     "y": 42,
+     "tam": 36,
+     "giro": -8,
+     "en": [
+      0,
+      "troca"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "CHOCADA",
+     "color": "rojo",
+     "x": 72,
+     "y": 42,
+     "en": [
+      0,
+      "culpa"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "nadie paga",
+   "contador": "tu sueldo |sin pagar",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 20,
+     "y": 55,
+     "tam": 24,
+     "etiqueta": "TU SUELDO"
+    },
+    {
+     "que": "tacha",
+     "sobre": "c",
+     "en": [
+      2,
+      "sueldo"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 78,
+     "y": 93,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "pelo",
+     "ropa": 3,
+     "etiqueta": "TU AGENTE",
+     "en": [
+      3,
+      "pregunta"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Cuál es la pregunta?",
+     "piensa": false,
+     "cola": 1,
+     "x": 72,
+     "y": 18,
+     "en": [
+      4,
+      "agente"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "SUELDO",
+    "PERDIDO"
+   ],
+   "en": [
+    5,
+    "sueldo"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "la creencia",
+   "contador": "culpa |del otro",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 93,
+     "tam": 32,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       8,
+       "tiempo"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "No fue mi culpa",
+     "piensa": true,
+     "cola": -1,
+     "x": 28,
+     "y": 18,
+     "en": [
+      6,
+      "culpa"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "¿QUIÉN FUE?",
+     "color": "principal",
+     "x": 76,
+     "y": 48,
+     "tam": 5,
+     "en": [
+      7,
+      "culpa"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 76,
+     "y": 77,
+     "tam": 20,
+     "etiqueta": "TIEMPO",
+     "en": [
+      8,
+      "tiempo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "los choferes",
+   "contador": "sin seguro |1 de 7",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 15,
+     "y": 95,
+     "tam": 26,
+     "cara": "enojado",
+     "gorro": "gorra",
+     "ropa": 4,
+     "etiqueta": "EL OTRO"
+    },
+    {
+     "que": "cifra",
+     "texto": "1 de cada 7",
+     "x": 50,
+     "y": 30,
+     "tam": 13,
+     "color": "principal",
+     "etiqueta": "choferes sin seguro",
+     "en": [
+      10,
+      "cerca"
+     ]
+    },
+    {
+     "id": "t",
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 80,
+     "y": 74,
+     "tam": 22,
+     "en": [
+      11,
+      "maneja"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "SIN SEGURO",
+     "color": "rojo",
+     "x": 80,
+     "y": 74,
+     "en": [
+      11,
+      "seguro"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    12
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "sin trabajar |12 semanas",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 6,
+     "tam": 82,
+     "titulo": "Tu sueldo",
+     "en": [
+      12
+     ],
+     "renglones": [
+      {
+       "texto": "Semanas sin trabajar",
+       "valor": "12",
+       "en": [
+        12,
+        "12"
+       ]
+      },
+      {
+       "texto": "Meses sin cobrar",
+       "valor": "3",
+       "en": [
+        13,
+        "cobrar"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       13,
+       "cobrar"
+      ],
+      "texto": "¡OJO!"
+     },
+     "total": {
+      "texto": "Sueldo que no entra",
+      "valor": "$13,200",
+      "en": [
+       14,
+       "13,200"
+      ]
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 22,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "en": [
+      12,
+      "semanas"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "lo que no paga",
+   "contador": "tu sueldo |no entra",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 25,
+     "y": 28,
+     "tam": 26,
+     "etiqueta": "HOSPITAL"
+    },
+    {
+     "id": "c3",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 73,
+     "y": 28,
+     "tam": 26,
+     "etiqueta": "TU SUELDO",
+     "en": [
+      16,
+      "pero"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "c3",
+     "en": [
+      16,
+      "sueldo"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 25,
+     "y": 70,
+     "tam": 26,
+     "etiqueta": "LA RENTA",
+     "en": [
+      17,
+      "renta"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 73,
+     "y": 70,
+     "tam": 26,
+     "etiqueta": "LA TROCA",
+     "en": [
+      18,
+      "troca"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    19
+   ],
+   "capitulo": "si ya chocaste",
+   "contador": [
+    {
+     "en": [
+      19
+     ],
+     "texto": "paso |1 de 3"
+    },
+    {
+     "en": [
+      20
+     ],
+     "texto": "paso |2 de 3"
+    },
+    {
+     "en": [
+      21
+     ],
+     "texto": "paso |3 de 3"
+    }
+   ],
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      19
+     ],
+     "items": [
+      {
+       "texto": "Toma fotos del choque",
+       "en": [
+        19,
+        "fotos"
+       ]
+      },
+      {
+       "texto": "Pide el reporte de la policía",
+       "en": [
+        20,
+        "reporte"
+       ]
+      },
+      {
+       "texto": "Apunta cada día sin trabajar",
+       "en": [
+        21,
+        "apunta"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 24,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 1,
+     "en": [
+      19
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    22
+   ],
+   "capitulo": "la pregunta",
+   "contador": "pregunta |a tu agente",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 92,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué NO me paga si dejo de trabajar?",
+     "piensa": false,
+     "cola": -1,
+     "x": 36,
+     "y": 22,
+     "en": [
+      23,
+      "póliza"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 74,
+     "y": 92,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 2,
+     "etiqueta": "TU AGENTE",
+     "en": [
+      22,
+      "pregunta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    25
+   ],
+   "capitulo": "otro hueco",
+   "contador": "sin cheque |enfermo",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 92,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "sombrero",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 28,
+     "y": 30,
+     "tam": 24,
+     "en": [
+      26,
+      "crónica"
+     ]
+    },
+    {
+     "id": "c2",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 73,
+     "y": 30,
+     "tam": 24,
+     "etiqueta": "SIN CHEQUE",
+     "en": [
+      25,
+      "enfermedad"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "c2",
+     "en": [
+      25,
+      "cheque"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "color": "principal",
+     "x": 73,
+     "y": 64,
+     "tam": 8,
+     "en": [
+      27,
+      "IUL"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    28
+   ],
+   "capitulo": "en vida",
+   "contador": "beneficio |en vida",
+   "elementos": [
+    {
+     "id": "h",
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 25,
+     "y": 30,
+     "tam": 26,
+     "etiqueta": "ENFERMEDAD"
+    },
+    {
+     "id": "b",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 75,
+     "y": 30,
+     "tam": 26,
+     "etiqueta": "TU BOLSILLO",
+     "en": [
+      29,
+      "parte"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "h",
+     "a": "b",
+     "en": [
+      29,
+      "usar"
+     ],
+     "hasta": [
+      29,
+      "vivo"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 92,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "casco",
+     "en": [
+      29,
+      "estando"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    30
+   ],
+   "capitulo": "el seguro",
+   "contador": "piso |cero",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "hasta 10%",
+    "etiqueta": "piso cero",
+    "en": [
+     30,
+     "10%"
+    ]
+   },
+   "cae": {
+    "objeto": "hospital",
+    "letrero": "EN VIDA",
+    "en": [
+     32,
+     "antes"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    34
+   ],
+   "capitulo": "tu opción",
+   "contador": "link |en biografía",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Tu link para aplicar",
+     "x": 28,
+     "y": 42
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "color": "principal",
+     "x": 72,
+     "y": 22,
+     "tam": 8,
+     "en": [
+      35,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      35,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 66,
+     "tam": 30,
+     "en": [
+      37,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    38
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    38,
+    "Sígueme"
+   ],
+   "compartir": [
+    39,
+    "compártelo"
+   ]
+  }
+ ]
+}

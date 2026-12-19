@@ -1,0 +1,155 @@
+{
+ "titulo": "A los 50 todavía hay 15 años",
+ "angulo": "Casi todos creen que a los 50 ya pasó el tiempo de ahorrar, pero te quedan 15 años de aportes. Los $6,000 al año que apartes ahí pueden llegar a más de $209,000 a los 65, y el IRS te deja meter más dinero a tu retiro justo desde los 50.",
+ "explicacion": "A los 50 sientes que ya vas tarde, y es cierto que vas atrás. El ahorro típico de las familias de 55 a 64 años es de $185,000, y 4 de cada 10 familias de esa edad no tienen ninguna cuenta de retiro. Pero tarde no es nunca. Si apartas $500 al mes desde los 50, a los 65 pasas de $209,000 con solo $90,000 de tu bolsillo. Más de la mitad es interés compuesto. Si tu cuerpo te pide parar a los 60, esos 10 años igual juntan más de $105,000. Cada año que esperas a empezar te quita plata, y eso es lo que más duele.",
+ "datos": [
+  {
+   "dato": "Ahorro mediano en cuentas de retiro, familias de 55 a 64 años que tienen cuenta (Encuesta de Finanzas del Consumidor 2022, Reserva Federal)",
+   "valor": 185000,
+   "unidad": "$",
+   "fuente": "https://www.fflw.org/blog/median-retirement-savings-by-age"
+  },
+  {
+   "dato": "Ahorro mediano en cuentas de retiro, familias de 45 a 54 años que tienen cuenta",
+   "valor": 115000,
+   "unidad": "$",
+   "fuente": "https://www.aol.com/articles/most-americans-behind-retirement-savings-101142000.html"
+  },
+  {
+   "dato": "Porcentaje de familias de 55 a 64 años que SÍ tienen cuenta de retiro (el resto, 43%, no tiene ninguna)",
+   "valor": 57,
+   "unidad": "%",
+   "fuente": "https://www.congress.gov/crs-product/IF12928"
+  },
+  {
+   "dato": "Porcentaje de familias de 45 a 54 años que tienen cuenta de retiro",
+   "valor": 62.2,
+   "unidad": "%",
+   "fuente": "https://www.congress.gov/crs-product/IF12928"
+  },
+  {
+   "dato": "Aporte extra permitido en 2025 al 401(k) a partir de los 50 años (catch-up), sobre el límite normal de $23,500",
+   "valor": 7500,
+   "unidad": "$",
+   "fuente": "https://www.wealthenhancement.com/blog/your-guide-to-catch-up-contributions"
+  },
+  {
+   "dato": "Aporte extra permitido en 2025 a una IRA a partir de los 50 años",
+   "valor": 1000,
+   "unidad": "$",
+   "fuente": "https://www.pensionbee.com/us/retirement-explained/investment-approaches-in-retirement/2025-contribution-limits"
+  },
+  {
+   "dato": "Con Seguro Social a los 62, el cheque queda en 70% del cheque completo de los 67, para quien nació en 1960 o después",
+   "valor": 70,
+   "unidad": "%",
+   "fuente": "https://www.schwab.com/learn/story/guide-on-taking-social-security"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Aporte mensual desde los 50: $500 al mes, en dólares por año",
+   "expresion": "500*12",
+   "resultado": 6000
+  },
+  {
+   "descripcion": "Total que pones de tu bolsillo de los 50 a los 65 (15 años)",
+   "expresion": "6000*15",
+   "resultado": 90000
+  },
+  {
+   "descripcion": "Valor a los 65 con $6,000 al inicio de cada año, 10% anual, 15 años",
+   "expresion": "round(6000*(((1.1)**15-1)/0.1)*1.1,2)",
+   "resultado": 209698.38
+  },
+  {
+   "descripcion": "Ganancia por interés de los 50 a los 65 (valor final menos aportes)",
+   "expresion": "round(209698.38-90000,2)",
+   "resultado": 119698.38
+  },
+  {
+   "descripcion": "Porcentaje del dinero final a los 65 que es interés y no aporte tuyo",
+   "expresion": "round(119698.38/209698.38*100,2)",
+   "resultado": 57.08
+  },
+  {
+   "descripcion": "Total que pones de tu bolsillo de los 50 a los 60 (10 años)",
+   "expresion": "6000*10",
+   "resultado": 60000
+  },
+  {
+   "descripcion": "Valor a los 60 con $6,000 al inicio de cada año, 10% anual, 10 años",
+   "expresion": "round(6000*(((1.1)**10-1)/0.1)*1.1,2)",
+   "resultado": 105187.0
+  },
+  {
+   "descripcion": "Ganancia por interés de los 50 a los 60",
+   "expresion": "round(105187.0-60000,2)",
+   "resultado": 45187.0
+  },
+  {
+   "descripcion": "Aporte más chico: $300 al mes son $3,600 al año; valor a los 65 (15 años)",
+   "expresion": "round(3600*(((1.1)**15-1)/0.1)*1.1,2)",
+   "resultado": 125819.03
+  },
+  {
+   "descripcion": "Aporte de $300 al mes: total que pones de tu bolsillo en 15 años",
+   "expresion": "3600*15",
+   "resultado": 54000
+  },
+  {
+   "descripcion": "Aporte de $300 al mes: valor a los 60 (10 años)",
+   "expresion": "round(3600*(((1.1)**10-1)/0.1)*1.1,2)",
+   "resultado": 63112.2
+  },
+  {
+   "descripcion": "Ejemplo de recorte del Seguro Social a los 62: de un cheque de $3,000 a los 67 queda esto (70%)",
+   "expresion": "round(3000*0.7,2)",
+   "resultado": 2100.0
+  }
+ ],
+ "consejo": "Si tienes 50 o más, no esperes a 'cuando sobre'. Primero, aparta una cantidad fija el mismo día que cobras, aunque sean $300 al mes. Segundo, si tu patrón ofrece 401(k), pregunta por el aporte extra para mayores de 50 y si pone una parte. Tercero, para ahorro que no depende del patrón, pide que te expliquen un seguro de vida indexado (IUL): crece hasta 10% al año, con piso cero en los años malos, y el dinero que se junta no tiene tope. Hazlo con un agente con licencia. Pídele la proyección por escrito, con la edad a la que empiezas y la edad a la que quieres usar el dinero.",
+ "que_no_decir": [
+  "Que el 10% es lo que vas a ganar cada año (es el máximo de un buen año, y un año malo vale 0%).",
+  "Que los $209,698 o los $105,187 están garantizados (son una proyección con 10% todos los años).",
+  "Que con $500 al mes a los 50 ya te puedes retirar tranquilo.",
+  "Que a los 50 da lo mismo que empezar a los 30 (empezar antes siempre rinde más).",
+  "Que el IUL no tiene costos o que es para todos.",
+  "Que el IUL es una cuenta de retiro del IRS, o que el aporte extra para mayores de 50 aplica al IUL (esa regla es de 401(k) e IRA).",
+  "Que el ahorro mediano de $185,000 sea lo que 'debes' tener (es un dato de familias que ya tienen cuenta; 43% de las de 55 a 64 no tiene ninguna).",
+  "Dar consejo de impuestos como si fuera seguro: que cada quien lo vea con un profesional."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "A los 50 ya no hay tiempo que perder: qué se puede hacer todavía.",
+ "gancho_pedido": "A los 50 ya no hay tiempo que perder: qué se puede hacer todavía.",
+ "ganchos_recientes": [
+  "Las tarjetas a tu nombre / no las hereda tu esposa. / Las que firmaron juntos, sí, / aunque tú las hayas gastado.",
+  "Para la mayoría, el plan médico de emergencia / es una tarjeta al 25%. / Hay una frase que le dices al hospital / y puede quitarte ese interés.",
+  "Hay un aumento que nunca vas a extrañar. / Porque nunca llega a tu bolsillo. / Al final te digo las cinco palabras / que le dices a quien te paga.",
+  "Tu cheque sostiene dos casas, / pero tu seguro solo cuenta una. / Si faltas, las dos casas / se quedan sin cheque el mismo mes.",
+  "Si le pides prestado a tu familia / para el hospital, esa deuda cuesta. / Aunque nadie te cobre interés. / Al final te digo los tres renglones",
+  "Si ya llegaste a los cuarenta, no es tarde. / Todavía te quedan 25 años para ahorrar. / Y al final te digo la cifra exacta / que sale con $4,800 al año.",
+  "Puedes dejar tu seguro / para pagar la casa completa. / Mira la cuenta, porque la casa / sigue mandando recibos cada mes.",
+  "Chocan tu troca y no fue tu culpa. / Igual puedes pasar 3 meses sin cobrar. / Ningún seguro te paga ese sueldo. / Al final te digo la pregunta exacta"
+ ]
+}

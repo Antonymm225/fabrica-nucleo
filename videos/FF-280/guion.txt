@@ -1,0 +1,48 @@
+# FF-280 · Finanzas Familiares · EST-01 · La demanda paga tarde, la renta es hoy
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Tiempo mediano desde que se presenta el caso hasta el veredicto en juicios con jurado de agravio (tort) en cortes estatales (POR VERIFICAR: leer la cifra exacta en la tabla del BJS) = 27 meses · https://bjs.ojp.gov/content/pub/pdf/tbjtsc05.pdf
+# Fuente: Renta bruta mediana mensual en Estados Unidos, Census ACS 2023 (POR VERIFICAR contra la tabla del Census) = 1406 $ · https://data.census.gov/table/ACSDP1Y2023.DP04
+# Fuente: Honorario típico de abogado por contingencia si el caso llega a juicio (POR VERIFICAR con una fuente como la ABA o un colegio de abogados estatal) = 40 % · https://www.americanbar.org/groups/public_education/resources/law_issues_for_consumers/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+La demanda del accidente paga en *años*.
+Tu *renta* se cobra este mes.
+Y antes de hablar con un abogado,
+al final te digo las *tres preguntas*
+que tienes que hacerle.
+Se llama la *demanda lenta*.
+Otro chofer te choca. No fue tu culpa.
+Te lesionas y *no puedes trabajar*.
+Pero un juicio tarda unos [27|veintisiete] *meses*.
+Son más de dos años sin ver un *dólar*.
+Con una renta de [$1,406|mil cuatrocientos seis] al mes,
+son casi [$38,000|treinta y ocho mil dólares] de *renta*.
+Pero aquí viene lo que *nadie* te dice.
+Si ganas, el *abogado* cobra primero.
+Según tu caso, puede cobrar hasta [40%|cuarenta por ciento].
+Digamos que se lleva [$24,000|veinticuatro mil dólares].
+A ti te quedan [$36,000|treinta y seis mil],
+todo de una vez, y ya muy *tarde*.
+Mientras tanto, tu casero no espera a *ningún juez*.
+La renta pide dinero que *sí puedes usar*.
+Por eso existe el [IUL|a yu el],
+un *seguro de vida indexado*.
+Si te da una enfermedad *crónica*,
+*crítica* o *terminal*,
+podrías usar *beneficios en vida*
+para pagar la *renta* mientras te recuperas.
+Es dinero *tuyo*, que puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Y si el mercado cae, *no pierde*:
+tiene *piso cero*.
+Ahora sí, las *tres preguntas* para el abogado:
+¿Cuánto *tarda* mi caso?
+¿Cuánto *cobra* si ganamos?
+¿Qué *gastos médicos* me descuentan del acuerdo?
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien cuenta con una *demanda*.

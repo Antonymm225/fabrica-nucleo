@@ -1,0 +1,89 @@
+{
+ "titulo": "La demanda paga tarde, la renta es hoy",
+ "angulo": "Aunque el otro chofer tenga la culpa y tú ganes, el dinero de la demanda llega años después y ya recortado por el abogado, pero la renta se cobra cada mes desde el primer día.",
+ "explicacion": "Mucha gente cree que si el accidente no fue su culpa, la demanda le va a resolver el mes. Los casos que llegan a juicio tardan más de dos años desde que se presentan hasta el veredicto. Si ganas, el abogado se queda con una parte (normalmente entre un tercio y 40%) y el dinero llega de una sola vez, muy tarde. Mientras tanto, la renta, la troca y la comida se cobran cada mes y la demanda no paga nada de eso. Por eso conviene tener un dinero que sí puedas usar en vida cuando una enfermedad o lesión grave te deja sin trabajar.",
+ "datos": [
+  {
+   "dato": "Tiempo mediano desde que se presenta el caso hasta el veredicto en juicios con jurado de agravio (tort) en cortes estatales (POR VERIFICAR: leer la cifra exacta en la tabla del BJS)",
+   "valor": 27,
+   "unidad": "meses",
+   "fuente": "https://bjs.ojp.gov/content/pub/pdf/tbjtsc05.pdf"
+  },
+  {
+   "dato": "Renta bruta mediana mensual en Estados Unidos, Census ACS 2023 (POR VERIFICAR contra la tabla del Census)",
+   "valor": 1406,
+   "unidad": "$",
+   "fuente": "https://data.census.gov/table/ACSDP1Y2023.DP04"
+  },
+  {
+   "dato": "Honorario típico de abogado por contingencia si el caso llega a juicio (POR VERIFICAR con una fuente como la ABA o un colegio de abogados estatal)",
+   "valor": 40,
+   "unidad": "%",
+   "fuente": "https://www.americanbar.org/groups/public_education/resources/law_issues_for_consumers/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Renta acumulada durante los 27 meses que tarda un juicio típico, con la renta mediana",
+   "expresion": "1406*27",
+   "resultado": 37962
+  },
+  {
+   "descripcion": "Ejemplo: honorario del abogado (40%) sobre un acuerdo de $60,000",
+   "expresion": "60000*0.40",
+   "resultado": 24000
+  },
+  {
+   "descripcion": "Ejemplo: lo que te queda de un acuerdo de $60,000 después del abogado",
+   "expresion": "60000-60000*0.40",
+   "resultado": 36000
+  },
+  {
+   "descripcion": "Meses de renta que cubre ese dinero neto (antes de gastos médicos o deudas ya acumuladas)",
+   "expresion": "round((60000-60000*0.40)/1406,2)",
+   "resultado": 25.6
+  },
+  {
+   "descripcion": "Meses de renta que pagas antes de ver el primer dólar, comparado con 1 mes de renta que tienes que pagar hoy",
+   "expresion": "27-1",
+   "resultado": 26
+  }
+ ],
+ "consejo": "No cuentes con la demanda para pagar el mes. Cuenta con dinero que puedas usar cuando lo necesites. Pregunta a un agente de seguros de vida con licencia si tu póliza permite usar parte del beneficio en vida por enfermedad crónica, crítica o terminal. Mientras tanto, si te lesionas, habla con un abogado de lesiones personales (la primera consulta suele ser gratis) y pregunta cuánto tarda, cuánto cobra y qué gastos médicos se descuentan del acuerdo.",
+ "que_no_decir": [
+  "No prometas que una demanda siempre se gana o que siempre tarda 27 meses: muchos casos se arreglan antes y otros tardan más.",
+  "No digas que no demandes: es un derecho. El mensaje es que no pagas la renta con la demanda.",
+  "No des cifras de honorarios como si fueran fijas: cambian por abogado, estado y etapa del caso.",
+  "No des consejo legal ni digas qué abogado contratar.",
+  "No digas que el IUL paga siempre en vida: depende de la póliza y de cómo define cada enfermedad.",
+  "No repitas el dato de 1 de cada 7 choferes sin seguro, ni los $3,500 de gastos mensuales, porque ya salieron en videos anteriores.",
+  "No uses cifras de ahorro o retiro en este video."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "Las demandas por accidente tardan años en pagar. La renta es este mes.",
+ "gancho_pedido": "Las demandas por accidente tardan años en pagar. La renta es este mes.",
+ "ganchos_recientes": [
+  "Hay un aumento que nunca vas a extrañar. / Porque nunca llega a tu bolsillo. / Al final te digo las cinco palabras / que le dices a quien te paga.",
+  "Tu cheque sostiene dos casas, / pero tu seguro solo cuenta una. / Si faltas, las dos casas / se quedan sin cheque el mismo mes.",
+  "Si le pides prestado a tu familia / para el hospital, esa deuda cuesta. / Aunque nadie te cobre interés. / Al final te digo los tres renglones",
+  "Si ya llegaste a los cuarenta, no es tarde. / Todavía te quedan 25 años para ahorrar. / Y al final te digo la cifra exacta / que sale con $4,800 al año.",
+  "Puedes dejar tu seguro / para pagar la casa completa. / Mira la cuenta, porque la casa / sigue mandando recibos cada mes.",
+  "Chocan tu troca y no fue tu culpa. / Igual puedes pasar 3 meses sin cobrar. / Ningún seguro te paga ese sueldo. / Al final te digo la pregunta exacta",
+  "A los cincuenta ya no hay tiempo que perder, / pero todavía puedes juntar más de lo que crees. / Al final te digo el número exacto / que sale con $6,000 al año,",
+  "Dos viudas heredan una casa. / Una la recibe pagada, la otra con deuda. / Una duerme tranquila. La otra corre cada mes. / Y la diferencia se arregla con un papel."
+ ]
+}

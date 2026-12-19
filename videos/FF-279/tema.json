@@ -1,0 +1,111 @@
+{
+ "titulo": "La casa pagada de la viuda",
+ "angulo": "Una casa pagada no es una casa gratis, pero le quita a la viuda dos terceras partes del costo mensual: de unos $2,035 a unos $664.",
+ "explicacion": "Cuando falta el que trae el sueldo, la casa sigue cobrando cada mes. Según el Census, el dueño típico con hipoteca paga $2,035 al mes. El dueño típico sin hipoteca paga solo $664. La diferencia es de $1,371 al mes, el costo de la hipoteca que un seguro puede pagar de una vez. Es la diferencia entre una viuda que respira y una que corre cada mes. Aun así, los $664 siguen llegando (impuestos, seguro de la casa, luz y arreglos), así que el seguro debe cubrir también un colchón de vida.",
+ "datos": [
+  {
+   "dato": "Costo mensual mediano de dueños de casa CON hipoteca en EE. UU., 2024",
+   "valor": 2035,
+   "unidad": "$",
+   "fuente": "https://www.census.gov/library/stories/2025/09/20-years-housing.html"
+  },
+  {
+   "dato": "Costo mensual mediano de dueños de casa SIN hipoteca en EE. UU., 2024",
+   "valor": 664,
+   "unidad": "$",
+   "fuente": "https://www.census.gov/library/stories/2025/09/20-years-housing.html"
+  },
+  {
+   "dato": "Hogares en EE. UU. que son dueños de su casa sin hipoteca, 2024 (aprox., en millones)",
+   "valor": 35,
+   "unidad": "millones",
+   "fuente": "https://nationalmortgageprofessional.com/news/nine-tenths-million-paid-their-home-loans-2024"
+  },
+  {
+   "dato": "Viudas mayores de 65 con ingreso total bajo la línea oficial de pobreza (CRS)",
+   "valor": 15.5,
+   "unidad": "%",
+   "fuente": "https://sgp.fas.org/crs/misc/R45791.pdf"
+  },
+  {
+   "dato": "Mujeres casadas mayores de 65 bajo la línea de pobreza (misma fuente, para comparar)",
+   "valor": 5.8,
+   "unidad": "%",
+   "fuente": "https://sgp.fas.org/crs/misc/R45791.pdf"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Diferencia mensual entre costo con hipoteca y sin hipoteca",
+   "expresion": "2035-664",
+   "resultado": 1371
+  },
+  {
+   "descripcion": "Esa diferencia en un año",
+   "expresion": "(2035-664)*12",
+   "resultado": 16452
+  },
+  {
+   "descripcion": "Porcentaje del costo mensual de la casa que desaparece al pagarla",
+   "expresion": "round((2035-664)/2035*100, 2)",
+   "resultado": 67.37
+  },
+  {
+   "descripcion": "Porcentaje del costo que sigue llegando con la casa pagada",
+   "expresion": "round(664/2035*100, 2)",
+   "resultado": 32.63
+  },
+  {
+   "descripcion": "Costo anual de una casa pagada (lo que sigue llegando al año)",
+   "expresion": "664*12",
+   "resultado": 7968
+  },
+  {
+   "descripcion": "Costo anual de una casa con hipoteca",
+   "expresion": "2035*12",
+   "resultado": 24420
+  },
+  {
+   "descripcion": "Veces que la pobreza de la viuda supera a la de la casada (65+)",
+   "expresion": "round(15.5/5.8, 2)",
+   "resultado": 2.67
+  }
+ ],
+ "consejo": "Calcula cuánto debes de la casa hoy y pide un seguro de vida cuyo pago cubra ese saldo, más un colchón para los gastos que siguen llegando (impuestos, seguro de la casa, luz y arreglos). Nombra a tu esposa como beneficiaria para que el dinero llegue directo, sin pasar por la corte. El IUL puede ser la salida que cubre esto de por vida, con crecimiento de hasta 10% al año y piso de 0%. Pide a un agente con licencia que te muestre cuánto cuesta y que te explique las condiciones por escrito.",
+ "que_no_decir": [
+  "Que una casa pagada es una casa sin gastos: sigue costando unos $664 al mes en la mediana.",
+  "Que los $2,035 y los $664 son de la misma casa: son medianas de grupos distintos de hogares.",
+  "Que el seguro paga la hipoteca automáticamente: solo si el beneficiario usa el dinero para eso.",
+  "Que el banco te cancela la deuda si faltas.",
+  "Prometer que el IUL crece 10% todos los años: 10% es el máximo de un buen año, y un año malo vale 0%.",
+  "Cualquier proyección de ahorro o retiro, o cuánto se junta en el IUL.",
+  "Repetir cifras de FF-276 ($1,904, $1,275, $629, $258,214) o de FF-203 (caída de 37% del ingreso)."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "Una casa pagada le cambia la vida a una viuda. Así se logra con un seguro.",
+ "gancho_pedido": "Una casa pagada le cambia la vida a una viuda. Así se logra con un seguro.",
+ "ganchos_recientes": [
+  "Para la mayoría, el plan médico de emergencia / es una tarjeta al 25%. / Hay una frase que le dices al hospital / y puede quitarte ese interés.",
+  "Hay un aumento que nunca vas a extrañar. / Porque nunca llega a tu bolsillo. / Al final te digo las cinco palabras / que le dices a quien te paga.",
+  "Tu cheque sostiene dos casas, / pero tu seguro solo cuenta una. / Si faltas, las dos casas / se quedan sin cheque el mismo mes.",
+  "Si le pides prestado a tu familia / para el hospital, esa deuda cuesta. / Aunque nadie te cobre interés. / Al final te digo los tres renglones",
+  "Si ya llegaste a los cuarenta, no es tarde. / Todavía te quedan 25 años para ahorrar. / Y al final te digo la cifra exacta / que sale con $4,800 al año.",
+  "Puedes dejar tu seguro / para pagar la casa completa. / Mira la cuenta, porque la casa / sigue mandando recibos cada mes.",
+  "Chocan tu troca y no fue tu culpa. / Igual puedes pasar 3 meses sin cobrar. / Ningún seguro te paga ese sueldo. / Al final te digo la pregunta exacta",
+  "A los cincuenta ya no hay tiempo que perder, / pero todavía puedes juntar más de lo que crees. / Al final te digo el número exacto / que sale con $6,000 al año,"
+ ]
+}

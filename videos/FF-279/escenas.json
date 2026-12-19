@@ -1,0 +1,761 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: costos mensuales medianos de dueños de casa con y sin hipoteca en Estados Unidos (2024). Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 3,
+  "fondo": "liso",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "dos viudas",
+   "contador": "casa |pagada o con deuda",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 50,
+     "y": 28,
+     "tam": 30,
+     "en": [
+      0,
+      "viudas"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 18,
+     "y": 94,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "PAGADA",
+     "en": [
+      1,
+      "Una"
+     ],
+     "cambia": {
+      "en": [
+       2,
+       "duerme"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 82,
+     "y": 94,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "pelo",
+     "ropa": 1,
+     "piel": 2,
+     "etiqueta": "CON DEUDA",
+     "en": [
+      1,
+      "otra"
+     ],
+     "cambia": {
+      "en": [
+       2,
+       "corre"
+      ],
+      "cara": "preocupado"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "el papel",
+   "contador": "un |papel",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 80,
+     "titulo": "El papel del seguro",
+     "renglones": [
+      {
+       "texto": "Monto",
+       "valor": "tu saldo",
+       "en": [
+        3,
+        "papel"
+       ]
+      },
+      {
+       "texto": "¿Cuál renglón?",
+       "valor": "???",
+       "en": [
+        4,
+        "renglón"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       4,
+       "exacto"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 88,
+     "tam": 20,
+     "cara": "preocupado",
+     "gorro": "pelo",
+     "ropa": 4,
+     "piel": 1,
+     "etiqueta": "TU ESPOSA",
+     "en": [
+      5,
+      "esposa"
+     ],
+     "cambia": {
+      "en": [
+       5,
+       "directo"
+      ],
+      "cara": "feliz"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    6
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "CUENTA",
+    "SIGUE"
+   ],
+   "en": [
+    6,
+    "sigue"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "si faltas",
+   "contador": "sueldo |$0",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 25,
+     "y": 28,
+     "tam": 28,
+     "etiqueta": "TU SUELDO"
+    },
+    {
+     "que": "tacha",
+     "sobre": "c",
+     "en": [
+      7,
+      "acaba"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 75,
+     "y": 28,
+     "tam": 32,
+     "etiqueta": "LA CASA",
+     "en": [
+      8,
+      "casa"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "pelo",
+     "ropa": 4,
+     "piel": 1,
+     "etiqueta": "TU ESPOSA",
+     "en": [
+      8,
+      "sigue"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "el censo",
+   "contador": "al mes |casa",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 50,
+     "y": 24,
+     "tam": 24,
+     "en": [
+      9,
+      "censo"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 24,
+     "y": 95,
+     "tam": 52,
+     "valor": 2035,
+     "max": 2035,
+     "prefijo": "$",
+     "color": "gris",
+     "etiqueta": "CON HIPOTECA",
+     "en": [
+      10,
+      "hipoteca"
+     ],
+     "hasta": [
+      10,
+      "2,035"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 76,
+     "y": 95,
+     "tam": 52,
+     "valor": 664,
+     "max": 2035,
+     "prefijo": "$",
+     "etiqueta": "SIN HIPOTECA",
+     "en": [
+      11,
+      "Sin"
+     ],
+     "hasta": [
+      11,
+      "664"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    12
+   ],
+   "capitulo": "la diferencia",
+   "contador": "menos |$1,371",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "-$1,371",
+    "etiqueta": "cada mes",
+    "en": [
+     12,
+     "1,371"
+    ]
+   },
+   "cae": {
+    "objeto": "casa",
+    "letrero": "PAGADA",
+    "en": [
+     12,
+     "cada"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "ojo",
+   "contador": "llega |$664",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 6,
+     "tam": 82,
+     "titulo": "Lo que sigue llegando",
+     "renglones": [
+      {
+       "texto": "Impuestos",
+       "valor": "llega",
+       "en": [
+        15,
+        "impuestos"
+       ]
+      },
+      {
+       "texto": "Seguro de la casa",
+       "valor": "llega",
+       "en": [
+        15,
+        "seguro"
+       ]
+      },
+      {
+       "texto": "Luz",
+       "valor": "llega",
+       "en": [
+        15,
+        "luz"
+       ]
+      },
+      {
+       "texto": "Arreglos",
+       "valor": "llega",
+       "en": [
+        15,
+        "arreglos"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 3,
+      "en": [
+       15,
+       "arreglos"
+      ],
+      "texto": "¡OJO!"
+     },
+     "total": {
+      "texto": "Cada mes",
+      "valor": "$664",
+      "en": [
+       14,
+       "664"
+      ]
+     }
+    },
+    {
+     "que": "sello",
+     "texto": "NO ES GRATIS",
+     "color": "rojo",
+     "x": 50,
+     "y": 60,
+     "en": [
+      16,
+      "gratis"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    17
+   ],
+   "capitulo": "viudas",
+   "contador": "pobreza |65+",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 13,
+     "y": 95,
+     "tam": 26,
+     "cara": "preocupado",
+     "gorro": "pelo",
+     "ropa": 4,
+     "piel": 1,
+     "etiqueta": "VIUDA"
+    },
+    {
+     "que": "torre",
+     "x": 36,
+     "y": 95,
+     "tam": 38,
+     "valor": 15.5,
+     "max": 15.5,
+     "prefijo": "",
+     "color": "gris",
+     "etiqueta": "15.5% POBRES",
+     "en": [
+      17,
+      "viuda"
+     ],
+     "hasta": [
+      18,
+      "pobreza"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 64,
+     "y": 95,
+     "tam": 26,
+     "cara": "feliz",
+     "gorro": "pelo",
+     "ropa": 2,
+     "piel": 3,
+     "etiqueta": "CASADA",
+     "en": [
+      18,
+      "casada"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 88,
+     "y": 95,
+     "tam": 38,
+     "valor": 5.8,
+     "max": 15.5,
+     "prefijo": "",
+     "etiqueta": "5.8% POBRES",
+     "en": [
+      18,
+      "veces"
+     ],
+     "hasta": [
+      18,
+      "casada"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    19
+   ],
+   "capitulo": "la salida",
+   "contador": "seguro |de vida",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "f",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 27,
+     "y": 52,
+     "tam": 34,
+     "etiqueta": "TU FAMILIA"
+    },
+    {
+     "id": "h",
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 73,
+     "y": 52,
+     "tam": 30,
+     "etiqueta": "LA CASA",
+     "en": [
+      21,
+      "recibe"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "f",
+     "a": "h",
+     "en": [
+      21,
+      "pago"
+     ],
+     "hasta": [
+      22,
+      "casa"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 73,
+     "y": 82,
+     "en": [
+      22,
+      "casa"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    23
+   ],
+   "capitulo": "el seguro",
+   "contador": "hasta |10% al año",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "grafica",
+     "x": 50,
+     "y": 86,
+     "inicio": 10,
+     "final": 20,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "sube, con piso",
+     "en": [
+      23,
+      "tuyo"
+     ],
+     "hasta": [
+      24,
+      "año"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "HASTA 10% AL AÑO",
+     "color": "verde",
+     "x": 50,
+     "y": 14,
+     "tam": 5,
+     "en": [
+      24,
+      "hasta"
+     ],
+     "sale": [
+      25,
+      "mercado"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "color": "principal",
+     "x": 50,
+     "y": 14,
+     "tam": 6,
+     "en": [
+      26,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "qué hacer",
+   "contador": [
+    {
+     "en": [
+      27
+     ],
+     "texto": "paso |1 de 3"
+    },
+    {
+     "en": [
+      28
+     ],
+     "texto": "paso |2 de 3"
+    },
+    {
+     "en": [
+      29
+     ],
+     "texto": "paso |3 de 3"
+    }
+   ],
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "lista",
+     "y": 6,
+     "items": [
+      {
+       "texto": "Calcula lo que debes de la casa",
+       "en": [
+        27,
+        "Calcula"
+       ]
+      },
+      {
+       "texto": "Pide un pago que cubra ese saldo",
+       "en": [
+        28,
+        "saldo"
+       ]
+      },
+      {
+       "texto": "Suma un colchón para los recibos",
+       "en": [
+        29,
+        "colchón"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 88,
+     "tam": 20,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "en": [
+      28,
+      "Pide"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "el renglón",
+   "contador": "quién |cobra",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 10,
+     "tam": 80,
+     "titulo": "El papel del seguro",
+     "renglones": [
+      {
+       "texto": "Beneficiario",
+       "valor": "tu esposa",
+       "en": [
+        30,
+        "renglón"
+       ]
+      },
+      {
+       "texto": "Cobra",
+       "valor": "directo",
+       "en": [
+        32,
+        "directo"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 0,
+      "en": [
+       31,
+       "beneficiario"
+      ],
+      "texto": "¡AQUÍ!"
+     }
+    },
+    {
+     "que": "check",
+     "x": 50,
+     "y": 78,
+     "en": [
+      32,
+      "corte"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    33
+   ],
+   "capitulo": "tu link",
+   "contador": "link |en mi biografía",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí está tu link",
+     "x": 28,
+     "y": 52
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "color": "principal",
+     "x": 70,
+     "y": 30,
+     "tam": 6,
+     "en": [
+      34,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      34,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 72,
+     "tam": 28,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      36,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    37
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    37,
+    "Sígueme"
+   ],
+   "compartir": [
+    38,
+    "compártelo"
+   ]
+  }
+ ]
+}

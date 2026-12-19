@@ -1,0 +1,655 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: abogado con honorario de 40% y renta de $1,406 al mes durante 27 meses; cada caso es distinto. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 4,
+  "fondo": "cruces",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "la demanda",
+   "contador": "paga en |años",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 28,
+     "y": 38,
+     "tam": 34,
+     "etiqueta": "AÑOS",
+     "en": [
+      0,
+      "demanda"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 72,
+     "y": 38,
+     "tam": 32,
+     "etiqueta": "LA RENTA",
+     "en": [
+      1,
+      "renta"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 93,
+     "tam": 28,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "en": [
+      1,
+      "cobra"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "al final",
+   "contador": "te digo |tres preguntas",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 93,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué le pregunto al abogado?",
+     "piensa": true,
+     "cola": -1,
+     "x": 42,
+     "y": 22,
+     "en": [
+      2,
+      "abogado"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "TRES PREGUNTAS",
+     "color": "principal",
+     "x": 74,
+     "y": 58,
+     "tam": 5,
+     "en": [
+      3,
+      "tres"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "la trampa",
+   "contador": "se llama |demanda lenta",
+   "filas": [
+    "DEMANDA",
+    "LENTA"
+   ],
+   "en": [
+    5,
+    "demanda"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "el accidente",
+   "contador": "accidente |sin culpa",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 93,
+     "tam": 32,
+     "cara": "sorprendido",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       7,
+       "lesionas"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 72,
+     "y": 66,
+     "tam": 34,
+     "giro": 8,
+     "en": [
+      6,
+      "choca"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 72,
+     "y": 28,
+     "tam": 26,
+     "en": [
+      7,
+      "lesionas"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    8
+   ],
+   "capitulo": "mientras esperas",
+   "contador": "juicio |27 meses",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Mientras esperas el juicio",
+     "en": [
+      8
+     ],
+     "renglones": [
+      {
+       "texto": "Meses de juicio",
+       "valor": "27",
+       "en": [
+        8,
+        "27"
+       ]
+      },
+      {
+       "texto": "Renta al mes",
+       "valor": "$1,406",
+       "en": [
+        10,
+        "1,406"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 0,
+      "en": [
+       9,
+       "años"
+      ],
+      "texto": "¡OJO!"
+     },
+     "total": {
+      "texto": "Renta del juicio",
+      "valor": "$37,962",
+      "en": [
+       11,
+       "38,000"
+      ]
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 22,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "en": [
+      9,
+      "dólar"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    12
+   ],
+   "capitulo": "lo que nadie dice",
+   "contador": "abogado |hasta 40%",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 20,
+     "y": 93,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       14,
+       "hasta"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 80,
+     "y": 93,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "EL ABOGADO",
+     "en": [
+      13,
+      "abogado"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "hasta 40%",
+     "x": 50,
+     "y": 48,
+     "tam": 12,
+     "color": "principal",
+     "en": [
+      14,
+      "40"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "abogado |$24,000",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "torre",
+     "x": 28,
+     "y": 95,
+     "valor": 24000,
+     "max": 36000,
+     "prefijo": "$",
+     "tam": 50,
+     "color": "gris",
+     "etiqueta": "ABOGADO",
+     "en": [
+      15,
+      "Digamos"
+     ],
+     "hasta": [
+      15,
+      "24,000"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 72,
+     "y": 95,
+     "valor": 36000,
+     "max": 36000,
+     "prefijo": "$",
+     "tam": 50,
+     "etiqueta": "TE QUEDAN",
+     "en": [
+      16,
+      "quedan"
+     ],
+     "hasta": [
+      16,
+      "36,000"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "MUY TARDE",
+     "color": "tinta",
+     "x": 50,
+     "y": 20,
+     "tam": 5.5,
+     "en": [
+      17,
+      "tarde"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    18
+   ],
+   "capitulo": "el casero",
+   "contador": "casero |cada mes",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 93,
+     "tam": 32,
+     "cara": "enojado",
+     "gorro": "sombrero",
+     "ropa": 4,
+     "etiqueta": "EL CASERO"
+    },
+    {
+     "que": "globo",
+     "texto": "¡La renta es hoy!",
+     "piensa": false,
+     "cola": -1,
+     "x": 40,
+     "y": 22,
+     "en": [
+      18,
+      "casero"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 74,
+     "y": 45,
+     "tam": 30,
+     "etiqueta": "DÍA PRIMERO",
+     "en": [
+      19,
+      "renta"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 74,
+     "y": 78,
+     "tam": 22,
+     "en": [
+      19,
+      "dinero"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "la salida",
+   "contador": "seguro |IUL",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 74,
+     "y": 93,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 26,
+     "y": 28,
+     "tam": 30,
+     "etiqueta": "IUL",
+     "en": [
+      20,
+      "IUL"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 26,
+     "y": 68,
+     "tam": 28,
+     "en": [
+      22,
+      "enfermedad"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    24
+   ],
+   "capitulo": "en vida",
+   "contador": "beneficios |en vida",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "EN VIDA",
+    "etiqueta": "beneficios",
+    "en": [
+     24,
+     "beneficios"
+    ]
+   },
+   "cae": {
+    "objeto": "casa",
+    "letrero": "LA RENTA",
+    "en": [
+     25,
+     "renta"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    26
+   ],
+   "capitulo": "tu dinero",
+   "contador": "crece |hasta 10%",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 20,
+     "final": 100,
+     "barras": 8,
+     "tam": 60,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "TU DINERO",
+     "x": 50,
+     "y": 92
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "color": "verde",
+     "x": 50,
+     "y": 12,
+     "tam": 5,
+     "en": [
+      29,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "con el abogado",
+   "contador": [
+    {
+     "en": [
+      30
+     ],
+     "texto": "abogado |3 preguntas"
+    },
+    {
+     "en": [
+      31
+     ],
+     "texto": "pregunta |1 de 3"
+    },
+    {
+     "en": [
+      32
+     ],
+     "texto": "pregunta |2 de 3"
+    },
+    {
+     "en": [
+      33
+     ],
+     "texto": "pregunta |3 de 3"
+    }
+   ],
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      30
+     ],
+     "items": [
+      {
+       "texto": "¿Cuánto tarda mi caso?",
+       "en": [
+        31,
+        "tarda"
+       ]
+      },
+      {
+       "texto": "¿Cuánto cobra si ganamos?",
+       "en": [
+        32,
+        "cobra"
+       ]
+      },
+      {
+       "texto": "¿Qué gastos médicos descuentan?",
+       "en": [
+        33,
+        "gastos"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 22,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "en": [
+      33,
+      "acuerdo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    34
+   ],
+   "capitulo": "aplica",
+   "contador": "aplica |con el link",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aplica aquí",
+     "x": 28,
+     "y": 45,
+     "en": [
+      34,
+      "aplicar"
+     ]
+    },
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 45,
+     "tam": 32,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      36,
+      "asesor"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "fam",
+     "en": [
+      35,
+      "link"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    38
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    38,
+    "Sígueme"
+   ],
+   "compartir": [
+    39,
+    "compártelo"
+   ]
+  }
+ ]
+}

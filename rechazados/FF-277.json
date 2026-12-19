@@ -1,0 +1,188 @@
+{
+ "ficha": {
+  "titulo": "Choque sin culpa, sueldo sin pagar",
+  "angulo": "Que el otro tenga la culpa no te paga el sueldo: su seguro paga hasta que se resuelve el reclamo, y mientras tanto tus meses sin cobrar los pagas tú.",
+  "explicacion": "Cada día en Estados Unidos se lastiman unas 6,692 personas en choques. Mucha gente cree que si no fue su culpa, el seguro del otro le cubre todo y rápido. Pero el reclamo suele tardar de 3 a 9 meses, y hasta más de un año si hay demanda. Además, 14% de los conductores anda sin seguro. Mientras tanto la renta y la troca no esperan, y el Seguro Social por incapacidad solo aplica si la lesión dura al menos 12 meses.",
+  "datos": [
+   {
+    "dato": "Personas lesionadas en choques de tránsito en EE.UU. en 2023 (estimado NHTSA)",
+    "valor": 2442581,
+    "unidad": "personas",
+    "fuente": "https://crashstats.nhtsa.dot.gov/Api/Public/Publication/813762"
+   },
+   {
+    "dato": "Personas lesionadas por día en choques en 2023 (estimado NHTSA)",
+    "valor": 6692,
+    "unidad": "personas",
+    "fuente": "https://crashstats.nhtsa.dot.gov/Api/Public/Publication/813762"
+   },
+   {
+    "dato": "Conductores sin seguro de responsabilidad en 2022 (Insurance Research Council)",
+    "valor": 14.0,
+    "unidad": "%",
+    "fuente": "https://insurance-research.org/news/14-percent-us-drivers-were-uninsured-2022-irc-estimates"
+   },
+   {
+    "dato": "Conductores con seguro insuficiente (underinsured) en 2022 (IRC)",
+    "valor": 15.7,
+    "unidad": "%",
+    "fuente": "https://insurance-research.org/news/more-drivers-are-underinsured-nations-roads-according-new-irc-study"
+   },
+   {
+    "dato": "Meses máximos típicos para resolver un reclamo de lesión sin demanda (fuente secundaria, rango 3 a 9 meses)",
+    "valor": 9,
+    "unidad": "meses",
+    "fuente": "https://accidentcalcs.com/how-long-does-a-car-accident-settlement-take/"
+   },
+   {
+    "dato": "Meses mínimos típicos si el reclamo llega a demanda (fuente secundaria, rango 12 a 24 meses)",
+    "valor": 12,
+    "unidad": "meses",
+    "fuente": "https://www.lavishcardetail.com/how-long-does-a-car-accident-case-take/"
+   },
+   {
+    "dato": "Meses que debe durar la incapacidad para que el Seguro Social la considere (definición legal)",
+    "valor": 12,
+    "unidad": "meses",
+    "fuente": "https://www.ssa.gov/OP_Home/cfr20/404/404-1505.htm"
+   },
+   {
+    "dato": "Con lesión musculoesquelética leve o moderada por choque, porcentaje que había vuelto a trabajar a los 24 meses (estudio)",
+    "valor": 82,
+    "unidad": "%",
+    "fuente": "https://pubmed.ncbi.nlm.nih.gov/25613700/"
+   },
+   {
+    "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+    "valor": 10,
+    "unidad": "%",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   },
+   {
+    "dato": "Piso del IUL: no pierde por la caída del mercado",
+    "valor": 0,
+    "unidad": "%",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   }
+  ],
+  "calculos": [
+   {
+    "descripcion": "Sueldo perdido en 12 semanas (3 meses) sin trabajar, con ejemplo de $1,100 a la semana (cifra hipotética)",
+    "expresion": "1100*12",
+    "resultado": 13200
+   },
+   {
+    "descripcion": "Sueldo perdido en 26 semanas (6 meses) con ejemplo de $1,100 a la semana",
+    "expresion": "1100*26",
+    "resultado": 28600
+   },
+   {
+    "descripcion": "Sueldo perdido en 52 semanas (12 meses, el mínimo para el Seguro Social por incapacidad)",
+    "expresion": "1100*52",
+    "resultado": 57200
+   },
+   {
+    "descripcion": "Sueldo mensual equivalente del ejemplo de $1,100 a la semana",
+    "expresion": "round(1100*52/12,2)",
+    "resultado": 4766.67
+   },
+   {
+    "descripcion": "Meses de espera extra: reclamo que se resuelve a los 9 meses, para alguien que dejó de cobrar desde el mes 3 de recuperación en el peor caso del rango",
+    "expresion": "9-3",
+    "resultado": 6
+   },
+   {
+    "descripcion": "Uno de cada cuántos conductores no tiene seguro (14%)",
+    "expresion": "round(100/14,2)",
+    "resultado": 7.14
+   }
+  ],
+  "consejo": "No dependas del seguro del otro para tu sueldo. Revisa hoy tu propia póliza: pide que te digan si tienes cobertura contra conductor sin seguro o con poco seguro (UM/UIM) y MedPay. Guarda cada recibo y cada cheque de pago, y pide por escrito al doctor las fechas en que no puedes trabajar. Y arma desde ya un plan para el hueco de ingresos: ahorro de emergencia y, si calificas, un seguro de vida con beneficios en vida (IUL) que te permita usar parte del dinero si una enfermedad crónica, crítica o terminal te deja sin trabajar. Habla con un agente con licencia para ver qué incluye tu póliza.",
+  "que_no_decir": [
+   "No prometas que el seguro del otro conductor siempre paga rápido o paga todo",
+   "No digas que el IUL cubre accidentes de troca o lesiones temporales: el beneficio en vida es por enfermedad crónica, crítica o terminal, según lo defina la póliza",
+   "No prometas que el Seguro Social paga si te lesionas: exige una incapacidad de al menos 12 meses",
+   "No des el plazo de 3 a 9 meses como garantía: es un rango típico y cada caso cambia",
+   "No uses los $1,100 a la semana como dato real: es un ejemplo hipotético",
+   "No des consejo legal ni digas que no necesitas abogado",
+   "No uses el 82% como promesa de que todos vuelven: es un estudio de lesiones leves o moderadas",
+   "No hables de cuánto crece el IUL ni de proyecciones de ahorro"
+  ],
+  "con_iul": true,
+  "beneficio_iul": "beneficios en vida si te enfermas",
+  "cta_iul": "biografia",
+  "idea": "Un accidente de troca te puede dejar meses sin trabajar aunque no haya sido tu culpa.",
+  "gancho_pedido": "Un accidente de troca te puede dejar meses sin trabajar aunque no haya sido tu culpa.",
+  "ganchos_recientes": [
+   "Tu reembolso no es un premio. / Es tu ahorro, y se va en semanas. / Hay una forma del IRS que lo divide. / Al final te digo su número.",
+   "Las tarjetas a tu nombre / no las hereda tu esposa. / Las que firmaron juntos, sí, / aunque tú las hayas gastado.",
+   "Para la mayoría, el plan médico de emergencia / es una tarjeta al 25%. / Hay una frase que le dices al hospital / y puede quitarte ese interés.",
+   "Hay un aumento que nunca vas a extrañar. / Porque nunca llega a tu bolsillo. / Al final te digo las cinco palabras / que le dices a quien te paga.",
+   "Tu cheque sostiene dos casas, / pero tu seguro solo cuenta una. / Si faltas, las dos casas / se quedan sin cheque el mismo mes.",
+   "Si le pides prestado a tu familia / para el hospital, esa deuda cuesta. / Aunque nadie te cobre interés. / Al final te digo los tres renglones",
+   "Si ya llegaste a los cuarenta, no es tarde. / Todavía te quedan 25 años para ahorrar. / Y al final te digo la cifra exacta / que sale con $4,800 al año.",
+   "Puedes dejar tu seguro / para pagar la casa completa. / Mira la cuenta, porque la casa / sigue mandando recibos cada mes."
+  ]
+ },
+ "video": {
+  "ganchos": [
+   "La contradicción: Te chocaron la troca y no fue tu culpa. / Aun así, puedes pasar meses sin cobrar. / Hay dos coberturas de tu seguro que casi nadie pide antes del choque. / Al final te digo las dos que pides hoy.",
+   "El error de hoy: Si crees que el seguro del otro te paga todo, / estás pensando al revés. / Tarda meses, y tu renta no espera. / Al final te digo las dos coberturas que sí cubren tu hueco.",
+   "El secreto del otro lado: El seguro del otro conductor tiene un secreto: / paga cuando se resuelve el reclamo, no cuando tú lo ocupas. / Al final te digo las dos coberturas que pides hoy.",
+   "Dos personas: Dos roofers sufren el mismo choque sin culpa. / Uno cobra a tiempo, el otro espera meses con la renta encima. / Al final te digo qué hizo distinto el primero.",
+   "El reloj: Después de un choque sin culpa, el reclamo puede tardar hasta nueve meses. / Tu renta no espera. / Al final te digo las dos coberturas que debes pedir.",
+   "La pregunta que pica: ¿Quién te paga el sueldo los meses que no puedes trabajar? / No es el seguro del otro conductor. / Al final te digo las dos coberturas.",
+   "Lo que te deben: Hay dos coberturas en tu seguro que casi nadie pide. / Las descubren cuando ya chocaron. / Al final te digo cuáles son.",
+   "La frase prohibida: Nunca digas «no fue mi culpa, ya me pagan», / aunque sea verdad. / Al final te digo las dos coberturas que sí te cubren."
+  ],
+  "gancho_elegido": "El #1 (la contradicción): un roofer que vive de su troca se frena porque le pasa algo que ya teme y le dicen que aun sin culpa pierde meses de sueldo, y la promesa de las dos coberturas exactas lo obliga a quedarse hasta el final.",
+  "titulo": "Choque sin culpa, sueldo sin pagar",
+  "lineas": [
+   "Te chocaron la *troca* y no fue tu culpa.",
+   "Aun así, puedes pasar *meses* sin cobrar.",
+   "Hay dos *coberturas* de tu seguro",
+   "que casi nadie pide *antes* del choque.",
+   "Al final te digo las *dos* que pides hoy.",
+   "Se llama el *hueco de ingresos*.",
+   "El seguro del otro conductor *sí* paga,",
+   "pero cuando se *resuelve* el reclamo.",
+   "Eso suele tardar de [3|tres] a [9|nueve] *meses*.",
+   "Con *demanda*, hasta más de un año.",
+   "Digamos que cobras lo normal en tu *oficio*.",
+   "[3|tres] meses sin trabajar son [$13,200|trece mil doscientos dólares].",
+   "Y a los [6|seis] meses, [$28,600|veintiocho mil seiscientos dólares].",
+   "Mientras tanto, la *renta* no espera.",
+   "Pero aquí viene lo que *nadie* te dice.",
+   "En Estados Unidos, el *Seguro Social*",
+   "por incapacidad solo aplica si dura [12|doce] *meses*.",
+   "O sea, esos primeros meses *los pagas tú*.",
+   "Y [14%|catorce por ciento] de los conductores",
+   "anda *sin seguro*.",
+   "Ahora sí, las *dos coberturas*:",
+   "una contra *conductor sin seguro* o con poco seguro,",
+   "y la otra, *MedPay*, para gastos médicos.",
+   "Llama hoy y pregunta si las *tienes*.",
+   "Guarda cada *recibo* y cada cheque.",
+   "Pide al doctor por escrito tus *días sin trabajar*.",
+   "Y si lo que te saca del trabajo",
+   "es una *enfermedad*, no un choque,",
+   "hay otra salida: el [IUL|a yu el],",
+   "un *seguro de vida indexado*.",
+   "Si te da una enfermedad *crónica*, *crítica* o *terminal*,",
+   "puedes usar parte del dinero *en vida*.",
+   "Es tuyo y tiene *piso cero*:",
+   "si el mercado cae, *no pierde* por esa caída.",
+   "Si quieres aplicar a un [IUL|a yu el],",
+   "te dejo el *link* en mi biografía.",
+   "Un *asesor certificado* ve tu caso a detalle",
+   "y busca la mejor *opción* para tu familia.",
+   "*Sígueme* para más videos de finanzas,",
+   "y compártelo con quien vive de su *troca*."
+  ],
+  "escenas_json": "[{\"tipo\":\"lienzo\",\"desde\":[0],\"capitulo\":\"el choque\",\"contador\":\"culpa |del otro\",\"entrada\":\"corte\",\"elementos\":[{\"que\":\"persona\",\"x\":22,\"y\":93,\"tam\":34,\"cara\":\"enojado\",\"gorro\":\"casco\",\"etiqueta\":\"TÚ\",\"cambia\":{\"en\":[1,\"meses\"],\"cara\":\"preocupado\"}},{\"que\":\"globo\",\"texto\":\"¡No fue mi culpa!\",\"piensa\":false,\"cola\":-1,\"x\":26,\"y\":20,\"en\":[0,\"culpa\"]},{\"que\":\"objeto\",\"objeto\":\"troca\",\"x\":80,\"y\":40,\"tam\":26,\"giro\":-8,\"en\":[0,\"troca\"]},{\"que\":\"objeto\",\"objeto\":\"calendario\",\"x\":80,\"y\":72,\"tam\":20,\"etiqueta\":\"sin cobrar\",\"en\":[1,\"meses\"]}]},{\"tipo\":\"lienzo\",\"desde\":[2],\"capitulo\":\"tu seguro\",\"contador\":\"coberturas |dos\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"recibo\",\"x\":50,\"y\":8,\"tam\":82,\"titulo\":\"Tu seguro\",\"en\":[2],\"renglones\":[{\"texto\":\"Cobertura uno\",\"valor\":\"¿?\",\"en\":[2,\"dos\"]},{\"texto\":\"Cobertura dos\",\"valor\":\"¿?\",\"en\":[3,\"nadie\"]}],\"marca\":{\"fila\":1,\"en\":[4,\"dos\"],\"texto\":\"¡OJO!\"}},{\"que\":\"persona\",\"x\":50,\"y\":96,\"tam\":24,\"cara\":\"neutro\",\"gorro\":\"gorra\",\"ropa\":2}]},{\"tipo\":\"tablero\",\"desde\":[5],\"capitulo\":\"la trampa\",\"filas\":[\"HUECO\",\"INGRESO\"],\"en\":[5,\"hueco\"],\"entrada\":\"destello\"},{\"tipo\":\"lienzo\",\"desde\":[6],\"capitulo\":\"el reclamo\",\"contador\":\"espera |3 a 9 meses\",\"entrada\":\"corte\",\"elementos\":[{\"que\":\"persona\",\"x\":22,\"y\":93,\"tam\":32,\"cara\":\"neutro\",\"gorro\":\"gorra\",\"ropa\":3,\"etiqueta\":\"EL OTRO\"},{\"que\":\"objeto\",\"objeto\":\"calendario\",\"x\":72,\"y\":30,\"tam\":34,\"etiqueta\":\"3 a 9 meses\",\"en\":[7,\"resuelve\"]},{\"que\":\"texto\",\"texto\":\"MÁS DE UN AÑO\",\"color\":\"principal\",\"x\":72,\"y\":66,\"tam\":4.5,\"en\":[9,\"demanda\"]}]},{\"tipo\":\"lienzo\",\"desde\":[10],\"capitulo\":\"sin cobrar\",\"contador\":\"sin cobrar |3 y 6 meses\",\"entrada\":\"ola\",\"elementos\":[{\"que\":\"persona\",\"x\":14,\"y\":95,\"tam\":30,\"cara\":\"feliz\",\"gorro\":\"casco\",\"etiqueta\":\"TÚ\",\"cambia\":{\"en\":[11,\"13,200\"],\"cara\":\"preocupado\"}},{\"que\":\"torre\",\"x\":45,\"y\":95,\"valor\":13200,\"max\":28600,\"prefijo\":\"$\",\"etiqueta\":\"3 meses\",\"color\":\"gris\",\"en\":[11,\"trabajar\"],\"hasta\":[11,\"13,200\"]},{\"que\":\"torre\",\"x\":80,\"y\":95,\"valor\":28600,\"max\":28600,\"prefijo\":\"$\",\"etiqueta\":\"6 meses\",\"en\":[12,\"6\"],\"hasta\":[12,\"28,600\"]}]},{\"tipo\":\"oscura\",\"desde\":[13],\"capitulo\":\"lo que pierdes\",\"contador\":\"sin cobrar |$13,200\",\"entrada\":\"corte\",\"cifra\":{\"texto\":\"-$13,200\",\"etiqueta\":\"sin cobrar 3 meses\",\"en\":[13,\"Mientras\"]},\"cae\":{\"objeto\":\"casa\",\"letrero\":\"LA RENTA\",\"en\":[13,\"renta\"]}},{\"tipo\":\"lienzo\",\"desde\":[14],\"capitulo\":\"seguro social\",\"contador\":\"incapacidad |12 meses\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"persona\",\"x\":78,\"y\":93,\"tam\":34,\"cara\":\"sorprendido\",\"gorro\":\"casco\",\"ropa\":1},{\"que\":\"globo\",\"texto\":\"¿Y el Seguro Social?\",\"piensa\":true,\"cola\":-1,\"x\":72,\"y\":18,\"en\":[15,\"Seguro\"]},{\"que\":\"objeto\",\"objeto\":\"calendario\",\"x\":24,\"y\":58,\"tam\":28,\"etiqueta\":\"12 meses\",\"en\":[16,\"12\"]},{\"que\":\"sello\",\"texto\":\"LOS PAGAS TÚ\",\"color\":\"rojo\",\"x\":24,\"y\":58,\"en\":[17,\"pagas\"]}]},{\"tipo\":\"lienzo\",\"desde\":[18],\"capitulo\":\"sin seguro\",\"contador\":\"conductores |sin seguro\",\"entrada\":\"destello\",\"elementos\":[{\"que\":\"cifra\",\"texto\":\"14%\",\"x\":50,\"y\":28,\"tam\":13,\"color\":\"principal\",\"etiqueta\":\"sin seguro\",\"en\":[18,\"14\"]},{\"que\":\"objeto\",\"objeto\":\"troca\",\"x\":50,\"y\":76,\"tam\":28,\"etiqueta\":\"EL OTRO\",\"en\":[19,\"sin\"]},{\"que\":\"sello\",\"texto\":\"TE CUBRE\",\"color\":\"verde\",\"x\":50,\"y\":76,\"en\":[21,\"conductor\"]}]},{\"tipo\":\"lienzo\",\"desde\":[22],\"capitulo\":\"qué hacer\",\"contador\":\"hoy |tu póliza\",\"entrada\":\"ola\",\"elementos\":[{\"que\":\"persona\",\"x\":22,\"y\":93,\"tam\":30,\"cara\":\"neutro\",\"gorro\":\"gorra\",\"ropa\":2,\"etiqueta\":\"TÚ\"},{\"que\":\"objeto\",\"objeto\":\"hospital\",\"x\":80,\"y\":28,\"tam\":20,\"etiqueta\":\"MedPay\",\"en\":[22,\"MedPay\"]},{\"que\":\"globo\",\"texto\":\"¿Las tengo?\",\"piensa\":false,\"cola\":-1,\"x\":26,\"y\":16,\"en\":[23,\"Llama\"]},{\"que\":\"objeto\",\"objeto\":\"cartera\",\"x\":50,\"y\":72,\"tam\":18,\"etiqueta\":\"recibos\",\"en\":[24,\"recibo\"]},{\"que\":\"persona\",\"x\":82,\"y\":93,\"tam\":26,\"cara\":\"neutro\",\"gorro\":\"pelo\",\"ropa\":4,\"etiqueta\":\"DOCTOR\",\"en\":[25,\"doctor\"]}]},{\"tipo\":\"lienzo\",\"desde\":[26],\"capitulo\":\"otra salida\",\"contador\":\"enfermedad |sin trabajo\",\"entrada\":\"corte\",\"elementos\":[{\"que\":\"persona\",\"x\":50,\"y\":95,\"tam\":42,\"cara\":\"preocupado\",\"gorro\":\"casco\",\"etiqueta\":\"TÚ\"},{\"que\":\"globo\",\"texto\":\"No puedo ir a la obra\",\"piensa\":true,\"cola\":1,\"x\":50,\"y\":32,\"en\":[26,\"trabajo\"]},{\"que\":\"texto\",\"texto\":\"ENFERMEDAD\",\"color\":\"principal\",\"x\":50,\"y\":12,\"tam\":7,\"en\":[27,\"enfermedad\"]}]},{\"tipo\":\"lienzo\",\"desde\":[28],\"capitulo\":\"beneficio en vida\",\"contador\":\"tu |IUL\",\"entrada\":\"cuadritos\",\"elementos\":[{\"id\":\"c\",\"que\":\"objeto\",\"objeto\":\"cartera\",\"x\":72,\"y\":28,\"tam\":26,\"etiqueta\":\"TU IUL\"},{\"id\":\"h\",\"que\":\"objeto\",\"objeto\":\"hospital\",\"x\":26,\"y\":30,\"tam\":26,\"en\":[30,\"enfermedad\"]},{\"que\":\"persona\",\"x\":28,\"y\":94,\"tam\":28,\"cara\":\"preocupado\",\"gorro\":\"gorra\",\"ropa\":2,\"en\":[29,\"seguro\"],\"cambia\":{\"en\":[31,\"vida\"],\"cara\":\"feliz\"}},{\"que\":\"dinero\",\"de\":\"c\",\"a\":\"h\",\"en\":[31,\"usar\"],\"hasta\":[31,\"vida\"]}]},{\"tipo\":\"lienzo\",\"desde\":[32],\"capitulo\":\"piso cero\",\"contador\":\"piso |cero\",\"entrada\":\"destello\",\"elementos\":[{\"que\":\"grafica\",\"inicio\":100,\"final\":150,\"barras\":8,\"desdeTexto\":\"HOY\",\"hastaTexto\":\"NUNCA BAJA\",\"etiqueta\":\"tu dinero\",\"x\":50,\"y\":86,\"en\":[32],\"hasta\":[33,\"caída\"]},{\"que\":\"texto\",\"texto\":\"PISO CERO\",\"color\":\"verde\",\"x\":50,\"y\":12,\"tam\":6,\"en\":[32,\"piso\"]}]},{\"tipo\":\"lienzo\",\"desde\":[34],\"capitulo\":\"tu link\",\"contador\":\"aplica |en la biografía\",\"entrada\":\"ola\",\"elementos\":[{\"id\":\"cel\",\"que\":\"celular\",\"modo\":\"mensaje\",\"texto\":\"Aplica aquí\",\"x\":25,\"y\":40,\"tam\":30},{\"id\":\"lk\",\"que\":\"texto\",\"texto\":\"TU LINK\",\"color\":\"principal\",\"x\":74,\"y\":22,\"tam\":5,\"en\":[35,\"link\"]},{\"que\":\"flecha\",\"de\":\"cel\",\"a\":\"lk\",\"en\":[35,\"link\"]},{\"que\":\"objeto\",\"objeto\":\"familia\",\"x\":72,\"y\":66,\"tam\":28,\"en\":[37,\"familia\"]}]},{\"tipo\":\"cierre\",\"desde\":[38],\"capitulo\":\"síguenos\",\"contador\":\"finanzas |familiares\",\"entrada\":\"ola\",\"nombre\":\"Finanzas Familiares\",\"sub\":\"dinero claro para tu familia\",\"seguir\":[38,\"Sígueme\"],\"compartir\":[39,\"compártelo\"]}]",
+  "aviso": "Ejemplo: un sueldo semanal hipotético, sin trabajar 3 y 6 meses. Contenido educativo, no es asesoría financiera."
+ },
+ "errores": [
+  "escena 8 (lienzo): objeto «MedPay» y globo «¿Las tengo?» se enciman; sepáralos (cambia x/y o tam)"
+ ]
+}

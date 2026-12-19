@@ -1,0 +1,72 @@
+{
+ "titulo": "Choque que no fue tu culpa",
+ "angulo": "Que el otro chofer tenga la culpa no te devuelve tu sueldo: su seguro tarda en pagar, tal vez ni exista (1 de cada 7 choferes no tiene), y tu seguro médico nunca paga los días sin cobrar.",
+ "explicacion": "Mucha gente cree que si el choque no fue su culpa, el seguro del otro paga todo rápido. Pero primero hay que probar quién tuvo la culpa, y eso toma tiempo. Alrededor de 1 de cada 7 choferes en Estados Unidos maneja sin seguro de responsabilidad. Aunque el otro sí tenga seguro, tu seguro médico paga al hospital y no te paga el sueldo de las semanas que no puedes cargar ni subir al techo. Mientras tanto, la renta y la troca siguen llegando.",
+ "datos": [
+  {
+   "dato": "Porcentaje de choferes en Estados Unidos sin seguro de responsabilidad en 2022 (cerca de 1 de cada 7), según el Insurance Research Council",
+   "valor": 14.0,
+   "unidad": "%",
+   "fuente": "https://insurance-research.org/news/14-percent-us-drivers-were-uninsured-2022-irc-estimates"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Ejemplo hipotético: sueldo semanal de $1,100 por 12 semanas sin poder trabajar (3 meses) = sueldo que no entra",
+   "expresion": "1100*12",
+   "resultado": 13200
+  },
+  {
+   "descripcion": "Mismo ejemplo con 6 meses (26 semanas) sin trabajar",
+   "expresion": "1100*26",
+   "resultado": 28600
+  },
+  {
+   "descripcion": "En una cuadrilla de 8 choferes, cuántos manejan sin seguro (14%)",
+   "expresion": "round(8*0.14,2)",
+   "resultado": 1.12
+  },
+  {
+   "descripcion": "Sueldo mensual aproximado del ejemplo (1,100 por semana, 52 semanas, entre 12 meses)",
+   "expresion": "round(1100*52/12,2)",
+   "resultado": 4766.67
+  }
+ ],
+ "consejo": "Antes de que pase: (1) revisa en tu póliza de troca si tienes cobertura contra choferes sin seguro y pagos médicos, y pregunta a tu agente qué NO paga, porque ninguna paga tu sueldo. (2) Pregunta por un seguro de vida con beneficios en vida: si una enfermedad crónica, crítica o terminal te deja sin trabajar, puedes usar parte del beneficio estando vivo. Eso se arma antes de enfermarte, no después. (3) Si ya chocaste: toma fotos, pide el reporte de la policía, guarda recibos y apunta cada día que no trabajaste.",
+ "que_no_decir": [
+  "No decir que el IUL paga por un accidente de troca. El beneficio en vida aplica a una enfermedad crónica, crítica o terminal según la póliza, no a cualquier lesión.",
+  "No prometer que el seguro del otro chofer 'te pagará todo' ni dar plazos exactos de cuánto tarda un reclamo (no verificado).",
+  "No dar límites mínimos de seguro ni reglas de culpa de un estado como si fueran de todo el país (no verificado).",
+  "No presentar el sueldo de $1,100 a la semana como dato real: es un ejemplo hipotético.",
+  "No decir 'el seguro médico no sirve': paga el hospital, pero no el sueldo.",
+  "No dar asesoría legal ni garantizar que el beneficio se aprueba: depende de la póliza y de la definición de la enfermedad.",
+  "No mencionar cifras de ahorro o retiro del IUL."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "Un accidente de troca te puede dejar meses sin trabajar aunque no haya sido tu culpa.",
+ "gancho_pedido": "Un accidente de troca te puede dejar meses sin trabajar aunque no haya sido tu culpa.",
+ "ganchos_recientes": [
+  "Tu reembolso no es un premio. / Es tu ahorro, y se va en semanas. / Hay una forma del IRS que lo divide. / Al final te digo su número.",
+  "Las tarjetas a tu nombre / no las hereda tu esposa. / Las que firmaron juntos, sí, / aunque tú las hayas gastado.",
+  "Para la mayoría, el plan médico de emergencia / es una tarjeta al 25%. / Hay una frase que le dices al hospital / y puede quitarte ese interés.",
+  "Hay un aumento que nunca vas a extrañar. / Porque nunca llega a tu bolsillo. / Al final te digo las cinco palabras / que le dices a quien te paga.",
+  "Tu cheque sostiene dos casas, / pero tu seguro solo cuenta una. / Si faltas, las dos casas / se quedan sin cheque el mismo mes.",
+  "Si le pides prestado a tu familia / para el hospital, esa deuda cuesta. / Aunque nadie te cobre interés. / Al final te digo los tres renglones",
+  "Si ya llegaste a los cuarenta, no es tarde. / Todavía te quedan 25 años para ahorrar. / Y al final te digo la cifra exacta / que sale con $4,800 al año.",
+  "Puedes dejar tu seguro / para pagar la casa completa. / Mira la cuenta, porque la casa / sigue mandando recibos cada mes."
+ ]
+}

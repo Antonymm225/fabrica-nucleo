@@ -1,0 +1,730 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: cargo por atraso de $90 y tres meses sin pagar suman $5,400; los plazos y porcentajes varían por contrato. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 3,
+  "fondo": "rayas",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "primera cuenta",
+   "contador": "llega |el día uno",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 28,
+     "y": 55,
+     "tam": 32,
+     "etiqueta": "TU FAMILIA"
+    },
+    {
+     "id": "fu",
+     "que": "texto",
+     "texto": "FUNERAL",
+     "x": 28,
+     "y": 16,
+     "tam": 5,
+     "en": [
+      1,
+      "funeral"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "fu",
+     "en": [
+      1,
+      "funeral"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 72,
+     "y": 50,
+     "tam": 36,
+     "en": [
+      2,
+      "casa"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "LLEGA SOLA",
+     "color": "rojo",
+     "x": 72,
+     "y": 50,
+     "en": [
+      2,
+      "sola"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "dos cosas",
+   "contador": "tu |esposa",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 92,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "TU ESPOSA"
+    },
+    {
+     "que": "globo",
+     "texto": "¿Y ahora qué?",
+     "piensa": true,
+     "cola": -1,
+     "x": 24,
+     "y": 18,
+     "en": [
+      4,
+      "esposa"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 78,
+     "y": 92,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      3,
+      "final"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "DOS COSAS",
+     "x": 76,
+     "y": 42,
+     "tam": 4,
+     "color": "principal",
+     "en": [
+      3,
+      "cosas"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "DIA",
+    "UNO"
+   ],
+   "en": [
+    5,
+    "día"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "tu familia",
+   "contador": "sin |tu sueldo",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 92,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "TU ESPOSA",
+     "cambia": {
+      "en": [
+       8,
+       "espera"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "id": "w",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 28,
+     "tam": 26,
+     "en": [
+      7,
+      "sueldo"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "w",
+     "en": [
+      7,
+      "esperando"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 72,
+     "y": 68,
+     "tam": 26,
+     "en": [
+      8,
+      "casa"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "gracia |15 días",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Pago de la casa",
+     "en": [
+      9
+     ],
+     "renglones": [
+      {
+       "texto": "Pago del día uno",
+       "valor": "día 1",
+       "en": [
+        9,
+        "pago"
+       ]
+      },
+      {
+       "texto": "Días de gracia",
+       "valor": "15 días",
+       "en": [
+        10,
+        "15"
+       ]
+      },
+      {
+       "texto": "Cargo por atraso",
+       "valor": "$90",
+       "en": [
+        12,
+        "90"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 2,
+      "en": [
+       12,
+       "ejemplo"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "neutro",
+     "gorro": "casco",
+     "cambia": {
+      "en": [
+       12,
+       "90"
+      ],
+      "cara": "sorprendido"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "treinta días",
+   "contador": "atraso |30 días",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 26,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "ropa": 2,
+     "cambia": {
+      "en": [
+       16,
+       "papeleo"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "id": "cal",
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 26,
+     "y": 42,
+     "tam": 28,
+     "etiqueta": "TREINTA DÍAS",
+     "en": [
+      14,
+      "30"
+     ]
+    },
+    {
+     "id": "bk",
+     "que": "objeto",
+     "objeto": "banco",
+     "x": 74,
+     "y": 42,
+     "tam": 28,
+     "etiqueta": "BURÓ DE CRÉDITO",
+     "en": [
+      15,
+      "reportan"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cal",
+     "a": "bk",
+     "en": [
+      15,
+      "reportan"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "REPORTE",
+     "color": "rojo",
+     "x": 74,
+     "y": 42,
+     "en": [
+      15,
+      "crédito"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    17
+   ],
+   "capitulo": "tres meses",
+   "contador": "sin pago |$5,400",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "$5,400",
+    "etiqueta": "tres meses sin pagar",
+    "en": [
+     17,
+     "5,400"
+    ]
+   },
+   "cae": {
+    "objeto": "casa",
+    "letrero": "SIN PAGO",
+    "en": [
+     18,
+     "fecha"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    19
+   ],
+   "capitulo": "la salida",
+   "contador": "dinero |en mano",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 50,
+     "y": 48,
+     "tam": 42
+    },
+    {
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 18,
+     "y": 28,
+     "tam": 18,
+     "entra": "cae",
+     "en": [
+      20,
+      "dinero"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "moneda",
+     "x": 82,
+     "y": 28,
+     "tam": 18,
+     "entra": "cae",
+     "en": [
+      20,
+      "mano"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "SEGURO DE VIDA INDEXADO",
+     "x": 50,
+     "y": 86,
+     "tam": 4.5,
+     "color": "principal",
+     "en": [
+      22,
+      "seguro"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    23
+   ],
+   "capitulo": "beneficiario",
+   "contador": "tu |beneficiario",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 22,
+     "y": 92,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "globo",
+     "texto": "Mi esposa recibe",
+     "piensa": false,
+     "cola": -1,
+     "x": 22,
+     "y": 18,
+     "en": [
+      23,
+      "beneficiario"
+     ]
+    },
+    {
+     "id": "fa",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 76,
+     "y": 72,
+     "tam": 30,
+     "en": [
+      24,
+      "familia"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "yo",
+     "a": "fa",
+     "en": [
+      24,
+      "faltas"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 76,
+     "y": 38,
+     "en": [
+      24,
+      "dinero"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    25
+   ],
+   "capitulo": "tu dinero",
+   "contador": "crece |hasta un 10%",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 1,
+     "final": 10,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "NUNCA BAJA",
+     "etiqueta": "PISO CERO",
+     "x": 50,
+     "y": 88,
+     "en": [
+      25
+     ],
+     "hasta": [
+      28,
+      "cero"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    29
+   ],
+   "capitulo": "tu cuenta",
+   "contador": "suma |día uno",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 50,
+     "y": 24,
+     "tam": 26,
+     "etiqueta": "DÍA UNO"
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 20,
+     "y": 62,
+     "tam": 22,
+     "en": [
+      30,
+      "casa"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 50,
+     "y": 62,
+     "tam": 26,
+     "en": [
+      30,
+      "troca"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "LA LUZ",
+     "x": 80,
+     "y": 62,
+     "tam": 4.5,
+     "en": [
+      30,
+      "luz"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "¿QUIÉN LOS PAGA?",
+     "x": 50,
+     "y": 86,
+     "tam": 5,
+     "color": "principal",
+     "en": [
+      31,
+      "quién"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "las dos cosas",
+   "contador": [
+    {
+     "en": [
+      32
+     ],
+     "texto": "datos |ahora sí"
+    },
+    {
+     "en": [
+      33
+     ],
+     "texto": "dato |1 de 2"
+    },
+    {
+     "en": [
+      34
+     ],
+     "texto": "dato |2 de 2"
+    }
+   ],
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      32
+     ],
+     "items": [
+      {
+       "texto": "Dónde están tus papeles",
+       "en": [
+        33,
+        "papeles"
+       ]
+      },
+      {
+       "texto": "Quién es tu agente",
+       "en": [
+        34,
+        "agente"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 26,
+     "cara": "neutro",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "TU ESPOSA",
+     "cambia": {
+      "en": [
+       34,
+       "agente"
+      ],
+      "cara": "feliz"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    35
+   ],
+   "capitulo": "tu familia",
+   "contador": "un |asesor",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "c",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí está tu link",
+     "x": 28,
+     "y": 48
+    },
+    {
+     "id": "l",
+     "que": "texto",
+     "texto": "LINK",
+     "x": 74,
+     "y": 26,
+     "tam": 6,
+     "color": "principal",
+     "en": [
+      36,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "c",
+     "a": "l",
+     "en": [
+      36,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 70,
+     "tam": 28,
+     "en": [
+      38,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    39
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    39,
+    "Sígueme"
+   ],
+   "compartir": [
+    40,
+    "compártelo"
+   ]
+  }
+ ]
+}

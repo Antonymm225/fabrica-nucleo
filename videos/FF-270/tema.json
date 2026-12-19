@@ -1,0 +1,88 @@
+{
+ "titulo": "Tarjetas a tu nombre vs. tarjetas conjuntas",
+ "angulo": "La esposa no hereda las tarjetas que están solo a nombre de él, pero sí debe completa la tarjeta que firmaron juntos, aunque él la haya gastado.",
+ "explicacion": "Mucha gente cree que, si falta el esposo, la esposa hereda todas sus deudas. Otros creen lo contrario: que nada de eso es de ella. Las dos ideas están mal. En general, las tarjetas solo a nombre de él se pagan con lo que él dejó, no con el dinero de ella. La tarjeta firmada juntos (cuenta conjunta) sí es deuda de ella, completa y no por mitad. Ser solo usuario autorizado no te hace responsable. En estados de propiedad comunitaria, la ley puede hacerte responsable de deudas creadas durante el matrimonio aunque la tarjeta no esté a tu nombre.",
+ "datos": [
+  {
+   "dato": "Regla general del CFPB: monto de deuda individual del cónyuge fallecido que debe pagar el sobreviviente con su propio dinero (se paga con los bienes que dejó el fallecido)",
+   "valor": 0,
+   "unidad": "$",
+   "fuente": "https://www.consumerfinance.gov/ask-cfpb/am-i-responsible-for-my-spouses-debts-after-they-die-en-1467/"
+  },
+  {
+   "dato": "Casos en que sí eres responsable según el CFPB: cosignante, titular conjunto de tarjeta (no solo usuario autorizado) o estado de propiedad comunitaria (3 casos)",
+   "valor": 3,
+   "unidad": "casos",
+   "fuente": "https://www.consumerfinance.gov/ask-cfpb/am-i-responsible-for-my-spouses-debts-after-they-die-en-1467/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Ejemplo hipotético: deuda total de tarjetas de la familia (tarjeta solo a nombre de él $6,500 + tarjeta conjunta $4,200)",
+   "expresion": "6500+4200",
+   "resultado": 10700
+  },
+  {
+   "descripcion": "Lo que se cobra de lo que él dejó (tarjeta solo a su nombre), no del dinero de ella",
+   "expresion": "6500",
+   "resultado": 6500
+  },
+  {
+   "descripcion": "Lo que ella debe pagar con su propio dinero: la tarjeta conjunta completa",
+   "expresion": "4200",
+   "resultado": 4200
+  },
+  {
+   "descripcion": "Si pensara que la conjunta se divide por mitad, pagaría esto (error común)",
+   "expresion": "4200/2",
+   "resultado": 2100
+  },
+  {
+   "descripcion": "Diferencia entre lo que cree deber (mitad) y lo que debe de verdad (completa)",
+   "expresion": "4200-4200/2",
+   "resultado": 2100
+  },
+  {
+   "descripcion": "Parte de la deuda total que sí cae sobre ella en este ejemplo, en porcentaje",
+   "expresion": "round(4200/10700*100,2)",
+   "resultado": 39.25
+  }
+ ],
+ "consejo": "Haz hoy una lista de tus tarjetas y fíjate en cada una: ¿está a nombre de uno solo, es conjunta o es de usuario autorizado? Si tu esposa firmó como titular conjunta, ella debe esa tarjeta completa si tú faltas. Si puedes, quita las cuentas conjuntas que ya no necesitan y paga primero las que tienen a los dos. Pregunta si vives en un estado de propiedad comunitaria. Un seguro de vida con tu esposa como beneficiaria le da dinero para pagar esas deudas sin vaciar la cuenta de la casa. Aquí entra el IUL: crece hasta 10% al año con piso cero y protege a tu familia si tú faltas. Si tu esposa recibe llamadas de cobro, que no pague nada ni acepte la deuda por teléfono. Que pida por escrito de qué cuenta es la deuda y a nombre de quién está.",
+ "que_no_decir": [
+  "Que la esposa nunca debe nada de tus tarjetas (falso en cuentas conjuntas, cosignadas o estados de propiedad comunitaria).",
+  "Que la esposa hereda todas tus deudas (falso para tarjetas solo a tu nombre en general).",
+  "Que la deuda conjunta se divide por mitad.",
+  "Que los bancos 'perdonan' la deuda al morir el titular.",
+  "Que el seguro de vida paga la deuda automáticamente (paga al beneficiario, que decide qué hacer con el dinero).",
+  "Dar la lista de estados de propiedad comunitaria o cifras de deuda nacional sin confirmarlas con fuente.",
+  "Presentar los montos del ejemplo ($6,500 y $4,200) como cifras reales de una familia o de un promedio nacional."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "Las tarjetas a tu nombre no las hereda tu esposa. Las que firmaron juntos, sí.",
+ "gancho_pedido": "Las tarjetas a tu nombre no las hereda tu esposa. Las que firmaron juntos, sí.",
+ "ganchos_recientes": [
+  "Si pierdes el trabajo por enfermedad, / pierdes también tu seguro médico. / Y conservarlo cuesta casi siete veces más. / Al final te digo las dos fechas",
+  "Si cambias de troca cada 5 años, / estás pagando un retiro que nunca abriste. / Hice la cuenta de treinta años. / Al final te digo cuánto sería",
+  "Si faltas mañana, tu familia tiene horas, / no días, para contestar tres preguntas. / La tercera casi nadie la ve venir. / Al final te digo cuál es,",
+  "Tu seguro médico nunca fue barato. / Solo que otro pagaba casi todo. / Cuando sales del trabajo, te lo cobran todo. / Al final te digo la fecha que debes apuntar.",
+  "Dos roofers compran troca el mismo día. / 20 años después, uno puede tener $400,000 más. / Los dos ganan lo mismo. / Al final te digo las cuatro palabras",
+  "La primera cuenta después de una muerte / no es la del funeral. / Es la de tu casa, y llega sola. / Al final te digo las dos cosas",
+  "Si sacas tu retiro para el hospital, / el IRS igual te cobra su parte. / Y un porcentaje de tu ingreso / decide cuánta multa pagas.",
+  "Tu reembolso no es un premio. / Es tu ahorro, y se va en semanas. / Hay una forma del IRS que lo divide. / Al final te digo su número."
+ ]
+}

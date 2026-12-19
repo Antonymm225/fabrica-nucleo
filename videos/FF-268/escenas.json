@@ -1,0 +1,750 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: ingreso del año de $80,000 con el retiro y un impuesto supuesto de 22%; cada caso es distinto. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 4,
+  "fondo": "cuadricula",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu retiro",
+   "contador": "tu |retiro",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 18,
+     "y": 93,
+     "tam": 26,
+     "cara": "preocupado",
+     "gorro": "casco"
+    },
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 25,
+     "y": 24,
+     "tam": 24,
+     "etiqueta": "TU RETIRO",
+     "en": [
+      0,
+      "retiro"
+     ]
+    },
+    {
+     "id": "h",
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 75,
+     "y": 24,
+     "tam": 24,
+     "etiqueta": "HOSPITAL",
+     "en": [
+      0,
+      "hospital"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "c",
+     "a": "h",
+     "en": [
+      0,
+      "hospital"
+     ],
+     "hasta": [
+      1,
+      "IRS"
+     ]
+    },
+    {
+     "id": "b",
+     "que": "objeto",
+     "objeto": "banco",
+     "x": 65,
+     "y": 62,
+     "tam": 26,
+     "etiqueta": "EL IRS",
+     "en": [
+      1,
+      "IRS"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "c",
+     "a": "b",
+     "en": [
+      1,
+      "cobra"
+     ],
+     "hasta": [
+      1,
+      "parte"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "la multa",
+   "contador": "multa |¿cuánto?",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 93,
+     "tam": 30,
+     "cara": "sorprendido",
+     "gorro": "sombrero",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "cifra",
+     "texto": "?%",
+     "x": 66,
+     "y": 35,
+     "tam": 12,
+     "color": "principal",
+     "en": [
+      2,
+      "porcentaje"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "TRES COSAS",
+     "x": 66,
+     "y": 68,
+     "tam": 6,
+     "color": "tinta",
+     "en": [
+      4,
+      "tres"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    6
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "RETIRO",
+    "MULTA"
+   ],
+   "en": [
+    6,
+    "multa"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "tu ingreso |$80,000",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 20,
+     "y": 94,
+     "tam": 28,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2
+    },
+    {
+     "id": "c2",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 22,
+     "y": 30,
+     "tam": 22,
+     "etiqueta": "TU RETIRO",
+     "en": [
+      7,
+      "retiro"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "$80,000",
+     "x": 66,
+     "y": 30,
+     "tam": 11,
+     "etiqueta": "tu ingreso",
+     "color": "principal",
+     "en": [
+      8,
+      "80,000"
+     ]
+    },
+    {
+     "id": "p",
+     "que": "objeto",
+     "objeto": "banco",
+     "x": 78,
+     "y": 68,
+     "tam": 22,
+     "etiqueta": "EL PLAN",
+     "en": [
+      9,
+      "plan"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "c2",
+     "a": "p",
+     "en": [
+      9,
+      "retiene"
+     ],
+     "hasta": [
+      10,
+      "4,000"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "-$4,000",
+     "x": 50,
+     "y": 88,
+     "tam": 6,
+     "color": "gris",
+     "en": [
+      10,
+      "4,000"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    11
+   ],
+   "capitulo": "la retención",
+   "contador": "en mano |$16,000",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 94,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "cambia": {
+      "en": [
+       12,
+       "nadie"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "cifra",
+     "texto": "$16,000",
+     "x": 66,
+     "y": 34,
+     "tam": 11,
+     "etiqueta": "te llegan",
+     "color": "principal",
+     "en": [
+      11,
+      "16,000"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "AÚN DEBES MÁS",
+     "x": 66,
+     "y": 74,
+     "tam": 5,
+     "color": "tinta",
+     "en": [
+      13,
+      "cuenta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    14
+   ],
+   "capitulo": "lo que debes",
+   "contador": "impuesto |22%",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 6,
+     "tam": 84,
+     "titulo": "Lo que debes al IRS",
+     "en": [
+      14
+     ],
+     "renglones": [
+      {
+       "texto": "Impuesto de ejemplo",
+       "valor": "22%",
+       "en": [
+        14,
+        "22%"
+       ]
+      },
+      {
+       "texto": "Impuesto en dólares",
+       "valor": "$4,400",
+       "en": [
+        15,
+        "4,400"
+       ]
+      },
+      {
+       "texto": "Multa sin excepción",
+       "valor": "$2,000",
+       "en": [
+        17,
+        "2,000"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 2,
+      "en": [
+       16,
+       "multa"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "enojado",
+     "gorro": "gorra",
+     "ropa": 1,
+     "en": [
+      14
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    18
+   ],
+   "capitulo": "la excepción",
+   "contador": "excepción |7.5%",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 94,
+     "tam": 26,
+     "cara": "sorprendido",
+     "gorro": "casco",
+     "ropa": 3,
+     "cambia": {
+      "en": [
+       19,
+       "arriba"
+      ],
+      "cara": "neutro"
+     }
+    },
+    {
+     "que": "cifra",
+     "texto": "7.5%",
+     "x": 62,
+     "y": 30,
+     "tam": 12,
+     "etiqueta": "de tu ingreso",
+     "color": "principal",
+     "en": [
+      19,
+      "7.5"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 72,
+     "y": 74,
+     "tam": 22,
+     "etiqueta": "GASTOS MÉDICOS",
+     "en": [
+      18,
+      "gastos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "con excepción",
+   "contador": "multa |$600",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "torre",
+     "x": 25,
+     "y": 94,
+     "tam": 46,
+     "valor": 6000,
+     "max": 14000,
+     "prefijo": "$",
+     "color": "gris",
+     "etiqueta": "PAGAN MULTA",
+     "en": [
+      20,
+      "primeros"
+     ],
+     "hasta": [
+      20,
+      "6,000"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 72,
+     "y": 94,
+     "tam": 46,
+     "valor": 14000,
+     "max": 14000,
+     "prefijo": "$",
+     "etiqueta": "LIBRES",
+     "en": [
+      22,
+      "otros"
+     ],
+     "hasta": [
+      22,
+      "14,000"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "$600",
+     "x": 50,
+     "y": 22,
+     "tam": 9,
+     "etiqueta": "multa",
+     "color": "principal",
+     "en": [
+      21,
+      "600"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    23
+   ],
+   "capitulo": "qué hacer",
+   "contador": [
+    {
+     "en": [
+      23
+     ],
+     "texto": "las |tres cosas"
+    },
+    {
+     "en": [
+      26
+     ],
+     "texto": "guarda |recibos"
+    }
+   ],
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      23
+     ],
+     "items": [
+      {
+       "texto": "Pide la cuenta detallada",
+       "en": [
+        24,
+        "detallada"
+       ]
+      },
+      {
+       "texto": "Pide ayuda y plan de pagos",
+       "en": [
+        25,
+        "plan"
+       ]
+      },
+      {
+       "texto": "Guarda todos tus recibos",
+       "en": [
+        26,
+        "recibos"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 2,
+     "en": [
+      23
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "ya enfermo",
+   "contador": "es |tarde",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 20,
+     "y": 94,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 4,
+     "cambia": {
+      "en": [
+       29,
+       "revisa"
+      ],
+      "cara": "neutro"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 72,
+     "y": 28,
+     "tam": 24,
+     "en": [
+      28,
+      "enfermo"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "ES TARDE",
+     "x": 62,
+     "y": 60,
+     "tam": 6,
+     "color": "principal",
+     "en": [
+      28,
+      "tarde"
+     ],
+     "sale": [
+      29,
+      "Por"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "REVISA TU SEGURO",
+     "x": 62,
+     "y": 60,
+     "tam": 4.5,
+     "color": "tinta",
+     "en": [
+      29,
+      "revisa"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    30
+   ],
+   "capitulo": "en vida",
+   "contador": "beneficio |en vida",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "EN VIDA",
+    "etiqueta": "si te enfermas",
+    "en": [
+     31,
+     "beneficios"
+    ]
+   },
+   "cae": {
+    "objeto": "hospital",
+    "letrero": "TU SALUD",
+    "en": [
+     32,
+     "enfermedad"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    34
+   ],
+   "capitulo": "tu póliza",
+   "contador": "hasta |10% al año",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 94,
+     "tam": 28,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 1
+    },
+    {
+     "que": "cifra",
+     "texto": "10%",
+     "x": 66,
+     "y": 32,
+     "tam": 11,
+     "etiqueta": "hasta, al año",
+     "color": "verde",
+     "en": [
+      34,
+      "10%"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "alcancia",
+     "x": 74,
+     "y": 78,
+     "tam": 20,
+     "etiqueta": "PISO CERO",
+     "en": [
+      35,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    36
+   ],
+   "capitulo": "aplica",
+   "contador": "asesor |certificado",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aplica aquí",
+     "x": 28,
+     "y": 45,
+     "en": [
+      36
+     ]
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "x": 72,
+     "y": 22,
+     "tam": 7,
+     "color": "principal",
+     "en": [
+      37,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      37,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 68,
+     "tam": 28,
+     "en": [
+      39,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    40
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    40,
+    "Sígueme"
+   ],
+   "compartir": [
+    41,
+    "compártelo"
+   ]
+  }
+ ]
+}

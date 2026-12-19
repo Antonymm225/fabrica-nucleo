@@ -1,0 +1,49 @@
+# FF-270 · Finanzas Familiares · EST-01 · Las tarjetas que tu esposa sí debe
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Regla general del CFPB: monto de deuda individual del cónyuge fallecido que debe pagar el sobreviviente con su propio dinero (se paga con los bienes que dejó el fallecido) = 0 $ · https://www.consumerfinance.gov/ask-cfpb/am-i-responsible-for-my-spouses-debts-after-they-die-en-1467/
+# Fuente: Casos en que sí eres responsable según el CFPB: cosignante, titular conjunto de tarjeta (no solo usuario autorizado) o estado de propiedad comunitaria (3 casos) = 3 casos · https://www.consumerfinance.gov/ask-cfpb/am-i-responsible-for-my-spouses-debts-after-they-die-en-1467/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Las tarjetas *a tu nombre*
+no las hereda tu esposa.
+Las que firmaron *juntos*, sí,
+aunque tú las hayas gastado.
+Y si un *cobrador* llama a tu esposa,
+al final te digo las *nueve palabras*
+que ella debe decirle al cobrador.
+Se llama *firmar juntos*.
+Digamos que tienes dos *tarjetas*:
+una a tu nombre, de [$6,500|seis mil quinientos dólares],
+y otra firmada con ella, de [$4,200|cuatro mil doscientos dólares].
+Si tú faltas, la de [$6,500|seis mil quinientos]
+se paga con *lo que dejaste*,
+no con el dinero de *ella*.
+Pero la *conjunta* de [$4,200|cuatro mil doscientos],
+ella la debe *completa*.
+Y aquí viene lo que *nadie te dice*:
+no se divide por *mitad*.
+Muchos creen que ella paga [$2,100|dos mil cien].
+Pero son [$4,200|cuatro mil doscientos]. El *doble*.
+Hay [3|tres] casos en que ella *sí* debe:
+cosignar, ser *titular conjunta*,
+o vivir en *propiedad comunitaria*.
+Hoy haz una *lista* de tus tarjetas:
+¿de uno solo, *conjunta* o autorizada?
+Paga primero las que tienen *a los dos*.
+Ahora sí, la *pregunta* de nueve palabras:
+¿De qué cuenta es y a *nombre de quién*?
+Que la pida *por escrito*,
+y no acepte la *deuda* por teléfono.
+Existe el [IUL|a yu el], un *seguro de vida indexado*.
+Si faltas, ella recibe *dinero* como beneficiaria
+y decide cómo pagar esas deudas.
+Es tuyo, crece *hasta un* [10%|diez por ciento] al año,
+y tiene *piso cero*: si el mercado cae,
+*no pierde* por esa caída.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien tiene *tarjetas conjuntas*.

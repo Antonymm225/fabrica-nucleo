@@ -1,0 +1,609 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: guardar $3,167 cada año durante tres décadas, con crecimiento de hasta 10% anual. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 5,
+  "fondo": "liso",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu reembolso",
+   "contador": "llega |una vez al año",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 92,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "casco",
+     "cambia": {
+      "en": [
+       1,
+       "semanas"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 72,
+     "y": 40,
+     "tam": 32,
+     "giro": -8,
+     "etiqueta": "TU REEMBOLSO",
+     "en": [
+      0,
+      "reembolso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "la forma",
+   "contador": "forma |del IRS",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "r",
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 50,
+     "y": 24,
+     "tam": 26,
+     "en": [
+      2
+     ]
+    },
+    {
+     "id": "c1",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 22,
+     "y": 72,
+     "tam": 26,
+     "etiqueta": "CUENTA UNO",
+     "en": [
+      2,
+      "divide"
+     ]
+    },
+    {
+     "id": "c2",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 78,
+     "y": 72,
+     "tam": 26,
+     "etiqueta": "CUENTA DOS",
+     "en": [
+      2,
+      "divide"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "r",
+     "a": "c1",
+     "en": [
+      2,
+      "divide"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "r",
+     "a": "c2",
+     "en": [
+      3,
+      "número"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    4
+   ],
+   "capitulo": "el problema",
+   "filas": [
+    "AHORRO",
+    "OCULTO"
+   ],
+   "en": [
+    4,
+    "ahorro"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    5
+   ],
+   "capitulo": "el reembolso",
+   "contador": "promedio |$3,167",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Reembolso del año",
+     "en": [
+      5
+     ],
+     "renglones": [
+      {
+       "texto": "Con reembolso",
+       "valor": "63%",
+       "en": [
+        6,
+        "63"
+       ]
+      },
+      {
+       "texto": "Promedio",
+       "valor": "$3,167",
+       "en": [
+        7,
+        "3,167"
+       ]
+      },
+      {
+       "texto": "El tuyo",
+       "valor": "¿?",
+       "en": [
+        8,
+        "distinto"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 2,
+      "en": [
+       8,
+       "distinto"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ"
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "cada mes",
+   "contador": "retenido |$264 al mes",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 30,
+     "cara": "enojado",
+     "gorro": "casco",
+     "ropa": 1,
+     "cambia": {
+      "en": [
+       11,
+       "dinero"
+      ],
+      "cara": "neutro"
+     }
+    },
+    {
+     "que": "cifra",
+     "texto": "$264",
+     "x": 50,
+     "y": 38,
+     "tam": 12,
+     "color": "principal",
+     "etiqueta": "al mes de más",
+     "en": [
+      9,
+      "264"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    12
+   ],
+   "capitulo": "nadie dice",
+   "contador": "gran parte |se gasta",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 20,
+     "y": 93,
+     "tam": 30,
+     "cara": "sorprendido",
+     "gorro": "sombrero",
+     "ropa": 3
+    },
+    {
+     "que": "objeto",
+     "objeto": "tienda",
+     "x": 80,
+     "y": 50,
+     "tam": 18,
+     "etiqueta": "SE GASTA",
+     "en": [
+      13,
+      "gasta"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "tarjeta",
+     "x": 80,
+     "y": 78,
+     "tam": 18,
+     "etiqueta": "DEUDAS",
+     "en": [
+      13,
+      "deudas"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "Primero la tarjeta",
+     "piensa": false,
+     "cola": -1,
+     "x": 26,
+     "y": 18,
+     "en": [
+      14,
+      "tarjeta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "si lo guardas",
+   "contador": "cada |año",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 2,
+     "etiqueta": "TÚ HOY"
+    },
+    {
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 72,
+     "y": 28,
+     "tam": 26,
+     "etiqueta": "$3,167",
+     "en": [
+      17,
+      "3,167"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 68,
+     "tam": 24,
+     "etiqueta": "CADA AÑO",
+     "en": [
+      16,
+      "año"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    18
+   ],
+   "capitulo": "lo que pones",
+   "contador": "tú pones |$95,010",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "torre",
+     "x": 28,
+     "y": 95,
+     "tam": 50,
+     "valor": 95010,
+     "max": 95010,
+     "prefijo": "$",
+     "etiqueta": "TUS APORTES",
+     "en": [
+      18,
+      "pones"
+     ],
+     "hasta": [
+      18,
+      "95,010"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 72,
+     "y": 93,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 4
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    19
+   ],
+   "capitulo": "el IUL",
+   "contador": "hasta |10% al año",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "x": 50,
+     "y": 18,
+     "color": "principal",
+     "tam": 6,
+     "en": [
+      19
+     ]
+    },
+    {
+     "que": "grafica",
+     "inicio": 3167,
+     "final": 573000,
+     "barras": 12,
+     "desdeTexto": "HOY",
+     "hastaTexto": "AL FINAL",
+     "etiqueta": "HASTA 10% AL AÑO",
+     "x": 50,
+     "y": 85,
+     "en": [
+      20,
+      "seguro"
+     ],
+     "hasta": [
+      22,
+      "año"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    23
+   ],
+   "capitulo": "piso cero",
+   "contador": "piso |cero",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 93,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "sombrero",
+     "ropa": 1,
+     "cambia": {
+      "en": [
+       24,
+       "cero"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 70,
+     "y": 46,
+     "tam": 34,
+     "etiqueta": "TU AHORRO",
+     "en": [
+      23
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "PISO CERO",
+     "color": "verde",
+     "x": 70,
+     "y": 46,
+     "en": [
+      24,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    25
+   ],
+   "capitulo": "tu retiro",
+   "contador": "retiro |más de $570,000",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "+$570,000",
+    "etiqueta": "para tu retiro",
+    "en": [
+     26,
+     "570,000"
+    ]
+   },
+   "cae": {
+    "objeto": "casa",
+    "letrero": "RETIRO",
+    "en": [
+     26,
+     "retiro"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    28
+   ],
+   "capitulo": "el papel",
+   "contador": "forma |del IRS",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 12,
+     "en": [
+      28
+     ],
+     "items": [
+      {
+       "texto": "Forma ocho-ocho-ocho-ocho del IRS",
+       "en": [
+        28,
+        "ocho"
+       ]
+      },
+      {
+       "texto": "Divide tu reembolso en dos cuentas",
+       "en": [
+        29,
+        "divide"
+       ]
+      },
+      {
+       "texto": "Guarda todo o la mitad",
+       "en": [
+        31,
+        "Guarda"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "tu familia",
+   "contador": "asesor |certificado",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aplica aquí",
+     "x": 25,
+     "y": 40,
+     "en": [
+      32
+     ]
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "x": 25,
+     "y": 86,
+     "color": "principal",
+     "tam": 5,
+     "en": [
+      33,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      33,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 75,
+     "y": 50,
+     "tam": 36,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      35,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    36
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    36,
+    "Sígueme"
+   ],
+   "compartir": [
+    37,
+    "compártelo"
+   ]
+  }
+ ]
+}

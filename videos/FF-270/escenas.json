@@ -1,0 +1,731 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: tarjeta solo a nombre de él de $6,500 y tarjeta conjunta de $4,200 (cifras hipotéticas). Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 0,
+  "fondo": "cruces",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tus tarjetas",
+   "contador": "tarjetas |a tu nombre",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "TU ESPOSA",
+     "cambia": {
+      "en": [
+       3,
+       "gastado"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "id": "t1",
+     "que": "objeto",
+     "objeto": "tarjeta",
+     "x": 72,
+     "y": 26,
+     "tam": 30,
+     "giro": -8,
+     "etiqueta": "A TU NOMBRE",
+     "en": [
+      0,
+      "tarjetas"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "t1",
+     "en": [
+      1,
+      "hereda"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "tarjeta",
+     "x": 72,
+     "y": 66,
+     "tam": 30,
+     "giro": 6,
+     "etiqueta": "FIRMADA JUNTOS",
+     "en": [
+      2,
+      "juntos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    4
+   ],
+   "capitulo": "el cobrador",
+   "contador": "cobrador |llamando",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "celular",
+     "modo": "llamada",
+     "x": 20,
+     "y": 55,
+     "tam": 22,
+     "en": [
+      4
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 78,
+     "y": 92,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "pelo",
+     "ropa": 1,
+     "piel": 2,
+     "etiqueta": "TU ESPOSA",
+     "en": [
+      4,
+      "llama"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué le digo?",
+     "piensa": true,
+     "cola": 1,
+     "x": 72,
+     "y": 18,
+     "en": [
+      5,
+      "palabras"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    7
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "FIRMAR",
+    "JUNTOS"
+   ],
+   "en": [
+    7,
+    "juntos"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    8
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "dos |tarjetas",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Tus tarjetas",
+     "en": [
+      8
+     ],
+     "renglones": [
+      {
+       "texto": "A tu nombre",
+       "valor": "$6,500",
+       "en": [
+        9,
+        "6,500"
+       ]
+      },
+      {
+       "texto": "Firmada con ella",
+       "valor": "$4,200",
+       "en": [
+        10,
+        "4,200"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       10,
+       "firmada"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 90,
+     "tam": 20,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      8,
+      "tienes"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    11
+   ],
+   "capitulo": "si faltas",
+   "contador": "se paga |con lo tuyo",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 26,
+     "y": 34,
+     "tam": 28,
+     "etiqueta": "LO QUE DEJASTE",
+     "en": [
+      11
+     ]
+    },
+    {
+     "id": "t",
+     "que": "objeto",
+     "objeto": "tarjeta",
+     "x": 74,
+     "y": 34,
+     "tam": 28,
+     "etiqueta": "LA DE $6,500",
+     "en": [
+      11,
+      "6,500"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "c",
+     "a": "t",
+     "en": [
+      12,
+      "paga"
+     ],
+     "hasta": [
+      12,
+      "dejaste"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 90,
+     "tam": 22,
+     "cara": "feliz",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "ELLA",
+     "en": [
+      13,
+      "ella"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    14
+   ],
+   "capitulo": "la conjunta",
+   "contador": "ella debe |$4,200",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "$4,200",
+    "etiqueta": "la paga completa",
+    "en": [
+     14,
+     "4,200"
+    ]
+   },
+   "cae": {
+    "objeto": "tarjeta",
+    "letrero": "CONJUNTA",
+    "en": [
+     15,
+     "completa"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    16
+   ],
+   "capitulo": "no es mitad",
+   "contador": "no es |mitad",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 14,
+     "y": 94,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "ELLA",
+     "cambia": {
+      "en": [
+       19,
+       "doble"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "torre",
+     "x": 44,
+     "y": 95,
+     "tam": 50,
+     "valor": 2100,
+     "max": 4200,
+     "prefijo": "$",
+     "color": "gris",
+     "etiqueta": "LO QUE CREE",
+     "en": [
+      18,
+      "paga"
+     ],
+     "hasta": [
+      18,
+      "2,100"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 80,
+     "y": 95,
+     "tam": 50,
+     "valor": 4200,
+     "max": 4200,
+     "prefijo": "$",
+     "etiqueta": "LO QUE DEBE",
+     "en": [
+      19,
+      "4,200"
+     ],
+     "hasta": [
+      19,
+      "doble"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "NO SE DIVIDE",
+     "color": "principal",
+     "x": 50,
+     "y": 22,
+     "en": [
+      17,
+      "mitad"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "tres casos",
+   "contador": "casos |que sí debe",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      20
+     ],
+     "items": [
+      {
+       "texto": "Cosignar una tarjeta",
+       "en": [
+        21,
+        "cosignar"
+       ]
+      },
+      {
+       "texto": "Ser titular conjunta",
+       "en": [
+        21,
+        "titular"
+       ]
+      },
+      {
+       "texto": "Propiedad comunitaria",
+       "en": [
+        22,
+        "propiedad"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 90,
+     "tam": 20,
+     "cara": "preocupado",
+     "gorro": "pelo",
+     "ropa": 1,
+     "piel": 2,
+     "etiqueta": "ELLA",
+     "en": [
+      20,
+      "ella"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    23
+   ],
+   "capitulo": "qué hacer",
+   "contador": [
+    {
+     "en": [
+      23
+     ],
+     "texto": "paso |1 de 2"
+    },
+    {
+     "en": [
+      25
+     ],
+     "texto": "paso |2 de 2"
+    }
+   ],
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 94,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "objeto",
+     "objeto": "tarjeta",
+     "x": 72,
+     "y": 22,
+     "tam": 24,
+     "etiqueta": "DE UNO SOLO",
+     "en": [
+      24,
+      "uno"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "tarjeta",
+     "x": 72,
+     "y": 47,
+     "tam": 24,
+     "etiqueta": "CONJUNTA",
+     "en": [
+      24,
+      "conjunta"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "tarjeta",
+     "x": 72,
+     "y": 72,
+     "tam": 24,
+     "etiqueta": "AUTORIZADA",
+     "en": [
+      24,
+      "autorizada"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 91,
+     "y": 47,
+     "en": [
+      25,
+      "primero"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    26
+   ],
+   "capitulo": "la pregunta",
+   "contador": "pregunta |clave",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 92,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "pelo",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "TU ESPOSA"
+    },
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "llamada",
+     "x": 80,
+     "y": 58,
+     "tam": 22,
+     "en": [
+      26,
+      "pregunta"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿De qué cuenta es y a nombre de quién?",
+     "piensa": false,
+     "cola": -1,
+     "x": 30,
+     "y": 18,
+     "en": [
+      27,
+      "cuenta"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "cel",
+     "en": [
+      29,
+      "teléfono"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "tu familia",
+   "contador": "tu familia |protegida",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "seg",
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 27,
+     "y": 42,
+     "tam": 26,
+     "etiqueta": "SEGURO DE VIDA",
+     "en": [
+      30
+     ]
+    },
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 42,
+     "tam": 34,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      31,
+      "ella"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "seg",
+     "a": "fam",
+     "en": [
+      31,
+      "recibe"
+     ],
+     "hasta": [
+      32,
+      "deudas"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "PROTEGIDA",
+     "color": "verde",
+     "x": 72,
+     "y": 42,
+     "en": [
+      32,
+      "pagar"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    33
+   ],
+   "capitulo": "piso cero",
+   "contador": "hasta |10% al año",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 1,
+     "final": 4,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON EL TIEMPO",
+     "etiqueta": "NUNCA BAJA",
+     "x": 50,
+     "y": 88,
+     "en": [
+      33
+     ],
+     "hasta": [
+      35,
+      "caída"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "hasta 10%",
+     "etiqueta": "al año",
+     "color": "verde",
+     "x": 50,
+     "y": 18,
+     "tam": 9,
+     "en": [
+      33,
+      "10%"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    36
+   ],
+   "capitulo": "tu familia",
+   "contador": "asesor |certificado",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "cel2",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí tienes el link",
+     "x": 26,
+     "y": 50,
+     "en": [
+      36
+     ]
+    },
+    {
+     "id": "lnk",
+     "que": "texto",
+     "texto": "EL LINK",
+     "color": "principal",
+     "x": 72,
+     "y": 22,
+     "en": [
+      37,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel2",
+     "a": "lnk",
+     "en": [
+      37,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 68,
+     "tam": 30,
+     "en": [
+      39,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    40
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    40,
+    "Sígueme"
+   ],
+   "compartir": [
+    41,
+    "compártelo"
+   ]
+  }
+ ]
+}

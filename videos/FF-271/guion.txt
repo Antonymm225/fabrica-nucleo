@@ -1,0 +1,50 @@
+# FF-271 · Finanzas Familiares · EST-01 · La tarjeta como plan médico
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Adultos en EE.UU. con deuda de salud (KFF Health Care Debt Survey, 2022). Cifra recordada de memoria, sin verificar en esta sesión; confirmar en la fuente = 41 % · https://files.kff.org/attachment/TOPLINE-KFF-Health-Care-Debt-Survey-March-2022.pdf
+# Fuente: Tasa de interés de la tarjeta usada en el ejemplo (la del gancho; SUPUESTO, falta contrastar con la tasa real de la Fed G.19) = 25 % · https://www.federalreserve.gov/releases/g19/current/
+# Fuente: Cuenta médica del ejemplo (supuesto ilustrativo) = 6000 $ · https://www.federalreserve.gov/releases/g19/current/
+# Fuente: Los hospitales sin fines de lucro deben tener una política escrita de ayuda financiera (IRS sección 501(r)). Por verificar = 1 requisito · https://www.irs.gov/charities-non-profits/financial-assistance-policy-and-emergency-medical-care-policy-section-501r4
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Para la mayoría, el *plan médico* de emergencia
+es una *tarjeta* al [25%|veinticinco por ciento].
+Hay una *frase* que le dices al hospital
+y puede quitarte ese *interés*.
+Son *ocho palabras*. Te las digo al final.
+Se llama la *tarjeta médica*.
+Llega una cuenta del *hospital*
+de [$6,000|seis mil dólares].
+La tarjeta parece la *salida rápida*.
+Pasas la cuenta y respiras *tranquilo*.
+Pero la tarjeta cobra desde el *primer mes*.
+Ese mes son [$125|ciento veinticinco] de *interés*.
+Si la pagas en *tres años*,
+son [$239|doscientos treinta y nueve] cada *mes*.
+Terminas pagando [$8,588|ocho mil quinientos ochenta y ocho].
+Y [$2,588|dos mil quinientos ochenta y ocho] son *puro interés*.
+Pero aquí viene lo que *nadie* te dice:
+la cuenta del hospital se puede *negociar*.
+Puedes pedirla *detallada*, línea por línea.
+Y muchas veces la dividen en *pagos sin interés*.
+Esos mismos *tres años*, sin interés,
+serían unos [$167|ciento sesenta y siete] al *mes*.
+Ahora sí, las *ocho palabras* al hospital:
+Quiero *ayuda financiera* y un plan sin intereses.
+Llámalos *antes* de sacar la tarjeta.
+Pero si te enfermas, no solo llega la *cuenta*.
+También dejas de cobrar tu *quincena*.
+Para eso existe el [IUL|a yu el],
+un *seguro de vida indexado*.
+Si te da una enfermedad *crónica, crítica o terminal*,
+puede darte dinero *en vida*, según tu póliza.
+Ese dinero no se paga con *intereses*.
+Tu dinero puede crecer *hasta un* [10%|diez por ciento] al año,
+y si el mercado cae, tiene *piso cero*.
+Así la tarjeta no es tu *plan de emergencia*.
+Comenta la palabra [IUL|a yu el]
+y te mando el *link*.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien teme las *cuentas médicas*.

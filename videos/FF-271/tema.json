@@ -1,0 +1,99 @@
+{
+ "titulo": "La tarjeta como plan médico",
+ "angulo": "Pasar la cuenta del hospital a la tarjeta la convierte en una deuda al 25%, cuando el mismo hospital te la pudo dar en pagos sin interés o incluso rebajar.",
+ "explicacion": "Cuando llega una cuenta grande del hospital, la tarjeta parece la salida rápida. Pero la cuenta del hospital se puede pedir en detalle, se puede negociar y casi siempre se puede pagar en mensualidades sin intereses. La tarjeta no negocia nada y cobra intereses desde el primer mes. Una cuenta de $6,000 pagada en 36 meses en tarjeta al 25% termina en $8,588, o sea $2,588 de puro interés. El mismo plan de pagos en el hospital, a 0%, serían $166.67 al mes y nada extra.",
+ "datos": [
+  {
+   "dato": "Adultos en EE.UU. con deuda de salud (KFF Health Care Debt Survey, 2022). Cifra recordada de memoria, sin verificar en esta sesión; confirmar en la fuente",
+   "valor": 41,
+   "unidad": "%",
+   "fuente": "https://files.kff.org/attachment/TOPLINE-KFF-Health-Care-Debt-Survey-March-2022.pdf"
+  },
+  {
+   "dato": "Tasa de interés de la tarjeta usada en el ejemplo (la del gancho; SUPUESTO, falta contrastar con la tasa real de la Fed G.19)",
+   "valor": 25,
+   "unidad": "%",
+   "fuente": "https://www.federalreserve.gov/releases/g19/current/"
+  },
+  {
+   "dato": "Cuenta médica del ejemplo (supuesto ilustrativo)",
+   "valor": 6000,
+   "unidad": "$",
+   "fuente": "https://www.federalreserve.gov/releases/g19/current/"
+  },
+  {
+   "dato": "Los hospitales sin fines de lucro deben tener una política escrita de ayuda financiera (IRS sección 501(r)). Por verificar",
+   "valor": 1,
+   "unidad": "requisito",
+   "fuente": "https://www.irs.gov/charities-non-profits/financial-assistance-policy-and-emergency-medical-care-policy-section-501r4"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Interés del primer mes sobre $6,000 al 25% anual",
+   "expresion": "round(6000*(0.25/12),2)",
+   "resultado": 125.0
+  },
+  {
+   "descripcion": "Pago mensual de $6,000 a 36 meses al 25% anual",
+   "expresion": "round(6000*(0.25/12)/(1-(1+0.25/12)**-36),2)",
+   "resultado": 238.56
+  },
+  {
+   "descripcion": "Total pagado en 36 meses con la tarjeta (pago exacto sin redondear)",
+   "expresion": "round(6000*(0.25/12)/(1-(1+0.25/12)**-36)*36,2)",
+   "resultado": 8588.12
+  },
+  {
+   "descripcion": "Intereses totales en tarjeta",
+   "expresion": "round(6000*(0.25/12)/(1-(1+0.25/12)**-36)*36-6000,2)",
+   "resultado": 2588.12
+  },
+  {
+   "descripcion": "Pago mensual de la misma cuenta en plan del hospital a 36 meses, 0% interés",
+   "expresion": "round(6000/36,2)",
+   "resultado": 166.67
+  },
+  {
+   "descripcion": "Diferencia mensual: tarjeta contra plan sin interés",
+   "expresion": "round(6000*(0.25/12)/(1-(1+0.25/12)**-36)-6000/36,2)",
+   "resultado": 71.89
+  }
+ ],
+ "consejo": "Antes de sacar la tarjeta, llama al hospital. Pide la cuenta detallada, pregunta por ayuda financiera y pide un plan de pagos sin intereses. Si no te alcanza ni así, pregunta qué te cubre un seguro con beneficios en vida: el IUL, si lo tienes, puede adelantarte dinero cuando una enfermedad crónica, crítica o terminal te deja sin trabajar. Ese dinero no lo pagas con intereses, y así la tarjeta no tiene que ser tu plan de emergencia.",
+ "que_no_decir": [
+  "No digas que el hospital siempre perdona la deuda o que siempre da 0% (depende del hospital y del estado).",
+  "No digas que el 25% es la tasa de todas las tarjetas.",
+  "No digas que el IUL paga tus cuentas médicas ni que sustituye al seguro médico.",
+  "No prometas que el IUL siempre paga en vida: depende de la póliza y de cómo defina la enfermedad.",
+  "No uses la cifra de 41% hasta confirmarla en la fuente.",
+  "No presentes los $6,000 como un caso real, es un ejemplo."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "comenta",
+ "idea": "La tarjeta de crédito es el plan de emergencia médica de la mayoría, al 25% de interés.",
+ "gancho_pedido": "La tarjeta de crédito es el plan de emergencia médica de la mayoría, al 25% de interés.",
+ "ganchos_recientes": [
+  "Si cambias de troca cada 5 años, / estás pagando un retiro que nunca abriste. / Hice la cuenta de treinta años. / Al final te digo cuánto sería",
+  "Si faltas mañana, tu familia tiene horas, / no días, para contestar tres preguntas. / La tercera casi nadie la ve venir. / Al final te digo cuál es,",
+  "Tu seguro médico nunca fue barato. / Solo que otro pagaba casi todo. / Cuando sales del trabajo, te lo cobran todo. / Al final te digo la fecha que debes apuntar.",
+  "Dos roofers compran troca el mismo día. / 20 años después, uno puede tener $400,000 más. / Los dos ganan lo mismo. / Al final te digo las cuatro palabras",
+  "La primera cuenta después de una muerte / no es la del funeral. / Es la de tu casa, y llega sola. / Al final te digo las dos cosas",
+  "Si sacas tu retiro para el hospital, / el IRS igual te cobra su parte. / Y un porcentaje de tu ingreso / decide cuánta multa pagas.",
+  "Tu reembolso no es un premio. / Es tu ahorro, y se va en semanas. / Hay una forma del IRS que lo divide. / Al final te digo su número.",
+  "Las tarjetas a tu nombre / no las hereda tu esposa. / Las que firmaron juntos, sí, / aunque tú las hayas gastado."
+ ]
+}

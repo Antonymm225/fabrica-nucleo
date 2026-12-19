@@ -1,0 +1,72 @@
+{
+ "titulo": "La cuenta del día 1",
+ "angulo": "El funeral se paga una vez, pero el pago de la casa llega solo el día 1 y a los 30 días de atraso ya lo reportan a tu crédito, mucho antes de que la familia termine los trámites.",
+ "explicacion": "Todos piensan que lo primero que llega es la cuenta del funeral. Pero la primera que corre sin que nadie la llame es el pago de la casa. Normalmente hay 15 días de gracia antes del cargo por atraso. A los 30 días de atraso lo reportan a los burós de crédito. Tu familia está de duelo, sin tu sueldo y esperando trámites, y esa fecha no se mueve. Un dinero que llegue pronto, como un seguro con beneficiario, es lo que cubre esa primera cuenta.",
+ "datos": [
+  {
+   "dato": "Días de gracia típicos del pago de hipoteca antes del cargo por atraso",
+   "valor": 15,
+   "unidad": "días",
+   "fuente": "https://lendedu.com/blog/late-mortgage-payment-reported/"
+  },
+  {
+   "dato": "Días de atraso a partir de los cuales el pago se reporta a los burós de crédito",
+   "valor": 30,
+   "unidad": "días",
+   "fuente": "https://lendedu.com/blog/late-mortgage-payment-reported/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Días entre la gracia y el reporte al crédito (cargo por atraso sin reporte)",
+   "expresion": "30-15",
+   "resultado": 15
+  },
+  {
+   "descripcion": "EJEMPLO ilustrativo: pago de casa de $1,800 en 3 meses sin que nadie lo cubra",
+   "expresion": "1800*3",
+   "resultado": 5400
+  },
+  {
+   "descripcion": "EJEMPLO ilustrativo: cargo por atraso de 5% sobre un pago de $1,800 (el % varía por contrato)",
+   "expresion": "1800*0.05",
+   "resultado": 90
+  }
+ ],
+ "consejo": "Haz hoy la cuenta de lo que llega el día 1 (casa o renta, troca, luz) y pregúntate quién lo paga el primer mes si tú faltas. Un seguro de vida con beneficiario nombrado le da a tu familia dinero en mano para esa primera cuenta. Pide cotización de una póliza que cubra al menos varios años de esos pagos. Avísale a tu esposa dónde están los papeles y quién es el agente.",
+ "que_no_decir": [
+  "No prometas que el seguro paga en un número exacto de días: depende de la compañía y de que se presente el reclamo.",
+  "No digas que el banco te quita la casa a los 30 días: lo que pasa a los 30 días es el reporte de crédito, y los plazos varían por contrato.",
+  "No presentes los $1,800, el 5% ni los $5,400 como datos oficiales: son un ejemplo.",
+  "No repitas la cifra del funeral ($8,300) ni el gasto mensual de $6,440, que ya están en videos anteriores.",
+  "No digas que el IUL paga más de 10% ni que el dinero tiene tope; el único tope es el 10% de crecimiento de un año.",
+  "No hables de retiro ni de proyecciones de ahorro en este video."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "La primera cuenta que llega después de una muerte no es el funeral.",
+ "gancho_pedido": "La primera cuenta que llega después de una muerte no es el funeral.",
+ "ganchos_recientes": [
+  "Una enfermedad larga te cobra el deducible, / dos, y hasta tres veces. / Porque en enero, el contador vuelve a cero. / Al final te digo las tres preguntas",
+  "Tus $5 de cada día parecen nada. / Mira en qué se convierten en 25 años. / Y la mayor parte no la pones tú. / Al final te digo cuánto crece el último año.",
+  "Los cien mil dólares de hace veinte años / hoy compran solo unos $60,000. / Y tu seguro de vida fijo / tiene ese mismo problema.",
+  "Si pierdes el trabajo por enfermedad, / pierdes también tu seguro médico. / Y conservarlo cuesta casi siete veces más. / Al final te digo las dos fechas",
+  "Si cambias de troca cada 5 años, / estás pagando un retiro que nunca abriste. / Hice la cuenta de treinta años. / Al final te digo cuánto sería",
+  "Si faltas mañana, tu familia tiene horas, / no días, para contestar tres preguntas. / La tercera casi nadie la ve venir. / Al final te digo cuál es,",
+  "Tu seguro médico nunca fue barato. / Solo que otro pagaba casi todo. / Cuando sales del trabajo, te lo cobran todo. / Al final te digo la fecha que debes apuntar.",
+  "Dos roofers compran troca el mismo día. / 20 años después, uno puede tener $400,000 más. / Los dos ganan lo mismo. / Al final te digo las cuatro palabras"
+ ]
+}

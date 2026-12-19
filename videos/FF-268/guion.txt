@@ -1,0 +1,51 @@
+# FF-268 · Finanzas Familiares · EST-01 · Tu retiro y la enfermedad
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Retención obligatoria del plan sobre una distribución elegible para rollover (se paga aunque pienses reponerla) = 20 % · https://www.irs.gov/taxtopics/tc410
+# Fuente: Multa adicional del IRS por sacar antes de los 59½ si no calificas para una excepción = 10 % · https://www.irs.gov/retirement-plans/401k-plan-hardship-distributions-consider-the-consequences
+# Fuente: Excepción médica a la multa: solo los gastos médicos deducibles que pasan de este porcentaje de tu AGI (ingreso bruto ajustado) = 7.5 % · https://www.irs.gov/publications/p590b
+# Fuente: Un retiro por 'hardship' (dificultad económica) para gastos médicos igual paga impuesto sobre la renta (salvo aportes Roth) = 1 % (1 = sí paga impuesto) · https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-hardship-distributions
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Si sacas tu *retiro* para el hospital,
+el IRS *igual* te cobra su parte.
+Y un *porcentaje* de tu ingreso
+decide cuánta *multa* pagas.
+Al final te digo las *tres cosas*
+que haces antes de sacar.
+Se llama la *multa* del retiro temprano.
+Tu ingreso con el *retiro*
+sube a [$80,000|ochenta mil dólares].
+El plan te retiene [20%|veinte por ciento] de entrada,
+o sea [$4,000|cuatro mil dólares].
+Te llegan solo [$16,000|dieciséis mil dólares] en mano.
+Pero esto *nadie* te lo dice:
+esa retención *no es* la cuenta final.
+Con un impuesto de [22%|veintidós por ciento] de ejemplo,
+son [$4,400|cuatro mil cuatrocientos dólares] para el IRS.
+Y la *multa* por sacar antes
+sería de [$2,000|dos mil dólares].
+Para gastos médicos hay una *excepción*,
+pero solo arriba de [7.5%|siete punto cinco por ciento] de tu ingreso.
+Los primeros [$6,000|seis mil dólares] de tu retiro
+no se libran: pagas [$600|seiscientos dólares] de *multa*.
+Los otros [$14,000|catorce mil dólares] quedan *libres*.
+Ahora sí, las *tres cosas*:
+Uno: pide la cuenta *detallada*.
+Dos: ayuda financiera y *plan de pagos*.
+Tres: guarda *todos* tus recibos médicos.
+Con ellos pruebas la *excepción*.
+Si ya estás enfermo, es tarde.
+Por eso revisa tu *seguro de vida*.
+Un [IUL|a yu el], un *seguro de vida indexado*,
+puede darte *beneficios en vida*
+si te da una enfermedad crónica, crítica o terminal.
+Depende de cómo defina tu *póliza*.
+Es tuyo, crece *hasta un* [10%|diez por ciento] al año
+y tiene *piso cero*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien piensa vaciar su *retiro*.

@@ -1,0 +1,94 @@
+{
+ "titulo": "El reembolso que ya es tu ahorro",
+ "angulo": "Casi todos tratan el reembolso como un premio de una vez, pero es un ahorro anual que ya llega solo: guardado 30 años al 10%, esos $3,167 se vuelven más de $570,000.",
+ "explicacion": "En 2025 el 63% de los contribuyentes recibió reembolso, con un promedio de $3,167. Casi nadie lo ve como ahorro, y gran parte se gasta o se va a deudas. Equivale a unos $264 al mes que te retuvieron de más. Si lo guardas cada año desde los 30 hasta los 60, tú pones $95,010 y el resto lo pone el interés compuesto. Es un ahorro que no tienes que apartar de tu cheque, porque el dinero llega solo una vez al año.",
+ "datos": [
+  {
+   "dato": "Reembolso promedio en 2025 (IRS, Defensor del Contribuyente)",
+   "valor": 3167,
+   "unidad": "$",
+   "fuente": "https://www.irs.gov/newsroom/national-taxpayer-advocate-delivers-annual-report-to-congress-finds-taxpayer-service-was-strong-in-2025-but-foresees-challenges-for-taxpayers-who-encounter-problems-in-2026"
+  },
+  {
+   "dato": "Contribuyentes que recibieron reembolso en 2025",
+   "valor": 63,
+   "unidad": "%",
+   "fuente": "https://www.irs.gov/newsroom/national-taxpayer-advocate-delivers-annual-report-to-congress-finds-taxpayer-service-was-strong-in-2025-but-foresees-challenges-for-taxpayers-who-encounter-problems-in-2026"
+  },
+  {
+   "dato": "Personas que planean sumar el reembolso a sus ahorros (NORC)",
+   "valor": 46,
+   "unidad": "%",
+   "fuente": "https://www.norc.org/research/library/how-households-plan-to-use-their-refund-checks-depends-on-income.html"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Reembolso promedio dividido en 12 meses (lo que te retuvieron de más cada mes)",
+   "expresion": "round(3167/12,2)",
+   "resultado": 263.92
+  },
+  {
+   "descripcion": "Lo que pones tú en 30 años, de los 30 a los 60 ($3,167 al inicio de cada año)",
+   "expresion": "3167*30",
+   "resultado": 95010
+  },
+  {
+   "descripcion": "Valor a los 60 con 10% anual, aporte al inicio de cada año",
+   "expresion": "round(3167*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 573047.83
+  },
+  {
+   "descripcion": "Parte que pone el interés (valor final menos tus aportes)",
+   "expresion": "round(3167*((1.1**30-1)/0.1)*1.1-3167*30,2)",
+   "resultado": 478037.83
+  },
+  {
+   "descripcion": "Cuántas veces es el valor final contra lo aportado",
+   "expresion": "round(3167*((1.1**30-1)/0.1)*1.1/(3167*30),2)",
+   "resultado": 6.03
+  }
+ ],
+ "consejo": "Antes de que llegue el reembolso, decide qué parte se guarda. Pide que te lo depositen directo en una cuenta aparte, o que el IRS lo divida entre dos cuentas con la forma 8888. Guarda el reembolso completo o por lo menos la mitad, y ponlo a crecer en un ahorro de largo plazo, como un IUL con piso cero y hasta 10% anual. Es la misma plata que ya recibes, solo cambia lo que haces con ella.",
+ "que_no_decir": [
+  "No prometas que el 10% está garantizado cada año: es el máximo de un buen año y un año malo vale 0%.",
+  "No digas que el reembolso es dinero extra del gobierno: es dinero tuyo que te retuvieron de más (no repetir el ángulo de FF-078 de 'préstamo al gobierno').",
+  "No uses el promedio de $3,167 como si fuera lo que recibe cada persona: el tuyo puede ser distinto.",
+  "No recomiendes dejar de usar el reembolso para pagar deudas caras como tarjetas al 22%.",
+  "No digas que $573,047.83 es una promesa: es una proyección con 10% todos los años.",
+  "No sugieras cambiar tu retención para tener más o menos reembolso sin consultar a un preparador de impuestos."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "El reembolso de impuestos de cada año, guardado en vez de gastado.",
+ "gancho_pedido": "El reembolso de impuestos de cada año, guardado en vez de gastado.",
+ "ganchos_recientes": [
+  "Los cien mil dólares de hace veinte años / hoy compran solo unos $60,000. / Y tu seguro de vida fijo / tiene ese mismo problema.",
+  "Si pierdes el trabajo por enfermedad, / pierdes también tu seguro médico. / Y conservarlo cuesta casi siete veces más. / Al final te digo las dos fechas",
+  "Si cambias de troca cada 5 años, / estás pagando un retiro que nunca abriste. / Hice la cuenta de treinta años. / Al final te digo cuánto sería",
+  "Si faltas mañana, tu familia tiene horas, / no días, para contestar tres preguntas. / La tercera casi nadie la ve venir. / Al final te digo cuál es,",
+  "Tu seguro médico nunca fue barato. / Solo que otro pagaba casi todo. / Cuando sales del trabajo, te lo cobran todo. / Al final te digo la fecha que debes apuntar.",
+  "Dos roofers compran troca el mismo día. / 20 años después, uno puede tener $400,000 más. / Los dos ganan lo mismo. / Al final te digo las cuatro palabras",
+  "La primera cuenta después de una muerte / no es la del funeral. / Es la de tu casa, y llega sola. / Al final te digo las dos cosas",
+  "Si sacas tu retiro para el hospital, / el IRS igual te cobra su parte. / Y un porcentaje de tu ingreso / decide cuánta multa pagas."
+ ]
+}

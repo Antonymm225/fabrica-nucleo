@@ -1,0 +1,141 @@
+{
+ "titulo": "El 401k para pagar la enfermedad",
+ "angulo": "Sacar del 401k por una enfermedad siempre paga impuestos, y la multa de 10% solo se perdona en la parte de las cuentas médicas que pasa del 7.5% de tu ingreso, no en todo lo que sacas.",
+ "explicacion": "Mucha gente cree que, si el dinero es para una enfermedad, el IRS no cobra nada. Los impuestos sí se cobran siempre, porque el retiro del 401k cuenta como ingreso, y ese año tu ingreso sube. El plan te retiene 20% de entrada, pero esa retención no es la cuenta final. La multa de 10% tiene una excepción médica, pero solo cubre los gastos médicos que pasen del 7.5% de tu ingreso del año. Además, mientras estás enfermo dejas de cobrar sueldo, y ese dinero que sacaste ya no trabaja para tu retiro.",
+ "datos": [
+  {
+   "dato": "Retención obligatoria del plan sobre una distribución elegible para rollover (se paga aunque pienses reponerla)",
+   "valor": 20,
+   "unidad": "%",
+   "fuente": "https://www.irs.gov/taxtopics/tc410"
+  },
+  {
+   "dato": "Multa adicional del IRS por sacar antes de los 59½ si no calificas para una excepción",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://www.irs.gov/retirement-plans/401k-plan-hardship-distributions-consider-the-consequences"
+  },
+  {
+   "dato": "Excepción médica a la multa: solo los gastos médicos deducibles que pasan de este porcentaje de tu AGI (ingreso bruto ajustado)",
+   "valor": 7.5,
+   "unidad": "%",
+   "fuente": "https://www.irs.gov/publications/p590b"
+  },
+  {
+   "dato": "Un retiro por 'hardship' (dificultad económica) para gastos médicos igual paga impuesto sobre la renta (salvo aportes Roth)",
+   "valor": 1,
+   "unidad": "% (1 = sí paga impuesto)",
+   "fuente": "https://www.irs.gov/retirement-plans/plan-participant-employee/retirement-topics-hardship-distributions"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Ejemplo: ingreso del año $60,000 + retiro del 401k de $20,000 = ingreso total (AGI)",
+   "expresion": "60000+20000",
+   "resultado": 80000
+  },
+  {
+   "descripcion": "Piso del 7.5% del AGI: los gastos médicos solo cuentan para la excepción por encima de esto",
+   "expresion": "80000*0.075",
+   "resultado": 6000.0
+  },
+  {
+   "descripcion": "Parte del retiro (si las cuentas médicas son $20,000) que queda libre de multa",
+   "expresion": "20000-6000",
+   "resultado": 14000
+  },
+  {
+   "descripcion": "Multa de 10% solo sobre la parte que no entra en la excepción",
+   "expresion": "6000*0.10",
+   "resultado": 600.0
+  },
+  {
+   "descripcion": "Multa si no calificaras a ninguna excepción (10% de $20,000)",
+   "expresion": "20000*0.10",
+   "resultado": 2000.0
+  },
+  {
+   "descripcion": "Impuesto sobre la renta supuesto al 22% sobre los $20,000 retirados",
+   "expresion": "20000*0.22",
+   "resultado": 4400.0
+  },
+  {
+   "descripcion": "Retención del 20% que el plan te quita en el momento",
+   "expresion": "20000*0.20",
+   "resultado": 4000.0
+  },
+  {
+   "descripcion": "Dinero que realmente te llega en mano después de la retención",
+   "expresion": "20000-4000",
+   "resultado": 16000
+  },
+  {
+   "descripcion": "Lo que todavía debes en abril (impuesto + multa con excepción - retención)",
+   "expresion": "4400+600-4000",
+   "resultado": 1000
+  },
+  {
+   "descripcion": "Lo que te queda neto de los $20,000 con la excepción médica (después de impuesto y multa)",
+   "expresion": "20000-4400-600",
+   "resultado": 15000
+  },
+  {
+   "descripcion": "Lo que te queda neto de los $20,000 sin la excepción (impuesto y multa completa)",
+   "expresion": "20000-4400-2000",
+   "resultado": 13600
+  },
+  {
+   "descripcion": "Porcentaje del retiro que se va en impuesto y multa, con excepción",
+   "expresion": "round((4400+600)/20000*100,2)",
+   "resultado": 25.0
+  },
+  {
+   "descripcion": "Porcentaje del retiro que se va en impuesto y multa, sin excepción",
+   "expresion": "round((4400+2000)/20000*100,2)",
+   "resultado": 32.0
+  },
+  {
+   "descripcion": "Dinero extra que tendrías que sacar para quedarte con $20,000 netos si no calificas a la excepción (aprox., 32% se va)",
+   "expresion": "round(20000/(1-0.32),2)",
+   "resultado": 29411.76
+  }
+ ],
+ "consejo": "Antes de tocar el 401k, haz tres cosas. Uno: pide al hospital la cuenta detallada, la ayuda financiera y un plan de pagos. Dos: si el plan te deja, compara un préstamo del 401k contra un retiro. Tres: guarda todos los recibos médicos del año, porque la excepción de la multa se prueba con ellos, y habla con un preparador de impuestos antes de sacar. Si ya estás enfermo, es tarde para armar la salida. Por eso conviene revisar ahora si tu seguro de vida te deja usar parte del beneficio en vida (enfermedad crónica, crítica o terminal) para pagar sin romper el retiro. Ese beneficio depende de la póliza, así que pregunta cómo define cada enfermedad.",
+ "que_no_decir": [
+  "Que sacar del 401k por enfermedad siempre te evita la multa.",
+  "Que no pagas impuestos si el dinero es para el hospital.",
+  "Que el 20% que te retienen es todo lo que vas a deber.",
+  "Que la excepción médica cubre todo lo que sacas (solo cubre lo que pasa del 7.5% del ingreso).",
+  "Dar cifras de proyección de ahorro o de retiro, o de cuánto crece el dinero en el IUL.",
+  "Prometer que el IUL paga siempre en vida: depende de la póliza y de cómo defina la enfermedad.",
+  "Dar el 22% como cifra para todos: es un ejemplo, y cada persona tiene su propia tasa.",
+  "Repetir los ejemplos de renta o desalojo (FF-109) o los $10,000 que dejan $6,800 (FF-028)."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "Sacar del 401k para pagar una enfermedad te cuesta impuestos y multa.",
+ "gancho_pedido": "Sacar del 401k para pagar una enfermedad te cuesta impuestos y multa.",
+ "ganchos_recientes": [
+  "Tus $5 de cada día parecen nada. / Mira en qué se convierten en 25 años. / Y la mayor parte no la pones tú. / Al final te digo cuánto crece el último año.",
+  "Los cien mil dólares de hace veinte años / hoy compran solo unos $60,000. / Y tu seguro de vida fijo / tiene ese mismo problema.",
+  "Si pierdes el trabajo por enfermedad, / pierdes también tu seguro médico. / Y conservarlo cuesta casi siete veces más. / Al final te digo las dos fechas",
+  "Si cambias de troca cada 5 años, / estás pagando un retiro que nunca abriste. / Hice la cuenta de treinta años. / Al final te digo cuánto sería",
+  "Si faltas mañana, tu familia tiene horas, / no días, para contestar tres preguntas. / La tercera casi nadie la ve venir. / Al final te digo cuál es,",
+  "Tu seguro médico nunca fue barato. / Solo que otro pagaba casi todo. / Cuando sales del trabajo, te lo cobran todo. / Al final te digo la fecha que debes apuntar.",
+  "Dos roofers compran troca el mismo día. / 20 años después, uno puede tener $400,000 más. / Los dos ganan lo mismo. / Al final te digo las cuatro palabras",
+  "La primera cuenta después de una muerte / no es la del funeral. / Es la de tu casa, y llega sola. / Al final te digo las dos cosas"
+ ]
+}

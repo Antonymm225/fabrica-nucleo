@@ -1,0 +1,112 @@
+{
+ "titulo": "El aumento que nunca viste",
+ "angulo": "No tienes que ahorrar de lo que ya ganas: si apartas el aumento antes de que llegue a tu cheque, ahorras sin sentir que pierdes nada.",
+ "explicacion": "Casi todos creen que ahorrar duele porque hay que quitarle al cheque de hoy. Hay otra forma: mandar al ahorro solo el aumento, antes de que llegue a tu bolsillo. Tu cheque nunca baja, así que no extrañas lo que nunca tuviste. En un estudio real de una empresa en Estados Unidos, los trabajadores que apartaron parte de cada aumento pasaron de ahorrar 3.5% a 13.6% de su sueldo. Un aumento de 3% en un sueldo de $50,000 son solo $125 al mes, y a los 60 años puede ser más de $271,000.",
+ "datos": [
+  {
+   "dato": "Tasa promedio de ahorro de los trabajadores del plan Save More Tomorrow (apartar parte de cada aumento) antes de empezar",
+   "valor": 3.5,
+   "unidad": "%",
+   "fuente": "https://www.professionalpensions.com/analysis/2472941/-save-tomorrow-programmes"
+  },
+  {
+   "dato": "Tasa promedio de ahorro de esos trabajadores después del cuarto aumento de sueldo",
+   "valor": 13.6,
+   "unidad": "%",
+   "fuente": "https://www.professionalpensions.com/analysis/2472941/-save-tomorrow-programmes"
+  },
+  {
+   "dato": "Trabajadores que vieron a un asesor en el primer estudio (1998)",
+   "valor": 286,
+   "unidad": "personas",
+   "fuente": "https://www.professionalpensions.com/analysis/2472941/-save-tomorrow-programmes"
+  },
+  {
+   "dato": "De esos 286, los que aceptaron la tasa de ahorro que les propuso el asesor",
+   "valor": 79,
+   "unidad": "personas",
+   "fuente": "https://www.professionalpensions.com/analysis/2472941/-save-tomorrow-programmes"
+  },
+  {
+   "dato": "De esos 286, los que se inscribieron en el plan de apartar parte de cada aumento",
+   "valor": 162,
+   "unidad": "personas",
+   "fuente": "https://www.professionalpensions.com/analysis/2472941/-save-tomorrow-programmes"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Aumento anual de 3% sobre un sueldo de $50,000 (supuesto del ejemplo)",
+   "expresion": "round(50000*0.03,2)",
+   "resultado": 1500.0
+  },
+  {
+   "descripcion": "Ese aumento por mes",
+   "expresion": "round(1500/12,2)",
+   "resultado": 125.0
+  },
+  {
+   "descripcion": "Aportes totales de bolsillo, de los 30 a los 60 años (30 años, $1,500 al inicio de cada año)",
+   "expresion": "round(1500*30,2)",
+   "resultado": 45000.0
+  },
+  {
+   "descripcion": "Valor a los 60 años con 10% anual, aporte al inicio de cada año, 30 años",
+   "expresion": "round(1500*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 271415.14
+  },
+  {
+   "descripcion": "Ganancia por interés compuesto (valor final menos aportes)",
+   "expresion": "round(1500*((1.1**30-1)/0.1)*1.1-45000,2)",
+   "resultado": 226415.14
+  },
+  {
+   "descripcion": "Si apartas solo la mitad del aumento ($750 al año), valor a los 60 años",
+   "expresion": "round(750*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 135707.57
+  }
+ ],
+ "consejo": "La próxima vez que te suban el sueldo o el precio por hora, antes de gastar el aumento define cuánto va a ahorro. Aunque sea la mitad. Pon la transferencia automática el mismo día que llegue el primer cheque con aumento, o desde un depósito directo a una cuenta aparte. Así el dinero nunca pasa por tu bolsillo. Un IUL (seguro de vida indexado) es una salida para ese dinero: crece hasta 10% al año, con piso cero, y sin tope en lo que acumulas. Pide a un agente con licencia que te muestre costos y condiciones antes de firmar.",
+ "que_no_decir": [
+  "No prometas que el 10% es seguro ni que se obtiene cada año: es el máximo de un buen año, y un año malo vale 0%.",
+  "No digas que $271,415 es garantizado: es una proyección con 10% todos los años y un aporte fijo de $1,500.",
+  "No digas que es dinero gratis ni que no cuesta nada: el IUL tiene costos y condiciones de la póliza.",
+  "No presentes el sueldo de $50,000 ni el aumento de 3% como estadística nacional: son supuestos del ejemplo.",
+  "No digas que el 13.6% lo logra cualquiera: es un resultado de un estudio de una sola empresa, de 1998.",
+  "No digas que apartar el aumento no se siente en absoluto: tu cheque no baja, pero igual tienes $125 menos para gastar.",
+  "No uses «si ganas más gastas más» como mensaje central, porque ya lo cubre FF-254."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "El aumento de sueldo que no notas si lo ahorras desde el primer día.",
+ "gancho_pedido": "El aumento de sueldo que no notas si lo ahorras desde el primer día.",
+ "ganchos_recientes": [
+  "Si faltas mañana, tu familia tiene horas, / no días, para contestar tres preguntas. / La tercera casi nadie la ve venir. / Al final te digo cuál es,",
+  "Tu seguro médico nunca fue barato. / Solo que otro pagaba casi todo. / Cuando sales del trabajo, te lo cobran todo. / Al final te digo la fecha que debes apuntar.",
+  "Dos roofers compran troca el mismo día. / 20 años después, uno puede tener $400,000 más. / Los dos ganan lo mismo. / Al final te digo las cuatro palabras",
+  "La primera cuenta después de una muerte / no es la del funeral. / Es la de tu casa, y llega sola. / Al final te digo las dos cosas",
+  "Si sacas tu retiro para el hospital, / el IRS igual te cobra su parte. / Y un porcentaje de tu ingreso / decide cuánta multa pagas.",
+  "Tu reembolso no es un premio. / Es tu ahorro, y se va en semanas. / Hay una forma del IRS que lo divide. / Al final te digo su número.",
+  "Las tarjetas a tu nombre / no las hereda tu esposa. / Las que firmaron juntos, sí, / aunque tú las hayas gastado.",
+  "Para la mayoría, el plan médico de emergencia / es una tarjeta al 25%. / Hay una frase que le dices al hospital / y puede quitarte ese interés."
+ ]
+}

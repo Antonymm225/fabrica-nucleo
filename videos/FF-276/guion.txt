@@ -1,0 +1,50 @@
+# FF-276 · Finanzas Familiares · EST-01 · La casa pagada con el seguro
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Saldo promedio de hipoteca en Estados Unidos (junio 2025) = 258214 $ · https://www.experian.com/blogs/ask-experian/research/cities-with-the-highest-mortgage-debt/
+# Fuente: Costo mensual mediano de la casa para dueños CON hipoteca (2023) = 1904 $ · https://www2.census.gov/library/publications/2025/demo/acs-61.pdf
+# Fuente: Costo mensual mediano de la casa para dueños SIN hipoteca (2023): impuestos, seguro de la casa, servicios = 629 $ · https://www.jchs.harvard.edu/blog/10-major-housing-stories-latest-acs-data
+# Fuente: Parte de las hipotecas vigentes con tasa menor a 4% (tercer trimestre 2025, FHFA) = 51.5 % · https://wolfstreet.com/2026/01/03/locked-in-homeowners-nevertheless-pay-off-below-4-mortgages-their-share-of-all-mortgages-drops-to-lowest-since-q4-2020/
+# Fuente: Seguro de ejemplo del video (supuesto, no es dato de fuente) = 400000 $ · https://www.experian.com/blogs/ask-experian/research/cities-with-the-highest-mortgage-debt/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Puedes dejar tu *seguro*
+para pagar la casa *completa*.
+Mira la cuenta, porque la casa
+sigue mandando *recibos* cada mes.
+Tu familia tiene *tres caminos*.
+Al final te digo el *tercero*.
+Se llama la *casa pagada*.
+Digamos que tu seguro es de [$400,000|cuatrocientos mil dólares].
+Aquí en Estados Unidos, la *hipoteca* promedio
+es de [$258,214|doscientos cincuenta y ocho mil doscientos catorce].
+Pagas todo y te quedan [$141,786|ciento cuarenta y un mil setecientos ochenta y seis].
+Suena a *descanso*, ¿verdad?
+Pero una casa pagada sigue costando
+unos [$629|seiscientos veintinueve dólares] al mes en *promedio*:
+*impuestos*, seguro de la casa, luz y agua.
+Y aquí viene lo que *nadie* te dice.
+De unos [$1,904|mil novecientos cuatro dólares] al mes con hipoteca,
+solo desaparecen [$1,275|mil doscientos setenta y cinco dólares].
+Para quitar eso, gastaste [$258,214|doscientos cincuenta y ocho mil doscientos catorce].
+Tardas casi [17|diecisiete] *años* en recuperarlo.
+Ahora sí, los *tres caminos*:
+Uno, pagar la casa *completa*.
+Dos, pagar solo *una parte*.
+Tres, seguir con el *pago mensual*
+y guardar el resto para *vivir*.
+Depende de tu *estado*, tu póliza y tu hipoteca.
+Si faltas, tu familia escoge con *calma*,
+si tienes un seguro que *alcance*.
+Un [IUL|a yu el], un *seguro de vida indexado*,
+es tuyo y crece *hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde* por esa caída.
+Tiene *piso cero*.
+Nombra a tu *esposa o esposo* beneficiario,
+para que decidan sin *prisa*.
+Comenta la palabra [IUL|a yu el]
+y te mando el *link*.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien paga *hipoteca*.

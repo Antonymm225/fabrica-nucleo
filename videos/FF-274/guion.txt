@@ -1,0 +1,51 @@
+# FF-274 · Finanzas Familiares · EST-01 · La deuda con la familia
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Adultos que deben dinero a un familiar o amigo que les prestó para pagar cuentas médicas o dentales (KFF 2022) = 10 % · https://www.kff.org/health-costs/americans-challenges-with-health-care-costs/
+# Fuente: Adultos con deuda por cuentas médicas o dentales de cualquier tipo (tarjetas, cobradores, familia y amigos, bancos) en 2022 = 41 % · https://www.kff.org/health-costs/americans-challenges-with-health-care-costs/
+# Fuente: Entre quienes tienen problemas con cuentas médicas, hogares que pidieron prestado a familia y amigos (encuesta KFF/NYT) = 37 % · https://www.kff.org/wp-content/uploads/2016/01/8806-the-burden-of-medical-debt-results-from-the-kaiser-family-foundation-new-york-times-medical-bills-survey.pdf
+# Fuente: Entre quienes tienen problemas con cuentas médicas, hogares que subieron su deuda de tarjeta de crédito = 34 % · https://www.kff.org/wp-content/uploads/2016/01/8806-the-burden-of-medical-debt-results-from-the-kaiser-family-foundation-new-york-times-medical-bills-survey.pdf
+# Fuente: Entre quienes tienen problemas con cuentas médicas, hogares donde alguien tomó un trabajo extra o más horas = 41 % · https://www.kff.org/wp-content/uploads/2016/01/8806-the-burden-of-medical-debt-results-from-the-kaiser-family-foundation-new-york-times-medical-bills-survey.pdf
+# Fuente: Adultos mayores que deben a familia y amigos por dinero prestado para cuentas médicas o dentales = 3 % · https://www.kff.org/medicare/what-are-the-consequences-of-health-care-debt-among-older-adults/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Si le pides *prestado* a tu familia
+para el hospital, esa deuda *cuesta*.
+Aunque nadie te cobre *interés*.
+Al final te digo los *tres renglones*
+de un papel que casi nadie *escribe*.
+Se llama la *deuda en familia*.
+En Estados Unidos, uno de cada diez adultos
+le debe a un *familiar o amigo*
+por una cuenta del *hospital*.
+Y en hogares que batallan con esas cuentas,
+[37%|treinta y siete por ciento] pidió prestado a *familia y amigos*.
+Pero aquí viene lo que *nadie te dice*.
+Ese dinero sale del *bolsillo* de otro.
+Si tú no puedes pagar, *él también pierde*.
+Digamos que te prestan [$3,000|tres mil dólares].
+Sin papel, sin fecha y sin *plan*.
+Pagarlo te toma [20|veinte] *meses*,
+y sale directo de tu *cheque*.
+Y si fueron tres familiares,
+le debes [$1,000|mil dólares] a *cada uno*.
+Ahora sí, los *tres renglones* del papel:
+cuánto te prestaron,
+cuándo empiezas a *pagar*,
+y cuánto *al mes*.
+Y antes, pide al hospital su *ayuda financiera*
+y un *plan de pagos* sin intereses.
+Pero si una *enfermedad* te deja sin trabajar,
+ese papel no paga tu *renta*.
+Existe el [IUL|a yu el], un *seguro de vida indexado*.
+Con *beneficios en vida*, si te da una
+enfermedad *crónica*, *crítica* o *terminal*,
+puede darte dinero *tuyo*, sin pedir prestado.
+Puede crecer *hasta un* [10%|diez por ciento] al año,
+y si el mercado cae, tiene *piso cero*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien pidió prestado para el *hospital*.

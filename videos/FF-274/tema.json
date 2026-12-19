@@ -1,0 +1,106 @@
+{
+ "titulo": "La deuda con la familia",
+ "angulo": "Pensamos que pedirle a la familia no es deuda médica, pero KFF la cuenta como deuda médica: 1 de cada 10 adultos le debe a un familiar o amigo por una cuenta de salud, y ese préstamo no tiene papel ni plan de pagos.",
+ "explicacion": "Cuando te enfermas y dejas de cobrar, lo primero que se hace es pedirle a un pariente. Parece gratis porque no hay intereses. Pero KFF lo mide como deuda médica: 10% de los adultos debe dinero a un familiar o amigo por cuentas de salud. Entre los que tuvieron problemas con las cuentas médicas, 37% pidió prestado a familia y amigos. Ese dinero es del bolsillo de otra persona, y el que presta también pierde si tú no puedes pagar.",
+ "datos": [
+  {
+   "dato": "Adultos que deben dinero a un familiar o amigo que les prestó para pagar cuentas médicas o dentales (KFF 2022)",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://www.kff.org/health-costs/americans-challenges-with-health-care-costs/"
+  },
+  {
+   "dato": "Adultos con deuda por cuentas médicas o dentales de cualquier tipo (tarjetas, cobradores, familia y amigos, bancos) en 2022",
+   "valor": 41,
+   "unidad": "%",
+   "fuente": "https://www.kff.org/health-costs/americans-challenges-with-health-care-costs/"
+  },
+  {
+   "dato": "Entre quienes tienen problemas con cuentas médicas, hogares que pidieron prestado a familia y amigos (encuesta KFF/NYT)",
+   "valor": 37,
+   "unidad": "%",
+   "fuente": "https://www.kff.org/wp-content/uploads/2016/01/8806-the-burden-of-medical-debt-results-from-the-kaiser-family-foundation-new-york-times-medical-bills-survey.pdf"
+  },
+  {
+   "dato": "Entre quienes tienen problemas con cuentas médicas, hogares que subieron su deuda de tarjeta de crédito",
+   "valor": 34,
+   "unidad": "%",
+   "fuente": "https://www.kff.org/wp-content/uploads/2016/01/8806-the-burden-of-medical-debt-results-from-the-kaiser-family-foundation-new-york-times-medical-bills-survey.pdf"
+  },
+  {
+   "dato": "Entre quienes tienen problemas con cuentas médicas, hogares donde alguien tomó un trabajo extra o más horas",
+   "valor": 41,
+   "unidad": "%",
+   "fuente": "https://www.kff.org/wp-content/uploads/2016/01/8806-the-burden-of-medical-debt-results-from-the-kaiser-family-foundation-new-york-times-medical-bills-survey.pdf"
+  },
+  {
+   "dato": "Adultos mayores que deben a familia y amigos por dinero prestado para cuentas médicas o dentales",
+   "valor": 3,
+   "unidad": "%",
+   "fuente": "https://www.kff.org/medicare/what-are-the-consequences-of-health-care-debt-among-older-adults/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "De cada 100 adultos con deuda médica, cuántos le deben a un familiar o amigo (10 de 41)",
+   "expresion": "round(10/41*100, 2)",
+   "resultado": 24.39
+  },
+  {
+   "descripcion": "Ejemplo hipotético: meses para pagar $3,000 prestados a la familia con $150 al mes, sin intereses",
+   "expresion": "round(3000/150, 2)",
+   "resultado": 20.0
+  },
+  {
+   "descripcion": "Ejemplo hipotético: $3,000 repartidos entre 3 familiares, cuánto le debes a cada uno",
+   "expresion": "round(3000/3, 2)",
+   "resultado": 1000.0
+  },
+  {
+   "descripcion": "Ejemplo hipotético: $150 al mes durante 20 meses, total que sale de tu cheque (sin interés)",
+   "expresion": "round(150*20, 2)",
+   "resultado": 3000.0
+  },
+  {
+   "descripcion": "De cada 100 hogares con problemas de cuentas médicas, cuántos NO pidieron prestado a familia o amigos",
+   "expresion": "round(100-37, 2)",
+   "resultado": 63.0
+  }
+ ],
+ "consejo": "Antes de pedirle a un pariente, pide al hospital la ayuda financiera y un plan de pagos sin intereses. Si de todos modos le pides a la familia, ponlo por escrito: cuánto, cuándo empiezas a pagar y cuánto al mes. Y piensa en un beneficio en vida de un seguro de vida (el IUL), que te puede dar dinero tuyo si una enfermedad crónica, crítica o terminal te deja sin trabajar. Así no dependes de que alguien te preste.",
+ "que_no_decir": [
+  "No digas que pedir a la familia está mal. Es común y a veces es la mejor salida.",
+  "No des cifras de cuánto se rompen las relaciones familiares, porque no las verificamos.",
+  "No digas que prestar a la familia siempre se deduce o no se deduce de impuestos. No lo verificamos.",
+  "No prometas que el IUL paga siempre que te enfermes: depende de la póliza y de cómo defina la enfermedad.",
+  "No digas que el 10% o el 37% son 'hispanos': son cifras de todos los adultos o de hogares con problemas de cuentas médicas.",
+  "No presentes el ejemplo de $3,000 como dato real: es hipotético."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "Pedir prestado a la familia cuando te enfermas también tiene costo.",
+ "gancho_pedido": "Pedir prestado a la familia cuando te enfermas también tiene costo.",
+ "ganchos_recientes": [
+  "Dos roofers compran troca el mismo día. / 20 años después, uno puede tener $400,000 más. / Los dos ganan lo mismo. / Al final te digo las cuatro palabras",
+  "La primera cuenta después de una muerte / no es la del funeral. / Es la de tu casa, y llega sola. / Al final te digo las dos cosas",
+  "Si sacas tu retiro para el hospital, / el IRS igual te cobra su parte. / Y un porcentaje de tu ingreso / decide cuánta multa pagas.",
+  "Tu reembolso no es un premio. / Es tu ahorro, y se va en semanas. / Hay una forma del IRS que lo divide. / Al final te digo su número.",
+  "Las tarjetas a tu nombre / no las hereda tu esposa. / Las que firmaron juntos, sí, / aunque tú las hayas gastado.",
+  "Para la mayoría, el plan médico de emergencia / es una tarjeta al 25%. / Hay una frase que le dices al hospital / y puede quitarte ese interés.",
+  "Hay un aumento que nunca vas a extrañar. / Porque nunca llega a tu bolsillo. / Al final te digo las cinco palabras / que le dices a quien te paga.",
+  "Tu cheque sostiene dos casas, / pero tu seguro solo cuenta una. / Si faltas, las dos casas / se quedan sin cheque el mismo mes."
+ ]
+}

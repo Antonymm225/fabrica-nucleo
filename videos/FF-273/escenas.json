@@ -1,0 +1,772 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: casa de aquí con $4,000 al mes y envío de $392 al mes, por 10 años. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 3,
+  "fondo": "cuadricula",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "dos casas",
+   "contador": "casas |dos",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 50,
+     "y": 93,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       2,
+       "faltas"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "id": "ca",
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 20,
+     "y": 38,
+     "tam": 26,
+     "etiqueta": "AQUÍ",
+     "en": [
+      0,
+      "sostiene"
+     ]
+    },
+    {
+     "id": "cb",
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 80,
+     "y": 38,
+     "tam": 26,
+     "etiqueta": "ALLÁ",
+     "en": [
+      0,
+      "casas"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "cb",
+     "en": [
+      1,
+      "solo"
+     ]
+    },
+    {
+     "id": "ch",
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 50,
+     "y": 38,
+     "tam": 20,
+     "etiqueta": "TU CHEQUE",
+     "en": [
+      2,
+      "faltas"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "ch",
+     "en": [
+      3,
+      "cheque"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    4
+   ],
+   "capitulo": "la cuenta",
+   "contador": "tu cuenta |de una hoja",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "La cuenta de una hoja",
+     "en": [
+      4
+     ],
+     "renglones": [
+      {
+       "texto": "Casa de aquí",
+       "valor": "?",
+       "en": [
+        4,
+        "cuenta"
+       ]
+      },
+      {
+       "texto": "Casa de allá",
+       "valor": "?",
+       "en": [
+        5,
+        "dice"
+       ]
+      }
+     ],
+     "total": {
+      "texto": "Seguro que necesitas",
+      "valor": "?",
+      "en": [
+       5,
+       "verdad"
+      ]
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 22,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "ropa": 1,
+     "en": [
+      4
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    6
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "CUENTA",
+    "OLVIDO"
+   ],
+   "en": [
+    6,
+    "olvidada"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "lo que mandas",
+   "contador": "envío |$392 al mes",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 16,
+     "y": 93,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TÚ"
+    },
+    {
+     "id": "ca",
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 84,
+     "y": 70,
+     "tam": 24,
+     "etiqueta": "ALLÁ",
+     "en": [
+      7,
+      "manda"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "yo",
+     "a": "ca",
+     "en": [
+      7,
+      "manda"
+     ],
+     "hasta": [
+      10,
+      "47,040"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "$392",
+     "etiqueta": "al mes",
+     "x": 50,
+     "y": 35,
+     "tam": 10,
+     "en": [
+      8,
+      "392"
+     ],
+     "sale": [
+      9,
+      "Son"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "$4,704",
+     "etiqueta": "al año",
+     "x": 50,
+     "y": 35,
+     "tam": 10,
+     "en": [
+      9,
+      "4,704"
+     ],
+     "sale": [
+      10,
+      "años"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "$47,040",
+     "etiqueta": "en diez años",
+     "x": 50,
+     "y": 35,
+     "tam": 10,
+     "en": [
+      10,
+      "47,040"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    11
+   ],
+   "capitulo": "tu seguro",
+   "contador": "gasto aquí |$4,000",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 20,
+     "y": 93,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "piel": 2,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 82,
+     "y": 46,
+     "tam": 20,
+     "etiqueta": "AQUÍ",
+     "en": [
+      11,
+      "casa"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "Solo cuento la de aquí",
+     "piensa": true,
+     "cola": -1,
+     "x": 28,
+     "y": 14,
+     "en": [
+      13,
+      "seguro"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "$4,000",
+     "etiqueta": "al mes",
+     "x": 56,
+     "y": 72,
+     "tam": 9,
+     "en": [
+      12,
+      "4,000"
+     ],
+     "sale": [
+      14,
+      "En"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "$480,000",
+     "etiqueta": "diez años",
+     "x": 56,
+     "y": 72,
+     "tam": 9,
+     "en": [
+      14,
+      "480,000"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "las dos casas",
+   "contador": "dos casas |$527,040",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "ca",
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 24,
+     "y": 25,
+     "tam": 24,
+     "etiqueta": "AQUÍ",
+     "en": [
+      15,
+      "con"
+     ]
+    },
+    {
+     "id": "cb",
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 76,
+     "y": 25,
+     "tam": 24,
+     "etiqueta": "ALLÁ",
+     "en": [
+      15,
+      "casas"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "+",
+     "color": "principal",
+     "x": 50,
+     "y": 24,
+     "tam": 8,
+     "en": [
+      15,
+      "juntas"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "$527,040",
+     "etiqueta": "en diez años",
+     "x": 50,
+     "y": 65,
+     "tam": 12,
+     "en": [
+      16,
+      "527,040"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    17
+   ],
+   "capitulo": "lo que falta",
+   "contador": "falta allá |$47,040",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "$47,040",
+    "etiqueta": "faltan allá",
+    "en": [
+     18,
+     "47,040"
+    ]
+   },
+   "cae": {
+    "objeto": "casa",
+    "letrero": "SIN PAGO",
+    "en": [
+     18,
+     "faltan"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    19
+   ],
+   "capitulo": "tu póliza",
+   "contador": "póliza |sin allá",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 10,
+     "tam": 82,
+     "titulo": "Tu póliza: beneficiarios",
+     "en": [
+      19
+     ],
+     "renglones": [
+      {
+       "texto": "Casa de aquí",
+       "valor": "Sí",
+       "en": [
+        19,
+        "Y"
+       ]
+      },
+      {
+       "texto": "Casa de allá",
+       "valor": "NADIE",
+       "en": [
+        19,
+        "nombras"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       20,
+       "sabe"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 50,
+     "y": 76,
+     "tam": 26,
+     "etiqueta": "ALLÁ",
+     "en": [
+      20,
+      "póliza"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "qué hacer",
+   "contador": "la cuenta |de una hoja",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      21
+     ],
+     "items": [
+      {
+       "texto": "Lo que gasta tu casa de aquí",
+       "en": [
+        22,
+        "gasta"
+       ]
+      },
+      {
+       "texto": "Más lo que mandas allá",
+       "en": [
+        23,
+        "más"
+       ]
+      },
+      {
+       "texto": "Por los años que te necesitan",
+       "en": [
+        24,
+        "años"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 24,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 4,
+     "en": [
+      21,
+      "Ahora"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    25
+   ],
+   "capitulo": "la salida",
+   "contador": "tu seguro |IUL",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 50,
+     "y": 66,
+     "tam": 36,
+     "etiqueta": "PROTEGIDA",
+     "en": [
+      25
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "color": "principal",
+     "x": 50,
+     "y": 22,
+     "tam": 9,
+     "en": [
+      26,
+      "IUL"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "seguro de vida indexado",
+     "color": "tinta",
+     "x": 50,
+     "y": 36,
+     "tam": 4.5,
+     "en": [
+      27,
+      "seguro"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    28
+   ],
+   "capitulo": "tu dinero",
+   "contador": "crece |hasta 10%",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "cifra",
+     "texto": "hasta 10%",
+     "etiqueta": "al año",
+     "x": 50,
+     "y": 16,
+     "tam": 7,
+     "en": [
+      28
+     ]
+    },
+    {
+     "que": "grafica",
+     "inicio": 100,
+     "final": 200,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "piso cero",
+     "tam": 62,
+     "x": 50,
+     "y": 92,
+     "en": [
+      28,
+      "Es"
+     ],
+     "hasta": [
+      30,
+      "cero"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    31
+   ],
+   "capitulo": "los nombres",
+   "contador": "beneficiarios |dos casas",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 50,
+     "y": 93,
+     "tam": 28,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 1,
+     "etiqueta": "TÚ"
+    },
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 22,
+     "y": 42,
+     "tam": 26,
+     "etiqueta": "AQUÍ",
+     "en": [
+      31,
+      "esposa"
+     ]
+    },
+    {
+     "id": "cas",
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 78,
+     "y": 42,
+     "tam": 24,
+     "etiqueta": "ALLÁ",
+     "en": [
+      32,
+      "allá"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "yo",
+     "a": "fam",
+     "en": [
+      31,
+      "esposa"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "yo",
+     "a": "cas",
+     "en": [
+      32,
+      "allá"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 90,
+     "y": 78,
+     "en": [
+      34,
+      "papeles"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    35
+   ],
+   "capitulo": "da el paso",
+   "contador": "link |en biografía",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí está tu link",
+     "x": 26,
+     "y": 55
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "color": "principal",
+     "x": 72,
+     "y": 28,
+     "tam": 8,
+     "en": [
+      36,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      36,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 68,
+     "tam": 30,
+     "en": [
+      38,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    39
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    39,
+    "Sígueme"
+   ],
+   "compartir": [
+    40,
+    "compártelo"
+   ]
+  }
+ ]
+}

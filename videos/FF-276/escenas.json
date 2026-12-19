@@ -1,0 +1,636 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: seguro de $400,000 e hipoteca de $258,214. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 0,
+  "fondo": "puntos",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu seguro",
+   "contador": "casa |pagada",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 16,
+     "y": 93,
+     "tam": 32,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       3,
+       "recibos"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 47,
+     "y": 36,
+     "tam": 32,
+     "en": [
+      1,
+      "casa"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 47,
+     "y": 64,
+     "en": [
+      1,
+      "completa"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 82,
+     "y": 36,
+     "tam": 28,
+     "en": [
+      3,
+      "mes"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    4
+   ],
+   "capitulo": "tu familia",
+   "contador": "caminos |tres",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 28,
+     "y": 42,
+     "tam": 34,
+     "en": [
+      4,
+      "Tu"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "TRES CAMINOS",
+     "x": 71,
+     "y": 34,
+     "color": "tinta",
+     "tam": 5,
+     "en": [
+      4,
+      "tres"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "¿EL TERCERO?",
+     "x": 71,
+     "y": 58,
+     "color": "principal",
+     "tam": 5,
+     "en": [
+      5,
+      "tercero"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    6
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "CASA",
+    "PAGADA"
+   ],
+   "en": [
+    6,
+    "casa"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "seguro |$400,000",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 13,
+     "y": 94,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "torre",
+     "x": 42,
+     "y": 95,
+     "tam": 55,
+     "valor": 400000,
+     "max": 400000,
+     "prefijo": "$",
+     "etiqueta": "SEGURO",
+     "en": [
+      7,
+      "seguro"
+     ],
+     "hasta": [
+      7,
+      "400,000"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 80,
+     "y": 95,
+     "tam": 55,
+     "valor": 258214,
+     "max": 400000,
+     "prefijo": "$",
+     "color": "gris",
+     "etiqueta": "HIPOTECA",
+     "en": [
+      8,
+      "hipoteca"
+     ],
+     "hasta": [
+      9,
+      "258,214"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "lo que queda",
+   "contador": "te quedan |$141,786",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 28,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "ropa": 1,
+     "piel": 2,
+     "cambia": {
+      "en": [
+       11,
+       "verdad"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "cifra",
+     "texto": "$141,786",
+     "etiqueta": "te quedan",
+     "color": "verde",
+     "x": 50,
+     "y": 40,
+     "tam": 13,
+     "en": [
+      10,
+      "141,786"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    12
+   ],
+   "capitulo": "la casa pagada",
+   "contador": "cada mes |$629",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 6,
+     "tam": 82,
+     "titulo": "Casa ya pagada",
+     "en": [
+      12
+     ],
+     "renglones": [
+      {
+       "texto": "Hipoteca",
+       "valor": "$0",
+       "en": [
+        12,
+        "pagada"
+       ]
+      },
+      {
+       "texto": "Impuestos, luz y agua",
+       "valor": "$629",
+       "en": [
+        13,
+        "629"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       14,
+       "impuestos"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "en": [
+      13,
+      "unos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    15
+   ],
+   "capitulo": "lo que nadie dice",
+   "contador": [
+    {
+     "en": [
+      15
+     ],
+     "texto": "casa |con hipoteca"
+    },
+    {
+     "en": [
+      17
+     ],
+     "texto": "baja |$1,275"
+    },
+    {
+     "en": [
+      18
+     ],
+     "texto": "gastas |$258,214"
+    }
+   ],
+   "entrada": "corte",
+   "cifra": {
+    "texto": "$1,275",
+    "etiqueta": "lo único que baja",
+    "en": [
+     17,
+     "1,275"
+    ]
+   },
+   "cae": {
+    "objeto": "casa",
+    "letrero": "SIGUE",
+    "en": [
+     15,
+     "nadie"
+    ]
+   }
+  },
+  {
+   "tipo": "cifra",
+   "desde": [
+    19
+   ],
+   "capitulo": "el tiempo",
+   "contador": "recuperas |17 años",
+   "entrada": "cuadritos",
+   "objeto": "calendario",
+   "valor": 17,
+   "prefijo": "",
+   "sufijo": " años",
+   "etiqueta": "para recuperarlo",
+   "hasta": [
+    19,
+    "años"
+   ],
+   "insignia": {
+    "texto": "CASI",
+    "en": [
+     19,
+     "casi"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "tres caminos",
+   "contador": "opciones |tres",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2
+    },
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 6,
+     "en": [
+      20
+     ],
+     "items": [
+      {
+       "texto": "Uno: pagar la casa completa",
+       "en": [
+        21,
+        "completa"
+       ]
+      },
+      {
+       "texto": "Dos: pagar solo una parte",
+       "en": [
+        22,
+        "parte"
+       ]
+      },
+      {
+       "texto": "Tres: seguir pagando cada mes",
+       "en": [
+        23,
+        "mensual"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    24
+   ],
+   "capitulo": "tu familia",
+   "contador": "decide |tu familia",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 24,
+     "y": 38,
+     "tam": 28,
+     "etiqueta": "PARA VIVIR",
+     "en": [
+      24,
+      "guardar"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "DEPENDE DE TU CASO",
+     "x": 73,
+     "y": 32,
+     "color": "tinta",
+     "tam": 4.5,
+     "en": [
+      25,
+      "Depende"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 50,
+     "y": 79,
+     "tam": 24,
+     "en": [
+      26,
+      "familia"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 84,
+     "y": 76,
+     "en": [
+      27,
+      "alcance"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    28
+   ],
+   "capitulo": "el IUL",
+   "contador": "piso |cero",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 16,
+     "y": 93,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "ropa": 4
+    },
+    {
+     "que": "cifra",
+     "texto": "hasta 10%",
+     "etiqueta": "al año",
+     "color": "verde",
+     "x": 55,
+     "y": 36,
+     "tam": 11,
+     "en": [
+      29,
+      "hasta"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "x": 62,
+     "y": 64,
+     "color": "verde",
+     "tam": 5,
+     "en": [
+      31,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "protección",
+   "contador": "si faltas |familia",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 28,
+     "y": 40,
+     "tam": 34,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      32,
+      "Nombra"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 72,
+     "y": 93,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "pelo",
+     "ropa": 1,
+     "piel": 1,
+     "etiqueta": "TU ESPOSA",
+     "en": [
+      32,
+      "esposa"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 28,
+     "y": 74,
+     "en": [
+      33,
+      "decidan"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    34
+   ],
+   "capitulo": "qué hacer",
+   "contador": "comenta |IUL",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "IUL",
+     "x": 20,
+     "y": 34,
+     "tam": 24,
+     "en": [
+      34,
+      "Comenta"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 80,
+     "y": 94,
+     "tam": 28,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 2,
+     "en": [
+      34,
+      "palabra"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "IUL",
+     "piensa": false,
+     "cola": 1,
+     "x": 80,
+     "y": 14,
+     "en": [
+      34,
+      "IUL"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 26,
+     "y": 84,
+     "tam": 20,
+     "en": [
+      37,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    38
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    38,
+    "Sígueme"
+   ],
+   "compartir": [
+    39,
+    "compártelo"
+   ]
+  }
+ ]
+}

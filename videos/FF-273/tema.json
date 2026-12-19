@@ -1,0 +1,110 @@
+{
+ "titulo": "Dos casas, un solo sueldo",
+ "angulo": "Un seguro del tamaño de tu sueldo no sirve cuando tu sueldo sostiene dos casas: calculas la casa de aquí y se te olvida que la de allá también deja de recibir cada mes.",
+ "explicacion": "Muchos papás sostienen dos casas con un solo cheque: la de aquí y la de su familia allá. Cuando piensan en protegerse, cuentan la renta, la troca y la comida de aquí. El envío de cada mes casi nunca entra en la cuenta. Si el que trae el dinero falta, las dos casas pierden su ingreso el mismo mes. La salida es calcular la protección sumando las dos casas, y nombrar en la póliza a quien depende de ti en cada lugar, con el porcentaje que tú decidas.",
+ "datos": [
+  {
+   "dato": "Envío promedio por transferencia a México en 2024 (Banxico, citado por U.S.-Mexico Foundation)",
+   "valor": 392,
+   "unidad": "$",
+   "fuente": "https://x.com/USMexicoFound/status/1930007340486730066"
+  },
+  {
+   "dato": "Número de transferencias a México en 2024, en millones (misma fuente)",
+   "valor": 165,
+   "unidad": "millones",
+   "fuente": "https://x.com/USMexicoFound/status/1930007340486730066"
+  },
+  {
+   "dato": "Remesas totales a México en 2024, en miles de millones (casi 65, misma fuente)",
+   "valor": 65,
+   "unidad": "$ miles de millones",
+   "fuente": "https://x.com/USMexicoFound/status/1930007340486730066"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Lo que manda al año un papá con el envío promedio de $392 cada mes",
+   "expresion": "392*12",
+   "resultado": 4704
+  },
+  {
+   "descripcion": "Lo que ese envío suma en 10 años (ejemplo: hasta que un hijo allá termine la escuela)",
+   "expresion": "392*12*10",
+   "resultado": 47040
+  },
+  {
+   "descripcion": "Chequeo: 165 millones de envíos por $392 en miles de millones",
+   "expresion": "round(165*392/1000,2)",
+   "resultado": 64.68
+  },
+  {
+   "descripcion": "EJEMPLO (supuesto): gasto de la casa de aquí de $4,000 al mes por 10 años",
+   "expresion": "4000*120",
+   "resultado": 480000
+  },
+  {
+   "descripcion": "Las dos casas juntas por mes (ejemplo: $4,000 aquí + $392 allá)",
+   "expresion": "4000+392",
+   "resultado": 4392
+  },
+  {
+   "descripcion": "Las dos casas juntas por 10 años",
+   "expresion": "4392*120",
+   "resultado": 527040
+  },
+  {
+   "descripcion": "Parte de la cuenta que se va para allá, en porcentaje",
+   "expresion": "round(47040/527040*100,2)",
+   "resultado": 8.93
+  },
+  {
+   "descripcion": "Lo que pasa si solo aseguras la casa de aquí: dinero que le falta a la casa de allá en 10 años",
+   "expresion": "527040-480000",
+   "resultado": 47040
+  },
+  {
+   "descripcion": "EJEMPLO (supuesto): el envío anual como porcentaje de un sueldo de $55,000",
+   "expresion": "round(392*12/55000*100,2)",
+   "resultado": 8.55
+  }
+ ],
+ "consejo": "Haz la cuenta de las dos casas en una hoja: lo que gasta la casa de aquí al mes, más lo que mandas allá. Multiplica por los años que necesitan: hasta que tus hijos terminen la escuela. Ese total es lo que debe cubrir tu seguro, no solo el gasto de aquí. En la póliza de vida indexada (IUL), que crece hasta 10% al año con piso cero, pon como beneficiarios a tu esposa aquí y a quien depende de ti allá, con porcentajes que tú decides, y pon también quién sigue si alguno falta. Dile a las dos casas que existe la póliza y dónde están los papeles.",
+ "que_no_decir": [
+  "No digas que el Seguro Social le paga a tu familia allá. No lo verifiqué y las reglas cambian según el país y el estatus.",
+  "No digas qué porcentaje del ingreso de las familias receptoras son las remesas. No lo verifiqué.",
+  "No presentes los $4,000 al mes, los 10 años ni el sueldo de $55,000 como datos de EE. UU. Son un ejemplo inventado para la cuenta.",
+  "No generalices el promedio de $392: es de México, y otros países pueden tener otro monto.",
+  "No prometas rendimientos del IUL. El 10% es el máximo de un año bueno, y un año malo vale 0%.",
+  "No repitas el ángulo de FF-040 («¿quién le manda a tu mamá?»), el costo de enviar dinero de FF-017 ni el retiro de FF-245.",
+  "No uses miedo ni culpa: es un papá que cuida a dos casas.",
+  "No digas que el seguro paga automático ni que está garantizado. Depende de la póliza y de pagar las primas."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "El papá que manda dinero para dos casas, aquí y allá: si falta, se caen las dos.",
+ "gancho_pedido": "El papá que manda dinero para dos casas, aquí y allá: si falta, se caen las dos.",
+ "ganchos_recientes": [
+  "Tu seguro médico nunca fue barato. / Solo que otro pagaba casi todo. / Cuando sales del trabajo, te lo cobran todo. / Al final te digo la fecha que debes apuntar.",
+  "Dos roofers compran troca el mismo día. / 20 años después, uno puede tener $400,000 más. / Los dos ganan lo mismo. / Al final te digo las cuatro palabras",
+  "La primera cuenta después de una muerte / no es la del funeral. / Es la de tu casa, y llega sola. / Al final te digo las dos cosas",
+  "Si sacas tu retiro para el hospital, / el IRS igual te cobra su parte. / Y un porcentaje de tu ingreso / decide cuánta multa pagas.",
+  "Tu reembolso no es un premio. / Es tu ahorro, y se va en semanas. / Hay una forma del IRS que lo divide. / Al final te digo su número.",
+  "Las tarjetas a tu nombre / no las hereda tu esposa. / Las que firmaron juntos, sí, / aunque tú las hayas gastado.",
+  "Para la mayoría, el plan médico de emergencia / es una tarjeta al 25%. / Hay una frase que le dices al hospital / y puede quitarte ese interés.",
+  "Hay un aumento que nunca vas a extrañar. / Porque nunca llega a tu bolsillo. / Al final te digo las cinco palabras / que le dices a quien te paga."
+ ]
+}

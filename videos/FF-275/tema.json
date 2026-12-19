@@ -1,0 +1,123 @@
+{
+ "titulo": "A los 40 todavía hay 25 años",
+ "angulo": "Casi todos creen que a los 40 ya es tarde, pero te quedan 25 años para ahorrar, más que los 18 a 21 años que dura un retiro típico. En esos 25 años, $400 al mes pueden volverse $519,272 al 10% anual, y unas tres cuartas partes serían ganancia y no aporte tuyo.",
+ "explicacion": "A los 40 no empiezas de cero. Empiezas con 25 años por delante hasta los 65. Eso es más tiempo que lo que dura el retiro de la mayoría: un hombre de 65 vive en promedio 18.1 años más y una mujer 20.7. Si apartas $400 al mes ($4,800 al año) y tu dinero crece hasta 10% al año, pones $120,000 de tu bolsillo y llegas a unos $519,272. Casi $399,272 de eso es crecimiento, no aporte tuyo. El IUL crece hasta 10% al año con piso cero, y la cifra de 10% es el máximo de un buen año, no una promesa cada año.",
+ "datos": [
+  {
+   "dato": "Familias de 35 a 44 años con cuenta de retiro (Fed, Encuesta de Finanzas del Consumidor 2022)",
+   "valor": 61.5,
+   "unidad": "%",
+   "fuente": "https://coastfirecalculator.io/retirement-savings-by-age/"
+  },
+  {
+   "dato": "Saldo mediano de retiro a los 35-44 años, entre quienes tienen cuenta (Fed, SCF 2022)",
+   "valor": 45000,
+   "unidad": "$",
+   "fuente": "https://www.fflw.org/blog/median-retirement-savings-by-age"
+  },
+  {
+   "dato": "Saldo mediano de retiro a los 45-54 años, entre quienes tienen cuenta (Fed, SCF 2022)",
+   "valor": 115000,
+   "unidad": "$",
+   "fuente": "https://www.fflw.org/blog/median-retirement-savings-by-age"
+  },
+  {
+   "dato": "Hogares hispanos con cuenta de retiro (SCF 2022, informe del Congreso, CRS)",
+   "valor": 27.5,
+   "unidad": "%",
+   "fuente": "https://www.congress.gov/crs-product/R48143"
+  },
+  {
+   "dato": "Años que vive en promedio un hombre de 65 años (tabla del Seguro Social, SSA)",
+   "valor": 18.1,
+   "unidad": "años",
+   "fuente": "https://myannuitystore.com/resources/life-expectancy-tables/"
+  },
+  {
+   "dato": "Años que vive en promedio una mujer de 65 años (tabla del Seguro Social, SSA)",
+   "valor": 20.7,
+   "unidad": "años",
+   "fuente": "https://myannuitystore.com/resources/life-expectancy-tables/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Aporte anual de $400 al mes",
+   "expresion": "400*12",
+   "resultado": 4800
+  },
+  {
+   "descripcion": "Total que pones de tu bolsillo en 25 años (de los 40 a los 65)",
+   "expresion": "4800*25",
+   "resultado": 120000
+  },
+  {
+   "descripcion": "Valor a los 65 con aporte de $4,800 al inicio de cada año, 10% anual, 25 años",
+   "expresion": "round(4800*((1.1**25-1)/0.1)*1.1,2)",
+   "resultado": 519272.47
+  },
+  {
+   "descripcion": "Ganancia (crecimiento) a los 65 sobre lo aportado",
+   "expresion": "round(4800*((1.1**25-1)/0.1)*1.1-120000,2)",
+   "resultado": 399272.47
+  },
+  {
+   "descripcion": "Porcentaje del total final que es crecimiento y no aporte tuyo",
+   "expresion": "round((4800*((1.1**25-1)/0.1)*1.1-120000)/(4800*((1.1**25-1)/0.1)*1.1)*100,2)",
+   "resultado": 76.89
+  },
+  {
+   "descripcion": "Cuánto sale de tu bolsillo por cada dólar final (centavos)",
+   "expresion": "round(120000/(4800*((1.1**25-1)/0.1)*1.1)*100,2)",
+   "resultado": 23.11
+  },
+  {
+   "descripcion": "Años de ahorro (40 a 65) menos años de vida promedio de un hombre a partir de los 65",
+   "expresion": "round(25-18.1,1)",
+   "resultado": 6.9
+  }
+ ],
+ "consejo": "Si tienes 40, no esperes a tener más. Abre algo este mes y automatiza un aporte fijo que salga solo, aunque sean $400 al mes o menos. Pregunta si tu patrón ofrece plan de retiro. Si no lo ofrece, abre uno tú. Pide a un agente con licencia que te muestre un IUL con tu edad y tu presupuesto, con cifras ilustradas, y que te explique costos, límites y qué pasa si dejas de pagar.",
+ "que_no_decir": [
+  "No prometas que el dinero crece 10% cada año. El 10% es el máximo de un buen año. Un mal año vale 0%, sin pérdida, y el promedio real casi siempre queda por debajo del 10%.",
+  "No digas que $519,272 está garantizado. Es una proyección ilustrativa con 10% todos los años.",
+  "No digas que a los 40 vas igual que quien empezó a los 25. Empezar antes siempre ayuda, y por eso se empieza hoy.",
+  "No digas que el IUL reemplaza el Seguro Social ni que es la única forma de ahorrar.",
+  "No digas que el IUL no tiene costos o que no tiene reglas. Tiene cargos, y si dejas de pagar la prima pierdes la protección.",
+  "No uses los datos de empezar a los 30 contra 45, ni los $300 al mes a los 45, porque ya están en otros videos.",
+  "No digas que ahorrar para el retiro es fácil o que cualquiera puede aportar $400 ahora mismo."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "A los 40 todavía tienes veinticinco años para armar tu retiro.",
+ "gancho_pedido": "A los 40 todavía tienes veinticinco años para armar tu retiro.",
+ "ganchos_recientes": [
+  "La primera cuenta después de una muerte / no es la del funeral. / Es la de tu casa, y llega sola. / Al final te digo las dos cosas",
+  "Si sacas tu retiro para el hospital, / el IRS igual te cobra su parte. / Y un porcentaje de tu ingreso / decide cuánta multa pagas.",
+  "Tu reembolso no es un premio. / Es tu ahorro, y se va en semanas. / Hay una forma del IRS que lo divide. / Al final te digo su número.",
+  "Las tarjetas a tu nombre / no las hereda tu esposa. / Las que firmaron juntos, sí, / aunque tú las hayas gastado.",
+  "Para la mayoría, el plan médico de emergencia / es una tarjeta al 25%. / Hay una frase que le dices al hospital / y puede quitarte ese interés.",
+  "Hay un aumento que nunca vas a extrañar. / Porque nunca llega a tu bolsillo. / Al final te digo las cinco palabras / que le dices a quien te paga.",
+  "Tu cheque sostiene dos casas, / pero tu seguro solo cuenta una. / Si faltas, las dos casas / se quedan sin cheque el mismo mes.",
+  "Si le pides prestado a tu familia / para el hospital, esa deuda cuesta. / Aunque nadie te cobre interés. / Al final te digo los tres renglones"
+ ]
+}

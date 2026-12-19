@@ -1,0 +1,825 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: te prestan $3,000 y los pagas en 20 meses, sin intereses. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 4,
+  "fondo": "liso",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu familia",
+   "contador": "préstamo |sin interés",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 14,
+     "y": 93,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      0,
+      "Si"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Me prestas?",
+     "cola": 1,
+     "x": 22,
+     "y": 16,
+     "en": [
+      0,
+      "prestado"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 42,
+     "y": 93,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "FAMILIAR",
+     "en": [
+      0,
+      "familia"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 80,
+     "y": 42,
+     "tam": 22,
+     "en": [
+      1,
+      "hospital"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "CUESTA",
+     "color": "rojo",
+     "x": 80,
+     "y": 42,
+     "en": [
+      1,
+      "cuesta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "el papel",
+   "contador": "el papel |tres renglones",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 6,
+     "tam": 72,
+     "titulo": "El papel",
+     "en": [
+      3
+     ],
+     "renglones": [
+      {
+       "texto": "Renglón 1",
+       "valor": "?",
+       "en": [
+        3,
+        "tres"
+       ]
+      },
+      {
+       "texto": "Renglón 2",
+       "valor": "?",
+       "en": [
+        3,
+        "renglones"
+       ]
+      },
+      {
+       "texto": "Renglón 3",
+       "valor": "?",
+       "en": [
+        4,
+        "casi"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "sorprendido",
+     "gorro": "sombrero",
+     "etiqueta": "TÚ",
+     "en": [
+      4,
+      "nadie"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "el problema",
+   "contador": "deuda |familiar",
+   "filas": [
+    "DEUDA",
+    "FAMILIA"
+   ],
+   "en": [
+    5,
+    "deuda"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "los números",
+   "contador": "adultos |1 de 10",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "cifra",
+     "texto": "1 de 10",
+     "x": 50,
+     "y": 30,
+     "tam": 13,
+     "etiqueta": "adultos",
+     "color": "principal",
+     "en": [
+      6
+     ]
+    },
+    {
+     "id": "fa",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 24,
+     "y": 78,
+     "tam": 26,
+     "etiqueta": "FAMILIAR",
+     "en": [
+      7,
+      "familiar"
+     ]
+    },
+    {
+     "id": "ho",
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 76,
+     "y": 78,
+     "tam": 24,
+     "en": [
+      8,
+      "por"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "fa",
+     "a": "ho",
+     "en": [
+      8,
+      "cuenta"
+     ],
+     "hasta": [
+      8,
+      "hospital"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "los hogares",
+   "contador": "hogares |37%",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 20,
+     "y": 93,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "en": [
+      9
+     ],
+     "cambia": {
+      "en": [
+       11,
+       "nadie"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "id": "fa",
+     "que": "persona",
+     "x": 80,
+     "y": 93,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "etiqueta": "FAMILIA",
+     "en": [
+      9,
+      "hogares"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "37%",
+     "x": 50,
+     "y": 36,
+     "tam": 11,
+     "etiqueta": "pidió prestado",
+     "color": "principal",
+     "en": [
+      10,
+      "37"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "fa",
+     "a": "yo",
+     "en": [
+      10,
+      "pidió"
+     ],
+     "hasta": [
+      10,
+      "amigos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    12
+   ],
+   "capitulo": "el que presta",
+   "contador": "préstamo |sin papel",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 22,
+     "y": 58,
+     "tam": 26,
+     "etiqueta": "SU BOLSILLO",
+     "en": [
+      12
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 76,
+     "y": 93,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TU HERMANO",
+     "en": [
+      12,
+      "dinero"
+     ],
+     "cambia": {
+      "en": [
+       13,
+       "pierde"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "tacha",
+     "sobre": "c",
+     "en": [
+      13,
+      "pierde"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Y mi dinero?",
+     "piensa": true,
+     "cola": 1,
+     "x": 74,
+     "y": 16,
+     "en": [
+      13,
+      "pierde"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    14
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "te prestan |$3,000",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 5,
+     "tam": 80,
+     "titulo": "Préstamo familiar",
+     "en": [
+      14
+     ],
+     "renglones": [
+      {
+       "texto": "Te prestan",
+       "valor": "$3,000",
+       "en": [
+        14,
+        "3,000"
+       ]
+      },
+      {
+       "texto": "Fecha de pago",
+       "valor": "?",
+       "en": [
+        15,
+        "fecha"
+       ]
+      },
+      {
+       "texto": "Plan de pagos",
+       "valor": "?",
+       "en": [
+        15,
+        "plan"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "SIN PAPEL",
+     "color": "rojo",
+     "x": 50,
+     "y": 30,
+     "en": [
+      15,
+      "papel"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 26,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      15,
+      "fecha"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    16
+   ],
+   "capitulo": "lo que pagas",
+   "contador": [
+    {
+     "en": [
+      16
+     ],
+     "texto": "pagas |20 meses"
+    },
+    {
+     "en": [
+      18
+     ],
+     "texto": "a cada uno |$1,000"
+    }
+   ],
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 22,
+     "y": 30,
+     "tam": 26,
+     "etiqueta": "tu cheque",
+     "en": [
+      16
+     ],
+     "sale": [
+      18,
+      "fueron"
+     ]
+    },
+    {
+     "id": "ca",
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 78,
+     "y": 30,
+     "tam": 26,
+     "etiqueta": "20 meses",
+     "en": [
+      16,
+      "20"
+     ],
+     "sale": [
+      18,
+      "fueron"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "c",
+     "a": "ca",
+     "en": [
+      16,
+      "toma"
+     ],
+     "hasta": [
+      17,
+      "cheque"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 50,
+     "y": 36,
+     "tam": 26,
+     "etiqueta": "3 FAMILIARES",
+     "en": [
+      18,
+      "tres"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "$1,000",
+     "x": 50,
+     "y": 72,
+     "tam": 11,
+     "etiqueta": "a cada uno",
+     "color": "principal",
+     "en": [
+      19,
+      "1,000"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "el papel",
+   "contador": [
+    {
+     "en": [
+      20
+     ],
+     "texto": "el papel |tres renglones"
+    },
+    {
+     "en": [
+      21
+     ],
+     "texto": "renglón |1 de 3"
+    },
+    {
+     "en": [
+      22
+     ],
+     "texto": "renglón |2 de 3"
+    },
+    {
+     "en": [
+      23
+     ],
+     "texto": "renglón |3 de 3"
+    }
+   ],
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      20
+     ],
+     "items": [
+      {
+       "texto": "Cuánto te prestaron",
+       "en": [
+        21,
+        "cuánto"
+       ]
+      },
+      {
+       "texto": "Cuándo empiezas a pagar",
+       "en": [
+        22,
+        "cuándo"
+       ]
+      },
+      {
+       "texto": "Cuánto pagas al mes",
+       "en": [
+        23,
+        "cuánto"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 95,
+     "tam": 24,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      20,
+      "tres"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 72,
+     "y": 80,
+     "en": [
+      23,
+      "mes"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    24
+   ],
+   "capitulo": "ayuda primero",
+   "contador": "antes |pide ayuda",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 22,
+     "y": 45,
+     "tam": 26,
+     "etiqueta": "AYUDA",
+     "en": [
+      24
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 76,
+     "y": 94,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      24,
+      "hospital"
+     ],
+     "cambia": {
+      "en": [
+       26,
+       "enfermedad"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "check",
+     "x": 22,
+     "y": 80,
+     "en": [
+      25,
+      "plan"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "No puedo trabajar",
+     "cola": 1,
+     "x": 74,
+     "y": 14,
+     "en": [
+      26,
+      "enfermedad"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "¿Y LA RENTA?",
+     "color": "principal",
+     "x": 74,
+     "y": 48,
+     "en": [
+      27,
+      "renta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    28
+   ],
+   "capitulo": "el IUL",
+   "contador": "IUL |en vida",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "TUYO",
+    "etiqueta": "dinero en vida",
+    "en": [
+     31,
+     "tuyo"
+    ]
+   },
+   "cae": {
+    "objeto": "hospital",
+    "letrero": "EN VIDA",
+    "en": [
+     29,
+     "vida"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "tu dinero",
+   "contador": "piso |cero",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "hasta 10% al año",
+     "color": "principal",
+     "x": 50,
+     "y": 12,
+     "en": [
+      32
+     ]
+    },
+    {
+     "que": "grafica",
+     "inicio": 100,
+     "final": 150,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "piso cero",
+     "x": 50,
+     "y": 86,
+     "en": [
+      32,
+      "crecer"
+     ],
+     "hasta": [
+      33,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    34
+   ],
+   "capitulo": "da el paso",
+   "contador": "asesor |certificado",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí está tu link",
+     "x": 28,
+     "y": 55,
+     "en": [
+      34
+     ]
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "EL LINK",
+     "color": "principal",
+     "x": 72,
+     "y": 25,
+     "en": [
+      35,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "lk",
+     "a": "cel",
+     "en": [
+      35,
+      "biografía"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 72,
+     "tam": 30,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      37,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    38
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    38,
+    "Sígueme"
+   ],
+   "compartir": [
+    39,
+    "compártelo"
+   ]
+  }
+ ]
+}

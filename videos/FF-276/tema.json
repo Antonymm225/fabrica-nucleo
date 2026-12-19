@@ -1,0 +1,126 @@
+{
+ "titulo": "La casa pagada con el seguro",
+ "angulo": "Pagar la casa completa con el seguro de vida suena a descanso, pero solo quita unos $1,275 de los $1,904 mensuales de la casa. Los otros $629 siguen llegando, y se gastaron $258,214 para lograrlo.",
+ "explicacion": "Muchas familias creen que lo primero que se hace con el seguro es pagar la casa. Con un seguro de $400,000 y una hipoteca de $258,214, te quedan $141,786 para todo lo demás. Aun sin hipoteca, la casa sigue costando $629 al mes: impuestos, seguro de la casa, luz y agua. Ese pago de $258,214 se tarda casi 17 años en 'devolverse' con lo que dejas de pagar cada mes. La decisión es de tu familia, y tener el seguro con beneficiario nombrado les da opciones: pagar todo, pagar una parte, o seguir con el pago mensual y guardar el resto para vivir.",
+ "datos": [
+  {
+   "dato": "Saldo promedio de hipoteca en Estados Unidos (junio 2025)",
+   "valor": 258214,
+   "unidad": "$",
+   "fuente": "https://www.experian.com/blogs/ask-experian/research/cities-with-the-highest-mortgage-debt/"
+  },
+  {
+   "dato": "Costo mensual mediano de la casa para dueños CON hipoteca (2023)",
+   "valor": 1904,
+   "unidad": "$",
+   "fuente": "https://www2.census.gov/library/publications/2025/demo/acs-61.pdf"
+  },
+  {
+   "dato": "Costo mensual mediano de la casa para dueños SIN hipoteca (2023): impuestos, seguro de la casa, servicios",
+   "valor": 629,
+   "unidad": "$",
+   "fuente": "https://www.jchs.harvard.edu/blog/10-major-housing-stories-latest-acs-data"
+  },
+  {
+   "dato": "Parte de las hipotecas vigentes con tasa menor a 4% (tercer trimestre 2025, FHFA)",
+   "valor": 51.5,
+   "unidad": "%",
+   "fuente": "https://wolfstreet.com/2026/01/03/locked-in-homeowners-nevertheless-pay-off-below-4-mortgages-their-share-of-all-mortgages-drops-to-lowest-since-q4-2020/"
+  },
+  {
+   "dato": "Seguro de ejemplo del video (supuesto, no es dato de fuente)",
+   "valor": 400000,
+   "unidad": "$",
+   "fuente": "https://www.experian.com/blogs/ask-experian/research/cities-with-the-highest-mortgage-debt/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Dinero que queda del seguro de $400,000 después de pagar la hipoteca promedio",
+   "expresion": "400000-258214",
+   "resultado": 141786
+  },
+  {
+   "descripcion": "Lo que baja el costo mensual de la casa al pagar la hipoteca (con hipoteca menos sin hipoteca)",
+   "expresion": "1904-629",
+   "resultado": 1275
+  },
+  {
+   "descripcion": "Lo que sigue costando la casa cada año aunque esté pagada",
+   "expresion": "629*12",
+   "resultado": 7548
+  },
+  {
+   "descripcion": "Lo que dejas de pagar al año al liquidar la hipoteca",
+   "expresion": "(1904-629)*12",
+   "resultado": 15300
+  },
+  {
+   "descripcion": "Porcentaje del costo mensual de la casa que sí desaparece",
+   "expresion": "round((1904-629)/1904*100,2)",
+   "resultado": 66.97
+  },
+  {
+   "descripcion": "Porcentaje del costo mensual de la casa que sigue llegando",
+   "expresion": "round(629/1904*100,2)",
+   "resultado": 33.03
+  },
+  {
+   "descripcion": "Meses para que lo que dejas de pagar iguale lo que gastaste en liquidar la hipoteca",
+   "expresion": "round(258214/1275,2)",
+   "resultado": 202.52
+  },
+  {
+   "descripcion": "Años equivalentes a esos meses",
+   "expresion": "round(258214/1275/12,2)",
+   "resultado": 16.88
+  },
+  {
+   "descripcion": "Meses del costo completo actual de la casa ($1,904) que cubrirían esos $258,214 si no los usas para liquidar",
+   "expresion": "round(258214/1904,2)",
+   "resultado": 135.62
+  },
+  {
+   "descripcion": "Años equivalentes a esos meses",
+   "expresion": "round(258214/1904/12,2)",
+   "resultado": 11.3
+  }
+ ],
+ "consejo": "Decide con tu familia antes de que pase algo. Calcula tu saldo de hipoteca y lo que cuesta la casa sin hipoteca (impuestos, seguro de la casa, luz y agua). Compra un seguro que alcance para la casa y también para vivir. Nombra a tu esposa o esposo como beneficiario, para que ellos decidan con calma si pagan todo, una parte, o siguen con el pago mensual. Pídele a un agente de seguros que te haga la cuenta con tu hipoteca real y tu tasa.",
+ "que_no_decir": [
+  "No digas que pagar la casa es siempre mala idea. Para algunas familias sí es lo mejor.",
+  "No prometas que la familia 'no va a deber nada' ni que 'con esto queda todo resuelto'.",
+  "No uses los $400,000 como el seguro que le toca a todos. Es solo un ejemplo.",
+  "No presentes los $1,904 y $629 como el gasto de tu casa. Son medianas nacionales, y tu casa puede costar distinto.",
+  "No hables de cuánto se junta en el IUL, de retiro ni de proyecciones.",
+  "No repitas cifras de otros videos: $500,000, $6,440 al mes, $3,500 al mes, o el 10 años que se vuelven 5.5.",
+  "No des consejo legal o fiscal. Di que depende del estado, de la póliza y de la hipoteca."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "comenta",
+ "idea": "Puedes dejar el seguro para pagar la casa completa. Mira la cuenta.",
+ "gancho_pedido": "Puedes dejar el seguro para pagar la casa completa. Mira la cuenta.",
+ "ganchos_recientes": [
+  "Si sacas tu retiro para el hospital, / el IRS igual te cobra su parte. / Y un porcentaje de tu ingreso / decide cuánta multa pagas.",
+  "Tu reembolso no es un premio. / Es tu ahorro, y se va en semanas. / Hay una forma del IRS que lo divide. / Al final te digo su número.",
+  "Las tarjetas a tu nombre / no las hereda tu esposa. / Las que firmaron juntos, sí, / aunque tú las hayas gastado.",
+  "Para la mayoría, el plan médico de emergencia / es una tarjeta al 25%. / Hay una frase que le dices al hospital / y puede quitarte ese interés.",
+  "Hay un aumento que nunca vas a extrañar. / Porque nunca llega a tu bolsillo. / Al final te digo las cinco palabras / que le dices a quien te paga.",
+  "Tu cheque sostiene dos casas, / pero tu seguro solo cuenta una. / Si faltas, las dos casas / se quedan sin cheque el mismo mes.",
+  "Si le pides prestado a tu familia / para el hospital, esa deuda cuesta. / Aunque nadie te cobre interés. / Al final te digo los tres renglones",
+  "Si ya llegaste a los cuarenta, no es tarde. / Todavía te quedan 25 años para ahorrar. / Y al final te digo la cifra exacta / que sale con $4,800 al año."
+ ]
+}

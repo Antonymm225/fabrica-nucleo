@@ -1,0 +1,146 @@
+{
+ "titulo": "Dos cheques, uno solo",
+ "angulo": "Pagaron los dos Seguro Social toda la vida, pero cuando muere uno el hogar no se queda con la mitad de los cheques: se queda con el más grande y el otro desaparece, mientras la renta sigue igual.",
+ "explicacion": "Muchas parejas planean el retiro con dos cheques del Seguro Social. Cuando muere uno de los dos, el que queda no cobra los dos: se queda con el más grande y el más chico se acaba. Si él cobraba $2,300 y ella $900, el ingreso baja de $3,200 a $2,300. Pero la renta, la luz y la troca no bajan igual. Ese hueco lo tiene que llenar un ahorro propio, que cuanto antes empieces más crece con interés compuesto.",
+ "datos": [
+  {
+   "dato": "Regla: el sobreviviente conserva el cheque más grande de los dos y el más bajo se detiene (artículo que cita a SSA; confirmar en ssa.gov)",
+   "valor": 1,
+   "unidad": "cheque",
+   "fuente": "https://finance.yahoo.com/healthcare/articles/two-social-security-checks-become-200526244.html"
+  },
+  {
+   "dato": "El pago de sobreviviente empieza en este porcentaje del beneficio del fallecido (a la edad mínima de sobreviviente) y sube si espera",
+   "valor": 71.5,
+   "unidad": "%",
+   "fuente": "https://finance.yahoo.com/healthcare/articles/two-social-security-checks-become-200526244.html"
+  },
+  {
+   "dato": "VERIFICAR (de memoria, no confirmado en esta sesión): promedio SSA 2026 de pareja de jubilados donde los dos cobran",
+   "valor": 3208,
+   "unidad": "$ al mes",
+   "fuente": "https://www.ssa.gov/news/en/cola/factsheet.html"
+  },
+  {
+   "dato": "Ejemplo ilustrativo (no es dato oficial): cheque de él",
+   "valor": 2300,
+   "unidad": "$ al mes",
+   "fuente": "https://www.ssa.gov/news/en/cola/factsheet.html"
+  },
+  {
+   "dato": "Ejemplo ilustrativo (no es dato oficial): cheque de ella",
+   "valor": 900,
+   "unidad": "$ al mes",
+   "fuente": "https://www.ssa.gov/news/en/cola/factsheet.html"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Ingreso de la pareja con dos cheques ($2,300 + $900)",
+   "expresion": "2300+900",
+   "resultado": 3200
+  },
+  {
+   "descripcion": "Cheque que queda si muere el de $2,300 (ella conserva el mayor, que es el suyo de $2,300 o el de él según la regla; queda $2,300)",
+   "expresion": "max(2300,900)",
+   "resultado": 2300
+  },
+  {
+   "descripcion": "Lo que se pierde al mes cuando uno muere",
+   "expresion": "3200-2300",
+   "resultado": 900
+  },
+  {
+   "descripcion": "Lo que se pierde al año",
+   "expresion": "900*12",
+   "resultado": 10800
+  },
+  {
+   "descripcion": "Porcentaje del ingreso que desaparece en el ejemplo 2300/900",
+   "expresion": "round(900/3200*100,2)",
+   "resultado": 28.13
+  },
+  {
+   "descripcion": "Caso de dos cheques iguales de $1,600: ingreso junto",
+   "expresion": "1600+1600",
+   "resultado": 3200
+  },
+  {
+   "descripcion": "Caso de dos cheques iguales: se pierde al año",
+   "expresion": "1600*12",
+   "resultado": 19200
+  },
+  {
+   "descripcion": "Caso iguales: porcentaje que desaparece",
+   "expresion": "round(1600/3200*100,2)",
+   "resultado": 50
+  },
+  {
+   "descripcion": "Proyección IUL: $250 al mes ($3,000 al año, al inicio de cada año), de los 35 a los 65 (30 años) al 10% anual",
+   "expresion": "round(3000*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 542830.27
+  },
+  {
+   "descripcion": "Total que aportó la persona en 30 años",
+   "expresion": "3000*30",
+   "resultado": 90000
+  },
+  {
+   "descripcion": "Parte que es crecimiento y no aporte",
+   "expresion": "round(3000*((1.1**30-1)/0.1)*1.1-3000*30,2)",
+   "resultado": 452830.27
+  },
+  {
+   "descripcion": "Años que ese dinero cubriría el hueco de $10,800 al año (solo división, sin más crecimiento)",
+   "expresion": "round(3000*((1.1**30-1)/0.1)*1.1/10800,2)",
+   "resultado": 50.26
+  },
+  {
+   "descripcion": "Años que cubriría el hueco de $19,200 al año (caso cheques iguales)",
+   "expresion": "round(3000*((1.1**30-1)/0.1)*1.1/19200,2)",
+   "resultado": 28.27
+  }
+ ],
+ "consejo": "Haz la cuenta en casa: suma los dos cheques del Seguro Social que esperan (en ssa.gov/myaccount) y resta el más chico. Esa es la cantidad que le va a faltar al que se queda cada mes. Empieza hoy un ahorro propio, como un IUL, para cubrir ese hueco. Entre antes empiezas, más crece.",
+ "que_no_decir": [
+  "No prometer que el IUL da 10% seguro todos los años: es el máximo de un buen año, y un mal año vale 0%.",
+  "No decir que el $542,830 está garantizado: es una proyección con 10% cada año.",
+  "No decir que ella pierde 'la mitad' en todos los casos: depende de la diferencia entre los dos cheques.",
+  "No decir que el Seguro Social se acaba o desaparece.",
+  "No citar los $3,208 sin confirmarlos en el fact sheet de SSA.",
+  "No dar asesoría fiscal ni decir que el retiro del IUL es siempre libre de impuestos."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "Cuando muere uno de los dos, llega un solo cheque del Seguro Social, no dos.",
+ "gancho_pedido": "Cuando muere uno de los dos, llega un solo cheque del Seguro Social, no dos.",
+ "ganchos_recientes": [
+  "La hipoteca dura treinta años. / Nadie sabe si vas a durar treinta años trabajando. / Y si pagas 10 años puntual, / casi toda la deuda sigue ahí.",
+  "Si te enfermas y te llega dinero, / muchos creen que el IRS se lleva su parte. / En general, no es así. / Al final te digo los dos papeles",
+  "«Ya es tarde para ahorrar» / es la frase que más cara te sale. / Mira la cuenta de 10 años. / Al final te digo cuánto dinero",
+  "El dueño de casa no perdona la renta / ni siquiera por luto. / Si faltas a la mitad de tu contrato, / la renta sigue corriendo.",
+  "El adelanto por enfermedad no se devuelve, / pero se lo quitan a tu familia. / Al final te digo la pregunta / de siete palabras que casi nadie hace.",
+  "Tu esposa probablemente va a vivir más que tú. / Y tu retiro tiene que alcanzarle a ella. / Cuando faltas, se pierde un cheque entero. / Al final te digo tres números",
+  "Los biles del hospital de tus últimos días / también llegan, aunque tú ya no estés. / Y normalmente cobran antes que tu familia. / Al final te digo el papel con un nombre",
+  "¿Y si no te mueres, / pero tu cuerpo ya no aguanta el trabajo? / Si tu seguro solo paga al morir, / ahí no te paga nada."
+ ]
+}

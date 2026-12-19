@@ -1,0 +1,72 @@
+{
+ "titulo": "Paga cuando mueres o cuando lo necesitas",
+ "angulo": "Antes de los 67 es cerca del doble de probable que te incapacites a que te mueras, pero un seguro de vida tradicional solo paga en el caso menos probable.",
+ "explicacion": "Según el Seguro Social, cerca de 1 de cada 4 jóvenes de 20 años se incapacitará antes de los 67. Más de 1 de cada 8 morirá antes de esa edad. Es decir, durante los años de trabajo es unas 2 veces más probable que tu cuerpo falle a que tú faltes. Un seguro que solo paga al morir cubre el caso menos probable. En el caso más probable, tú sigues vivo, sin cobrar, y las cuentas siguen llegando. Un seguro con beneficios en vida (como el IUL) puede adelantarte parte del dinero si te diagnostican una enfermedad crónica, crítica o terminal, según lo que diga la póliza.",
+ "datos": [
+  {
+   "dato": "De cada 100 jóvenes de 20 años de hoy, los que se incapacitarán antes de los 67 (cerca de 1 de cada 4)",
+   "valor": 25,
+   "unidad": "%",
+   "fuente": "https://www.ssa.gov/news/assets/materials/press/factsheets/basicfact-alt.pdf"
+  },
+  {
+   "dato": "De cada 100 jóvenes de 20 años de hoy, los que morirán antes de los 67 (más de 1 de cada 8)",
+   "valor": 12.5,
+   "unidad": "%",
+   "fuente": "https://www.ssa.gov/news/assets/materials/press/factsheets/basicfact-alt.pdf"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Cuántas veces más probable es incapacitarse que morir antes de los 67 (al menos, porque lo de morir es 'más de' 1 de cada 8)",
+   "expresion": "round(25/12.5, 2)",
+   "resultado": 2.0
+  },
+  {
+   "descripcion": "En un grupo de 16 trabajadores, cuántos se incapacitan",
+   "expresion": "round(16*0.25, 2)",
+   "resultado": 4.0
+  },
+  {
+   "descripcion": "En un grupo de 16 trabajadores, cuántos mueren (como mínimo)",
+   "expresion": "round(16*0.125, 2)",
+   "resultado": 2.0
+  }
+ ],
+ "consejo": "Antes de comprar seguro de vida, pregunta qué pasa si te diagnostican una enfermedad en vida. Pide por escrito si la póliza trae adelanto por enfermedad terminal, crónica y crítica, cuánto cuesta cada uno y cómo define cada enfermedad. Compara pólizas con beneficios en vida, como el IUL, que sube hasta 10% en un año bueno y tiene piso cero. Así el seguro responde también cuando sigues vivo y sin cobrar.",
+ "que_no_decir": [
+  "No digas que el seguro de vida normal no sirve. Sí protege a tu familia si faltas.",
+  "No prometas que cualquier enfermedad activa el beneficio. Depende de cómo la póliza defina cada puerta.",
+  "No digas que el adelanto es dinero extra. Se resta de lo que cobraría tu familia.",
+  "No uses las cifras como predicción personal. Son promedios para jóvenes de 20 años.",
+  "No digas que el 10% es tasa fija ni garantizada. Es el máximo de un año bueno.",
+  "No presentes el 25% y el 12.5% como cifras exactas. Son aproximaciones de la SSA (cerca de 1 de 4 y más de 1 de 8)."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "La diferencia entre un seguro que paga cuando mueres y uno que paga cuando lo necesitas.",
+ "gancho_pedido": "La diferencia entre un seguro que paga cuando mueres y uno que paga cuando lo necesitas.",
+ "ganchos_recientes": [
+  "A los 55, el tiempo ya no te ayuda. / Tu retiro ya no se arma igual. / Solo una cosa lo mueve ahora, / y no es el interés.",
+  "La hipoteca dura treinta años. / Nadie sabe si vas a durar treinta años trabajando. / Y si pagas 10 años puntual, / casi toda la deuda sigue ahí.",
+  "Si te enfermas y te llega dinero, / muchos creen que el IRS se lleva su parte. / En general, no es así. / Al final te digo los dos papeles",
+  "«Ya es tarde para ahorrar» / es la frase que más cara te sale. / Mira la cuenta de 10 años. / Al final te digo cuánto dinero",
+  "El dueño de casa no perdona la renta / ni siquiera por luto. / Si faltas a la mitad de tu contrato, / la renta sigue corriendo.",
+  "El adelanto por enfermedad no se devuelve, / pero se lo quitan a tu familia. / Al final te digo la pregunta / de siete palabras que casi nadie hace.",
+  "Tu esposa probablemente va a vivir más que tú. / Y tu retiro tiene que alcanzarle a ella. / Cuando faltas, se pierde un cheque entero. / Al final te digo tres números",
+  "Los biles del hospital de tus últimos días / también llegan, aunque tú ya no estés. / Y normalmente cobran antes que tu familia. / Al final te digo el papel con un nombre"
+ ]
+}

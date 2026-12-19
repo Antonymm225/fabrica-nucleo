@@ -1,0 +1,106 @@
+{
+ "titulo": "Las cuentas del hospital llegan después",
+ "angulo": "Tu familia no hereda tus deudas médicas, pero el hospital cobra primero de lo que dejas, y los herederos reciben lo que sobre.",
+ "explicacion": "Cuando alguien muere, las cuentas del hospital no desaparecen. Se vuelven deuda de lo que dejó (su patrimonio). Esas deudas, incluida la médica, normalmente se pagan antes de que los herederos reciban un dólar. En general los familiares no tienen que pagarlas de su bolsillo, pero lo que tú dejabas para ellos se encoge. Un estudio nacional encontró que, en los últimos 5 años de vida, el gasto de bolsillo promedia $38,688 por persona y $51,030 en parejas donde uno muere. Y 1 de cada 4 gasta más que todo lo que tiene.",
+ "datos": [
+  {
+   "dato": "Gasto de bolsillo promedio en salud en los últimos 5 años de vida (individuo, beneficiarios de Medicare)",
+   "valor": 38688,
+   "unidad": "$",
+   "fuente": "https://pubmed.ncbi.nlm.nih.gov/22948931/"
+  },
+  {
+   "dato": "Gasto de bolsillo promedio en los últimos 5 años de vida en parejas donde un cónyuge muere",
+   "valor": 51030,
+   "unidad": "$",
+   "fuente": "https://pubmed.ncbi.nlm.nih.gov/22948931/"
+  },
+  {
+   "dato": "Proporción de beneficiarios de Medicare que gastan en salud más que el valor total de sus bienes en los últimos 5 años de vida (hasta 1 de cada 4)",
+   "valor": 25,
+   "unidad": "%",
+   "fuente": "https://www.socialworktoday.com/news/rr_091212_03.shtml"
+  },
+  {
+   "dato": "Gasto de bolsillo estimado en el último año de vida con Medicare tradicional solamente, entre quienes usaron ICU",
+   "valor": 12668,
+   "unidad": "$",
+   "fuente": "https://pubmed.ncbi.nlm.nih.gov/30889026/"
+  },
+  {
+   "dato": "Las deudas, incluida la médica, normalmente se pagan del patrimonio antes de que los herederos reciban dinero; los familiares en general no son responsables personalmente, con excepciones",
+   "valor": 1,
+   "unidad": "regla",
+   "fuente": "https://www.experian.com/blogs/ask-experian/what-happens-to-medical-debt-when-you-die/"
+  },
+  {
+   "dato": "Deudas generalmente siguen siendo obligación del patrimonio del fallecido y no pasan automáticamente a los parientes (según CFPB, citado por un artículo)",
+   "valor": 1,
+   "unidad": "regla",
+   "fuente": "https://www.savingadvice.com/articles/2026/10/31/10763659_your-parent-dies-with-an-unpaid-medical-bill-can-the-hospital-come-after-you.html"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Gasto de bolsillo promedio por año en los últimos 5 años de vida (individuo)",
+   "expresion": "round(38688/5,2)",
+   "resultado": 7737.6
+  },
+  {
+   "descripcion": "Cuánto más gasta una pareja cuando uno muere, comparada con un individuo",
+   "expresion": "round(51030-38688,2)",
+   "resultado": 12342.0
+  },
+  {
+   "descripcion": "Gasto de bolsillo promedio por mes en el último año de vida (ICU, Medicare tradicional)",
+   "expresion": "round(12668/12,2)",
+   "resultado": 1055.67
+  },
+  {
+   "descripcion": "EJEMPLO hipotético: patrimonio de $45,000 (ahorros y troca) menos $38,688 de cuentas médicas, lo que queda para los herederos",
+   "expresion": "round(45000-38688,2)",
+   "resultado": 6312.0
+  },
+  {
+   "descripcion": "EJEMPLO hipotético: porcentaje del patrimonio de $45,000 que se va en cuentas médicas",
+   "expresion": "round(38688/45000*100,2)",
+   "resultado": 85.97
+  }
+ ],
+ "consejo": "Haz la cuenta de lo que tu familia recibiría si las cuentas del hospital se pagan primero de lo que dejas. Un seguro de vida con beneficiario nombrado le da a tu familia dinero propio, pensado aparte de ese patrimonio. Pregunta en tu estado si ese dinero queda protegido de los cobradores. Si ya llegó una cuenta del hospital, no pagues de tu bolsillo a la carrera: pide el detalle, la ayuda financiera y un plan de pagos, y confirma si de verdad te toca a ti.",
+ "que_no_decir": [
+  "Que los hijos o la esposa siempre tienen que pagar las cuentas médicas de quien falta: en general no, con excepciones según el estado.",
+  "Que el hospital se queda con la casa o la troca de la familia de forma automática.",
+  "Que los $38,688 son lo que cuesta el hospital de los últimos días: es el gasto de bolsillo de los últimos 5 años en personas con Medicare, no de trabajadores jóvenes.",
+  "Que el seguro de vida siempre queda a salvo de cobradores en todos los estados: varía según el estado.",
+  "Prometer que el IUL paga las cuentas médicas o que sirve para esquivarlas.",
+  "Presentar los ejemplos hipotéticos ($45,000 de patrimonio) como cifras reales."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "Los biles del hospital de tus últimos días también llegan.",
+ "gancho_pedido": "Los biles del hospital de tus últimos días también llegan.",
+ "ganchos_recientes": [
+  "La demanda del accidente paga en años. / Tu renta se cobra este mes. / Y antes de hablar con un abogado, / al final te digo las tres preguntas",
+  "A los 55, el tiempo ya no te ayuda. / Tu retiro ya no se arma igual. / Solo una cosa lo mueve ahora, / y no es el interés.",
+  "La hipoteca dura treinta años. / Nadie sabe si vas a durar treinta años trabajando. / Y si pagas 10 años puntual, / casi toda la deuda sigue ahí.",
+  "Si te enfermas y te llega dinero, / muchos creen que el IRS se lleva su parte. / En general, no es así. / Al final te digo los dos papeles",
+  "«Ya es tarde para ahorrar» / es la frase que más cara te sale. / Mira la cuenta de 10 años. / Al final te digo cuánto dinero",
+  "El dueño de casa no perdona la renta / ni siquiera por luto. / Si faltas a la mitad de tu contrato, / la renta sigue corriendo.",
+  "El adelanto por enfermedad no se devuelve, / pero se lo quitan a tu familia. / Al final te digo la pregunta / de siete palabras que casi nadie hace.",
+  "Tu esposa probablemente va a vivir más que tú. / Y tu retiro tiene que alcanzarle a ella. / Cuando faltas, se pierde un cheque entero. / Al final te digo tres números"
+ ]
+}

@@ -1,0 +1,116 @@
+{
+ "titulo": "El adelanto sale de lo de tu familia",
+ "angulo": "Muchos creen que el adelanto por enfermedad es un préstamo que se devuelve o dinero extra; en realidad es tu propio seguro pagado antes, y cada dólar se resta de lo que cobraría tu familia.",
+ "explicacion": "El adelanto por enfermedad no es un préstamo ni un dinero nuevo. Es una parte del pago de tu seguro de vida entregada antes de tiempo. Por eso no lo devuelves, pero lo que tomas se resta de lo que recibirá tu familia. Algunas pólizas también descuentan una pequeña cuota administrativa o aplican un descuento por pagar antes. Si lo sabes desde el principio, puedes decidir cuánto tomar y asegurarte de que el seguro sea lo bastante grande para las dos cosas: tu enfermedad y tu familia.",
+ "datos": [
+  {
+   "dato": "La regla modelo de la NAIC define los beneficios acelerados como pagos en vida que reducen el beneficio por muerte que de otro modo se pagaría",
+   "valor": 1,
+   "unidad": "regla (reduce el beneficio por muerte)",
+   "fuente": "https://content.naic.org/sites/default/files/model-law-620-accelerated-benefits.pdf"
+  },
+  {
+   "dato": "Ejemplo de contrato real (North American): el beneficio por muerte se reduce por el monto total adelantado",
+   "valor": 100,
+   "unidad": "% del monto adelantado se resta",
+   "fuente": "https://www.northamericancompany.com/documents/35457/7742312/502NM+Accelerated+Death+Benefit+Endorsement+Consumer+Guide+CA.pdf/fe948fae-50ce-a621-2695-990083923d09"
+  },
+  {
+   "dato": "Máximo que se puede adelantar por enfermedad terminal en un producto de North American (ejemplo, varía por póliza)",
+   "valor": 75,
+   "unidad": "% del beneficio por muerte",
+   "fuente": "https://www.northamericancompany.com/documents/35457/5723113/NAM-2147.pdf/7248d9cf-4816-4e66-b387-01cc9b7b3e39"
+  },
+  {
+   "dato": "Cuota administrativa en un contrato de Thrivent (ejemplo) que se descuenta del adelanto",
+   "valor": 150,
+   "unidad": "$",
+   "fuente": "https://www.thrivent.com/start-now/files/4081A.pdf"
+  },
+  {
+   "dato": "Definición de terminal en ese contrato de Thrivent: esperanza de vida de 24 meses o menos, con descuento actuarial por pagar antes",
+   "valor": 24,
+   "unidad": "meses",
+   "fuente": "https://www.thrivent.com/start-now/files/4081AMA.pdf"
+  },
+  {
+   "dato": "El IRS excluye de ingreso los adelantos por enfermedad terminal; para enfermedad crónica pagada por periodos aplica un límite",
+   "valor": 1,
+   "unidad": "regla de impuestos",
+   "fuente": "https://www.irs.gov/publications/p525"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Familia recibe después de adelantar $150,000 de una póliza de $500,000",
+   "expresion": "500000-150000",
+   "resultado": 350000
+  },
+  {
+   "descripcion": "Porcentaje del seguro que ya usaste con ese adelanto",
+   "expresion": "round(150000/500000*100,2)",
+   "resultado": 30.0
+  },
+  {
+   "descripcion": "Máximo adelantable si el tope es 75% de $500,000",
+   "expresion": "500000*0.75",
+   "resultado": 375000
+  },
+  {
+   "descripcion": "Lo que quedaría para la familia si tomas el máximo de 75%",
+   "expresion": "500000-500000*0.75",
+   "resultado": 125000
+  },
+  {
+   "descripcion": "Lo que te llega a ti si pides $150,000 y se descuenta una cuota de $150",
+   "expresion": "150000-150",
+   "resultado": 149850
+  },
+  {
+   "descripcion": "Lo que se resta del pago de tu familia con ese adelanto (monto pedido, no la cuota)",
+   "expresion": "150000",
+   "resultado": 150000
+  },
+  {
+   "descripcion": "Con una póliza de $100,000, un adelanto de $50,000 deja a la familia con",
+   "expresion": "100000-50000",
+   "resultado": 50000
+  }
+ ],
+ "consejo": "Antes de comprar o usar tu seguro de vida, pregunta tres cosas por escrito: 1) cuánto puedo adelantar y por qué enfermedades (terminal, crónica o crítica), 2) si hay descuento o cuota, y 3) cuánto le queda a mi familia después. Calcula el seguro pensando en las dos necesidades: tu enfermedad y tu familia. Si lo usas, toma solo lo que necesites. Para los impuestos de tu caso, consulta a un preparador.",
+ "que_no_decir": [
+  "Que el adelanto es dinero extra o gratis.",
+  "Que no se descuenta de nada, o que la familia recibe el mismo monto completo.",
+  "Prometer montos, porcentajes o enfermedades cubiertas sin decir que depende de la póliza.",
+  "Prometer que todo adelanto está libre de impuestos: depende del tipo de enfermedad y de los límites del IRS.",
+  "Decir que es un préstamo con intereses que hay que devolver (en general no lo es, pero puede tener descuento o cuota).",
+  "Dar cifras de crecimiento o de ahorro del IUL en este video, o hablar de retiro."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "comenta",
+ "idea": "El adelanto por enfermedad no hay que devolverlo: se descuenta de lo que recibiría tu familia.",
+ "gancho_pedido": "El adelanto por enfermedad no hay que devolverlo: se descuenta de lo que recibiría tu familia.",
+ "ganchos_recientes": [
+  "A los cincuenta ya no hay tiempo que perder, / pero todavía puedes juntar más de lo que crees. / Al final te digo el número exacto / que sale con $6,000 al año,",
+  "Dos viudas heredan una casa. / Una la recibe pagada, la otra con deuda. / Una duerme tranquila. La otra corre cada mes. / Y la diferencia se arregla con un papel.",
+  "La demanda del accidente paga en años. / Tu renta se cobra este mes. / Y antes de hablar con un abogado, / al final te digo las tres preguntas",
+  "A los 55, el tiempo ya no te ayuda. / Tu retiro ya no se arma igual. / Solo una cosa lo mueve ahora, / y no es el interés.",
+  "La hipoteca dura treinta años. / Nadie sabe si vas a durar treinta años trabajando. / Y si pagas 10 años puntual, / casi toda la deuda sigue ahí.",
+  "Si te enfermas y te llega dinero, / muchos creen que el IRS se lleva su parte. / En general, no es así. / Al final te digo los dos papeles",
+  "«Ya es tarde para ahorrar» / es la frase que más cara te sale. / Mira la cuenta de 10 años. / Al final te digo cuánto dinero",
+  "El dueño de casa no perdona la renta / ni siquiera por luto. / Si faltas a la mitad de tu contrato, / la renta sigue corriendo."
+ ]
+}

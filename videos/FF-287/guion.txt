@@ -1,0 +1,53 @@
+# FF-287 · Finanzas Familiares · EST-01 · El retiro que le tiene que alcanzar a ella
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Esperanza de vida a los 65 años, hombres, EE. UU. 2024 (años) = 18.4 años · https://www.cdc.gov/nchs/products/databriefs/db548.htm
+# Fuente: Diferencia en esperanza de vida a los 65 entre mujeres y hombres, 2024 (años) = 2.4 años · https://www.cdc.gov/nchs/products/databriefs/db548.htm
+# Fuente: Diferencia en esperanza de vida al nacer entre mujeres y hombres, 2024 (años) = 4.9 años · https://www.cdc.gov/nchs/products/databriefs/db548.htm
+# Fuente: Cheque promedio mensual de Seguro Social, hombres jubilados (dic. 2025) = 2282.28 $ · https://finance.yahoo.com/economy/policy/articles/heres-average-social-security-benefit-230054015.html
+# Fuente: Cheque promedio mensual de Seguro Social, mujeres jubiladas (dic. 2025) = 1872.43 $ · https://finance.yahoo.com/economy/policy/articles/heres-average-social-security-benefit-230054015.html
+# Fuente: Regla del Seguro Social: el sobreviviente se queda con el cheque más grande de los dos y el más chico se acaba (no se suman) = 1 cheque · https://finance.yahoo.com/news/happens-social-security-benefit-spouse-092900431.html
+# Fuente: Pobreza en viudas de 60 años o más (2017) vs. viudos = 14.6 % · https://www.congress.gov/crs-product/R46182
+# Fuente: Pobreza en viudos de 60 años o más (2017) = 10.5 % · https://www.congress.gov/crs-product/R46182
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Tu esposa probablemente va a vivir *más que tú*.
+Y tu retiro tiene que *alcanzarle* a ella.
+Cuando faltas, se pierde un *cheque* entero.
+Al final te digo *tres números*
+que debes calcular con ella esta noche.
+Se llama el *hueco de la viuda*.
+En Estados Unidos, ellas viven *dos años más*.
+Mientras los dos viven, entran *dos cheques*.
+En promedio, el tuyo es de unos [$2,300|dos mil trescientos].
+El de ella, unos [$1,900|mil novecientos].
+Pero cuando uno falta, *no se suman*.
+Ella se queda con *el más grande*.
+Y el más chico se *acaba*.
+Casi [45%|cuarenta y cinco por ciento] del Seguro Social *desaparece*.
+Pero aquí viene *lo peor*:
+la renta, la luz y la troca *no bajan*.
+Tu casa gasta [$4,500|cuatro mil quinientos] al mes.
+Ella recibe solo [$2,300|dos mil trescientos] del Seguro Social.
+Le faltan más de [$2,200|dos mil doscientos] *cada mes*.
+En [8|ocho] años, son más de [$212,000|doscientos doce mil].
+Una forma de taparlo es el [IUL|a yu el],
+un *seguro de vida indexado*.
+Es dinero *tuyo* para tu retiro.
+Puede crecer *hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde*: *piso cero*.
+Si empiezas joven y ahorras *cada mes*,
+pones en total [$108,000|ciento ocho mil].
+Podrías llegar a más de [$650,000|seiscientos cincuenta mil]
+para tu *retiro*, según *cuándo empieces*.
+Ahora sí, los *tres números* para esta noche:
+lo que gasta tu *casa*,
+el *cheque* que le queda a ella,
+y lo que *falta* cada mes.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien está planeando su *retiro*.

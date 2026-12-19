@@ -1,0 +1,157 @@
+{
+ "titulo": "El retiro que le tiene que alcanzar a ella",
+ "angulo": "Planeas el retiro de los dos con dos cheques del Seguro Social, pero cuando tú faltas el cheque más chico desaparece para siempre y las cuentas de la casa siguen igual, justo cuando ella lleva más años por delante.",
+ "explicacion": "A los 65, una mujer en Estados Unidos vive en promedio unos 2.4 años más que un hombre. Mientras los dos viven, entran dos cheques del Seguro Social. Cuando uno falta, la viuda se queda solo con el más grande de los dos, y el otro se pierde. En el promedio, ella gana menos que él, así que la casa pierde cerca de 45% del Seguro Social, pero la renta, la luz y la troca no bajan. Un ahorro que crece hasta 10% al año y que empiezas joven puede cubrir ese hueco, y es dinero que tu esposa puede usar después.",
+ "datos": [
+  {
+   "dato": "Esperanza de vida a los 65 años, hombres, EE. UU. 2024 (años)",
+   "valor": 18.4,
+   "unidad": "años",
+   "fuente": "https://www.cdc.gov/nchs/products/databriefs/db548.htm"
+  },
+  {
+   "dato": "Diferencia en esperanza de vida a los 65 entre mujeres y hombres, 2024 (años)",
+   "valor": 2.4,
+   "unidad": "años",
+   "fuente": "https://www.cdc.gov/nchs/products/databriefs/db548.htm"
+  },
+  {
+   "dato": "Diferencia en esperanza de vida al nacer entre mujeres y hombres, 2024 (años)",
+   "valor": 4.9,
+   "unidad": "años",
+   "fuente": "https://www.cdc.gov/nchs/products/databriefs/db548.htm"
+  },
+  {
+   "dato": "Cheque promedio mensual de Seguro Social, hombres jubilados (dic. 2025)",
+   "valor": 2282.28,
+   "unidad": "$",
+   "fuente": "https://finance.yahoo.com/economy/policy/articles/heres-average-social-security-benefit-230054015.html"
+  },
+  {
+   "dato": "Cheque promedio mensual de Seguro Social, mujeres jubiladas (dic. 2025)",
+   "valor": 1872.43,
+   "unidad": "$",
+   "fuente": "https://finance.yahoo.com/economy/policy/articles/heres-average-social-security-benefit-230054015.html"
+  },
+  {
+   "dato": "Regla del Seguro Social: el sobreviviente se queda con el cheque más grande de los dos y el más chico se acaba (no se suman)",
+   "valor": 1,
+   "unidad": "cheque",
+   "fuente": "https://finance.yahoo.com/news/happens-social-security-benefit-spouse-092900431.html"
+  },
+  {
+   "dato": "Pobreza en viudas de 60 años o más (2017) vs. viudos",
+   "valor": 14.6,
+   "unidad": "%",
+   "fuente": "https://www.congress.gov/crs-product/R46182"
+  },
+  {
+   "dato": "Pobreza en viudos de 60 años o más (2017)",
+   "valor": 10.5,
+   "unidad": "%",
+   "fuente": "https://www.congress.gov/crs-product/R46182"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Esperanza de vida de la mujer a los 65 (2024): hombres 18.4 + brecha 2.4",
+   "expresion": "18.4+2.4",
+   "resultado": 20.8
+  },
+  {
+   "descripcion": "Seguro Social de la pareja con los dos cheques promedio por mes",
+   "expresion": "2282.28+1872.43",
+   "resultado": 4154.71
+  },
+  {
+   "descripcion": "Lo que se pierde por mes cuando falta uno (se va el cheque más chico, el de ella)",
+   "expresion": "1872.43",
+   "resultado": 1872.43
+  },
+  {
+   "descripcion": "Porcentaje del Seguro Social de la casa que desaparece",
+   "expresion": "round(1872.43/4154.71*100,2)",
+   "resultado": 45.07
+  },
+  {
+   "descripcion": "Lo que se pierde por año",
+   "expresion": "1872.43*12",
+   "resultado": 22469.16
+  },
+  {
+   "descripcion": "Ejemplo: la casa gasta $4,500 al mes y la viuda recibe solo $2,282.28 de Seguro Social. Falta por mes",
+   "expresion": "4500-2282.28",
+   "resultado": 2217.72
+  },
+  {
+   "descripcion": "Ese hueco por año",
+   "expresion": "(4500-2282.28)*12",
+   "resultado": 26612.64
+  },
+  {
+   "descripcion": "Ese hueco en 8 años de viudez (supuesto de ejemplo)",
+   "expresion": "(4500-2282.28)*12*8",
+   "resultado": 212901.12
+  },
+  {
+   "descripcion": "Aportes propios: empieza a los 35 con $300 al mes ($3,600 al año) hasta los 65 (30 años)",
+   "expresion": "3600*30",
+   "resultado": 108000
+  },
+  {
+   "descripcion": "Proyección al 10% anual, aporte al inicio de cada año, de los 35 a los 65 (máximo de un buen año; un mal año vale 0%)",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 651396.33
+  },
+  {
+   "descripcion": "Parte de esa proyección que sería ganancia y no aporte tuyo",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1-108000,2)",
+   "resultado": 543396.33
+  }
+ ],
+ "consejo": "Haz la cuenta con tu esposa de qué pasa con la casa si solo queda un cheque de Seguro Social, el más grande de los dos. Calcula cuánto falta cada mes y planea el retiro para que le alcance a ella, no solo a ti. Empieza un ahorro automático para el retiro, como un IUL, con el dinero a nombre de la familia y a ella como beneficiaria. Pide que te muestren la proyección con la edad en que empiezas. Compara el costo con otras opciones antes de firmar.",
+ "que_no_decir": [
+  "Que el 10% es una tasa fija o garantizada: es el máximo de un buen año, y un mal año vale 0%.",
+  "Que $651,396.33 es una promesa: es una proyección con 10% todos los años, y el promedio real casi siempre queda por debajo.",
+  "Que todas las mujeres viven más que sus esposos: es un promedio, no una regla para cada pareja.",
+  "Que la viuda siempre pierde el 45% del cheque: depende de quién ganó más; en el ejemplo se usan promedios por sexo.",
+  "Que los $4,500 al mes ni los 8 años de viudez son datos oficiales: son supuestos de ejemplo.",
+  "Que los datos de pobreza de viudas (2017) son de hoy: son de 2017.",
+  "Que el IUL no tiene costos ni condiciones, o que el dinero 'no paga impuestos' sin explicar límites y reglas.",
+  "Que el IUL reemplaza el Seguro Social, o que sirve de inversión en la bolsa.",
+  "Repetir cifras de otros videos (la brecha de 5 años en vida al nacer, el 40% de reemplazo, $255, 2034)."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "Tu esposa probablemente va a vivir más que tú. Tu plan de retiro tiene que alcanzarle a ella.",
+ "gancho_pedido": "Tu esposa probablemente va a vivir más que tú. Tu plan de retiro tiene que alcanzarle a ella.",
+ "ganchos_recientes": [
+  "Dos viudas heredan una casa. / Una la recibe pagada, la otra con deuda. / Una duerme tranquila. La otra corre cada mes. / Y la diferencia se arregla con un papel.",
+  "La demanda del accidente paga en años. / Tu renta se cobra este mes. / Y antes de hablar con un abogado, / al final te digo las tres preguntas",
+  "A los 55, el tiempo ya no te ayuda. / Tu retiro ya no se arma igual. / Solo una cosa lo mueve ahora, / y no es el interés.",
+  "La hipoteca dura treinta años. / Nadie sabe si vas a durar treinta años trabajando. / Y si pagas 10 años puntual, / casi toda la deuda sigue ahí.",
+  "Si te enfermas y te llega dinero, / muchos creen que el IRS se lleva su parte. / En general, no es así. / Al final te digo los dos papeles",
+  "«Ya es tarde para ahorrar» / es la frase que más cara te sale. / Mira la cuenta de 10 años. / Al final te digo cuánto dinero",
+  "El dueño de casa no perdona la renta / ni siquiera por luto. / Si faltas a la mitad de tu contrato, / la renta sigue corriendo.",
+  "El adelanto por enfermedad no se devuelve, / pero se lo quitan a tu familia. / Al final te digo la pregunta / de siete palabras que casi nadie hace."
+ ]
+}

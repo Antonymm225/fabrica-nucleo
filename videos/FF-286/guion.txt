@@ -1,0 +1,47 @@
+# FF-286 · Finanzas Familiares · EST-01 · El adelanto sale de lo de tu familia
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: La regla modelo de la NAIC define los beneficios acelerados como pagos en vida que reducen el beneficio por muerte que de otro modo se pagaría = 1 regla (reduce el beneficio por muerte) · https://content.naic.org/sites/default/files/model-law-620-accelerated-benefits.pdf
+# Fuente: Ejemplo de contrato real (North American): el beneficio por muerte se reduce por el monto total adelantado = 100 % del monto adelantado se resta · https://www.northamericancompany.com/documents/35457/7742312/502NM+Accelerated+Death+Benefit+Endorsement+Consumer+Guide+CA.pdf/fe948fae-50ce-a621-2695-990083923d09
+# Fuente: Máximo que se puede adelantar por enfermedad terminal en un producto de North American (ejemplo, varía por póliza) = 75 % del beneficio por muerte · https://www.northamericancompany.com/documents/35457/5723113/NAM-2147.pdf/7248d9cf-4816-4e66-b387-01cc9b7b3e39
+# Fuente: Cuota administrativa en un contrato de Thrivent (ejemplo) que se descuenta del adelanto = 150 $ · https://www.thrivent.com/start-now/files/4081A.pdf
+# Fuente: Definición de terminal en ese contrato de Thrivent: esperanza de vida de 24 meses o menos, con descuento actuarial por pagar antes = 24 meses · https://www.thrivent.com/start-now/files/4081AMA.pdf
+# Fuente: El IRS excluye de ingreso los adelantos por enfermedad terminal; para enfermedad crónica pagada por periodos aplica un límite = 1 regla de impuestos · https://www.irs.gov/publications/p525
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+El adelanto por enfermedad *no se devuelve*,
+pero se lo quitan a *tu familia*.
+Al final te digo la *pregunta*
+de *siete palabras* que casi nadie hace.
+Se llama *beneficio en vida*.
+Es tu propio *seguro* de vida,
+pero pagado *antes de tiempo*.
+Digamos que te dan una enfermedad *grave*.
+Pides [$150,000|ciento cincuenta mil dólares] *adelantados*.
+Alcanza para los *biles* y el tratamiento.
+Pero aquí viene lo que *nadie te dice*:
+ese dinero *no es extra*.
+Se resta de lo que cobra *tu familia*.
+Ya usaste el [30%|treinta por ciento] de tu *seguro*.
+A tu familia le quedan [$350,000|trescientos cincuenta mil].
+Es *menos* para pagar la casa si faltas.
+Y algunas pólizas cobran una *cuota*
+de [$150|ciento cincuenta dólares] por tramitarlo.
+Y esto es *legal*: viene en el contrato.
+Por eso el seguro debe ser *grande*,
+para tu enfermedad y para *tu familia*.
+Ahí entra el [IUL|a yu el], un *seguro de vida indexado*.
+Es tuyo y crece *hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde* por esa caída.
+Tiene *piso cero*.
+Si te da una enfermedad *crónica, crítica o terminal*,
+puedes usar parte *en vida*, según tu póliza.
+Ahora sí, la pregunta de *siete palabras*:
+¿Cuánto le queda a mi *familia* después?
+Pídela *por escrito* antes de firmar.
+Comenta la palabra [IUL|a yu el]
+y te mando el *link*.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien tiene *seguro de vida*.

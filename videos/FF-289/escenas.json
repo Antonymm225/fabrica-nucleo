@@ -1,0 +1,685 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: una cuadrilla de roofers con promedios del Seguro Social para trabajadores jóvenes, no una predicción personal. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 1,
+  "fondo": "liso",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu seguro",
+   "contador": "tu cuerpo |falla",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 92,
+     "tam": 36,
+     "cara": "feliz",
+     "gorro": "casco",
+     "cambia": {
+      "en": [
+       1,
+       "aguanta"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 72,
+     "y": 55,
+     "tam": 32,
+     "en": [
+      1,
+      "cuerpo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "solo al morir",
+   "contador": "seguro |solo muerte",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 92,
+     "tam": 36,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 1,
+     "cambia": {
+      "en": [
+       3,
+       "nada"
+      ],
+      "cara": "enojado"
+     }
+    },
+    {
+     "id": "b",
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 72,
+     "y": 45,
+     "tam": 34,
+     "etiqueta": "SOLO AL MORIR",
+     "en": [
+      2,
+      "seguro"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "b",
+     "en": [
+      3,
+      "nada"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    4
+   ],
+   "capitulo": "tres palabras",
+   "contador": "pídelo |por escrito",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Pídelo por escrito",
+     "en": [
+      4
+     ],
+     "renglones": [
+      {
+       "texto": "Palabra uno",
+       "valor": "¿?",
+       "en": [
+        4,
+        "tres"
+       ]
+      },
+      {
+       "texto": "Palabra dos",
+       "valor": "¿?",
+       "en": [
+        4,
+        "palabras"
+       ]
+      },
+      {
+       "texto": "Palabra tres",
+       "valor": "¿?",
+       "en": [
+        5,
+        "pedir"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 2,
+      "en": [
+       5,
+       "escrito"
+      ],
+      "texto": "¡pídelo!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "sorprendido",
+     "gorro": "sombrero",
+     "en": [
+      5,
+      "firmar"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    6
+   ],
+   "capitulo": "la trampa",
+   "contador": "trampa |seguro",
+   "filas": [
+    "SOLO",
+    "MUERTE"
+   ],
+   "en": [
+    6,
+    "morir"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "seguro social",
+   "contador": "jóvenes |de hoy",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 28,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "JÓVENES DE HOY"
+    },
+    {
+     "que": "texto",
+     "texto": "25% SE INCAPACITAN",
+     "x": 50,
+     "y": 25,
+     "color": "principal",
+     "en": [
+      8,
+      "25"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "12% SE MUEREN",
+     "x": 50,
+     "y": 45,
+     "color": "gris",
+     "en": [
+      10,
+      "12"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    11
+   ],
+   "capitulo": "el dato",
+   "contador": "antes de |jubilarte",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "2 VECES",
+    "etiqueta": "MÁS PROBABLE",
+    "en": [
+     11,
+     "dos"
+    ]
+   },
+   "cae": {
+    "objeto": "hospital",
+    "letrero": "CUERPO",
+    "en": [
+     12,
+     "cuerpo"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "una cuadrilla",
+   "contador": "cuadrilla |de roofers",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "UNA CUADRILLA",
+     "color": "tinta",
+     "x": 50,
+     "y": 30,
+     "tam": 5
+    },
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 94,
+     "tam": 28,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "etiqueta": "4 INCAPACITADOS",
+     "en": [
+      14,
+      "incapacitan"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 78,
+     "y": 94,
+     "tam": 28,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 2,
+     "etiqueta": "2 SE MUEREN",
+     "en": [
+      15,
+      "mueren"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    16
+   ],
+   "capitulo": "quién cobra",
+   "contador": "paga a |los 2",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "f",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 22,
+     "y": 28,
+     "tam": 30,
+     "etiqueta": "FAMILIA"
+    },
+    {
+     "id": "b",
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 78,
+     "y": 28,
+     "tam": 28,
+     "etiqueta": "EL SEGURO",
+     "en": [
+      16,
+      "seguro"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "b",
+     "a": "f",
+     "en": [
+      16,
+      "paga"
+     ],
+     "hasta": [
+      16,
+      "esos"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 28,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "LOS 4 VIVOS",
+     "en": [
+      17,
+      "siguen"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 80,
+     "y": 72,
+     "tam": 24,
+     "etiqueta": "RENTA",
+     "en": [
+      19,
+      "renta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "en vida",
+   "contador": "paga |en vida",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "p",
+     "que": "persona",
+     "x": 76,
+     "y": 92,
+     "tam": 36,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 3,
+     "cambia": {
+      "en": [
+       21,
+       "vida"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "¿Pagan si sigo vivo?",
+     "piensa": true,
+     "cola": 1,
+     "x": 62,
+     "y": 16,
+     "en": [
+      20,
+      "nadie"
+     ]
+    },
+    {
+     "id": "m",
+     "que": "objeto",
+     "objeto": "moneda",
+     "x": 24,
+     "y": 68,
+     "tam": 26,
+     "etiqueta": "EN VIDA",
+     "en": [
+      21,
+      "adelantan"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "m",
+     "a": "p",
+     "en": [
+      21,
+      "dinero"
+     ],
+     "hasta": [
+      21,
+      "vida"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "x": 24,
+     "y": 38,
+     "color": "principal",
+     "tam": 8,
+     "en": [
+      22,
+      "IUL"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    23
+   ],
+   "capitulo": "enfermedad grave",
+   "contador": "adelanto |en vida",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "p",
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "cambia": {
+      "en": [
+       24,
+       "dinero"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "id": "h",
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 74,
+     "y": 38,
+     "tam": 30,
+     "en": [
+      23,
+      "diagnostican"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "h",
+     "a": "p",
+     "en": [
+      24,
+      "adelantarte"
+     ],
+     "hasta": [
+      24,
+      "dinero"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 76,
+     "tam": 22,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      25,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    26
+   ],
+   "capitulo": "tu dinero",
+   "contador": "crece |hasta 10%",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "grafica",
+     "x": 50,
+     "y": 88,
+     "inicio": 1,
+     "final": 4,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "TU DINERO",
+     "en": [
+      26,
+      "dinero"
+     ],
+     "hasta": [
+      29,
+      "cero"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "HASTA 10% AL AÑO",
+     "x": 50,
+     "y": 12,
+     "color": "verde",
+     "tam": 5,
+     "en": [
+      27,
+      "hasta"
+     ],
+     "sale": [
+      28,
+      "cae"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "x": 50,
+     "y": 12,
+     "color": "principal",
+     "tam": 6,
+     "en": [
+      28,
+      "cae"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "las palabras",
+   "contador": "pide |por escrito",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      30
+     ],
+     "items": [
+      {
+       "texto": "Terminal",
+       "en": [
+        31,
+        "terminal"
+       ]
+      },
+      {
+       "texto": "Crónica",
+       "en": [
+        31,
+        "crónica"
+       ]
+      },
+      {
+       "texto": "Crítica",
+       "en": [
+        31,
+        "crítica"
+       ]
+      },
+      {
+       "texto": "¿Cuánto cuesta y cómo la define?",
+       "en": [
+        33,
+        "cuesta"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "check",
+     "x": 50,
+     "y": 88,
+     "en": [
+      33,
+      "define"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    34
+   ],
+   "capitulo": "da el paso",
+   "contador": "link |en biografía",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "c",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Tu link aquí",
+     "x": 28,
+     "y": 50
+    },
+    {
+     "id": "f",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 52,
+     "tam": 30,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      37,
+      "familia"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "c",
+     "a": "f",
+     "en": [
+      35,
+      "link"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    38
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    38,
+    "Sígueme"
+   ],
+   "compartir": [
+    39,
+    "compártelo"
+   ]
+  }
+ ]
+}

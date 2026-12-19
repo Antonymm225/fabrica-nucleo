@@ -1,0 +1,52 @@
+# FF-290 · Finanzas Familiares · EST-01 · Dos cheques, uno solo
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Regla: el sobreviviente conserva el cheque más grande de los dos y el más bajo se detiene (artículo que cita a SSA; confirmar en ssa.gov) = 1 cheque · https://finance.yahoo.com/healthcare/articles/two-social-security-checks-become-200526244.html
+# Fuente: El pago de sobreviviente empieza en este porcentaje del beneficio del fallecido (a la edad mínima de sobreviviente) y sube si espera = 71.5 % · https://finance.yahoo.com/healthcare/articles/two-social-security-checks-become-200526244.html
+# Fuente: VERIFICAR (de memoria, no confirmado en esta sesión): promedio SSA 2026 de pareja de jubilados donde los dos cobran = 3208 $ al mes · https://www.ssa.gov/news/en/cola/factsheet.html
+# Fuente: Ejemplo ilustrativo (no es dato oficial): cheque de él = 2300 $ al mes · https://www.ssa.gov/news/en/cola/factsheet.html
+# Fuente: Ejemplo ilustrativo (no es dato oficial): cheque de ella = 900 $ al mes · https://www.ssa.gov/news/en/cola/factsheet.html
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Pagaron los dos *Seguro Social* toda la vida.
+Pero cuando muere uno, llega *un solo cheque*.
+Los cheques no se juntan: *se acaba uno*.
+Al final te enseño una *resta* de dos números
+que dice cuánto te va a *faltar* cada mes.
+Se llama el *cheque chico* que desaparece.
+Digamos que él cobra [$2,300|dos mil trescientos] al mes,
+y ella cobra [$900|novecientos].
+Juntos, entran [$3,200|tres mil doscientos] a la casa.
+Si él muere, ella no cobra los *dos*.
+Se queda con el cheque *más grande*,
+y el *más chico* se acaba.
+Ahora entran [$2,300|dos mil trescientos], no [$3,200|tres mil doscientos].
+Son [$900|novecientos] menos *cada mes*.
+Son [$10,800|diez mil ochocientos dólares] al *año*.
+Pero aquí viene lo que nadie te dice:
+la *renta* de octubre llega igual,
+aunque ya no entren los [$3,200|tres mil doscientos].
+Ese hueco lo llena un *ahorro propio*.
+Y entre más pronto empiezas, más *crece*.
+Ahora sí, la *resta*:
+suma los dos cheques que esperan
+en tu cuenta del *Seguro Social*,
+y quítale el *más chico*.
+Ese número es tu *hueco* de cada mes.
+Para llenarlo existe el [IUL|a yu el],
+un *seguro de vida indexado*.
+Es *tuyo*, y tu dinero puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierdes* por esa caída.
+Tiene *piso cero*.
+Si empiezas *joven* y aportas cada mes,
+podrías llegar hasta *medio millón*
+para tu *retiro*.
+Depende de *cuándo* empiezas.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien cuenta con *dos cheques*.

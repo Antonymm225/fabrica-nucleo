@@ -1,0 +1,53 @@
+# FF-283 · Finanzas Familiares · EST-01 · El dinero en vida y el IRS
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Meses de esperanza de vida certificada por un doctor para que el adelanto por enfermedad terminal sea no gravable (IRS Pub. 525) = 24 meses · https://www.irs.gov/publications/p525
+# Fuente: Tope por día (per diem) para beneficios por enfermedad crónica libres de impuesto en 2026, salvo que los costos reales de cuidado sean mayores = 430 $ · https://www.thinkadvisor.com/tax-facts/2024/03/13/54-what-is-the-income-tax-treatment-of-an-accelerated-death-benefit-payment-from-a-life-insurance-contract/
+# Fuente: Tope por día en 2025 = 420 $ · https://www.thinkadvisor.com/tax-facts/2024/03/13/54-what-is-the-income-tax-treatment-of-an-accelerated-death-benefit-payment-from-a-life-insurance-contract/
+# Fuente: Para el pago por enfermedad terminal no aplica el tope por día = 0 $ · https://www.thinkadvisor.com/tax-facts/2024/03/13/54-what-is-the-income-tax-treatment-of-an-accelerated-death-benefit-payment-from-a-life-insurance-contract/
+# Fuente: Enfermedad crónica según la ley: no poder hacer 2 de 6 actividades diarias (bañarte, vestirte, comer, ir al baño, moverte, controlar esfínteres) por al menos 90 días, o deterioro cognitivo severo = 90 días · https://retirementliteracyfoundation.org/research/living-benefit-riders-up-to/
+# Fuente: Pagos por enfermedad crítica fuera de las definiciones de la sección 101(g) pueden ser gravables = 1 advertencia · https://www.dglifegroup.com/accelerated-death-benefits
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Si te enfermas y te llega dinero,
+muchos creen que el *IRS* se lleva su parte.
+En *general*, no es así.
+Al final te digo los *dos papeles*
+que tienes que guardar si cobras.
+Se llama *dinero en vida*.
+Imagina que tu adelanto pagara [22%|veintidós por ciento]
+de impuestos por ese dinero.
+El *IRS* se llevaría [$11,000|once mil dólares]
+y a ti te quedarían [$39,000|treinta y nueve mil].
+Pero con una enfermedad *terminal*,
+si un doctor certifica [24|veinticuatro] meses o menos,
+la ley lo trata como pago *por muerte*.
+En general, no cuenta como *ingreso*.
+Con una enfermedad *crónica*, es distinto.
+Es no poder bañarte ni vestirte
+por [90|noventa] días o más.
+Ahí el IRS fija [$430|cuatrocientos treinta dólares] al *día*.
+O sea, [$12,900|doce mil novecientos dólares] al mes.
+Si tu póliza paga más de eso,
+digamos [$2,100|dos mil cien dólares] de más,
+esa parte podría pagar *impuestos*.
+Y aquí viene lo que *nadie* te dice:
+con infarto, derrame o *cáncer*,
+si no entras como crónico o terminal,
+ese pago sí puede pagar *impuestos*.
+Un [IUL|a yu el], un *seguro de vida indexado*,
+puede incluir *beneficios en vida* si te enfermas.
+Es tuyo y crece *hasta un* [10%|diez por ciento] al año.
+Y si el mercado cae, tiene *piso cero*.
+Ojo: lo que adelantas no sale gratis.
+Se descuenta de lo que recibe *tu familia*.
+Ahora sí, los *dos papeles* que debes guardar:
+el *certificado* de tu doctor
+y las *facturas* de cuidado.
+Revisa tu póliza con un *preparador de impuestos*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien trabaja con *las manos*.

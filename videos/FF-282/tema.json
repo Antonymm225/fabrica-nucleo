@@ -1,0 +1,154 @@
+{
+ "titulo": "La hipoteca no se muere contigo",
+ "angulo": "Después de pagar 10 años completos de hipoteca de 30 años, todavía debes casi 86% del préstamo, así que si faltas a mitad de camino, la deuda casi completa sigue ahí.",
+ "explicacion": "El comprador primerizo típico tiene 38 años cuando compra, así que una hipoteca de 30 años termina cuando tiene 68. Pocos oficios aguantan tanto. Casi todos creen que, si pagan 10 años puntuales, ya llevan un tercio de la casa. Pero el pago de los primeros años es casi puro interés. En el ejemplo, después de pagar $301,950 en 10 años, solo bajaste $51,736.58 de la deuda. La tasa y el precio son datos reales de hoy. La salida es calcular tu saldo real, no los años que llevas pagando, y asegurar a tu familia por ese monto con un seguro de vida indexado (IUL), que le paga a quien tú nombres.",
+ "datos": [
+  {
+   "dato": "Edad mediana del comprador de casa por primera vez en EE.UU. (NAR 2024)",
+   "valor": 38,
+   "unidad": "años",
+   "fuente": "https://virginiarealtors.org/2024/12/09/key-takeaways-from-nars-2024-profile-of-home-buyers-and-sellers/"
+  },
+  {
+   "dato": "Porcentaje de compradores primerizos que financió su casa",
+   "valor": 91,
+   "unidad": "%",
+   "fuente": "https://virginiarealtors.org/2024/12/09/key-takeaways-from-nars-2024-profile-of-home-buyers-and-sellers/"
+  },
+  {
+   "dato": "Enganche mediano de compradores primerizos (NAR 2024)",
+   "valor": 9,
+   "unidad": "%",
+   "fuente": "https://virginiarealtors.org/2024/12/09/key-takeaways-from-nars-2024-profile-of-home-buyers-and-sellers/"
+  },
+  {
+   "dato": "Tasa promedio de hipoteca fija a 30 años (Freddie Mac PMMS, 17 dic 2026)",
+   "valor": 7.15,
+   "unidad": "%",
+   "fuente": "https://freddiemac.gcs-web.com/news-releases/news-release-details/mortgage-rates-fall-715"
+  },
+  {
+   "dato": "Precio mediano de casa existente (NAR, noviembre 2026)",
+   "valor": 409400,
+   "unidad": "$",
+   "fuente": "https://blog.remax.com/state-of-the-housing-market/"
+  },
+  {
+   "dato": "Edad promedio de los trabajadores de construcción en 2017",
+   "valor": 42.6,
+   "unidad": "años",
+   "fuente": "https://pdfs.semanticscholar.org/1520/8ed7cf86e45d9b25d6b5c0d06a2952c624a2.pdf"
+  },
+  {
+   "dato": "Porcentaje de trabajadores de construcción que no regresa al trabajo después de una lesión",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://ohsonline.com/articles/2010/03/01/the-aging-worker.aspx"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Préstamo: casa mediana de $409,400 con 9% de enganche",
+   "expresion": "round(409400*(1-0.09),2)",
+   "resultado": 372554.0
+  },
+  {
+   "descripcion": "Pago mensual de capital e interés, 30 años al 7.15%",
+   "expresion": "round(372554*(0.0715/12)/(1-(1+0.0715/12)**-360),2)",
+   "resultado": 2516.25
+  },
+  {
+   "descripcion": "Edad en que termina la hipoteca si compras a los 38",
+   "expresion": "38+30",
+   "resultado": 68
+  },
+  {
+   "descripcion": "Lo que pagas en el primer año",
+   "expresion": "round(2516.25*12,2)",
+   "resultado": 30195.0
+  },
+  {
+   "descripcion": "Saldo de la deuda después de 1 año",
+   "expresion": "round(372554*(1+0.0715/12)**12-2516.25*((1+0.0715/12)**12-1)/(0.0715/12),2)",
+   "resultado": 368877.69
+  },
+  {
+   "descripcion": "Cuánto bajó la deuda en el primer año (de $30,195 pagados)",
+   "expresion": "round(372554-368877.69,2)",
+   "resultado": 3676.31
+  },
+  {
+   "descripcion": "Interés pagado en el primer año",
+   "expresion": "round(30195-3676.31,2)",
+   "resultado": 26518.69
+  },
+  {
+   "descripcion": "Total pagado en 10 años (120 pagos)",
+   "expresion": "round(2516.25*120,2)",
+   "resultado": 301950.0
+  },
+  {
+   "descripcion": "Saldo de la deuda después de 10 años",
+   "expresion": "round(372554*(1+0.0715/12)**120-2516.25*((1+0.0715/12)**120-1)/(0.0715/12),2)",
+   "resultado": 320817.42
+  },
+  {
+   "descripcion": "Cuánto bajó la deuda en 10 años",
+   "expresion": "round(372554-320817.42,2)",
+   "resultado": 51736.58
+  },
+  {
+   "descripcion": "Porcentaje de la deuda que sigue ahí después de 10 años",
+   "expresion": "round(320817.42/372554*100,2)",
+   "resultado": 86.11
+  },
+  {
+   "descripcion": "Total pagado en los 30 años",
+   "expresion": "round(2516.25*360,2)",
+   "resultado": 905850.0
+  },
+  {
+   "descripcion": "Intereses totales en 30 años",
+   "expresion": "round(2516.25*360-372554,2)",
+   "resultado": 533296.0
+  }
+ ],
+ "consejo": "Pide a tu prestamista el saldo actual de la hipoteca y mira la columna de capital, no los años que llevas pagando. Ese saldo es lo mínimo que tu familia tendría que cubrir si tú faltas. Luego habla con un agente de seguros con licencia sobre un seguro de vida indexado (IUL) que cubra ese saldo y más (la casa, la troca y los años de sueldo). Pon a tu esposa o a quien tú decidas como beneficiaria. El dinero llega directo a ella, y ella decide si paga la casa o lo que más necesite.",
+ "que_no_decir": [
+  "No prometas que el IUL paga la hipoteca automáticamente: paga a la beneficiaria, y ella decide.",
+  "No digas que el seguro sustituye a la hipoteca ni que 'ya no deberás nada'.",
+  "No des cifras de cuánto se junta en el IUL ni proyecciones de ahorro o retiro.",
+  "No digas que 'la mayoría' va a faltar o a incapacitarse durante la hipoteca: sin probabilidad verificada, es solo un riesgo posible.",
+  "No uses el ejemplo de $372,554 como si fuera la hipoteca de todos: es un ejemplo con la casa mediana, 9% de enganche y 7.15%.",
+  "No repitas los temas ya hechos: seguro de la hipoteca con beneficiario banco, pagar la casa con el seguro, la viuda con casa pagada, el pago que sigue llegando.",
+  "No digas que el trabajador de construcción 'se retira a los 50': el dato es una edad promedio de 42.6, no un límite.",
+  "No prometas aprobación ni precio del seguro: dependen de edad, salud y compañía."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "La hipoteca dura treinta años. Nadie sabe si va a durar treinta años trabajando.",
+ "gancho_pedido": "La hipoteca dura treinta años. Nadie sabe si va a durar treinta años trabajando.",
+ "ganchos_recientes": [
+  "Si le pides prestado a tu familia / para el hospital, esa deuda cuesta. / Aunque nadie te cobre interés. / Al final te digo los tres renglones",
+  "Si ya llegaste a los cuarenta, no es tarde. / Todavía te quedan 25 años para ahorrar. / Y al final te digo la cifra exacta / que sale con $4,800 al año.",
+  "Puedes dejar tu seguro / para pagar la casa completa. / Mira la cuenta, porque la casa / sigue mandando recibos cada mes.",
+  "Chocan tu troca y no fue tu culpa. / Igual puedes pasar 3 meses sin cobrar. / Ningún seguro te paga ese sueldo. / Al final te digo la pregunta exacta",
+  "A los cincuenta ya no hay tiempo que perder, / pero todavía puedes juntar más de lo que crees. / Al final te digo el número exacto / que sale con $6,000 al año,",
+  "Dos viudas heredan una casa. / Una la recibe pagada, la otra con deuda. / Una duerme tranquila. La otra corre cada mes. / Y la diferencia se arregla con un papel.",
+  "La demanda del accidente paga en años. / Tu renta se cobra este mes. / Y antes de hablar con un abogado, / al final te digo las tres preguntas",
+  "A los 55, el tiempo ya no te ayuda. / Tu retiro ya no se arma igual. / Solo una cosa lo mueve ahora, / y no es el interés."
+ ]
+}

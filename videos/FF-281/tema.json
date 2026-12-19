@@ -1,0 +1,123 @@
+{
+ "titulo": "A los 55: el aporte manda, no el tiempo",
+ "angulo": "A los 55 ya no te ayuda el tiempo, así que lo único que mueve tu retiro es cuánto aportas, y la ley te deja aportar más justo desde los 50.",
+ "explicacion": "A los 55 te quedan unos 10 años para ahorrar hasta los 65. Lo que ahorras al mes pesa más que el interés, porque el interés tiene poco tiempo para trabajar. Los $300 al mes que alcanzan para empezar a los 40 aquí solo llegan a unos $63,000. Con $1,000 al mes llegas a más de $210,000. Lo que sí tienes a favor: la ley te deja meter más a tu retiro desde los 50. Y cobrar el Seguro Social a los 62 recorta tu cheque hasta 30% para siempre.",
+ "datos": [
+  {
+   "dato": "Saldo mediano de cuentas de retiro entre familias de 55 a 64 años que tienen cuenta (Encuesta de Finanzas del Consumidor 2022, Reserva Federal)",
+   "valor": 185000,
+   "unidad": "$",
+   "fuente": "https://www.fflw.org/blog/median-retirement-savings-by-age"
+  },
+  {
+   "dato": "Porcentaje de hogares de 55 a 64 años con alguna cuenta de retiro (el resto no tiene ninguna)",
+   "valor": 57,
+   "unidad": "%",
+   "fuente": "https://finance.yahoo.com/markets/articles/retirement-savings-55-64-olds-120500767.html"
+  },
+  {
+   "dato": "Saldo mediano en cuenta de banco, de 55 a 64 años (2022)",
+   "valor": 8000,
+   "unidad": "$",
+   "fuente": "https://finance.yahoo.com/news/55-64-olds-retirement-savings-100200686.html"
+  },
+  {
+   "dato": "Aporte extra permitido al 401(k) a partir de los 50 años (2025)",
+   "valor": 7500,
+   "unidad": "$",
+   "fuente": "https://www.troweprice.com/en/us/insights/how-catch-up-contributions-help-reach-your-retiro-savings-goal"
+  },
+  {
+   "dato": "Aporte extra permitido a una cuenta IRA a partir de los 50 años (2025)",
+   "valor": 1000,
+   "unidad": "$",
+   "fuente": "https://www.empower.com/the-currency/money/what-are-catch-up-contributions"
+  },
+  {
+   "dato": "Recorte máximo del cheque del Seguro Social si cobras a los 62 en vez de a la edad completa",
+   "valor": 30,
+   "unidad": "%",
+   "fuente": "https://www.schwab.com/learn/story/guide-on-taking-social-security"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Empiezas a los 55 con $300 al mes ($3,600 al año) y llegas a los 65 (10 años, 10% anual, aporte al inicio de cada año)",
+   "expresion": "round(3600*((1.1**10-1)/0.1)*1.1,2)",
+   "resultado": 63112.2
+  },
+  {
+   "descripcion": "Empiezas a los 55 con $500 al mes ($6,000 al año) y llegas a los 65",
+   "expresion": "round(6000*((1.1**10-1)/0.1)*1.1,2)",
+   "resultado": 105187.0
+  },
+  {
+   "descripcion": "Proyección principal: empiezas a los 55 con $1,000 al mes ($12,000 al año) y llegas a los 65",
+   "expresion": "round(12000*((1.1**10-1)/0.1)*1.1,2)",
+   "resultado": 210374.0
+  },
+  {
+   "descripcion": "Lo que pones de tu bolsillo en 10 años con $1,000 al mes",
+   "expresion": "12000*10",
+   "resultado": 120000
+  },
+  {
+   "descripcion": "Ganancia por interés con $1,000 al mes en 10 años",
+   "expresion": "round(12000*((1.1**10-1)/0.1)*1.1-12000*10,2)",
+   "resultado": 90374.0
+  },
+  {
+   "descripcion": "Aporte extra de $7,500 al año (el máximo extra del 401(k) desde los 50) durante 10 años, a los 65",
+   "expresion": "round(7500*((1.1**10-1)/0.1)*1.1,2)",
+   "resultado": 131483.55
+  },
+  {
+   "descripcion": "Cuánto es $7,500 al año por mes",
+   "expresion": "7500/12",
+   "resultado": 625.0
+  }
+ ],
+ "consejo": "Si tienes 55, no esperes a que sobre dinero. Aparta una cantidad fija cada mes que salga sola de tu cheque, aunque sean $500, y súbela cada vez que te aumenten. Si tu patrón tiene 401(k), usa el aporte extra que la ley permite desde los 50. Si no hay plan en tu trabajo, abre uno por tu cuenta, por ejemplo un IUL (seguro de vida indexado), que crece hasta 10% al año con piso cero. Y no cobres el Seguro Social a los 62 si puedes esperar.",
+ "que_no_decir": [
+  "No prometas que el 10% es fijo: es el máximo de un buen año, y un año malo vale 0%.",
+  "No digas que a los 55 es tarde ni que ya no vale la pena.",
+  "No garantices que llegarás a $210,374: es una proyección con 10% todos los años.",
+  "No digas que el IUL reemplaza el Seguro Social ni que sustituye todos los demás ahorros.",
+  "No aconsejes sacar dinero del 401(k) para pasarlo a un IUL sin hablar antes con un agente con licencia.",
+  "No uses la comparación de empezar a los 30 contra empezar a los 45, porque ya está en videos anteriores.",
+  "No des cifras exactas de impuestos sin decir que depende de cada caso."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "comenta",
+ "idea": "A los 55 ya no se arma igual. Te digo qué sí funciona a esa edad.",
+ "gancho_pedido": "A los 55 ya no se arma igual. Te digo qué sí funciona a esa edad.",
+ "ganchos_recientes": [
+  "Tu cheque sostiene dos casas, / pero tu seguro solo cuenta una. / Si faltas, las dos casas / se quedan sin cheque el mismo mes.",
+  "Si le pides prestado a tu familia / para el hospital, esa deuda cuesta. / Aunque nadie te cobre interés. / Al final te digo los tres renglones",
+  "Si ya llegaste a los cuarenta, no es tarde. / Todavía te quedan 25 años para ahorrar. / Y al final te digo la cifra exacta / que sale con $4,800 al año.",
+  "Puedes dejar tu seguro / para pagar la casa completa. / Mira la cuenta, porque la casa / sigue mandando recibos cada mes.",
+  "Chocan tu troca y no fue tu culpa. / Igual puedes pasar 3 meses sin cobrar. / Ningún seguro te paga ese sueldo. / Al final te digo la pregunta exacta",
+  "A los cincuenta ya no hay tiempo que perder, / pero todavía puedes juntar más de lo que crees. / Al final te digo el número exacto / que sale con $6,000 al año,",
+  "Dos viudas heredan una casa. / Una la recibe pagada, la otra con deuda. / Una duerme tranquila. La otra corre cada mes. / Y la diferencia se arregla con un papel.",
+  "La demanda del accidente paga en años. / Tu renta se cobra este mes. / Y antes de hablar con un abogado, / al final te digo las tres preguntas"
+ ]
+}

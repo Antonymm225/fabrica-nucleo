@@ -1,0 +1,106 @@
+{
+ "titulo": "La cuenta de diez años",
+ "angulo": "Crees que a los 50 ya no vale la pena empezar, pero cada año que no empiezas es un año que nunca recuperas. Diez años de ahorro tardío sí cambian la cuenta, y cero años dan exactamente cero.",
+ "explicacion": "Casi la mitad de los hogares de 55 años o más no tiene ningún ahorro para el retiro. Entre los hispanos, solo 27.5% de los hogares tiene una cuenta de retiro. Mucha gente piensa: «ya es tarde, para qué». Pero 'tarde' no es 'cero'. Si empiezas a los 50 con $250 al mes, a los 60 pones $30,000 de tu bolsillo. Con un crecimiento de hasta 10% al año, esa cuenta puede llegar a $52,593.50, y $22,593.50 serían interés que tú no pusiste. La alternativa de no empezar deja $0.",
+ "datos": [
+  {
+   "dato": "Porcentaje de hogares con jefe de 55 años o más que no tenía ningún ahorro para el retiro (2016, GAO). Dato de 2016, mencionarlo como 'cerca de la mitad'",
+   "valor": 48,
+   "unidad": "%",
+   "fuente": "https://www.gao.gov/products/gao-19-442r"
+  },
+  {
+   "dato": "Porcentaje de hogares hispanos o latinos con cuenta de retiro (el más bajo de todos los grupos, según el CRS del Congreso)",
+   "valor": 27.5,
+   "unidad": "%",
+   "fuente": "https://www.congress.gov/crs-product/R48143"
+  },
+  {
+   "dato": "Porcentaje de adultos hispanos que no están retirados y creen que su ahorro de retiro va bien encaminado (Reserva Federal, SHED, citado por AARP)",
+   "valor": 24,
+   "unidad": "%",
+   "fuente": "https://aarp.org/retirement/planning-for-retirement/info-2024/latino-retirement-questions-answered.html"
+  },
+  {
+   "dato": "Crecimiento máximo anual del IUL (ficha del producto, no es garantía; el piso es 0%)",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://www.federalreserve.gov/publications/2025-economic-well-being-of-us-households-in-2024-savings-and-investments.htm"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Aporte al año: $250 al mes durante 12 meses",
+   "expresion": "250*12",
+   "resultado": 3000
+  },
+  {
+   "descripcion": "Total que pones de tu bolsillo en 10 años (de los 50 a los 60)",
+   "expresion": "3000*10",
+   "resultado": 30000
+  },
+  {
+   "descripcion": "Valor a los 60 con aporte al inicio de cada año, 10 años, a 10% anual (máximo, no garantizado)",
+   "expresion": "round(3000*((1.1**10-1)/0.1)*1.1,2)",
+   "resultado": 52593.5
+  },
+  {
+   "descripcion": "Parte que es interés y no aporte tuyo",
+   "expresion": "round(3000*((1.1**10-1)/0.1)*1.1-30000,2)",
+   "resultado": 22593.5
+  },
+  {
+   "descripcion": "Cuánto más que lo aportado es el valor a los 60, en porcentaje",
+   "expresion": "round((3000*((1.1**10-1)/0.1)*1.1/30000-1)*100,1)",
+   "resultado": 75.3
+  },
+  {
+   "descripcion": "Si no empiezas a los 50 y no ahorras nada: valor a los 60",
+   "expresion": "0*10",
+   "resultado": 0
+  }
+ ],
+ "consejo": "Si tienes 45 años o más y no has empezado, no esperes a «estar listo». Escoge una cantidad que no sientas, como $250 al mes, y haz que salga sola de tu cuenta. Pídele a un agente con licencia que te muestre cuánto puede crecer un IUL con ese aporte (hasta 10% en un año bueno, 0% en uno malo, nunca pérdida por el mercado). Empieza con lo que puedas y súbelo cada vez que te aumenten.",
+ "que_no_decir": [
+  "Que el 10% está garantizado o que es lo que vas a ganar cada año: es el máximo de un buen año, y un mal año vale 0%",
+  "Que $52,593.50 es una promesa: es una proyección ilustrativa que supone 10% todos los años",
+  "Que empezar a los 50 deja igual que haber empezado a los 30",
+  "Que el IUL es una cuenta de retiro o que sustituye todo tu plan",
+  "Que con esta cantidad ya te puedes retirar: es un complemento, no todo el retiro",
+  "Cifras de aporte o de años de otros videos: no repetir $300 al mes de 45 a 60, ni $400 al mes por 25 años, ni $6,000 al año de 50 a 65, ni $24,000 aportados con $18,075 de ganancia",
+  "Citar el 48% de GAO como dato actual: es de 2016"
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "Empezar tarde es mejor que no empezar: la cuenta de diez años.",
+ "gancho_pedido": "Empezar tarde es mejor que no empezar: la cuenta de diez años.",
+ "ganchos_recientes": [
+  "Puedes dejar tu seguro / para pagar la casa completa. / Mira la cuenta, porque la casa / sigue mandando recibos cada mes.",
+  "Chocan tu troca y no fue tu culpa. / Igual puedes pasar 3 meses sin cobrar. / Ningún seguro te paga ese sueldo. / Al final te digo la pregunta exacta",
+  "A los cincuenta ya no hay tiempo que perder, / pero todavía puedes juntar más de lo que crees. / Al final te digo el número exacto / que sale con $6,000 al año,",
+  "Dos viudas heredan una casa. / Una la recibe pagada, la otra con deuda. / Una duerme tranquila. La otra corre cada mes. / Y la diferencia se arregla con un papel.",
+  "La demanda del accidente paga en años. / Tu renta se cobra este mes. / Y antes de hablar con un abogado, / al final te digo las tres preguntas",
+  "A los 55, el tiempo ya no te ayuda. / Tu retiro ya no se arma igual. / Solo una cosa lo mueve ahora, / y no es el interés.",
+  "La hipoteca dura treinta años. / Nadie sabe si vas a durar treinta años trabajando. / Y si pagas 10 años puntual, / casi toda la deuda sigue ahí.",
+  "Si te enfermas y te llega dinero, / muchos creen que el IRS se lleva su parte. / En general, no es así. / Al final te digo los dos papeles"
+ ]
+}

@@ -1,0 +1,51 @@
+# FF-281 · Finanzas Familiares · EST-01 · A los 55, el aporte manda
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Saldo mediano de cuentas de retiro entre familias de 55 a 64 años que tienen cuenta (Encuesta de Finanzas del Consumidor 2022, Reserva Federal) = 185000 $ · https://www.fflw.org/blog/median-retirement-savings-by-age
+# Fuente: Porcentaje de hogares de 55 a 64 años con alguna cuenta de retiro (el resto no tiene ninguna) = 57 % · https://finance.yahoo.com/markets/articles/retirement-savings-55-64-olds-120500767.html
+# Fuente: Saldo mediano en cuenta de banco, de 55 a 64 años (2022) = 8000 $ · https://finance.yahoo.com/news/55-64-olds-retirement-savings-100200686.html
+# Fuente: Aporte extra permitido al 401(k) a partir de los 50 años (2025) = 7500 $ · https://www.troweprice.com/en/us/insights/how-catch-up-contributions-help-reach-your-retiro-savings-goal
+# Fuente: Aporte extra permitido a una cuenta IRA a partir de los 50 años (2025) = 1000 $ · https://www.empower.com/the-currency/money/what-are-catch-up-contributions
+# Fuente: Recorte máximo del cheque del Seguro Social si cobras a los 62 en vez de a la edad completa = 30 % · https://www.schwab.com/learn/story/guide-on-taking-social-security
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+A los [55|cincuenta y cinco], el *tiempo* ya no te ayuda.
+Tu retiro ya no se arma *igual*.
+Solo una cosa lo mueve ahora,
+y no es el *interés*.
+Al final te digo cuál es,
+y la cuenta con [$1,000|mil dólares] al mes.
+Se llama *tiempo corto*.
+No es tarde. Te quedan unos [10|diez] años
+para ahorrar antes de *retirarte*.
+En tan poco tiempo, el *interés*
+casi no tiene cuándo *trabajar*.
+Entonces, ¿qué sí mueve tu *retiro*?
+Antes, algo que *nadie* te dice.
+Aquí en Estados Unidos, cobrar el *Seguro Social*
+a los [62|sesenta y dos] te recorta el cheque
+hasta [30%|treinta por ciento] para *siempre*.
+Así que tu ahorro propio *pesa* más.
+Si apartas [$1,000|mil dólares] cada mes,
+en [10|diez] años pones [$120,000|ciento veinte mil].
+Una opción es un [IUL|a yu el],
+un *seguro de vida indexado*.
+Es tuyo, y tu dinero puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierdes* por esa caída.
+Tiene *piso cero*.
+Si empiezas a los [55|cincuenta y cinco]
+con [$1,000|mil dólares] al mes,
+en [10|diez] años podrías llegar
+a más de [$210,000|doscientos diez mil].
+Ahora sí, la respuesta: *cuánto aportas*.
+Aparta una cantidad *fija* cada mes,
+que salga sola de tu *cheque*,
+y súbela cada vez que te aumenten.
+Comenta la palabra [IUL|a yu el]
+y te mando el *link*.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien sueña con su *retiro*.

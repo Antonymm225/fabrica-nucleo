@@ -1,0 +1,95 @@
+{
+ "titulo": "El contrato de renta no muere contigo",
+ "angulo": "Mucha gente cree que la renta se acaba el día que alguien muere, pero en un contrato fijo la renta sigue corriendo; en Texas la familia puede cortarla con un aviso por escrito, y casi nadie lo sabe.",
+ "explicacion": "Si firmaste un contrato de renta por un año y faltas a la mitad, el contrato no se cancela solo. En un contrato fijo, la renta restante sigue siendo una deuda que se le cobra al patrimonio de quien faltó. Si el contrato es mes a mes, termina más o menos 30 días después de avisar. En California, el dueño tiene que intentar volver a rentar la casa para bajar lo que se cobra. En Texas, el representante del patrimonio de quien vivía solo puede terminar el contrato con aviso por escrito. El contrato termina 30 días después del aviso, o cuando se cumplan todas las condiciones de la ley, lo que pase más tarde. Aun así, la renta de esos meses sigue llegando, justo cuando no entra el sueldo.",
+ "datos": [
+  {
+   "dato": "Renta mediana bruta mensual en Estados Unidos (Censo, encuesta ACS 2024)",
+   "valor": 1487,
+   "unidad": "$",
+   "fuente": "https://www.baselane.com/resources/average-rent-statistics"
+  },
+  {
+   "dato": "Días de aviso por escrito para terminar el contrato de quien vivía solo, según el Código de Propiedad de Texas 92.0162",
+   "valor": 30,
+   "unidad": "días",
+   "fuente": "https://www.texastenantlawyers.com/texas-tenant-death-lease-obligations/"
+  },
+  {
+   "dato": "En un contrato fijo, la muerte del inquilino no lo termina automáticamente; el patrimonio responde por la renta si no se devuelve la unidad (California)",
+   "valor": 1,
+   "unidad": "regla (sí sigue)",
+   "fuente": "https://www.struthers.legal/post/landlord-responsibilities-tenant-death"
+  },
+  {
+   "dato": "En California, un contrato mes a mes termina 30 días después del último pago de renta, según el Código Civil 1934",
+   "valor": 30,
+   "unidad": "días",
+   "fuente": "https://castelblanco.com/what-happens-when-a-tenant-dies-in-california/"
+  },
+  {
+   "dato": "En California, el dueño debe hacer un esfuerzo razonable para volver a rentar y reducir lo que se cobra al patrimonio",
+   "valor": 1,
+   "unidad": "regla (sí debe)",
+   "fuente": "https://castelblanco.com/what-happens-when-a-tenant-dies-in-california/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Renta que sigue corriendo si faltan 8 meses de contrato fijo y nadie lo termina ni vuelven a rentar",
+   "expresion": "8*1487",
+   "resultado": 11896
+  },
+  {
+   "descripcion": "Renta del mes de aviso (30 días) si la familia termina el contrato con aviso por escrito",
+   "expresion": "1*1487",
+   "resultado": 1487
+  },
+  {
+   "descripcion": "Diferencia entre no hacer nada y avisar a tiempo",
+   "expresion": "8*1487-1*1487",
+   "resultado": 10409
+  },
+  {
+   "descripcion": "Renta mínima que la familia debe tener lista para los primeros 2 meses (mes del aviso más el mes del trámite)",
+   "expresion": "2*1487",
+   "resultado": 2974
+  }
+ ],
+ "consejo": "Lee hoy tu contrato de renta y busca cuántos meses faltan y qué dice si alguien falta. Si firmaste con tu esposa, anota que las dos firmas responden por la renta completa. Guarda una copia donde tu familia la encuentre. Si algo pasa, que avisen al dueño por escrito lo antes posible, porque en Texas el contrato termina 30 días después del aviso. Que consulten las reglas de tu estado y pidan ayuda legal gratuita si la necesitan. Y ten un dinero listo que le llegue a tu familia rápido, para cubrir esa renta de los primeros meses sin sueldo. Ahí es donde entra el seguro de vida indexado (IUL) con beneficiario nombrado: protege a tu familia si tú faltas.",
+ "que_no_decir": [
+  "Que el dueño de casa es malo o abusivo: solo cobra lo que dice el contrato.",
+  "Que la regla es igual en todo el país: cambia por estado, y en Texas y California ya son distintas.",
+  "Que la familia nunca tiene que pagar nada: la renta atrasada y los daños siguen siendo deuda del patrimonio.",
+  "Que el dueño siempre te cobra toda la renta que falta: en California y Texas tiene que intentar volver a rentar.",
+  "Dar asesoría legal; sugerir que consulten las reglas de su estado.",
+  "Prometer cifras de ahorro o de lo que se junta en el IUL."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "El dueño de casa no perdona la renta por luto.",
+ "gancho_pedido": "El dueño de casa no perdona la renta por luto.",
+ "ganchos_recientes": [
+  "Chocan tu troca y no fue tu culpa. / Igual puedes pasar 3 meses sin cobrar. / Ningún seguro te paga ese sueldo. / Al final te digo la pregunta exacta",
+  "A los cincuenta ya no hay tiempo que perder, / pero todavía puedes juntar más de lo que crees. / Al final te digo el número exacto / que sale con $6,000 al año,",
+  "Dos viudas heredan una casa. / Una la recibe pagada, la otra con deuda. / Una duerme tranquila. La otra corre cada mes. / Y la diferencia se arregla con un papel.",
+  "La demanda del accidente paga en años. / Tu renta se cobra este mes. / Y antes de hablar con un abogado, / al final te digo las tres preguntas",
+  "A los 55, el tiempo ya no te ayuda. / Tu retiro ya no se arma igual. / Solo una cosa lo mueve ahora, / y no es el interés.",
+  "La hipoteca dura treinta años. / Nadie sabe si vas a durar treinta años trabajando. / Y si pagas 10 años puntual, / casi toda la deuda sigue ahí.",
+  "Si te enfermas y te llega dinero, / muchos creen que el IRS se lleva su parte. / En general, no es así. / Al final te digo los dos papeles",
+  "«Ya es tarde para ahorrar» / es la frase que más cara te sale. / Mira la cuenta de 10 años. / Al final te digo cuánto dinero"
+ ]
+}

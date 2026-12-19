@@ -1,0 +1,648 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: casa mediana de $409,400, 9% de enganche, hipoteca de 30 años al 7.15%. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 0,
+  "fondo": "rayas",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu hipoteca",
+   "contador": "plazo |treinta años",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 28,
+     "y": 36,
+     "tam": 32,
+     "en": [
+      0,
+      "hipoteca"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 36,
+     "tam": 30,
+     "etiqueta": "TREINTA AÑOS",
+     "en": [
+      0,
+      "treinta"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "casco",
+     "en": [
+      1,
+      "Nadie"
+     ],
+     "cambia": {
+      "en": [
+       1,
+       "trabajando"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "sello",
+     "texto": "SIGUE AHÍ",
+     "color": "rojo",
+     "x": 28,
+     "y": 36,
+     "en": [
+      3,
+      "sigue"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    4
+   ],
+   "capitulo": "el papel",
+   "contador": "pide |un papel",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "en": [
+      4,
+      "Al"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué papel es ese?",
+     "piensa": true,
+     "cola": 1,
+     "x": 26,
+     "y": 22,
+     "en": [
+      4,
+      "papel"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "banco",
+     "x": 72,
+     "y": 52,
+     "tam": 34,
+     "etiqueta": "TU BANCO",
+     "en": [
+      5,
+      "banco"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    6
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "SALDO",
+    "REAL"
+   ],
+   "en": [
+    6,
+    "saldo"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "tu edad",
+   "contador": "compras |a los 38",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 93,
+     "tam": 34,
+     "etiqueta": "A LOS 38",
+     "cara": "neutro",
+     "gorro": "casco",
+     "en": [
+      7,
+      "compras"
+     ],
+     "cambia": {
+      "en": [
+       8,
+       "termina"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 40,
+     "tam": 30,
+     "etiqueta": "A LOS 68",
+     "en": [
+      8,
+      "termina"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "préstamo |$372,554",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Hipoteca de ejemplo",
+     "en": [
+      9
+     ],
+     "renglones": [
+      {
+       "texto": "Préstamo",
+       "valor": "$372,554",
+       "en": [
+        9,
+        "372,554"
+       ]
+      },
+      {
+       "texto": "Interés al año",
+       "valor": "7.15%",
+       "en": [
+        10,
+        "7.15"
+       ]
+      },
+      {
+       "texto": "Pago al mes",
+       "valor": "$2,516",
+       "en": [
+        11,
+        "2,516"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       10,
+       "interés"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 84,
+     "y": 95,
+     "tam": 22,
+     "cara": "preocupado",
+     "gorro": "sombrero",
+     "en": [
+      11,
+      "Pagas"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    12
+   ],
+   "capitulo": "diez años",
+   "contador": "pagaste |$301,950",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "torre",
+     "x": 28,
+     "y": 93,
+     "tam": 52,
+     "valor": 301950,
+     "max": 301950,
+     "prefijo": "$",
+     "etiqueta": "PAGASTE",
+     "color": "gris",
+     "en": [
+      12,
+      "Después"
+     ],
+     "hasta": [
+      12,
+      "301,950"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 72,
+     "y": 93,
+     "tam": 52,
+     "valor": 51736,
+     "max": 301950,
+     "prefijo": "$",
+     "etiqueta": "BAJÓ LA DEUDA",
+     "en": [
+      14,
+      "bajaste"
+     ],
+     "hasta": [
+      14,
+      "51,736"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    15
+   ],
+   "capitulo": "lo que queda",
+   "contador": "deuda |86%",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "86%",
+    "etiqueta": "sigue ahí",
+    "en": [
+     15,
+     "86%"
+    ]
+   },
+   "cae": {
+    "objeto": "casa",
+    "letrero": "LA DEUDA",
+    "en": [
+     18,
+     "deuda"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    19
+   ],
+   "capitulo": "tus años",
+   "contador": "no cuentes |años",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "cal",
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 28,
+     "y": 40,
+     "tam": 30,
+     "etiqueta": "AÑOS PAGADOS",
+     "en": [
+      19,
+      "Por"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "cal",
+     "en": [
+      19,
+      "pagados"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 72,
+     "y": 93,
+     "tam": 32,
+     "etiqueta": "TÚ",
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "en": [
+      19,
+      "cuentes"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "qué hacer",
+   "contador": [
+    {
+     "en": [
+      20
+     ],
+     "texto": "paso |1 de 2"
+    },
+    {
+     "en": [
+      22
+     ],
+     "texto": "paso |2 de 2"
+    }
+   ],
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      20,
+      "Ahora"
+     ],
+     "items": [
+      {
+       "texto": "Pide a tu banco el saldo actual",
+       "en": [
+        21,
+        "saldo"
+       ]
+      },
+      {
+       "texto": "Mira la columna de capital",
+       "en": [
+        22,
+        "capital"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 26,
+     "etiqueta": "TÚ",
+     "cara": "feliz",
+     "gorro": "gorra",
+     "en": [
+      20,
+      "Ahora"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    23
+   ],
+   "capitulo": "tu familia",
+   "contador": "protege |a tu familia",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 50,
+     "y": 34,
+     "tam": 38,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      23,
+      "Ese"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "seguro de vida indexado",
+     "color": "principal",
+     "x": 50,
+     "y": 78,
+     "en": [
+      25,
+      "seguro"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "PROTEGIDA",
+     "color": "verde",
+     "x": 50,
+     "y": 34,
+     "en": [
+      26,
+      "cubra"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "quién cobra",
+   "contador": "seguro |IUL",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "seg",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 20,
+     "y": 62,
+     "tam": 24,
+     "etiqueta": "TU IUL",
+     "en": [
+      27,
+      "faltas"
+     ]
+    },
+    {
+     "id": "esp",
+     "que": "persona",
+     "x": 76,
+     "y": 93,
+     "tam": 32,
+     "etiqueta": "TU ESPOSA",
+     "cara": "feliz",
+     "gorro": "pelo",
+     "ropa": 2,
+     "piel": 2,
+     "en": [
+      28,
+      "esposa"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "seg",
+     "a": "esp",
+     "en": [
+      29,
+      "dinero"
+     ],
+     "hasta": [
+      29,
+      "ella"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "Yo decido primero",
+     "cola": 1,
+     "x": 76,
+     "y": 18,
+     "en": [
+      30,
+      "decide"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    31
+   ],
+   "capitulo": "el piso",
+   "contador": "crece |hasta 10%",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "cifra",
+     "texto": "hasta 10%",
+     "x": 50,
+     "y": 28,
+     "tam": 11,
+     "color": "verde",
+     "etiqueta": "al año"
+    },
+    {
+     "que": "cifra",
+     "texto": "0%",
+     "x": 50,
+     "y": 64,
+     "tam": 11,
+     "color": "principal",
+     "etiqueta": "piso: no baja",
+     "en": [
+      32,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    33
+   ],
+   "capitulo": "tu link",
+   "contador": "tu |familia",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí está tu link",
+     "x": 26,
+     "y": 42,
+     "en": [
+      33,
+      "Si"
+     ]
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "EL LINK",
+     "color": "principal",
+     "x": 72,
+     "y": 26,
+     "tam": 6,
+     "en": [
+      34,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      34,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 68,
+     "tam": 28,
+     "en": [
+      36,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    37
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    37,
+    "Sígueme"
+   ],
+   "compartir": [
+    38,
+    "compártelo"
+   ]
+  }
+ ]
+}

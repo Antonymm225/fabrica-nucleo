@@ -1,0 +1,111 @@
+{
+ "titulo": "El adelanto que no paga impuestos",
+ "angulo": "Casi todos creen que cualquier dinero que te llega por enfermarte paga impuestos, pero el adelanto del seguro de vida por enfermedad terminal o crónica, en general, llega libre de impuesto sobre la renta, aunque con límites que conviene conocer.",
+ "explicacion": "Cuando un doctor certifica que tienes una enfermedad terminal (se espera que mueras en 24 meses o menos), la ley federal (IRC 101(g)) trata el adelanto como si fuera pago por muerte. Por eso, en general, no cuenta como ingreso. En enfermedad crónica (no poder hacer 2 de 6 actividades diarias por 90 días o más, o deterioro cognitivo severo), el dinero queda libre de impuesto hasta un tope por día que fija el IRS: $430 al día en 2026. Si la póliza paga por enfermedad crítica (infarto, derrame, cáncer) y no entras como terminal o crónico, ese pago puede sí pagar impuestos. Todo depende de la póliza y de cómo defina la enfermedad, así que hay que preguntar y confirmarlo con un preparador de impuestos.",
+ "datos": [
+  {
+   "dato": "Meses de esperanza de vida certificada por un doctor para que el adelanto por enfermedad terminal sea no gravable (IRS Pub. 525)",
+   "valor": 24,
+   "unidad": "meses",
+   "fuente": "https://www.irs.gov/publications/p525"
+  },
+  {
+   "dato": "Tope por día (per diem) para beneficios por enfermedad crónica libres de impuesto en 2026, salvo que los costos reales de cuidado sean mayores",
+   "valor": 430,
+   "unidad": "$",
+   "fuente": "https://www.thinkadvisor.com/tax-facts/2024/03/13/54-what-is-the-income-tax-treatment-of-an-accelerated-death-benefit-payment-from-a-life-insurance-contract/"
+  },
+  {
+   "dato": "Tope por día en 2025",
+   "valor": 420,
+   "unidad": "$",
+   "fuente": "https://www.thinkadvisor.com/tax-facts/2024/03/13/54-what-is-the-income-tax-treatment-of-an-accelerated-death-benefit-payment-from-a-life-insurance-contract/"
+  },
+  {
+   "dato": "Para el pago por enfermedad terminal no aplica el tope por día",
+   "valor": 0,
+   "unidad": "$",
+   "fuente": "https://www.thinkadvisor.com/tax-facts/2024/03/13/54-what-is-the-income-tax-treatment-of-an-accelerated-death-benefit-payment-from-a-life-insurance-contract/"
+  },
+  {
+   "dato": "Enfermedad crónica según la ley: no poder hacer 2 de 6 actividades diarias (bañarte, vestirte, comer, ir al baño, moverte, controlar esfínteres) por al menos 90 días, o deterioro cognitivo severo",
+   "valor": 90,
+   "unidad": "días",
+   "fuente": "https://retirementliteracyfoundation.org/research/living-benefit-riders-up-to/"
+  },
+  {
+   "dato": "Pagos por enfermedad crítica fuera de las definiciones de la sección 101(g) pueden ser gravables",
+   "valor": 1,
+   "unidad": "advertencia",
+   "fuente": "https://www.dglifegroup.com/accelerated-death-benefits"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Tope libre de impuesto por 30 días de enfermedad crónica a $430 al día (2026)",
+   "expresion": "430*30",
+   "resultado": 12900
+  },
+  {
+   "descripcion": "Tope libre de impuesto por un año (365 días) a $430 al día",
+   "expresion": "430*365",
+   "resultado": 156950
+  },
+  {
+   "descripcion": "Ejemplo ilustrativo: impuesto que pagarías si un adelanto terminal de $50,000 contara como ingreso a una tasa supuesta del 22%",
+   "expresion": "50000*0.22",
+   "resultado": 11000
+  },
+  {
+   "descripcion": "Lo que te queda de $50,000 si pagara 22% (ejemplo hipotético, no es lo que pasa en terminal)",
+   "expresion": "50000-50000*0.22",
+   "resultado": 39000
+  },
+  {
+   "descripcion": "Ejemplo crónico: si la póliza paga $15,000 al mes y el tope es $12,900, la parte sobre el tope (posible ingreso gravable si no hay costos reales mayores)",
+   "expresion": "15000-430*30",
+   "resultado": 2100
+  },
+  {
+   "descripcion": "Ejemplo crónico: si la póliza paga $10,000 al mes, lo que queda libre de impuesto del tope",
+   "expresion": "10000-0",
+   "resultado": 10000
+  }
+ ],
+ "consejo": "Antes de que lo necesites, pregunta por escrito: 1) ¿mi póliza adelanta dinero por enfermedad terminal, crónica o crítica? 2) ¿cómo define cada una? 3) ¿cómo se reporta el pago al IRS? Si algún día cobras un adelanto, guarda el certificado del doctor y las facturas de cuidado, y revisa con un preparador de impuestos (el IRS usa el formulario 8853 para reportarlo).",
+ "que_no_decir": [
+  "Que todo beneficio en vida está libre de impuestos siempre. Se dice «en general» y depende de la póliza.",
+  "Que el adelanto por enfermedad crítica (infarto, derrame, cáncer) nunca paga impuestos: puede pagar.",
+  "Que el dinero por enfermedad crónica no tiene ningún límite: el tope es $430 al día en 2026, salvo costos reales mayores.",
+  "Dar asesoría fiscal personal o prometer el trato de impuestos de un caso individual.",
+  "Mencionar proyecciones de ahorro, retiro o cuánto se junta en el IUL en este video.",
+  "Decir que el adelanto sale gratis: lo que se adelanta se descuenta de lo que recibe tu familia."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "El dinero de los beneficios en vida, en general, no paga impuestos.",
+ "gancho_pedido": "El dinero de los beneficios en vida, en general, no paga impuestos.",
+ "ganchos_recientes": [
+  "Si ya llegaste a los cuarenta, no es tarde. / Todavía te quedan 25 años para ahorrar. / Y al final te digo la cifra exacta / que sale con $4,800 al año.",
+  "Puedes dejar tu seguro / para pagar la casa completa. / Mira la cuenta, porque la casa / sigue mandando recibos cada mes.",
+  "Chocan tu troca y no fue tu culpa. / Igual puedes pasar 3 meses sin cobrar. / Ningún seguro te paga ese sueldo. / Al final te digo la pregunta exacta",
+  "A los cincuenta ya no hay tiempo que perder, / pero todavía puedes juntar más de lo que crees. / Al final te digo el número exacto / que sale con $6,000 al año,",
+  "Dos viudas heredan una casa. / Una la recibe pagada, la otra con deuda. / Una duerme tranquila. La otra corre cada mes. / Y la diferencia se arregla con un papel.",
+  "La demanda del accidente paga en años. / Tu renta se cobra este mes. / Y antes de hablar con un abogado, / al final te digo las tres preguntas",
+  "A los 55, el tiempo ya no te ayuda. / Tu retiro ya no se arma igual. / Solo una cosa lo mueve ahora, / y no es el interés.",
+  "La hipoteca dura treinta años. / Nadie sabe si vas a durar treinta años trabajando. / Y si pagas 10 años puntual, / casi toda la deuda sigue ahí."
+ ]
+}

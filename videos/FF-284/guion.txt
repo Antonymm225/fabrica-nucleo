@@ -1,0 +1,49 @@
+# FF-284 · Finanzas Familiares · EST-01 · La cuenta de diez años
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Porcentaje de hogares con jefe de 55 años o más que no tenía ningún ahorro para el retiro (2016, GAO). Dato de 2016, mencionarlo como 'cerca de la mitad' = 48 % · https://www.gao.gov/products/gao-19-442r
+# Fuente: Porcentaje de hogares hispanos o latinos con cuenta de retiro (el más bajo de todos los grupos, según el CRS del Congreso) = 27.5 % · https://www.congress.gov/crs-product/R48143
+# Fuente: Porcentaje de adultos hispanos que no están retirados y creen que su ahorro de retiro va bien encaminado (Reserva Federal, SHED, citado por AARP) = 24 % · https://aarp.org/retirement/planning-for-retirement/info-2024/latino-retirement-questions-answered.html
+# Fuente: Crecimiento máximo anual del IUL (ficha del producto, no es garantía; el piso es 0%) = 10 % · https://www.federalreserve.gov/publications/2025-economic-well-being-of-us-households-in-2024-savings-and-investments.htm
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+«Ya es tarde para ahorrar»
+es la frase que más *cara* te sale.
+Mira la cuenta de [10|diez] años.
+Al final te digo cuánto dinero
+sale ahí que tú *nunca pusiste*.
+Se llama la trampa del *ya es tarde*.
+Cerca de la mitad de los hogares
+de gente que ya casi se *retira*
+no tiene *nada ahorrado* para eso.
+Y entre hispanos, solo [27%|veintisiete por ciento]
+tiene una *cuenta de retiro*.
+Pero «tarde» no es *cero*.
+Empiezas a los [50|cincuenta] años
+con [$3,000|tres mil dólares] al *año*.
+En [10|diez] años, pones [$30,000|treinta mil dólares]
+de tu *bolsillo*.
+Y aquí viene lo que nadie te dice:
+si lo guardas en un [IUL|a yu el],
+un *seguro de vida indexado*,
+es tuyo y puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Y si el mercado cae, *no pierdes*
+por esa caída. Tiene *piso cero*.
+[10|diez] años después, podrías llegar
+a más de [$52,000|cincuenta y dos mil dólares].
+De esos, más de [$22,000|veintidós mil dólares]
+los puso el *interés*, no tú.
+Si no empiezas, la cuenta da [$0|cero dólares].
+Esperar un año más no *regala* nada.
+Escoge una cantidad que *no sientas*,
+y haz que salga sola de tu cuenta.
+Empieza con lo que puedas,
+y súbela cada vez que te *aumenten*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien dice *ya es tarde*.

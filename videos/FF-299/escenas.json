@@ -1,0 +1,647 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: ocho meses buenos y cuatro lentos, $4,400 al año durante 30 años, con crecimiento de hasta 10% al año. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 5,
+  "fondo": "liso",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu retiro",
+   "contador": "meses |buenos y malos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 24,
+     "y": 38,
+     "tam": 30,
+     "etiqueta": "MES BUENO",
+     "en": [
+      0,
+      "Meses"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 76,
+     "y": 38,
+     "tam": 30,
+     "etiqueta": "MES MALO",
+     "en": [
+      0,
+      "malos"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "casco",
+     "en": [
+      1,
+      "retiro"
+     ],
+     "cambia": {
+      "en": [
+       2,
+       "flojo"
+      ],
+      "cara": "preocupado"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "antes de firmar",
+   "contador": "dos |preguntas",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 95,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué pregunto antes de firmar?",
+     "piensa": true,
+     "cola": 1,
+     "x": 28,
+     "y": 22,
+     "en": [
+      3,
+      "preguntas"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "DOS PREGUNTAS",
+     "color": "principal",
+     "x": 72,
+     "y": 55,
+     "en": [
+      4,
+      "firmar"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "la trampa",
+   "contador": "aporte |fijo",
+   "entrada": "destello",
+   "filas": [
+    "APORTE",
+    "FIJO"
+   ],
+   "en": [
+    5,
+    "aporte"
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "tu cheque",
+   "contador": "cheque |distinto",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 18,
+     "y": 95,
+     "tam": 28,
+     "cara": "neutro",
+     "gorro": "casco",
+     "ropa": 1,
+     "piel": 1,
+     "etiqueta": "TECHOS",
+     "en": [
+      6,
+      "trabajas"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 28,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "piel": 2,
+     "etiqueta": "JARDÍN",
+     "en": [
+      6,
+      "jardín"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 82,
+     "y": 95,
+     "tam": 28,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 4,
+     "piel": 3,
+     "etiqueta": "OBRA",
+     "en": [
+      6,
+      "construcción"
+     ],
+     "cambia": {
+      "en": [
+       7,
+       "meses"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "texto",
+     "texto": "NO ES IGUAL CADA MES",
+     "color": "principal",
+     "x": 50,
+     "y": 38,
+     "en": [
+      7,
+      "igual"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    8
+   ],
+   "capitulo": "el dato",
+   "contador": "ingreso |variable",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 50,
+     "y": 78,
+     "tam": 28,
+     "etiqueta": "ADULTOS",
+     "en": [
+      8,
+      "Reserva"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "29%",
+     "x": 50,
+     "y": 32,
+     "tam": 13,
+     "color": "principal",
+     "etiqueta": "ingreso cambia",
+     "en": [
+      8,
+      "29%"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    11
+   ],
+   "capitulo": "por su cuenta",
+   "contador": "adultos |59%",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 20,
+     "y": 95,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "cambia": {
+      "en": [
+       14,
+       "cero"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "cifra",
+     "texto": "59%",
+     "x": 68,
+     "y": 52,
+     "tam": 11,
+     "color": "principal",
+     "etiqueta": "por su cuenta",
+     "en": [
+      11,
+      "59%"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "No puedo ahorrar, no me alcanza",
+     "piensa": true,
+     "cola": 1,
+     "x": 24,
+     "y": 22,
+     "en": [
+      12,
+      "puedo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "la salida",
+   "contador": "un |IUL",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 95,
+     "tam": 34,
+     "cara": "sorprendido",
+     "gorro": "sombrero",
+     "ropa": 2,
+     "piel": 2,
+     "cambia": {
+      "en": [
+       17,
+       "flexible"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "color": "principal",
+     "tam": 12,
+     "x": 68,
+     "y": 30,
+     "en": [
+      16,
+      "IUL"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "APORTE FLEXIBLE",
+     "color": "tinta",
+     "x": 68,
+     "y": 52,
+     "en": [
+      17,
+      "flexible"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "MÁS CON TRABAJO",
+     "color": "verde",
+     "x": 68,
+     "y": 74,
+     "en": [
+      18,
+      "trabajo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    19
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "aporte |$4,400 al año",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Tu aporte en un año",
+     "en": [
+      19
+     ],
+     "renglones": [
+      {
+       "texto": "Meses buenos",
+       "valor": "8",
+       "en": [
+        20,
+        "ocho"
+       ]
+      },
+      {
+       "texto": "Meses lentos",
+       "valor": "4",
+       "en": [
+        21,
+        "cuatro"
+       ]
+      }
+     ],
+     "total": {
+      "texto": "Aportas al año",
+      "valor": "$4,400",
+      "en": [
+       22,
+       "4,400"
+      ]
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 22,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 1
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    23
+   ],
+   "capitulo": "tu retiro",
+   "contador": "hasta los |62",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "grafica",
+     "x": 50,
+     "y": 86,
+     "inicio": 4400,
+     "final": 796000,
+     "barras": 15,
+     "desdeTexto": "HOY",
+     "hastaTexto": "A LOS 62",
+     "etiqueta": "hasta 10% al año",
+     "en": [
+      23
+     ],
+     "hasta": [
+      25,
+      "796,000"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    26
+   ],
+   "capitulo": "piso cero",
+   "contador": "tú pones |$132,000",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "torre",
+     "x": 13,
+     "y": 95,
+     "tam": 26,
+     "valor": 132000,
+     "max": 796000,
+     "prefijo": "$",
+     "etiqueta": "TÚ PONES",
+     "en": [
+      26,
+      "eso"
+     ],
+     "hasta": [
+      26,
+      "132,000"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 87,
+     "y": 95,
+     "tam": 26,
+     "valor": 664000,
+     "max": 796000,
+     "prefijo": "$",
+     "etiqueta": "CRECIMIENTO",
+     "en": [
+      27,
+      "resto"
+     ],
+     "hasta": [
+      27,
+      "crecimiento"
+     ]
+    },
+    {
+     "id": "car",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 50,
+     "y": 42,
+     "tam": 22,
+     "en": [
+      28,
+      "mercado"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "PISO CERO",
+     "color": "verde",
+     "x": 50,
+     "y": 42,
+     "en": [
+      29,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "las preguntas",
+   "contador": "dos |preguntas",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 95,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "casco",
+     "ropa": 2
+    },
+    {
+     "que": "globo",
+     "texto": "¿Cuánto es lo mínimo para no cancelarse?",
+     "cola": -1,
+     "x": 40,
+     "y": 22,
+     "en": [
+      31,
+      "Cuánto"
+     ],
+     "sale": [
+      32,
+      "cuánto"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Y cuánto más puedo poner si hay trabajo?",
+     "cola": -1,
+     "x": 40,
+     "y": 22,
+     "en": [
+      32,
+      "cuánto"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    33
+   ],
+   "capitulo": "mes malo",
+   "contador": "aporte |chico",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "NO $0",
+    "etiqueta": "en tu mes malo",
+    "en": [
+     33,
+     "malo"
+    ]
+   },
+   "cae": {
+    "objeto": "calendario",
+    "letrero": "CHICO",
+    "en": [
+     34,
+     "cero"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    35
+   ],
+   "capitulo": "tu opción",
+   "contador": "link |biografía",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Tu link aquí",
+     "x": 28,
+     "y": 52
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK EN BIOGRAFÍA",
+     "color": "principal",
+     "x": 72,
+     "y": 22,
+     "en": [
+      36,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      36,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 62,
+     "tam": 28,
+     "en": [
+      38,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    39
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    39,
+    "Sígueme"
+   ],
+   "compartir": [
+    40,
+    "compártelo"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,178 @@
+{
+ "ficha": {
+  "titulo": "Meses buenos, meses malos",
+  "angulo": "El ahorro típico te pide el mismo pago todos los meses, pero tu ingreso no es igual cada mes: un IUL te deja poner más en el mes bueno y menos en el malo, y el retiro sigue creciendo.",
+  "explicacion": "Tu cheque no llega parejo. La construcción sube en primavera y verano, y baja cuando llega el frío. Casi todos los planes de ahorro piden el mismo pago fijo cada mes, y el primer mes malo te lo rompe. Con un IUL puedes poner más cuando hay trabajo y menos cuando no. Lo que cuenta es el total del año, y ese dinero sigue creciendo con interés compuesto.",
+  "datos": [
+   {
+    "dato": "Porcentaje de familias que dijo tener ingresos y gastos consistentes y predecibles mes a mes (Pew, encuesta 2015). Más de la mitad no los tiene.",
+    "valor": 47,
+    "unidad": "%",
+    "fuente": "https://www.pew.org/-/media/assets/2017/03/incomevolatility_and_financialsecurity.pdf"
+   },
+   {
+    "dato": "Porcentaje de familias cuyo ingreso cambió al menos 5% de un mes a otro (JPMorgan Chase Institute, citado por Pew). Año contra año fue 70%.",
+    "valor": 89,
+    "unidad": "%",
+    "fuente": "https://www.pew.org/en/research-and-analysis/issue-briefs/2017/03/how-income-volatility-interacts-with-american-families-financial-security"
+   },
+   {
+    "dato": "Meses al año en que el ingreso de una familia promedio cayó más de 25% por debajo de su promedio (US Financial Diaries). Otros 2.6 meses subió más de 25%.",
+    "valor": 2.5,
+    "unidad": "meses",
+    "fuente": "https://www.financialaccess.org/assets/publications/2015/usfd.pdf"
+   },
+   {
+    "dato": "La construcción suma empleos en primavera y verano y los pierde cuando llega el frío (BLS). Es una descripción, sin cifra.",
+    "valor": 0,
+    "unidad": "% (dato cualitativo)",
+    "fuente": "https://blogs.bls.gov/blog/tag/seasonal-adjustment/"
+   },
+   {
+    "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+    "valor": 10,
+    "unidad": "%",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   },
+   {
+    "dato": "Piso del IUL: no pierde por la caída del mercado",
+    "valor": 0,
+    "unidad": "%",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   },
+   {
+    "dato": "Retiro: 'podrías llegar hasta medio millón'",
+    "valor": 500000,
+    "unidad": "$",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   }
+  ],
+  "calculos": [
+   {
+    "descripcion": "Plan fijo de referencia: $300 al mes durante 12 meses. Es el mismo total que el año flexible.",
+    "expresion": "300*12",
+    "resultado": 3600
+   },
+   {
+    "descripcion": "Año flexible: 8 meses buenos a $450 y 4 meses malos a $0. El total del año es igual.",
+    "expresion": "8*450",
+    "resultado": 3600
+   },
+   {
+    "descripcion": "Total que pones de tu bolsillo, de los 33 a los 60 años (27 años a $3,600 al año).",
+    "expresion": "3600*27",
+    "resultado": 97200
+   },
+   {
+    "descripcion": "Valor a los 60 con $3,600 al año a los 33 años, aporte al inicio de cada año, 10% anual (27 años).",
+    "expresion": "round(3600*((1.1**27-1)/0.1)*1.1,2)",
+    "resultado": 479555.77
+   },
+   {
+    "descripcion": "Parte del dinero final que es ganancia y no aporte tuyo.",
+    "expresion": "round(3600*((1.1**27-1)/0.1)*1.1-3600*27,2)",
+    "resultado": 382355.77
+   },
+   {
+    "descripcion": "Porcentaje del total que es ganancia.",
+    "expresion": "round((3600*((1.1**27-1)/0.1)*1.1-3600*27)/(3600*((1.1**27-1)/0.1)*1.1)*100,2)",
+    "resultado": 79.73
+   },
+   {
+    "descripcion": "Si en todos los años solo pudieras poner $2,400 (año flojo), valor a los 60.",
+    "expresion": "round(2400*((1.1**27-1)/0.1)*1.1,2)",
+    "resultado": 319703.85
+   },
+   {
+    "descripcion": "Si en todos los años pudieras poner $4,800 (año bueno), valor a los 60.",
+    "expresion": "round(4800*((1.1**27-1)/0.1)*1.1,2)",
+    "resultado": 639407.69
+   }
+  ],
+  "consejo": "Antes de abrir un IUL, calcula una cifra de ahorro al año y no al mes. Pon más en los meses de mucho trabajo y menos en los flojos. Pregunta por escrito cuánto es el mínimo que debes mantener para que la póliza no se cancele y cuánto cuestan los cargos. Compara con tu agente un caso con tu propia temporada baja.",
+  "que_no_decir": [
+   "No digas que puedes dejar de pagar cuando quieras sin consecuencias. Si el valor en efectivo no alcanza para cubrir los costos de la póliza, esta se puede cancelar.",
+   "No digas que el 10% está garantizado. Es el máximo de un buen año. Un mal año vale 0%, y el promedio real suele quedar por debajo del 10%.",
+   "No prometas que $479,555.77 es lo que va a tener. Es una proyección con 10% todos los años y no descuenta cargos de la póliza.",
+   "No digas que el IUL es mejor que otras opciones. Presenta la flexibilidad de las primas como una característica, no como una promesa.",
+   "No uses las cifras de Pew ni de Financial Diaries como si fueran solo de gente de oficios. Son de familias en general.",
+   "No repitas el tema de pago fijo de un seguro temporal (FF-252), ni los de empezar tarde (FF-006, FF-205, FF-275)."
+  ],
+  "con_iul": true,
+  "beneficio_iul": "ahorro para el retiro",
+  "cta_iul": "biografia",
+  "idea": "Meses buenos y meses malos: un IUL te deja poner más unos meses y menos otros.",
+  "gancho_pedido": "Meses buenos y meses malos: un IUL te deja poner más unos meses y menos otros.",
+  "ganchos_recientes": [
+   "Años diciendo «luego lo veo», / y lo decides en una sola tarde. / Y esa tarde es la peor para decidir. / Al final te digo tres cosas para hoy.",
+   "Tu herramienta más cara no está en la troca. / Son tus manos, y no tienen refacción. / Y casi nadie las protege. / Al final te digo las tres preguntas",
+   "Trabajó toda la vida en tu casa, / pero para el Seguro Social cotizó cero. / Su cheque sale del tuyo, / y es la mitad o menos.",
+   "Todos conocemos una familia / que hizo una rifa para un funeral. / Ninguna quería hacerla. / Al final te digo cuántos boletos",
+   "Veinte años aprendiendo tu oficio con esa mano, / y para el seguro vale lo mismo que cualquiera. / Al final te digo la frase exacta / que tienes que buscar en tu póliza.",
+   "Si te divorcias a los 50, / tu retiro se parte en dos. / Pero esa mitad no se mueve sola. / Al final te digo las cuatro letras del papel.",
+   "El seguro de vida es lo único / que pagas esperando no usarlo. / Por eso muchos papás lo sueltan. / Pero hay partes que sí puedes usar.",
+   "Cuidas casco, botas y guantes. / Pero tu oído se gasta sin dolor, / y tu vista también. / Nadie en la obra te avisa."
+  ]
+ },
+ "video": {
+  "ganchos": [
+   "Si ahorras lo mismo cada mes, / el primer mes malo te saca del plan. / Al final te digo la pregunta exacta / que debes pedir por escrito.",
+   "Ahorrar cero en cuatro meses del año / te puede dejar con el mismo total. / Al final te digo la pregunta exacta / que debes pedir por escrito.",
+   "El plan de ahorro no sabe / que en invierno se acaba la chamba. / Al final te digo la pregunta exacta / que debes pedir por escrito.",
+   "Dos roofers ganan lo mismo al año. / Uno ahorra parejo y se sale en enero; el otro ajusta. / Al final te digo la pregunta exacta.",
+   "Llega el frío y tu cheque se encoge, / pero tu plan de ahorro cobra lo mismo. / Te enseño un año con cuatro meses en cero / que junta el mismo total. / Al final te digo la pregunta exacta que debes pedir por escrito.",
+   "¿Qué pasa con tu ahorro el mes que no hay trabajo? / Casi siempre, se rompe el plan. / Al final te digo la pregunta exacta para que no se cancele.",
+   "Hay meses buenos que se te van en gastos / y nunca llegan a tu retiro. / Al final te digo la pregunta exacta.",
+   "Nunca firmes un ahorro de pago fijo / si tu cheque sube y baja. / Al final te digo qué pregunta hacer por escrito."
+  ],
+  "gancho_elegido": "Llega el frío y tu cheque se encoge, pero tu plan de ahorro cobra lo mismo: habla de algo que el roofer o el jardinero vive cada invierno sin verlo como problema de ahorro, y el open loop (un año con cuatro meses en cero que junta el mismo total, más la pregunta exacta por escrito) suena imposible y obliga a quedarse a ver la cuenta.",
+  "titulo": "Meses buenos, meses malos",
+  "lineas": [
+   "Llega el *frío* y tu cheque se encoge,",
+   "pero tu plan de ahorro cobra *lo mismo*.",
+   "Te enseño un año con [4|cuatro] meses en *cero*",
+   "que junta *el mismo total*.",
+   "Al final te digo la *pregunta exacta*",
+   "que debes pedir *por escrito*.",
+   "Se llama el *pago fijo*.",
+   "Casi todos los planes piden *el mismo pago*",
+   "cada mes, sin importar tu *temporada*.",
+   "En Estados Unidos, [89%|ochenta y nueve por ciento] de las familias",
+   "vio cambiar su ingreso *de un mes a otro*.",
+   "Pero aquí viene lo que *nadie* te dice:",
+   "Una familia promedio pasa [2.5|dos y medio] *meses* al año",
+   "con ingreso muy por debajo del *promedio*.",
+   "Ese mes, el *pago fijo* te rompe el plan.",
+   "Con un [IUL|a yu el], un *seguro de vida indexado*,",
+   "pones más en el *mes bueno*",
+   "y menos en el *mes malo*.",
+   "Mira la cuenta del *año*.",
+   "[8|ocho] meses buenos, pones *más*.",
+   "Los otros [4|cuatro] meses, pones *cero*.",
+   "Total del año: [$3,600|tres mil seiscientos].",
+   "Mismo total que ahorrar *parejo*.",
+   "Si empiezas a los [33|treinta y tres],",
+   "a los [60|sesenta] podrías llegar a unos",
+   "[$480,000|cuatrocientos ochenta mil] para tu *retiro*.",
+   "Depende de cuándo *empieces*.",
+   "Tu dinero puede crecer *hasta un* [10%|diez por ciento] al año,",
+   "y si el mercado cae, *no pierdes*.",
+   "Tiene *piso cero*, y es *tuyo*.",
+   "Ahora sí, la *pregunta exacta*, por escrito:",
+   "¿Cuánto es el *mínimo* que debo mantener",
+   "para que la póliza *no se cancele*?",
+   "Si quieres aplicar a un [IUL|a yu el],",
+   "te dejo el *link* en mi biografía.",
+   "Un *asesor certificado* ve tu caso a detalle",
+   "y busca la mejor *opción* para tu familia.",
+   "*Sígueme* para más videos de finanzas,",
+   "y compártelo con quien trabaja por *temporadas*."
+  ],
+  "escenas_json": "[{\"tipo\":\"lienzo\",\"desde\":[0],\"capitulo\":\"tu cheque\",\"contador\":\"cheque |baja\",\"elementos\":[{\"que\":\"persona\",\"x\":26,\"y\":92,\"tam\":34,\"cara\":\"preocupado\",\"gorro\":\"casco\"},{\"que\":\"objeto\",\"objeto\":\"cartera\",\"x\":72,\"y\":28,\"tam\":26,\"etiqueta\":\"TU CHEQUE\",\"en\":[0,\"cheque\"]},{\"que\":\"objeto\",\"objeto\":\"calendario\",\"x\":72,\"y\":64,\"tam\":26,\"etiqueta\":\"PAGO FIJO\",\"en\":[1,\"plan\"]}]},{\"tipo\":\"lienzo\",\"desde\":[4],\"capitulo\":\"la pregunta\",\"contador\":\"al final |la pregunta\",\"entrada\":\"corte\",\"elementos\":[{\"que\":\"persona\",\"x\":24,\"y\":92,\"tam\":34,\"cara\":\"sorprendido\",\"gorro\":\"gorra\",\"ropa\":2},{\"que\":\"globo\",\"texto\":\"La pregunta exacta\",\"piensa\":true,\"cola\":-1,\"x\":30,\"y\":20,\"en\":[4,\"pregunta\"]},{\"que\":\"texto\",\"texto\":\"POR ESCRITO\",\"color\":\"principal\",\"tam\":5,\"x\":74,\"y\":60,\"en\":[5,\"escrito\"]}]},{\"tipo\":\"tablero\",\"desde\":[6],\"capitulo\":\"la trampa\",\"contador\":\"trampa |pago fijo\",\"filas\":[\"PAGO\",\"FIJO\"],\"en\":[6,\"fijo\"],\"entrada\":\"destello\"},{\"tipo\":\"lienzo\",\"desde\":[7],\"capitulo\":\"tu temporada\",\"contador\":\"pago |fijo\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"persona\",\"x\":24,\"y\":92,\"tam\":34,\"cara\":\"feliz\",\"gorro\":\"casco\",\"cambia\":{\"en\":[8,\"temporada\"],\"cara\":\"preocupado\"}},{\"que\":\"objeto\",\"objeto\":\"calendario\",\"x\":72,\"y\":26,\"tam\":26,\"etiqueta\":\"CADA MES\",\"en\":[8,\"cada\"]},{\"que\":\"objeto\",\"objeto\":\"casa\",\"x\":72,\"y\":64,\"tam\":26,\"etiqueta\":\"TRABAJO\",\"en\":[8,\"temporada\"]}]},{\"tipo\":\"lienzo\",\"desde\":[9],\"capitulo\":\"no eres el único\",\"contador\":\"familias |89%\",\"entrada\":\"corte\",\"elementos\":[{\"que\":\"persona\",\"x\":50,\"y\":93,\"tam\":30,\"cara\":\"sorprendido\",\"gorro\":\"gorra\",\"ropa\":3},{\"que\":\"cifra\",\"texto\":\"89%\",\"x\":50,\"y\":40,\"tam\":14,\"color\":\"principal\",\"etiqueta\":\"de las familias\",\"en\":[9,\"89\"]}]},{\"tipo\":\"lienzo\",\"desde\":[11],\"capitulo\":\"mes malo\",\"contador\":\"meses malos |2.5 al año\",\"entrada\":\"ola\",\"elementos\":[{\"que\":\"persona\",\"x\":22,\"y\":93,\"tam\":32,\"cara\":\"preocupado\",\"gorro\":\"sombrero\",\"ropa\":1,\"cambia\":{\"en\":[14,\"rompe\"],\"cara\":\"enojado\"}},{\"que\":\"globo\",\"texto\":\"¡No me alcanza!\",\"piensa\":false,\"cola\":-1,\"x\":24,\"y\":16,\"en\":[14,\"mes\"]},{\"que\":\"objeto\",\"objeto\":\"calendario\",\"x\":80,\"y\":34,\"tam\":20,\"en\":[12,\"meses\"]},{\"que\":\"cifra\",\"texto\":\"2.5\",\"x\":80,\"y\":68,\"tam\":9,\"color\":\"gris\",\"etiqueta\":\"meses malos\",\"en\":[12,\"2.5\"]}]},{\"tipo\":\"lienzo\",\"desde\":[15],\"capitulo\":\"con el IUL\",\"contador\":\"tu ahorro |flexible\",\"entrada\":\"destello\",\"elementos\":[{\"que\":\"persona\",\"x\":18,\"y\":93,\"tam\":30,\"cara\":\"feliz\",\"gorro\":\"casco\",\"etiqueta\":\"MES BUENO\"},{\"que\":\"texto\",\"texto\":\"IUL\",\"color\":\"principal\",\"tam\":7,\"x\":50,\"y\":55,\"en\":[15,\"IUL\"]},{\"que\":\"globo\",\"texto\":\"Pongo más\",\"piensa\":false,\"cola\":-1,\"x\":25,\"y\":12,\"en\":[16,\"más\"],\"sale\":[17,\"y\"]},{\"que\":\"persona\",\"x\":82,\"y\":93,\"tam\":30,\"cara\":\"preocupado\",\"gorro\":\"gorra\",\"ropa\":2,\"etiqueta\":\"MES MALO\",\"en\":[17,\"menos\"]},{\"que\":\"globo\",\"texto\":\"Pongo menos\",\"piensa\":false,\"cola\":1,\"x\":75,\"y\":32,\"en\":[17,\"menos\"]}]},{\"tipo\":\"lienzo\",\"desde\":[18],\"capitulo\":\"la cuenta\",\"contador\":\"año |$3,600\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"recibo\",\"x\":50,\"y\":6,\"tam\":82,\"titulo\":\"Tu año flexible\",\"en\":[18],\"renglones\":[{\"texto\":\"8 meses buenos\",\"valor\":\"Más\",\"en\":[19,\"8\"]},{\"texto\":\"4 meses malos\",\"valor\":\"$0\",\"en\":[20,\"4\"]}],\"total\":{\"texto\":\"Total del año\",\"valor\":\"$3,600\",\"en\":[21,\"3,600\"]}},{\"que\":\"persona\",\"x\":50,\"y\":95,\"tam\":22,\"cara\":\"feliz\",\"gorro\":\"gorra\",\"en\":[21,\"Total\"]}]},{\"tipo\":\"lienzo\",\"desde\":[22],\"capitulo\":\"mismo total\",\"contador\":\"mismo |$3,600\",\"entrada\":\"ola\",\"elementos\":[{\"que\":\"torre\",\"x\":26,\"y\":95,\"tam\":50,\"valor\":3600,\"max\":3600,\"prefijo\":\"$\",\"color\":\"gris\",\"etiqueta\":\"PLAN FIJO\",\"hasta\":[22,\"ahorrar\"]},{\"que\":\"torre\",\"x\":74,\"y\":95,\"tam\":50,\"valor\":3600,\"max\":3600,\"prefijo\":\"$\",\"etiqueta\":\"AÑO FLEXIBLE\",\"en\":[22,\"total\"],\"hasta\":[22,\"parejo\"]},{\"que\":\"check\",\"x\":50,\"y\":55,\"en\":[22,\"parejo\"]}]},{\"tipo\":\"oscura\",\"desde\":[23],\"capitulo\":\"tu retiro\",\"contador\":\"retiro |$480,000\",\"entrada\":\"corte\",\"cifra\":{\"texto\":\"$480,000\",\"etiqueta\":\"para tu retiro\",\"en\":[25,\"480,000\"]},\"cae\":{\"objeto\":\"alcancia\",\"letrero\":\"RETIRO\",\"en\":[26,\"empieces\"]}},{\"tipo\":\"lienzo\",\"desde\":[27],\"capitulo\":\"piso cero\",\"contador\":\"crece |hasta 10%\",\"entrada\":\"destello\",\"elementos\":[{\"que\":\"persona\",\"x\":22,\"y\":92,\"tam\":32,\"cara\":\"feliz\",\"gorro\":\"gorra\",\"ropa\":4},{\"que\":\"cifra\",\"texto\":\"hasta 10%\",\"x\":72,\"y\":24,\"tam\":10,\"color\":\"verde\",\"en\":[27,\"hasta\"]},{\"que\":\"objeto\",\"objeto\":\"cartera\",\"x\":72,\"y\":62,\"tam\":26,\"etiqueta\":\"TUYO\",\"en\":[28,\"mercado\"]},{\"que\":\"sello\",\"texto\":\"PISO CERO\",\"color\":\"verde\",\"x\":72,\"y\":62,\"en\":[29,\"piso\"]}]},{\"tipo\":\"lienzo\",\"desde\":[30],\"capitulo\":\"la pregunta\",\"contador\":\"pide |por escrito\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"lista\",\"x\":50,\"y\":8,\"en\":[30],\"items\":[{\"texto\":\"Pregunta por escrito el mínimo\",\"en\":[31,\"mínimo\"]},{\"texto\":\"Que la póliza no se cancele\",\"en\":[32,\"cancele\"]}]},{\"que\":\"persona\",\"x\":50,\"y\":95,\"tam\":22,\"cara\":\"neutro\",\"gorro\":\"gorra\",\"en\":[30,\"pregunta\"]}]},{\"tipo\":\"lienzo\",\"desde\":[33],\"capitulo\":\"tu link\",\"contador\":\"link |en bio\",\"entrada\":\"ola\",\"elementos\":[{\"id\":\"cel\",\"que\":\"celular\",\"modo\":\"mensaje\",\"texto\":\"Aplica aquí\",\"x\":28,\"y\":46},{\"id\":\"lk\",\"que\":\"texto\",\"texto\":\"LINK\",\"color\":\"principal\",\"tam\":6,\"x\":72,\"y\":26,\"en\":[34,\"link\"]},{\"que\":\"flecha\",\"de\":\"cel\",\"a\":\"lk\",\"en\":[34,\"link\"]},{\"que\":\"objeto\",\"objeto\":\"familia\",\"x\":72,\"y\":70,\"tam\":28,\"en\":[36,\"familia\"]}]},{\"tipo\":\"cierre\",\"desde\":[37],\"capitulo\":\"síguenos\",\"contador\":\"finanzas |familiares\",\"entrada\":\"ola\",\"nombre\":\"Finanzas Familiares\",\"sub\":\"dinero claro para tu familia\",\"seguir\":[37,\"Sígueme\"],\"compartir\":[38,\"compártelo\"]}]",
+  "aviso": "Ejemplo: $3,600 al año de los 33 a los 60 años, con 10% anual en la proyección. Contenido educativo, no es asesoría financiera."
+ },
+ "errores": [
+  "línea 23: la cifra 33 no sale de la ficha del tema (datos o cálculos)",
+  "línea 24: la cifra 60 no sale de la ficha del tema (datos o cálculos)"
+ ]
+}

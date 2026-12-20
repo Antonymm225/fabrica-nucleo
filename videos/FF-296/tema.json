@@ -1,0 +1,112 @@
+{
+ "titulo": "Divorcio a los 50: el retiro se parte en dos",
+ "angulo": "Los dos salen con la mitad del ahorro, pero cada uno tiene que vivir solo con un sueldo y por muchos años. Casi nadie sabe que el dinero del 401(k) no se parte solo: hace falta un documento del juez llamado QDRO.",
+ "explicacion": "Casi 4 de cada 10 personas que se divorcian hoy tienen 50 años o más. Un estudio con datos del Health and Retirement Study encontró que, tras el divorcio, la riqueza de hombres y mujeres cae cerca de 50%. El nivel de vida baja 45% en las mujeres y 21% en los hombres. Los dos se quedan con la mitad de los ahorros, pero cada uno paga una casa completa con un solo sueldo. Si el ahorro es un 401(k), se divide con un QDRO (orden del tribunal). Con ese documento, quien recibe su parte puede sacarla sin la multa de 10%, pero igual paga impuesto. La salida es reconstruir tu retiro de inmediato con un aporte fijo, por ejemplo un IUL que crece hasta 10% al año, con piso cero.",
+ "datos": [
+  {
+   "dato": "Parte de los divorcios en EE. UU. que involucra a personas de 50 años o más (cerca de)",
+   "valor": 40,
+   "unidad": "%",
+   "fuente": "https://www.bgsu.edu/ncfmr/resources/data/family-profiles/FP-24-22.html"
+  },
+  {
+   "dato": "Caída de la riqueza de hombres y mujeres después de un divorcio después de los 50 (aprox.)",
+   "valor": 50,
+   "unidad": "%",
+   "fuente": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9766040/"
+  },
+  {
+   "dato": "Caída del nivel de vida de las mujeres tras el divorcio gris",
+   "valor": 45,
+   "unidad": "%",
+   "fuente": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9766040/"
+  },
+  {
+   "dato": "Caída del nivel de vida de los hombres tras el divorcio gris",
+   "valor": 21,
+   "unidad": "%",
+   "fuente": "https://www.ncbi.nlm.nih.gov/pmc/articles/PMC9766040/"
+  },
+  {
+   "dato": "Años mínimos de matrimonio para cobrar Seguro Social sobre el récord del ex (hasta 50% del beneficio completo del ex)",
+   "valor": 10,
+   "unidad": "años",
+   "fuente": "https://www.chase.com/personal/investments/learning-and-insights/article/social-security-for-divorced-couples"
+  },
+  {
+   "dato": "Multa de 10% por retiro anticipado: no aplica a lo que se saca bajo un QDRO, pero sí se paga impuesto sobre la renta",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://www.farther.com/foundations/401-k-and-divorce-all-you-need-to-know"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Ejemplo: retiro de la pareja de $200,000 partido en dos: lo que le toca a cada uno",
+   "expresion": "200000/2",
+   "resultado": 100000.0
+  },
+  {
+   "descripcion": "Aporte mensual de reconstrucción a los 50: $4,200 al año dividido entre 12 meses",
+   "expresion": "4200/12",
+   "resultado": 350.0
+  },
+  {
+   "descripcion": "Total que pones de tu bolsillo de los 50 a los 62 (12 años de $4,200)",
+   "expresion": "4200*12",
+   "resultado": 50400
+  },
+  {
+   "descripcion": "Proyección al 10% anual, aporte al inicio de cada año, de los 50 a los 62 (12 años)",
+   "expresion": "round(4200*1.1*((1.1**12-1)/0.1),2)",
+   "resultado": 98795.39
+  },
+  {
+   "descripcion": "Parte de ese dinero que es crecimiento, no aporte tuyo",
+   "expresion": "round(4200*1.1*((1.1**12-1)/0.1)-4200*12,2)",
+   "resultado": 48395.39
+  }
+ ],
+ "consejo": "Si te divorcias o piensas hacerlo, haz tres cosas. Primero, pide que el divorcio incluya un QDRO por cada plan de retiro del trabajo, porque sin ese papel el dinero no se mueve. Segundo, revisa si tu matrimonio llegó a 10 años: si es así, puedes cobrar Seguro Social sobre el récord de tu ex. Tercero, empieza a reconstruir tu retiro desde el primer mes con un aporte fijo que salga solo, por ejemplo $350 al mes en un IUL. Habla con un agente con licencia para ver tu caso. El 10% es el máximo de un buen año y no está garantizado.",
+ "que_no_decir": [
+  "No prometas que el IUL rinde 10% todos los años: es el máximo de un buen año, y un año malo vale 0%.",
+  "No digas que todos pierden exactamente 50%: es un promedio de estudio, y cada caso cambia.",
+  "No des consejo legal sobre quién se queda con qué: eso depende del estado y del juez.",
+  "No digas que el divorcio no paga impuestos: lo que se saca de un 401(k) con QDRO sí paga impuesto sobre la renta, solo se libra de la multa de 10%.",
+  "No digas que cualquier divorciado cobra la mitad del Seguro Social del ex: se requieren 10 años de matrimonio, estar soltero y tener 62 años o más.",
+  "No uses frases de pánico ni culpes a nadie por divorciarse."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "comenta",
+ "idea": "Divorciarse a los 50 parte el retiro en dos.",
+ "gancho_pedido": "Divorciarse a los 50 parte el retiro en dos.",
+ "ganchos_recientes": [
+  "Los biles del hospital de tus últimos días / también llegan, aunque tú ya no estés. / Y normalmente cobran antes que tu familia. / Al final te digo el papel con un nombre",
+  "¿Y si no te mueres, / pero tu cuerpo ya no aguanta el trabajo? / Si tu seguro solo paga al morir, / ahí no te paga nada.",
+  "Pagaron los dos Seguro Social toda la vida. / Pero cuando muere uno, llega un solo cheque. / Los cheques no se juntan: se acaba uno. / Al final te enseño una resta de dos números",
+  "Años diciendo «luego lo veo», / y lo decides en una sola tarde. / Y esa tarde es la peor para decidir. / Al final te digo tres cosas para hoy.",
+  "Tu herramienta más cara no está en la troca. / Son tus manos, y no tienen refacción. / Y casi nadie las protege. / Al final te digo las tres preguntas",
+  "Trabajó toda la vida en tu casa, / pero para el Seguro Social cotizó cero. / Su cheque sale del tuyo, / y es la mitad o menos.",
+  "Todos conocemos una familia / que hizo una rifa para un funeral. / Ninguna quería hacerla. / Al final te digo cuántos boletos",
+  "Veinte años aprendiendo tu oficio con esa mano, / y para el seguro vale lo mismo que cualquiera. / Al final te digo la frase exacta / que tienes que buscar en tu póliza."
+ ]
+}

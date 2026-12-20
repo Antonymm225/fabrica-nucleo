@@ -1,0 +1,675 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: obreros de construcción expuestos a ruido, según un estudio de NIOSH. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 4,
+  "fondo": "cuadricula",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu oído",
+   "contador": "oído |sin aviso",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 93,
+     "tam": 36,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      0,
+      "Cuidas"
+     ],
+     "cambia": {
+      "en": [
+       3,
+       "avisa"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "texto",
+     "texto": "Sin dolor",
+     "x": 72,
+     "y": 50,
+     "tam": 6,
+     "color": "principal",
+     "en": [
+      1,
+      "dolor"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué dijiste?",
+     "piensa": false,
+     "cola": -1,
+     "x": 30,
+     "y": 22,
+     "en": [
+      2,
+      "vista"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    4
+   ],
+   "capitulo": "tu seguro",
+   "contador": "una |pregunta",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 94,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué le pregunto?",
+     "piensa": true,
+     "cola": -1,
+     "x": 30,
+     "y": 14,
+     "en": [
+      4,
+      "digo"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 76,
+     "y": 48,
+     "tam": 26,
+     "etiqueta": "TU SEGURO",
+     "en": [
+      5,
+      "seguro"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "Ocho palabras",
+     "x": 76,
+     "y": 82,
+     "tam": 4,
+     "color": "tinta",
+     "en": [
+      4,
+      "ocho"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    6
+   ],
+   "capitulo": "el problema",
+   "contador": "pérdida |de oído",
+   "filas": [
+    "PERDIDA",
+    "OIDO"
+   ],
+   "en": [
+    6,
+    "llama"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "el estudio",
+   "contador": "obreros |26,653",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 6,
+     "tam": 82,
+     "titulo": "Exámenes de oído",
+     "en": [
+      7
+     ],
+     "renglones": [
+      {
+       "texto": "Obreros revisados",
+       "valor": "26,653",
+       "en": [
+        7,
+        "26,653"
+       ]
+      },
+      {
+       "texto": "Con pérdida de oído",
+       "valor": "23%",
+       "en": [
+        9,
+        "23"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       9,
+       "pérdida"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "ropa": 3,
+     "en": [
+      9,
+      "ya"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "comparación",
+   "contador": "calles |28%",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "cifra",
+     "texto": "20%",
+     "etiqueta": "todas juntas",
+     "color": "tinta",
+     "x": 50,
+     "y": 24,
+     "tam": 11,
+     "en": [
+      10,
+      "todas"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "28%",
+     "etiqueta": "calles y puentes",
+     "color": "principal",
+     "x": 50,
+     "y": 54,
+     "tam": 13,
+     "en": [
+      11,
+      "calles"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 22,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "en": [
+      12,
+      "aquí"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    13
+   ],
+   "capitulo": "el precio",
+   "contador": "audífonos |$2,694",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "$2,694",
+    "etiqueta": "por un par",
+    "en": [
+     14,
+     "promedio"
+    ]
+   },
+   "cae": {
+    "objeto": "cartera",
+    "letrero": "TÚ PAGAS",
+    "en": [
+     14,
+     "2,694"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "tu vista",
+   "contador": "ojos |1,000 al día",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 28,
+     "cara": "sorprendido",
+     "gorro": "casco",
+     "ropa": 1,
+     "etiqueta": "TUS OJOS",
+     "en": [
+      15,
+      "vista"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "1,000",
+     "etiqueta": "lesiones al día",
+     "color": "principal",
+     "x": 50,
+     "y": 32,
+     "tam": 13,
+     "en": [
+      16,
+      "1,000"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    18
+   ],
+   "capitulo": "qué hacer",
+   "contador": [
+    {
+     "en": [
+      18
+     ],
+     "texto": "paso |1 de 3"
+    },
+    {
+     "en": [
+      19
+     ],
+     "texto": "paso |2 de 3"
+    },
+    {
+     "en": [
+      21
+     ],
+     "texto": "paso |3 de 3"
+    }
+   ],
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      18
+     ],
+     "items": [
+      {
+       "texto": "Protección de oído siempre",
+       "en": [
+        18,
+        "protección"
+       ]
+      },
+      {
+       "texto": "Lentes de seguridad",
+       "en": [
+        19,
+        "lentes"
+       ]
+      },
+      {
+       "texto": "Examen de oído cada año",
+       "en": [
+        21,
+        "examen"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 22,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 4,
+     "en": [
+      18,
+      "Usa"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    22
+   ],
+   "capitulo": "la pregunta",
+   "contador": "pregunta |clave",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 94,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 2,
+     "piel": 2,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 78,
+     "y": 68,
+     "tam": 24,
+     "etiqueta": "TU SEGURO",
+     "en": [
+      23,
+      "seguro"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué cubre mi plan de oído y vista?",
+     "piensa": false,
+     "cola": -1,
+     "x": 30,
+     "y": 16,
+     "en": [
+      24,
+      "cubre"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 80,
+     "y": 42,
+     "en": [
+      24,
+      "vista"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    25
+   ],
+   "capitulo": "la otra mitad",
+   "contador": "sin |trabajo",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "ropa": 3,
+     "etiqueta": "TÚ",
+     "en": [
+      25
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 19,
+     "y": 48,
+     "tam": 28,
+     "en": [
+      26,
+      "enfermedad"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 81,
+     "y": 48,
+     "tam": 28,
+     "etiqueta": "LA RENTA",
+     "en": [
+      27,
+      "renta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    28
+   ],
+   "capitulo": "seguro de vida",
+   "contador": "seguro |de vida",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 76,
+     "y": 94,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 1,
+     "piel": 1,
+     "en": [
+      28
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "x": 70,
+     "y": 20,
+     "tam": 9,
+     "color": "principal",
+     "en": [
+      28,
+      "IUL"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 26,
+     "y": 50,
+     "tam": 30,
+     "etiqueta": "SI TE ENFERMAS",
+     "en": [
+      30,
+      "enfermedad"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    31
+   ],
+   "capitulo": "en vida",
+   "contador": "beneficios |en vida",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "id": "yo",
+     "x": 26,
+     "y": 94,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "casco",
+     "ropa": 2,
+     "etiqueta": "TÚ",
+     "en": [
+      31
+     ]
+    },
+    {
+     "que": "objeto",
+     "id": "c",
+     "objeto": "cartera",
+     "x": 74,
+     "y": 42,
+     "tam": 30,
+     "etiqueta": "EN VIDA",
+     "en": [
+      31,
+      "puedes"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "c",
+     "a": "yo",
+     "en": [
+      31,
+      "beneficios"
+     ],
+     "hasta": [
+      32,
+      "faltes"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "TU PÓLIZA",
+     "color": "verde",
+     "x": 74,
+     "y": 42,
+     "en": [
+      33,
+      "póliza"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    34
+   ],
+   "capitulo": "siguiente paso",
+   "contador": "tu caso |a detalle",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "celular",
+     "id": "cel",
+     "modo": "mensaje",
+     "texto": "Link en la biografía",
+     "x": 27,
+     "y": 48,
+     "en": [
+      34
+     ]
+    },
+    {
+     "que": "texto",
+     "id": "lk",
+     "texto": "LINK",
+     "x": 72,
+     "y": 22,
+     "tam": 8,
+     "color": "principal",
+     "en": [
+      35,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      35,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 70,
+     "tam": 30,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      37,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    38
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    38,
+    "Sígueme"
+   ],
+   "compartir": [
+    39,
+    "compártelo"
+   ]
+  }
+ ]
+}

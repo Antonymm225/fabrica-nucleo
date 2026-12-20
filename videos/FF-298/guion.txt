@@ -1,0 +1,56 @@
+# FF-298 · Finanzas Familiares · EST-01 · El oído y la vista se gastan en la obra
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Pérdida de oído entre trabajadores de construcción expuestos a ruido (2010-2019, NIOSH) = 23 % · https://pubmed.ncbi.nlm.nih.gov/39986839/
+# Fuente: Pérdida de oído en todas las industrias juntas (mismo estudio NIOSH) = 20 % · https://pubmed.ncbi.nlm.nih.gov/39986839/
+# Fuente: Trabajadores de construcción cuyos exámenes de oído se revisaron = 26653 trabajadores · https://pubmed.ncbi.nlm.nih.gov/39986839/
+# Fuente: Pérdida de oído en construcción de carreteras, calles y puentes (la más alta) = 28 % · https://ohsonline.com/articles/2024/12/12/niosh-study-identifies-risk-of-hearing-loss-among-construction-workers.aspx
+# Fuente: Pérdida de oído en construcción de casas nuevas (una sola familia) = 25 % · https://ohsonline.com/articles/2024/12/12/niosh-study-identifies-risk-of-hearing-loss-among-construction-workers.aspx
+# Fuente: Precio promedio pagado por un par de audífonos (encuesta HearingTracker) = 2694 $ · https://hearingaidfinder.org/blog/how-much-do-hearing-aids-cost.html
+# Fuente: Rango típico de un par de audífonos con receta, que Medicare original no cubre (mínimo) = 1000 $ · https://www.ncoa.org/article/medicare-and-hearing/
+# Fuente: Rango típico de un par de audífonos con receta, que Medicare original no cubre (máximo) = 4000 $ · https://www.ncoa.org/article/medicare-and-hearing/
+# Fuente: Lesiones de ojo estimadas por día en los trabajos de Estados Unidos (OSHA) = 1000 lesiones al día · https://www.elcosh.org/document/1616/d000152/Eye+Protection+in+the+Workplace.html
+# Fuente: Costo anual de esas lesiones de ojo (producción perdida, gastos médicos y compensación; OSHA dice 'más de') = 300000000 $ · https://www.elcosh.org/document/1616/d000152/Eye+Protection+in+the+Workplace.html
+# Fuente: Compensación del trabajo pagada cada año por incapacidad de oído (estimado NIOSH) = 242000000 $ · https://workhealthsolutions.com/docs/financial-impacts-of-occupational-hearing-loss/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Cuidas casco, botas y guantes.
+Pero tu *oído* se gasta sin dolor,
+y tu *vista* también.
+Nadie en la obra te avisa.
+Al final te digo las *ocho palabras*
+que le tienes que decir a tu seguro.
+Se llama *pérdida de oído*.
+Un estudio revisó a [26,653|veintiséis mil seiscientos cincuenta y tres]
+*obreros* de construcción expuestos al ruido.
+[23%|veintitrés por ciento] ya tenía *pérdida de oído*.
+En todas las industrias, [20%|veinte por ciento].
+Pero en *calles y puentes*, sube a [28%|veintiocho por ciento].
+Y aquí viene lo que nadie te dice:
+*Medicare* normal no paga los audífonos.
+Y un par cuesta en promedio [$2,694|dos mil seiscientos noventa y cuatro].
+La *vista* tampoco se salva.
+En Estados Unidos hay unas [1,000|mil]
+*lesiones de ojo* cada día de trabajo.
+Usa *protección de oído* en cada trabajo,
+y lentes de seguridad *siempre*,
+no solo cuando se pone feo.
+Hazte un *examen de oído* una vez al año.
+Porque no duele y no *avisa*.
+Ahora sí, las *ocho palabras* para tu seguro:
+¿Qué cubre mi plan de *oído y vista*?
+Y cuidar el cuerpo es solo la mitad.
+La otra mitad: si una *enfermedad grave*
+te saca del trabajo, ¿quién paga la *renta*?
+Para eso existe el [IUL|a yu el],
+un *seguro de vida indexado*.
+Si te da una enfermedad *crónica*, *crítica* o *terminal*,
+puedes pedir *beneficios en vida*,
+sin esperar a que *faltes*.
+Pregunta cómo la define *tu póliza*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien trabaja con *mucho ruido*.

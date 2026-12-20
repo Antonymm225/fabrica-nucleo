@@ -1,0 +1,93 @@
+{
+ "titulo": "Meses buenos, meses malos",
+ "angulo": "Casi todos creen que ahorrar para el retiro exige la misma cantidad fija cada mes, y por eso lo dejan cuando el trabajo baja. Un IUL te deja poner más en los meses buenos y menos en los malos.",
+ "explicacion": "Si trabajas en techos, jardín o construcción, tu cheque no es igual todos los meses. Según la Reserva Federal, 29% de los adultos tiene ingresos que varían de mes a mes, y entre los que trabajan por su cuenta es 59%. Mucha gente piensa 'no puedo ahorrar, porque algunos meses no me alcanza', y no ahorra nada. En un IUL el aporte es flexible: pones más cuando hay trabajo y menos cuando no. Ejemplo: 8 meses buenos a $500 y 4 meses lentos a $100 suman $4,400 al año. Si empiezas a los 32 y llegas a los 62, con 10% al año eso daría unos $796,151.",
+ "datos": [
+  {
+   "dato": "Adultos en EE.UU. con ingreso que varía al menos de vez en cuando de mes a mes (Fed, encuesta de 2024)",
+   "valor": 29,
+   "unidad": "%",
+   "fuente": "https://www.federalreserve.gov/publications/files/2024-report-economic-well-being-us-households-202505.pdf"
+  },
+  {
+   "dato": "Adultos que trabajan por su cuenta y dicen que su ingreso varía de mes a mes (Fed, encuesta de 2024)",
+   "valor": 59,
+   "unidad": "%",
+   "fuente": "https://www.federalreserve.gov/publications/files/2024-report-economic-well-being-us-households-202505.pdf"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Aporte de un año con 8 meses buenos a $500 y 4 meses lentos a $100",
+   "expresion": "8*500+4*100",
+   "resultado": 4400
+  },
+  {
+   "descripcion": "Total aportado en 30 años (de los 32 a los 62) con $4,400 al año",
+   "expresion": "4400*30",
+   "resultado": 132000
+  },
+  {
+   "descripcion": "Valor a los 62 de $4,400 al inicio de cada año, 30 años, 10% anual",
+   "expresion": "round(4400*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 796151.07
+  },
+  {
+   "descripcion": "Parte que es ganancia y no aporte tuyo",
+   "expresion": "round(4400*((1.1**30-1)/0.1)*1.1-4400*30,2)",
+   "resultado": 664151.07
+  },
+  {
+   "descripcion": "Lo que falta si en un año flojo (a los 42) aportas $1,200 en vez de $4,400: $3,200 que dejas de poner, crecidos 21 años al 10%",
+   "expresion": "round(3200*1.1**21,2)",
+   "resultado": 23680.8
+  },
+  {
+   "descripcion": "Si en un año flojo aportas $1,200, esos $1,200 siguen sumando; referencia: $1,200 al año por 30 años al 10%",
+   "expresion": "round(1200*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 217132.11
+  }
+ ],
+ "consejo": "Define un aporte mínimo que puedas pagar hasta en tu peor mes, por ejemplo $100. Los meses buenos súbelo a $500 o más. Pide a un agente licenciado que te muestre cuánto debe poner la póliza como mínimo para no cancelarse, y cuánto máximo se permite. Así un mes malo se vuelve un mes de aporte chico, no de aporte cero.",
+ "que_no_decir": [
+  "Que puedes dejar de pagar cuando quieras sin consecuencias. Si el valor en efectivo no alcanza para los cargos de la póliza, esta puede cancelarse.",
+  "Que el 10% es lo que vas a ganar cada año. Es el máximo de un buen año, un mal año vale 0%, y el promedio real queda por debajo de 10%.",
+  "Que los $796,151 están garantizados. Es una proyección con 10% fijo.",
+  "Que un IUL es mejor para todos. Es una opción para quien quiere flexibilidad.",
+  "Que las cifras de aporte mensual de $500 y $100 son datos reales. Son un ejemplo armado para el video.",
+  "Que el 29% y el 59% son solo de oficios o de hispanos. Son de todos los adultos y de todos los que trabajan por su cuenta."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "Meses buenos y meses malos: un IUL te deja poner más unos meses y menos otros.",
+ "gancho_pedido": "Meses buenos y meses malos: un IUL te deja poner más unos meses y menos otros.",
+ "ganchos_recientes": [
+  "Años diciendo «luego lo veo», / y lo decides en una sola tarde. / Y esa tarde es la peor para decidir. / Al final te digo tres cosas para hoy.",
+  "Tu herramienta más cara no está en la troca. / Son tus manos, y no tienen refacción. / Y casi nadie las protege. / Al final te digo las tres preguntas",
+  "Trabajó toda la vida en tu casa, / pero para el Seguro Social cotizó cero. / Su cheque sale del tuyo, / y es la mitad o menos.",
+  "Todos conocemos una familia / que hizo una rifa para un funeral. / Ninguna quería hacerla. / Al final te digo cuántos boletos",
+  "Veinte años aprendiendo tu oficio con esa mano, / y para el seguro vale lo mismo que cualquiera. / Al final te digo la frase exacta / que tienes que buscar en tu póliza.",
+  "Si te divorcias a los 50, / tu retiro se parte en dos. / Pero esa mitad no se mueve sola. / Al final te digo las cuatro letras del papel.",
+  "El seguro de vida es lo único / que pagas esperando no usarlo. / Por eso muchos papás lo sueltan. / Pero hay partes que sí puedes usar.",
+  "Cuidas casco, botas y guantes. / Pero tu oído se gasta sin dolor, / y tu vista también. / Nadie en la obra te avisa."
+ ]
+}

@@ -1,0 +1,147 @@
+{
+ "titulo": "La vista y el oído se gastan en la obra",
+ "angulo": "Todos cuidan las manos y la espalda, pero el oído se va sin dolor y sin aviso. Ya hay hasta 28% de pérdida en algunos oficios de construcción, y el seguro médico normal no paga los aparatos.",
+ "explicacion": "Un estudio de NIOSH revisó los exámenes de oído de 26,653 trabajadores de construcción expuestos a ruido. El 23% ya tenía pérdida de oído, contra 20% en todas las industrias juntas. En calles y puentes sube a 28%, y en casas nuevas es 25%. El daño no duele, así que casi nadie lo nota a tiempo. La vista también se arriesga: OSHA calcula unas 1,000 lesiones de ojo al día en los trabajos de Estados Unidos. Y Medicare normal no paga los aparatos del oído, que cuestan miles de dólares por par.",
+ "datos": [
+  {
+   "dato": "Pérdida de oído entre trabajadores de construcción expuestos a ruido (2010-2019, NIOSH)",
+   "valor": 23,
+   "unidad": "%",
+   "fuente": "https://pubmed.ncbi.nlm.nih.gov/39986839/"
+  },
+  {
+   "dato": "Pérdida de oído en todas las industrias juntas (mismo estudio NIOSH)",
+   "valor": 20,
+   "unidad": "%",
+   "fuente": "https://pubmed.ncbi.nlm.nih.gov/39986839/"
+  },
+  {
+   "dato": "Trabajadores de construcción cuyos exámenes de oído se revisaron",
+   "valor": 26653,
+   "unidad": "trabajadores",
+   "fuente": "https://pubmed.ncbi.nlm.nih.gov/39986839/"
+  },
+  {
+   "dato": "Pérdida de oído en construcción de carreteras, calles y puentes (la más alta)",
+   "valor": 28,
+   "unidad": "%",
+   "fuente": "https://ohsonline.com/articles/2024/12/12/niosh-study-identifies-risk-of-hearing-loss-among-construction-workers.aspx"
+  },
+  {
+   "dato": "Pérdida de oído en construcción de casas nuevas (una sola familia)",
+   "valor": 25,
+   "unidad": "%",
+   "fuente": "https://ohsonline.com/articles/2024/12/12/niosh-study-identifies-risk-of-hearing-loss-among-construction-workers.aspx"
+  },
+  {
+   "dato": "Precio promedio pagado por un par de audífonos (encuesta HearingTracker)",
+   "valor": 2694,
+   "unidad": "$",
+   "fuente": "https://hearingaidfinder.org/blog/how-much-do-hearing-aids-cost.html"
+  },
+  {
+   "dato": "Rango típico de un par de audífonos con receta, que Medicare original no cubre (mínimo)",
+   "valor": 1000,
+   "unidad": "$",
+   "fuente": "https://www.ncoa.org/article/medicare-and-hearing/"
+  },
+  {
+   "dato": "Rango típico de un par de audífonos con receta, que Medicare original no cubre (máximo)",
+   "valor": 4000,
+   "unidad": "$",
+   "fuente": "https://www.ncoa.org/article/medicare-and-hearing/"
+  },
+  {
+   "dato": "Lesiones de ojo estimadas por día en los trabajos de Estados Unidos (OSHA)",
+   "valor": 1000,
+   "unidad": "lesiones al día",
+   "fuente": "https://www.elcosh.org/document/1616/d000152/Eye+Protection+in+the+Workplace.html"
+  },
+  {
+   "dato": "Costo anual de esas lesiones de ojo (producción perdida, gastos médicos y compensación; OSHA dice 'más de')",
+   "valor": 300000000,
+   "unidad": "$",
+   "fuente": "https://www.elcosh.org/document/1616/d000152/Eye+Protection+in+the+Workplace.html"
+  },
+  {
+   "dato": "Compensación del trabajo pagada cada año por incapacidad de oído (estimado NIOSH)",
+   "valor": 242000000,
+   "unidad": "$",
+   "fuente": "https://workhealthsolutions.com/docs/financial-impacts-of-occupational-hearing-loss/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "De una cuadrilla de 8 en construcción, cuántos ya tienen pérdida de oído (23%)",
+   "expresion": "round(8*0.23,2)",
+   "resultado": 1.84
+  },
+  {
+   "descripcion": "De una cuadrilla de 8 en calles y puentes, cuántos tienen pérdida de oído (28%)",
+   "expresion": "round(8*0.28,2)",
+   "resultado": 2.24
+  },
+  {
+   "descripcion": "Puntos de diferencia entre construcción y el promedio de todas las industrias",
+   "expresion": "23-20",
+   "resultado": 3
+  },
+  {
+   "descripcion": "Lesiones de ojo al año si son 1,000 al día",
+   "expresion": "1000*365",
+   "resultado": 365000
+  },
+  {
+   "descripcion": "Costo promedio aproximado por lesión de ojo ($300 millones entre lesiones al año)",
+   "expresion": "round(300000000/(1000*365),2)",
+   "resultado": 821.92
+  },
+  {
+   "descripcion": "Diferencia entre el par de audífonos más caro y el más barato del rango típico",
+   "expresion": "4000-1000",
+   "resultado": 3000
+  },
+  {
+   "descripcion": "Pares de audífonos que se compran con $242 millones, a precio promedio de $2,694 (tamaño del gasto de compensación por oído)",
+   "expresion": "round(242000000/2694,2)",
+   "resultado": 89829.25
+  }
+ ],
+ "consejo": "Usa protección de oído y lentes de seguridad en cada trabajo, no solo cuando se pone feo. Hazte un examen de oído gratis o barato una vez al año, porque no duele y no avisa. Pregunta en tu seguro médico qué cubre de oído y vista. Ten un colchón de ahorro, y ve cómo un seguro de vida con beneficios en vida puede ayudarte si una enfermedad crónica, crítica o terminal te saca del trabajo. Pregunta qué define cada póliza.",
+ "que_no_decir": [
+  "No digas que el seguro de vida o el IUL paga por perder el oído o la vista. Los beneficios en vida dependen de la definición de enfermedad crónica, crítica o terminal de cada póliza.",
+  "No digas que 23% o 28% es el riesgo de todo trabajador. El estudio mide solo trabajadores expuestos a ruido y con exámenes de oído hechos por sus empresas.",
+  "No prometas que los audífonos cuestan exactamente un monto. Hay desde unos $200 sin receta hasta $4,000 o más por par.",
+  "No digas que el seguro médico nunca paga oído o vista. Medicare original no los cubre, pero algunos planes privados o Medicare Advantage sí.",
+  "No uses 'dos de cada ocho' como dato exacto. Es un cálculo aproximado, 1.84 de 8.",
+  "No mezcles las cifras de lesiones de ojo (OSHA, 1,000 al día) con las de otras fuentes que dicen 2,000 al día. Hay cifras distintas, así que cita solo una.",
+  "No hables de retiro, ahorro o cuánto crece el IUL en este video."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "La vista y el oído también se gastan en la obra.",
+ "gancho_pedido": "La vista y el oído también se gastan en la obra.",
+ "ganchos_recientes": [
+  "Pagaron los dos Seguro Social toda la vida. / Pero cuando muere uno, llega un solo cheque. / Los cheques no se juntan: se acaba uno. / Al final te enseño una resta de dos números",
+  "Años diciendo «luego lo veo», / y lo decides en una sola tarde. / Y esa tarde es la peor para decidir. / Al final te digo tres cosas para hoy.",
+  "Tu herramienta más cara no está en la troca. / Son tus manos, y no tienen refacción. / Y casi nadie las protege. / Al final te digo las tres preguntas",
+  "Trabajó toda la vida en tu casa, / pero para el Seguro Social cotizó cero. / Su cheque sale del tuyo, / y es la mitad o menos.",
+  "Todos conocemos una familia / que hizo una rifa para un funeral. / Ninguna quería hacerla. / Al final te digo cuántos boletos",
+  "Veinte años aprendiendo tu oficio con esa mano, / y para el seguro vale lo mismo que cualquiera. / Al final te digo la frase exacta / que tienes que buscar en tu póliza.",
+  "Si te divorcias a los 50, / tu retiro se parte en dos. / Pero esa mitad no se mueve sola. / Al final te digo las cuatro letras del papel.",
+  "El seguro de vida es lo único / que pagas esperando no usarlo. / Por eso muchos papás lo sueltan. / Pero hay partes que sí puedes usar."
+ ]
+}

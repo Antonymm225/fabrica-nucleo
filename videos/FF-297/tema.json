@@ -1,0 +1,101 @@
+{
+ "titulo": "Lo único que pagas esperando no usarlo",
+ "angulo": "Usas el seguro de la troca y el de la casa porque los riesgos chicos pasan seguido, pero el de vida lo pagas esperando no usarlo, y el riesgo grande llega con certeza más adelante: con un IUL hay partes que sí usas en vida.",
+ "explicacion": "Pagas seguro de la troca y de la casa, y con los años sí los usas: chocas, se rompe el techo. El seguro de vida es distinto. A un hombre de 35 años le toca morir en los próximos 20 años solo cerca de 8 de cada 100 veces, así que casi todos pagan años sin cobrar. Eso hace que mucha gente lo suelte por sentirlo tirado, y la familia queda sin protección. Un IUL está pensado para que tu familia quede protegida mientras vivas y para que haya partes que puedes usar en vida, como el valor acumulado y los adelantos por enfermedad. Depende de la póliza, y la parte que uses se le resta a lo que recibiría tu familia.",
+ "datos": [
+  {
+   "dato": "Porcentaje de dueños de casa asegurados que presenta un reclamo cada año (aprox.)",
+   "valor": 5,
+   "unidad": "%",
+   "fuente": "https://www.quickenloans.com/learn/homeowners-insurance-statistics"
+  },
+  {
+   "dato": "Reclamos por choque (collision) por cada 100 años-vehículo asegurados, modelos 2021-2023 (IIHS/HLDI)",
+   "valor": 6.2,
+   "unidad": "reclamos por 100 vehículos al año",
+   "fuente": "https://www.repairerdrivennews.com/2024/02/05/my-2021-2023-cars-and-minivans-have-highest-claim-frequency-severity/"
+  },
+  {
+   "dato": "Probabilidad de que un hombre de 35 años muera en los próximos 20 años (tabla de vida del Seguro Social 2023, citada por 4lifeinsurance.com)",
+   "valor": 7.9,
+   "unidad": "%",
+   "fuente": "https://www.4lifeinsurance.com/guides/term-life-insurance-after-50/"
+  },
+  {
+   "dato": "Probabilidad de que un hombre de 35 años muera en los próximos 30 años (misma tabla)",
+   "valor": 17.7,
+   "unidad": "%",
+   "fuente": "https://www.4lifeinsurance.com/guides/term-life-insurance-after-50/"
+  },
+  {
+   "dato": "Probabilidad de que un hombre de 50 años muera en los próximos 20 años (misma tabla)",
+   "valor": 21.1,
+   "unidad": "%",
+   "fuente": "https://www.4lifeinsurance.com/guides/term-life-insurance-after-50/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Probabilidad de presentar al menos un reclamo de casa en 20 años, con 5% anual",
+   "expresion": "round((1-0.95**20)*100,2)",
+   "resultado": 64.15
+  },
+  {
+   "descripcion": "Probabilidad de al menos un reclamo por choque en 20 años, con 6.2% anual",
+   "expresion": "round((1-(1-0.062)**20)*100,2)",
+   "resultado": 72.2
+  },
+  {
+   "descripcion": "Probabilidad de que un hombre de 35 años llegue vivo a los 55 (no use un temporal de 20 años)",
+   "expresion": "round(100-7.9,2)",
+   "resultado": 92.1
+  },
+  {
+   "descripcion": "Cuántas veces más probable es usar el seguro de la casa que cobrar un seguro de vida temporal de 20 años",
+   "expresion": "round(64.15/7.9,2)",
+   "resultado": 8.12
+  },
+  {
+   "descripcion": "Cuántas veces más probable es usar el seguro de la troca (choque) que cobrar un seguro de vida temporal de 20 años",
+   "expresion": "round(72.2/7.9,2)",
+   "resultado": 9.14
+  }
+ ],
+ "consejo": "No midas el seguro de vida por si lo usas o no en 20 años, mídelo por lo que le pasa a tu familia si faltas. Pide cotizar un IUL, que cubre a tu familia toda la vida y tiene valor en efectivo que puedes usar tú. Pregunta qué se resta de lo que recibe tu familia cuando usas parte en vida, y compara el costo.",
+ "que_no_decir": [
+  "Que el IUL es gratis o que no se pierde nada.",
+  "Que el seguro temporal es mala compra: protege a la familia en los años de más deudas.",
+  "Que el IUL siempre crece 10%: es un máximo de un buen año, con piso cero.",
+  "Prometer que usar el valor en efectivo no afecta lo que recibe tu familia: sí lo reduce si no se repone.",
+  "Que 'seguro tirado' es tontería de quien no lo compra: no juzgar a quien ya lo soltó.",
+  "Usar cifras de proyección de ahorro o de retiro del IUL en este video.",
+  "Decir que 8 de cada 100 es una probabilidad pequeña como razón para no asegurarse: el riesgo sube con la edad y la cuenta es de tu familia."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "El seguro de vida es lo único que pagas esperando no usarlo, y con un IUL hay partes que sí usas.",
+ "gancho_pedido": "El seguro de vida es lo único que pagas esperando no usarlo, y con un IUL hay partes que sí usas.",
+ "ganchos_recientes": [
+  "¿Y si no te mueres, / pero tu cuerpo ya no aguanta el trabajo? / Si tu seguro solo paga al morir, / ahí no te paga nada.",
+  "Pagaron los dos Seguro Social toda la vida. / Pero cuando muere uno, llega un solo cheque. / Los cheques no se juntan: se acaba uno. / Al final te enseño una resta de dos números",
+  "Años diciendo «luego lo veo», / y lo decides en una sola tarde. / Y esa tarde es la peor para decidir. / Al final te digo tres cosas para hoy.",
+  "Tu herramienta más cara no está en la troca. / Son tus manos, y no tienen refacción. / Y casi nadie las protege. / Al final te digo las tres preguntas",
+  "Trabajó toda la vida en tu casa, / pero para el Seguro Social cotizó cero. / Su cheque sale del tuyo, / y es la mitad o menos.",
+  "Todos conocemos una familia / que hizo una rifa para un funeral. / Ninguna quería hacerla. / Al final te digo cuántos boletos",
+  "Veinte años aprendiendo tu oficio con esa mano, / y para el seguro vale lo mismo que cualquiera. / Al final te digo la frase exacta / que tienes que buscar en tu póliza.",
+  "Si te divorcias a los 50, / tu retiro se parte en dos. / Pero esa mitad no se mueve sola. / Al final te digo las cuatro letras del papel."
+ ]
+}

@@ -1,0 +1,739 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: seguro de vida temporal de 20 años para un papá joven, con cifras aproximadas de tablas de vida y reclamos. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 3,
+  "fondo": "rayas",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "seguro de vida",
+   "contador": "seguro |de vida",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 92,
+     "tam": 36,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      0,
+      "seguro"
+     ],
+     "cambia": {
+      "en": [
+       2,
+       "sueltan"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 38,
+     "tam": 30,
+     "en": [
+      1,
+      "pagas"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "SIN USARLO",
+     "x": 72,
+     "y": 66,
+     "color": "principal",
+     "en": [
+      1,
+      "usarlo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "la pregunta",
+   "contador": "cuántas |veces más",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 93,
+     "tam": 32,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TÚ",
+     "en": [
+      3,
+      "Pero"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "¿CUÁNTAS VECES?",
+     "x": 72,
+     "y": 66,
+     "color": "principal",
+     "en": [
+      4,
+      "veces"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 72,
+     "y": 38,
+     "tam": 34,
+     "en": [
+      5,
+      "troca"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    6
+   ],
+   "capitulo": "el problema",
+   "filas": [
+    "SEGURO",
+    "TIRADO"
+   ],
+   "en": [
+    6,
+    "tirado"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "tus seguros",
+   "contador": "los que |sí usas",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 24,
+     "y": 22,
+     "tam": 30,
+     "en": [
+      7,
+      "troca"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 76,
+     "y": 46,
+     "tam": 30,
+     "en": [
+      7,
+      "casa"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 26,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 3,
+     "en": [
+      8,
+      "años"
+     ],
+     "cambia": {
+      "en": [
+       9,
+       "Chocas"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "sello",
+     "texto": "CHOQUE",
+     "color": "rojo",
+     "x": 24,
+     "y": 28,
+     "en": [
+      9,
+      "Chocas"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "TECHO",
+     "color": "rojo",
+     "x": 76,
+     "y": 52,
+     "en": [
+      9,
+      "techo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "el de vida",
+   "contador": "años |sin cobrar",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "ropa": 1,
+     "etiqueta": "TÚ",
+     "en": [
+      10,
+      "Pero"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 76,
+     "y": 52,
+     "tam": 24,
+     "en": [
+      10,
+      "años"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "NADA",
+     "x": 76,
+     "y": 78,
+     "color": "gris",
+     "en": [
+      11,
+      "nada"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué no me dicen?",
+     "piensa": true,
+     "cola": -1,
+     "x": 28,
+     "y": 14,
+     "en": [
+      12,
+      "nadie"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "el riesgo",
+   "contador": "papá |joven",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 76,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 4,
+     "etiqueta": "PAPÁ JOVEN"
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 28,
+     "y": 24,
+     "tam": 22,
+     "en": [
+      14,
+      "20"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "8 de 100",
+     "x": 30,
+     "y": 58,
+     "tam": 10,
+     "color": "principal",
+     "etiqueta": "en 20 años",
+     "en": [
+      15,
+      "8"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    16
+   ],
+   "capitulo": "sube con la edad",
+   "contador": "papá mayor |21 de 100",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 30,
+     "tam": 30,
+     "en": [
+      16,
+      "Casi"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "fam",
+     "en": [
+      17,
+      "sin"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 94,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "sombrero",
+     "ropa": 5,
+     "piel": 2,
+     "etiqueta": "PAPÁ MAYOR",
+     "en": [
+      18,
+      "papá"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "21 de 100",
+     "x": 72,
+     "y": 64,
+     "tam": 10,
+     "color": "principal",
+     "etiqueta": "en 20 años",
+     "en": [
+      19,
+      "21"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "tu troca",
+   "contador": [
+    {
+     "en": [
+      20
+     ],
+     "texto": "troca |72 de 100"
+    },
+    {
+     "en": [
+      22
+     ],
+     "texto": "es |9 veces más"
+    }
+   ],
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 28,
+     "y": 20,
+     "tam": 24,
+     "en": [
+      20,
+      "Ahora"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 28,
+     "y": 93,
+     "tam": 55,
+     "valor": 72,
+     "max": 72,
+     "prefijo": "",
+     "etiqueta": "TROCA",
+     "en": [
+      20,
+      "72"
+     ],
+     "hasta": [
+      21,
+      "choque"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 20,
+     "tam": 24,
+     "en": [
+      23,
+      "vida"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 74,
+     "y": 93,
+     "tam": 55,
+     "valor": 8,
+     "max": 72,
+     "prefijo": "",
+     "color": "gris",
+     "etiqueta": "SEGURO DE VIDA",
+     "en": [
+      23,
+      "cobrar"
+     ],
+     "hasta": [
+      23,
+      "temporal"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    24
+   ],
+   "capitulo": "lo que importa",
+   "contador": "mídelo |por tu familia",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TÚ",
+     "en": [
+      24,
+      "No"
+     ],
+     "cambia": {
+      "en": [
+       26,
+       "faltas"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "¿Y si yo falto?",
+     "piensa": true,
+     "cola": 1,
+     "x": 30,
+     "y": 20,
+     "en": [
+      25,
+      "pasa"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 55,
+     "tam": 34,
+     "en": [
+      26,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "el IUL",
+   "contador": "seguro |de vida",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "x": 50,
+     "y": 15,
+     "tam": 9,
+     "color": "principal",
+     "en": [
+      27,
+      "IUL"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "seguro de vida",
+     "x": 50,
+     "y": 30,
+     "tam": 4.5,
+     "color": "tinta",
+     "en": [
+      27,
+      "seguro"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 50,
+     "y": 64,
+     "tam": 40,
+     "en": [
+      28,
+      "familia"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "PROTEGIDA",
+     "color": "verde",
+     "x": 50,
+     "y": 64,
+     "en": [
+      28,
+      "toda"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    29
+   ],
+   "capitulo": "el piso",
+   "contador": "piso |cero",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "HASTA 10%",
+    "etiqueta": "al año, con piso cero",
+    "en": [
+     29,
+     "10%"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "SEGURA",
+    "en": [
+     31,
+     "pierde"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "en vida",
+   "contador": "se resta |de tu familia",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "h",
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 26,
+     "y": 36,
+     "tam": 30,
+     "en": [
+      32,
+      "tiene"
+     ]
+    },
+    {
+     "id": "p",
+     "que": "persona",
+     "x": 26,
+     "y": 94,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TÚ",
+     "en": [
+      32,
+      "partes"
+     ],
+     "cambia": {
+      "en": [
+       33,
+       "resta"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "dinero",
+     "de": "h",
+     "a": "p",
+     "en": [
+      32,
+      "usas"
+     ],
+     "hasta": [
+      33,
+      "uses"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 38,
+     "tam": 30,
+     "en": [
+      34,
+      "familia"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "SE RESTA",
+     "x": 74,
+     "y": 66,
+     "color": "gris",
+     "en": [
+      33,
+      "resta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    35
+   ],
+   "capitulo": "tu familia",
+   "contador": "link |en biografía",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí está el link",
+     "x": 28,
+     "y": 52,
+     "en": [
+      35,
+      "Si"
+     ]
+    },
+    {
+     "id": "fam3",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 58,
+     "tam": 32,
+     "en": [
+      37,
+      "asesor"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "fam3",
+     "en": [
+      36,
+      "link"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 74,
+     "y": 24,
+     "en": [
+      38,
+      "opción"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    39
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    39,
+    "Sígueme"
+   ],
+   "compartir": [
+    40,
+    "compártelo"
+   ]
+  }
+ ]
+}

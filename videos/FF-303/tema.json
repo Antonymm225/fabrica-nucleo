@@ -1,0 +1,162 @@
+{
+ "titulo": "El seguro no sube tus impuestos",
+ "angulo": "El mismo dinero que llega a tu viuda puede costarle $0 de impuestos si viene de un seguro, o más de $20,000 si lo saca de golpe de una cuenta de retiro, y además puede volver gravable su cheque de Seguro Social.",
+ "explicacion": "El dinero que paga un seguro de vida por tu muerte no cuenta como ingreso para el impuesto federal. Por eso no se suma a lo que gana tu viuda ese año. Un retiro grande de una cuenta tradicional sí se suma, y puede empujarla a una tasa más alta. También puede hacer que le cobren impuesto sobre su cheque de Seguro Social, porque ese cheque se vuelve gravable cuando su ingreso total pasa de ciertos límites. El seguro no tiene ese efecto. Ojo: los intereses que gane ese dinero después sí pagan impuesto.",
+ "datos": [
+  {
+   "dato": "El beneficio por muerte de un seguro de vida, pagado a un beneficiario, generalmente no es ingreso gravable federal (los intereses que genere después sí lo son)",
+   "valor": 0,
+   "unidad": "$ de impuesto sobre la renta federal sobre el beneficio",
+   "fuente": "https://www.irs.gov/taxtopics/tc403"
+  },
+  {
+   "dato": "Límite de ingreso provisional para soltero/viudo a partir del cual el Seguro Social empieza a ser gravable (hasta 50%)",
+   "valor": 25000,
+   "unidad": "$",
+   "fuente": "https://www.irs.gov/publications/p915"
+  },
+  {
+   "dato": "Límite de ingreso provisional a partir del cual hasta 85% del Seguro Social es gravable (soltero)",
+   "valor": 34000,
+   "unidad": "$",
+   "fuente": "https://www.irs.gov/publications/p915"
+  },
+  {
+   "dato": "Porcentaje máximo del Seguro Social que puede ser gravable",
+   "valor": 85,
+   "unidad": "%",
+   "fuente": "https://www.irs.gov/publications/p915"
+  },
+  {
+   "dato": "Deducción estándar 2025, soltero",
+   "valor": 15750,
+   "unidad": "$",
+   "fuente": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2025"
+  },
+  {
+   "dato": "Tasas 2025 soltero: 10% hasta $11,925; 12% hasta $48,475; 22% hasta $103,350; 24% hasta $197,300",
+   "valor": 24,
+   "unidad": "% (tasa que toca el último tramo del ejemplo)",
+   "fuente": "https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2025"
+  },
+  {
+   "dato": "Los pagos de seguro de vida por muerte son pocas veces gravables; solo los intereses o los pagos a plazos con intereses lo son",
+   "valor": 0,
+   "unidad": "$ de impuesto sobre el principal",
+   "fuente": "https://www.moneygeek.com/insurance/life/is-life-insurance-taxable/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Ejemplo: viuda con $15,000 de sueldo y $18,000 de Seguro Social de sobreviviente. Ingreso provisional sin dinero extra (sueldo + mitad del Seguro Social)",
+   "expresion": "15000+18000*0.5",
+   "resultado": 24000
+  },
+  {
+   "descripcion": "Ingreso provisional si el seguro de $100,000 llega como beneficio por muerte (no cuenta como ingreso): sigue igual, bajo el límite de $25,000",
+   "expresion": "15000+18000*0.5",
+   "resultado": 24000
+  },
+  {
+   "descripcion": "Ingreso provisional si ella saca $100,000 de golpe de una cuenta de retiro tradicional",
+   "expresion": "15000+100000+18000*0.5",
+   "resultado": 124000
+  },
+  {
+   "descripcion": "Parte del Seguro Social que pasa a ser gravable en el caso del retiro (85% de $18,000)",
+   "expresion": "18000*0.85",
+   "resultado": 15300
+  },
+  {
+   "descripcion": "Ingreso bruto gravable con retiro de $100,000 (sueldo + retiro + 85% del Seguro Social)",
+   "expresion": "15000+100000+18000*0.85",
+   "resultado": 130300
+  },
+  {
+   "descripcion": "Ingreso gravable después de la deducción estándar de $15,750 (caso retiro)",
+   "expresion": "15000+100000+18000*0.85-15750",
+   "resultado": 114550
+  },
+  {
+   "descripcion": "Impuesto federal 2025 en el tramo 10% (primeros $11,925)",
+   "expresion": "11925*0.10",
+   "resultado": 1192.5
+  },
+  {
+   "descripcion": "Impuesto en el tramo 12% (de $11,925 a $48,475)",
+   "expresion": "(48475-11925)*0.12",
+   "resultado": 4386
+  },
+  {
+   "descripcion": "Impuesto en el tramo 22% (de $48,475 a $103,350)",
+   "expresion": "(103350-48475)*0.22",
+   "resultado": 12072.5
+  },
+  {
+   "descripcion": "Impuesto en el tramo 24% (de $103,350 a $114,550)",
+   "expresion": "(114550-103350)*0.24",
+   "resultado": 2688
+  },
+  {
+   "descripcion": "Impuesto federal total con el retiro de $100,000",
+   "expresion": "round(11925*0.10+(48475-11925)*0.12+(103350-48475)*0.22+(114550-103350)*0.24,2)",
+   "resultado": 20339
+  },
+  {
+   "descripcion": "Impuesto federal con el seguro de $100,000: ingreso gravable $15,000 menos deducción de $15,750 (no baja de cero)",
+   "expresion": "max(15000-15750,0)*0.10",
+   "resultado": 0
+  },
+  {
+   "descripcion": "Lo que le queda de $100,000 al sacarlos del retiro después del impuesto federal",
+   "expresion": "100000-20339",
+   "resultado": 79661
+  },
+  {
+   "descripcion": "Lo que le queda de $100,000 del seguro",
+   "expresion": "100000-0",
+   "resultado": 100000
+  },
+  {
+   "descripcion": "Diferencia a favor del seguro",
+   "expresion": "100000-79661",
+   "resultado": 20339
+  }
+ ],
+ "consejo": "Revisa quién es el beneficiario de tu seguro y que el nombre esté escrito. Pregúntale a un agente o a un preparador de impuestos de confianza cómo se vería la cuenta de tu viuda con cada tipo de dinero: seguro, cuenta de retiro y ahorros. Pide una póliza de tamaño suficiente para que ella no tenga que sacar de golpe la cuenta de retiro. Con el IUL, el dinero llega a ella como beneficio por muerte, sin sumarse a su ingreso del año. Si el dinero se queda esperando, los intereses sí pagan impuesto, así que conviene preguntar cómo recibirlo.",
+ "que_no_decir": [
+  "Que el seguro de vida nunca paga impuestos. Los intereses que gane después sí, y el impuesto de herencia o estatal puede aplicar en casos grandes.",
+  "Que el dinero del IUL en vida (retiros o préstamos) tiene el mismo trato que el beneficio por muerte. Este video es solo del beneficio por muerte.",
+  "Prometer los $20,339 como cifra exacta para todos. Es un ejemplo simplificado de 2025, soltera, sin impuestos estatales ni otras deducciones.",
+  "Que ella no puede sacar de la cuenta de retiro poco a poco para pagar menos. Sí puede, pero eso es otro plan.",
+  "Dar consejo fiscal personal. Recomienda hablar con un preparador de impuestos o agente con licencia.",
+  "Repetir el mensaje de FF-102 o FF-228 (seguro llega limpio vs. 401k en 10 años). Aquí el foco es el ingreso de la viuda y su cheque de Seguro Social."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "El dinero del seguro no cuenta como ingreso para tu viuda en los impuestos.",
+ "gancho_pedido": "El dinero del seguro no cuenta como ingreso para tu viuda en los impuestos.",
+ "ganchos_recientes": [
+  "Veinte años aprendiendo tu oficio con esa mano, / y para el seguro vale lo mismo que cualquiera. / Al final te digo la frase exacta / que tienes que buscar en tu póliza.",
+  "Si te divorcias a los 50, / tu retiro se parte en dos. / Pero esa mitad no se mueve sola. / Al final te digo las cuatro letras del papel.",
+  "El seguro de vida es lo único / que pagas esperando no usarlo. / Por eso muchos papás lo sueltan. / Pero hay partes que sí puedes usar.",
+  "Cuidas casco, botas y guantes. / Pero tu oído se gasta sin dolor, / y tu vista también. / Nadie en la obra te avisa.",
+  "Meses buenos y meses malos: / tu retiro no tiene que pagarse igual. / Casi todos lo dejan en el mes flojo. / Al final te digo las dos preguntas",
+  "Si tienes seguro en el trabajo, / tu familia puede cobrar la mitad. / Y tu patrón no te lo avisa. / Al final te digo las tres cosas",
+  "El polvo de la obra no duele hoy. / Se queda en tus pulmones por años. / Y cuando por fin se nota, / ya no tiene cura.",
+  "Te fue muy bien este año, / y tu cuenta de retiro te dice no. / Ya no cabe ni un dólar más. / Pero hay otra opción donde tú decides."
+ ]
+}

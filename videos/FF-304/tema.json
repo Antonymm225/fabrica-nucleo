@@ -1,0 +1,101 @@
+{
+ "titulo": "El sol de veinte años",
+ "angulo": "El cáncer de piel es de los más comunes y casi siempre se cura si lo ven temprano, pero el que ya avanzó es de los más peligrosos, y casi nadie en el techo se revisa antes de que se note.",
+ "explicacion": "El cáncer de piel es el más común en Estados Unidos. Quien trabaja bajo el sol tiene más riesgo, porque el daño se acumula año tras año. Si lo detectan temprano, casi todos se curan. Si ya se regó, solo viven 35 de cada 100. Por eso el golpe real no es el diagnóstico: es llegar tarde y pasar meses sin poder trabajar. Cuando eso pasa, un seguro de vida con beneficios en vida puede adelantarte dinero según lo que defina la póliza.",
+ "datos": [
+  {
+   "dato": "Aproximadamente 1 de cada 5 estadounidenses desarrollará cáncer de piel antes de los 70 años",
+   "valor": 20,
+   "unidad": "%",
+   "fuente": "https://www.skincancer.org/skin-cancer-information/skin-cancer-facts/"
+  },
+  {
+   "dato": "Mayor probabilidad de carcinoma de células escamosas (OR) en trabajadores con exposición solar laboral frente a quienes no la tienen (meta-análisis)",
+   "valor": 1.77,
+   "unidad": "veces",
+   "fuente": "https://pubmed.ncbi.nlm.nih.gov/21323661/"
+  },
+  {
+   "dato": "Mayor probabilidad de carcinoma basocelular (OR) en trabajadores al aire libre (mismo meta-análisis)",
+   "valor": 1.43,
+   "unidad": "veces",
+   "fuente": "https://pubmed.ncbi.nlm.nih.gov/21323661/"
+  },
+  {
+   "dato": "Supervivencia a 5 años del melanoma detectado localizado",
+   "valor": 99,
+   "unidad": "%",
+   "fuente": "https://www.cancer.org/cancer/types/melanoma-skin-cancer/detection-diagnosis-staging/survival-rates-for-melanoma-skin-cancer.html"
+  },
+  {
+   "dato": "Supervivencia a 5 años del melanoma que ya se regó a órganos lejanos (aprox.)",
+   "valor": 35,
+   "unidad": "%",
+   "fuente": "https://www.cancer.org/cancer/types/melanoma-skin-cancer/detection-diagnosis-staging/survival-rates-for-melanoma-skin-cancer.html"
+  },
+  {
+   "dato": "Costo anual del tratamiento de cáncer de piel en EE. UU. (estimado de CDC/AHRQ, miles de millones)",
+   "valor": 8.1,
+   "unidad": "$ miles de millones",
+   "fuente": "https://www.cdc.gov/skin-cancer/statistics/index.html"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "De una cuadrilla de 8 compañeros, cuántos tendrían cáncer de piel a lo largo de la vida si se cumple 1 de cada 5",
+   "expresion": "round(8*(1/5),2)",
+   "resultado": 1.6
+  },
+  {
+   "descripcion": "Diferencia en puntos de supervivencia a 5 años entre melanoma temprano (99%) y melanoma regado (35%)",
+   "expresion": "99-35",
+   "resultado": 64
+  },
+  {
+   "descripcion": "Cuánto más riesgo de carcinoma escamoso en trabajadores al aire libre (1.77 veces), en porcentaje",
+   "expresion": "round((1.77-1)*100,2)",
+   "resultado": 77.0
+  },
+  {
+   "descripcion": "De cada 100 personas con melanoma regado, cuántas no pasan de 5 años",
+   "expresion": "100-35",
+   "resultado": 65
+  }
+ ],
+ "consejo": "Pídele a un dermatólogo una revisión de piel completa una vez al año. Pregunta en clínicas comunitarias o centros de salud si ofrecen revisiones gratis o baratas. Revisa lunares nuevos o que cambian, y manchas que no sanan. Usa bloqueador, gorra con cubrenuca y manga larga ligera. Ten un plan por si un diagnóstico te saca del trabajo meses: un seguro de vida con beneficios en vida (crónica, crítica o terminal) puede adelantarte parte del dinero. Lee tu póliza y pregunta cómo define cada enfermedad.",
+ "que_no_decir": [
+  "No digas que el cáncer de piel mata a la mayoría: casi todos se curan si se detectan temprano.",
+  "No prometas que el IUL o el seguro paga cualquier cáncer de piel. Muchas pólizas excluyen o limitan los cánceres de piel tempranos.",
+  "No des consejo médico ni diagnostiques lunares.",
+  "No digas que el bloqueador elimina el riesgo.",
+  "No uses las cifras de 5 años de supervivencia como promesa personal.",
+  "No hables de rendimientos ni de cuánto se junta en el IUL."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "El sol de veinte años de trabajo afuera: el cáncer de piel es de los más comunes.",
+ "gancho_pedido": "El sol de veinte años de trabajo afuera: el cáncer de piel es de los más comunes.",
+ "ganchos_recientes": [
+  "Si te divorcias a los 50, / tu retiro se parte en dos. / Pero esa mitad no se mueve sola. / Al final te digo las cuatro letras del papel.",
+  "El seguro de vida es lo único / que pagas esperando no usarlo. / Por eso muchos papás lo sueltan. / Pero hay partes que sí puedes usar.",
+  "Cuidas casco, botas y guantes. / Pero tu oído se gasta sin dolor, / y tu vista también. / Nadie en la obra te avisa.",
+  "Meses buenos y meses malos: / tu retiro no tiene que pagarse igual. / Casi todos lo dejan en el mes flojo. / Al final te digo las dos preguntas",
+  "Si tienes seguro en el trabajo, / tu familia puede cobrar la mitad. / Y tu patrón no te lo avisa. / Al final te digo las tres cosas",
+  "El polvo de la obra no duele hoy. / Se queda en tus pulmones por años. / Y cuando por fin se nota, / ya no tiene cura.",
+  "Te fue muy bien este año, / y tu cuenta de retiro te dice no. / Ya no cabe ni un dólar más. / Pero hay otra opción donde tú decides.",
+  "El seguro que le dejas a tu viuda / no cuenta como ingreso ante el IRS. / Pero ese mismo dinero, sacado del retiro, / le puede costar más de $20,000."
+ ]
+}

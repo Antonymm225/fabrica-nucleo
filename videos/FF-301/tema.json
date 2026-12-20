@@ -1,0 +1,135 @@
+{
+ "titulo": "El polvo que se cobra después",
+ "angulo": "El polvo de la obra no te enferma hoy: la silicosis suele aparecer de 10 a 30 años después, y cuando aparece ya no tiene cura, aunque hayas dejado de respirar el polvo.",
+ "explicacion": "Cortar, taladrar o moler concreto, piedra, ladrillo o mortero suelta polvo de sílice que no se ve. Casi dos millones de trabajadores de construcción en Estados Unidos están expuestos a él. No duele ni avisa: la silicosis suele tardar de 10 a 30 años en reconocerse. Cuando llega, daña el pulmón de forma permanente y no tiene cura. Con piedra de cuarzo artificial, el daño llega mucho antes: en California los casos tienen una edad promedio de unos 45 años. Esa edad es la de más gastos en la casa y la de más años de trabajo por delante.",
+ "datos": [
+  {
+   "dato": "Trabajadores de construcción expuestos al polvo de sílice cristalina respirable (OSHA)",
+   "valor": 2000000,
+   "unidad": "trabajadores",
+   "fuente": "https://www.osha.gov/sites/default/files/publications/OSHA3681.pdf"
+  },
+  {
+   "dato": "Total de trabajadores expuestos a sílice en Estados Unidos (construcción y otras industrias)",
+   "valor": 2300000,
+   "unidad": "trabajadores",
+   "fuente": "https://www.lung.org/lung-health-diseases/lung-disease-lookup/silicosis/learn-about-silicosis"
+  },
+  {
+   "dato": "Tiempo mínimo típico entre empezar a respirar el polvo y que se reconozca la silicosis",
+   "valor": 10,
+   "unidad": "años",
+   "fuente": "https://stacks.cdc.gov/view/cdc/189614/cdc_189614_DS1.pdf"
+  },
+  {
+   "dato": "Tiempo máximo típico entre empezar a respirar el polvo y que se reconozca la silicosis",
+   "valor": 30,
+   "unidad": "años",
+   "fuente": "https://stacks.cdc.gov/view/cdc/189614/cdc_189614_DS1.pdf"
+  },
+  {
+   "dato": "La silicosis no tiene cura; el tratamiento no revierte el daño al pulmón",
+   "valor": 0,
+   "unidad": "curas",
+   "fuente": "https://www.lung.org/lung-health-diseases/lung-disease-lookup/silicosis/learn-about-silicosis"
+  },
+  {
+   "dato": "Muertes por año relacionadas con sílice que OSHA proyecta prevenir con su norma",
+   "valor": 642,
+   "unidad": "muertes por año",
+   "fuente": "https://www.congress.gov/crs-product/R44476"
+  },
+  {
+   "dato": "Edad mediana de 52 trabajadores de California con silicosis por piedra artificial (51 eran inmigrantes latinos)",
+   "valor": 45,
+   "unidad": "años",
+   "fuente": "http://publichealth.lacounty.gov/silicosis/docs/Fazio_2023.pdf"
+  },
+  {
+   "dato": "Porcentaje de esos casos de California que fueron fatales",
+   "valor": 19,
+   "unidad": "%",
+   "fuente": "http://publichealth.lacounty.gov/silicosis/docs/Fazio_2023.pdf"
+  },
+  {
+   "dato": "Edad mediana al morir en esos casos de California",
+   "valor": 46,
+   "unidad": "años",
+   "fuente": "http://publichealth.lacounty.gov/silicosis/docs/Fazio_2023.pdf"
+  },
+  {
+   "dato": "Casos de silicosis en trabajadores de piedra artificial reportados en CDC (2017-2019), incluidas las primeras dos muertes en EE. UU.",
+   "valor": 18,
+   "unidad": "casos",
+   "fuente": "https://www.cdc.gov/mmwr/volumes/68/wr/mm6838a1.htm"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Edad en que podría reconocerse la enfermedad si empiezas a los 25 años y tardó 10 años (mínimo típico)",
+   "expresion": "25+10",
+   "resultado": 35
+  },
+  {
+   "descripcion": "Edad en que podría reconocerse la enfermedad si empiezas a los 25 años y tardó 30 años (máximo típico)",
+   "expresion": "25+30",
+   "resultado": 55
+  },
+  {
+   "descripcion": "Trabajadores expuestos fuera de construcción (total menos construcción)",
+   "expresion": "2300000-2000000",
+   "resultado": 300000
+  },
+  {
+   "descripcion": "Porcentaje de trabajadores expuestos que son de construcción",
+   "expresion": "round(2000000/2300000*100,2)",
+   "resultado": 86.96
+  },
+  {
+   "descripcion": "Años de trabajo que le quedan a alguien que enferma a los 45 si pensaba trabajar hasta los 65",
+   "expresion": "65-45",
+   "resultado": 20
+  },
+  {
+   "descripcion": "Casos fatales aproximados de cada 52 trabajadores de California (19%)",
+   "expresion": "round(52*0.19,0)",
+   "resultado": 10
+  }
+ ],
+ "consejo": "Primero, protege el pulmón: pide agua o aspiradora con filtro al cortar y usa respirador bien ajustado. OSHA exige que el patrón te dé esas protecciones. Segundo, pregúntate quién paga la casa si el pulmón te saca del trabajo cuando todavía te faltan 20 años de trabajo. Mira si tu seguro de vida (IUL) permite usar parte del beneficio en vida por una enfermedad crónica, crítica o terminal. Pide que te muestren por escrito cómo lo define la póliza y cómo se resta de lo que recibiría tu familia.",
+ "que_no_decir": [
+  "No digas que todos los que trabajan con polvo se van a enfermar: el riesgo depende de cuánto polvo y cuántos años.",
+  "No prometas que el IUL cura, evita la enfermedad ni que paga con seguridad: depende de la póliza y de cómo defina la enfermedad.",
+  "No digas que la silicosis se cura o se revierte al dejar el trabajo: no tiene cura.",
+  "No uses las cifras de California de piedra artificial como si fueran el promedio de todo oficio de construcción.",
+  "No inventes cifras de costo de incapacidad ni de ingresos perdidos sin fuente.",
+  "No incluyas proyecciones de ahorro, retiro ni cuánto crece el IUL en este video."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "comenta",
+ "idea": "El polvo de la obra se queda en los pulmones por años.",
+ "gancho_pedido": "El polvo de la obra se queda en los pulmones por años.",
+ "ganchos_recientes": [
+  "Trabajó toda la vida en tu casa, / pero para el Seguro Social cotizó cero. / Su cheque sale del tuyo, / y es la mitad o menos.",
+  "Todos conocemos una familia / que hizo una rifa para un funeral. / Ninguna quería hacerla. / Al final te digo cuántos boletos",
+  "Veinte años aprendiendo tu oficio con esa mano, / y para el seguro vale lo mismo que cualquiera. / Al final te digo la frase exacta / que tienes que buscar en tu póliza.",
+  "Si te divorcias a los 50, / tu retiro se parte en dos. / Pero esa mitad no se mueve sola. / Al final te digo las cuatro letras del papel.",
+  "El seguro de vida es lo único / que pagas esperando no usarlo. / Por eso muchos papás lo sueltan. / Pero hay partes que sí puedes usar.",
+  "Cuidas casco, botas y guantes. / Pero tu oído se gasta sin dolor, / y tu vista también. / Nadie en la obra te avisa.",
+  "Meses buenos y meses malos: / tu retiro no tiene que pagarse igual. / Casi todos lo dejan en el mes flojo. / Al final te digo las dos preguntas",
+  "Si tienes seguro en el trabajo, / tu familia puede cobrar la mitad. / Y tu patrón no te lo avisa. / Al final te digo las tres cosas"
+ ]
+}

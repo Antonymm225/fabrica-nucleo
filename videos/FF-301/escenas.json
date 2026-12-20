@@ -1,0 +1,651 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: empiezas a trabajar joven con polvo de sílice y la enfermedad se reconoce entre los 35 y los 55 años. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 1,
+  "fondo": "puntos",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "el polvo",
+   "contador": "se cobra |después",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 18,
+     "y": 92,
+     "tam": 32,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       3,
+       "cura"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "texto",
+     "texto": "polvo adentro",
+     "x": 50,
+     "y": 12,
+     "tam": 4.5,
+     "color": "principal",
+     "en": [
+      1,
+      "pulmones"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 76,
+     "y": 52,
+     "tam": 26,
+     "en": [
+      2,
+      "nota"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "SIN CURA",
+     "color": "rojo",
+     "x": 76,
+     "y": 52,
+     "en": [
+      3,
+      "cura"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    4
+   ],
+   "capitulo": "tu póliza",
+   "contador": "pide |por escrito",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 6,
+     "tam": 82,
+     "titulo": "Tu póliza",
+     "en": [
+      4
+     ],
+     "renglones": [
+      {
+       "texto": "Enfermedad crónica",
+       "valor": "¿?",
+       "en": [
+        4,
+        "renglón"
+       ]
+      },
+      {
+       "texto": "Se resta a tu familia",
+       "valor": "¿?",
+       "en": [
+        5,
+        "pedir"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 0,
+      "en": [
+       5,
+       "escrito"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "en": [
+      5,
+      "tienes"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    6
+   ],
+   "capitulo": "el nombre",
+   "filas": [
+    "POLVO",
+    "SILICE"
+   ],
+   "en": [
+    6,
+    "sílice"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "en la obra",
+   "contador": "expuestos |2 millones",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 92,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 72,
+     "y": 58,
+     "tam": 28,
+     "etiqueta": "LA OBRA",
+     "en": [
+      7,
+      "cortar"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "polvo que no se ve",
+     "x": 28,
+     "y": 32,
+     "tam": 4.5,
+     "color": "gris",
+     "en": [
+      8,
+      "ve"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "2 millones",
+     "x": 72,
+     "y": 22,
+     "tam": 6,
+     "color": "principal",
+     "en": [
+      9,
+      "millones"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    11
+   ],
+   "capitulo": "el daño",
+   "contador": "tarda |10 a 30 años",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 92,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       12,
+       "daño"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "Ya dejé la obra, estoy bien.",
+     "piensa": true,
+     "cola": -1,
+     "x": 32,
+     "y": 22,
+     "en": [
+      11,
+      "aquí"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 58,
+     "tam": 26,
+     "etiqueta": "10 A 30 AÑOS",
+     "en": [
+      13,
+      "años"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    14
+   ],
+   "capitulo": "un ejemplo",
+   "contador": "lo notas |35 a 55",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 20,
+     "y": 92,
+     "tam": 32,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 1,
+     "etiqueta": "DE JOVEN",
+     "en": [
+      14,
+      "empiezas"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "lo notas: 35 a 55",
+     "x": 62,
+     "y": 30,
+     "tam": 4.5,
+     "color": "tinta",
+     "en": [
+      15,
+      "notas"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "cuarzo: llega antes",
+     "x": 62,
+     "y": 50,
+     "tam": 4.5,
+     "color": "principal",
+     "en": [
+      16,
+      "antes"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "California: 45 años",
+     "x": 62,
+     "y": 70,
+     "tam": 4.5,
+     "color": "gris",
+     "en": [
+      17,
+      "45"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    18
+   ],
+   "capitulo": "a los 45",
+   "contador": "te faltan |20 años",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 30,
+     "y": 92,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "etiqueta": "A LOS 45"
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 72,
+     "y": 38,
+     "tam": 30,
+     "etiqueta": "LOS GASTOS",
+     "en": [
+      18,
+      "gastos"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "faltan 20 años",
+     "x": 72,
+     "y": 74,
+     "tam": 4.5,
+     "color": "principal",
+     "en": [
+      19,
+      "20"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "qué hacer",
+   "contador": "paso |1 de 2",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      20
+     ],
+     "items": [
+      {
+       "texto": "Agua o aspiradora con filtro",
+       "en": [
+        20,
+        "agua"
+       ]
+      },
+      {
+       "texto": "Respirador bien ajustado",
+       "en": [
+        21,
+        "respirador"
+       ]
+      },
+      {
+       "texto": "El patrón tiene que dártelos",
+       "en": [
+        22,
+        "patrón"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "feliz",
+     "gorro": "casco",
+     "en": [
+      22,
+      "patrón"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    23
+   ],
+   "capitulo": "paso 2",
+   "contador": "paso |2 de 2",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "20 años",
+    "etiqueta": "de trabajo por delante",
+    "en": [
+     24,
+     "saca"
+    ]
+   },
+   "cae": {
+    "objeto": "casa",
+    "letrero": "¿QUIÉN?",
+    "en": [
+     23,
+     "casa"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    25
+   ],
+   "capitulo": "la salida",
+   "contador": "seguro |de vida",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "IUL: piso cero, no baja",
+     "x": 50,
+     "y": 10,
+     "tam": 4.5,
+     "color": "verde",
+     "en": [
+      25
+     ]
+    },
+    {
+     "que": "grafica",
+     "inicio": 20,
+     "final": 100,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "hasta 10% al año",
+     "x": 50,
+     "y": 92,
+     "en": [
+      26,
+      "crece"
+     ],
+     "hasta": [
+      26,
+      "año"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    28
+   ],
+   "capitulo": "en vida",
+   "contador": "beneficio |en vida",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 25,
+     "y": 92,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TÚ"
+    },
+    {
+     "id": "h",
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 72,
+     "y": 52,
+     "tam": 30,
+     "en": [
+      28,
+      "parte"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "h",
+     "a": "yo",
+     "en": [
+      28,
+      "vida"
+     ],
+     "hasta": [
+      29,
+      "terminal"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "beneficio en vida",
+     "x": 50,
+     "y": 16,
+     "tam": 4.5,
+     "color": "verde",
+     "en": [
+      28,
+      "vida"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "el renglón",
+   "contador": "pide |por escrito",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      30
+     ],
+     "items": [
+      {
+       "texto": "Cómo define tu póliza la enfermedad",
+       "en": [
+        31,
+        "define"
+       ]
+      },
+      {
+       "texto": "Cómo se resta a tu familia",
+       "en": [
+        32,
+        "resta"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 50,
+     "y": 82,
+     "tam": 20,
+     "en": [
+      33,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    34
+   ],
+   "capitulo": "tu caso",
+   "contador": "comenta |IUL",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "globo",
+     "texto": "IUL",
+     "piensa": false,
+     "cola": 1,
+     "x": 30,
+     "y": 15,
+     "en": [
+      34
+     ]
+    },
+    {
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "IUL",
+     "x": 30,
+     "y": 58,
+     "en": [
+      34,
+      "palabra"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 55,
+     "tam": 30,
+     "en": [
+      37,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    38
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    38,
+    "Sígueme"
+   ],
+   "compartir": [
+    39,
+    "compártelo"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,758 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: cifras de supervivencia a 5 años del melanoma, detectado temprano frente a ya regado; son estadísticas, no un pronóstico personal. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 4,
+  "fondo": "liso",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu piel",
+   "contador": "al sol |20 años",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 93,
+     "tam": 36,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "en": [
+      0,
+      "Veinte"
+     ],
+     "cambia": {
+      "en": [
+       1,
+       "nadie"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "texto",
+     "texto": "20 AÑOS AL SOL",
+     "x": 68,
+     "y": 45,
+     "color": "principal",
+     "tam": 5,
+     "en": [
+      0,
+      "años"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Y si nadie me revisó?",
+     "piensa": true,
+     "cola": -1,
+     "x": 30,
+     "y": 22,
+     "en": [
+      1,
+      "nadie"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "al final",
+   "contador": "la pregunta |exacta",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Tu póliza",
+     "en": [
+      3
+     ],
+     "renglones": [
+      {
+       "texto": "Enfermedad crítica",
+       "valor": "¿?",
+       "en": [
+        3,
+        "pregunta"
+       ]
+      },
+      {
+       "texto": "Enfermedad terminal",
+       "valor": "¿?",
+       "en": [
+        4,
+        "seguro"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 0,
+      "en": [
+       3,
+       "exacta"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "en": [
+      3,
+      "Al"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "el nombre",
+   "filas": [
+    "CANCER",
+    "PIEL"
+   ],
+   "en": [
+    5,
+    "cáncer"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "el más común",
+   "contador": "1 de cada |5",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 14,
+     "y": 93,
+     "tam": 22,
+     "cara": "neutro",
+     "gorro": "casco",
+     "ropa": 0,
+     "piel": 1,
+     "en": [
+      6,
+      "En"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 32,
+     "y": 93,
+     "tam": 22,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 1,
+     "piel": 2,
+     "en": [
+      6,
+      "Estados"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 93,
+     "tam": 22,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 2,
+     "piel": 3,
+     "en": [
+      6,
+      "Unidos"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 68,
+     "y": 93,
+     "tam": 22,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 3,
+     "piel": 0,
+     "en": [
+      6,
+      "más"
+     ],
+     "cambia": {
+      "en": [
+       7,
+       "desarrolla"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 86,
+     "y": 93,
+     "tam": 22,
+     "cara": "neutro",
+     "gorro": "casco",
+     "ropa": 4,
+     "piel": 2,
+     "en": [
+      6,
+      "común"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "1 DE CADA 5",
+     "x": 50,
+     "y": 24,
+     "color": "principal",
+     "tam": 6,
+     "en": [
+      7,
+      "Uno"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "trabajo afuera",
+   "contador": "más riesgo |77%",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 94,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      9,
+      "Si"
+     ],
+     "sale": [
+      11,
+      "Pero"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "+77%",
+     "x": 50,
+     "y": 30,
+     "tam": 11,
+     "color": "principal",
+     "etiqueta": "más riesgo",
+     "en": [
+      10,
+      "77%"
+     ],
+     "sale": [
+      11,
+      "Pero"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "LO QUE NADIE TE DICE",
+     "x": 50,
+     "y": 20,
+     "color": "tinta",
+     "tam": 4.5,
+     "en": [
+      11,
+      "Pero"
+     ],
+     "sale": [
+      12,
+      "el"
+     ]
+    },
+    {
+     "que": "grafica",
+     "inicio": 1,
+     "final": 20,
+     "barras": 20,
+     "desdeTexto": "AÑO 1",
+     "hastaTexto": "AÑO 20",
+     "etiqueta": "daño del sol",
+     "x": 50,
+     "y": 88,
+     "en": [
+      12,
+      "daño"
+     ],
+     "hasta": [
+      12,
+      "tras"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "a tiempo",
+   "contador": "melanoma |temprano",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "en": [
+      13,
+      "Un"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "99 de 100",
+     "x": 50,
+     "y": 30,
+     "tam": 12,
+     "color": "verde",
+     "etiqueta": "siguen vivos",
+     "en": [
+      14,
+      "99"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 80,
+     "y": 82,
+     "en": [
+      15,
+      "años"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    16
+   ],
+   "capitulo": "llegar tarde",
+   "contador": "ya se regó |35 de 100",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "35 de 100",
+    "etiqueta": "si ya se regó",
+    "en": [
+     17,
+     "35"
+    ]
+   },
+   "cae": {
+    "objeto": "hospital",
+    "letrero": "TARDE",
+    "en": [
+     18,
+     "tarde"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    19
+   ],
+   "capitulo": "el golpe",
+   "contador": "meses |sin cheque",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 95,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "piel": 2,
+     "etiqueta": "TÚ",
+     "en": [
+      19,
+      "Pero"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 24,
+     "tam": 26,
+     "etiqueta": "SIN CHEQUE",
+     "en": [
+      20,
+      "meses"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 72,
+     "y": 62,
+     "tam": 26,
+     "etiqueta": "LA RENTA",
+     "en": [
+      21,
+      "renta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    22
+   ],
+   "capitulo": "qué hacer",
+   "contador": [
+    {
+     "en": [
+      22
+     ],
+     "texto": "paso |1 de 3"
+    },
+    {
+     "en": [
+      23
+     ],
+     "texto": "paso |2 de 3"
+    },
+    {
+     "en": [
+      24
+     ],
+     "texto": "paso |3 de 3"
+    }
+   ],
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 12,
+     "en": [
+      22
+     ],
+     "items": [
+      {
+       "texto": "Revisión de piel completa cada año",
+       "en": [
+        22,
+        "revisión"
+       ]
+      },
+      {
+       "texto": "Clínicas comunitarias: gratis o barata",
+       "en": [
+        23,
+        "clínicas"
+       ]
+      },
+      {
+       "texto": "Gorra con cubrenuca y manga larga",
+       "en": [
+        24,
+        "cubrenuca"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    25
+   ],
+   "capitulo": "beneficios en vida",
+   "contador": "IUL |en vida",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "SEGURO DE VIDA INDEXADO",
+     "x": 50,
+     "y": 9,
+     "color": "principal",
+     "tam": 4,
+     "en": [
+      25,
+      "Aquí"
+     ]
+    },
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 22,
+     "y": 95,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "en": [
+      25,
+      "IUL"
+     ],
+     "cambia": {
+      "en": [
+       27,
+       "dinero"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "id": "h",
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 72,
+     "y": 36,
+     "tam": 28,
+     "etiqueta": "TE ENFERMAS",
+     "en": [
+      26,
+      "enfermedad"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "h",
+     "a": "yo",
+     "en": [
+      27,
+      "adelantarte"
+     ],
+     "hasta": [
+      27,
+      "vida"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    28
+   ],
+   "capitulo": "piso cero",
+   "contador": "crece |hasta 10%",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "cifra",
+     "texto": "hasta 10%",
+     "x": 50,
+     "y": 24,
+     "tam": 11,
+     "color": "verde",
+     "etiqueta": "al año",
+     "en": [
+      28,
+      "Es"
+     ],
+     "sale": [
+      29,
+      "Si"
+     ]
+    },
+    {
+     "que": "grafica",
+     "inicio": 4,
+     "final": 10,
+     "barras": 8,
+     "desdeTexto": "MERCADO CAE",
+     "hastaTexto": "NUNCA BAJA",
+     "etiqueta": "piso cero",
+     "x": 50,
+     "y": 88,
+     "en": [
+      29,
+      "el"
+     ],
+     "hasta": [
+      29,
+      "cero"
+     ],
+     "sale": [
+      30,
+      "Pero"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "LEE QUÉ CUBRE",
+     "x": 50,
+     "y": 24,
+     "color": "tinta",
+     "tam": 5,
+     "en": [
+      30,
+      "ojo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    31
+   ],
+   "capitulo": "la pregunta",
+   "contador": "tu póliza |¿cómo define?",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 95,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      31,
+      "Ahora"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Cómo define mi póliza cada enfermedad?",
+     "piensa": false,
+     "cola": -1,
+     "x": 55,
+     "y": 24,
+     "en": [
+      31,
+      "pregunta"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 78,
+     "y": 72,
+     "en": [
+      32,
+      "enfermedad"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    33
+   ],
+   "capitulo": "tu caso",
+   "contador": "asesor |certificado",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aplica aquí",
+     "x": 28,
+     "y": 48,
+     "en": [
+      33,
+      "Si"
+     ]
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "x": 72,
+     "y": 28,
+     "color": "principal",
+     "tam": 8,
+     "en": [
+      34,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      34,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 70,
+     "tam": 28,
+     "en": [
+      36,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    37
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    37,
+    "Sígueme"
+   ],
+   "compartir": [
+    38,
+    "compártelo"
+   ]
+  }
+ ]
+}

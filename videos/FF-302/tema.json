@@ -1,0 +1,122 @@
+{
+ "titulo": "El tope de tu cuenta de retiro",
+ "angulo": "Tu cuenta de retiro te pone un tope bajo de cuánto puedes ahorrar, aunque ese año te haya ido bien y quieras meter más. En un IUL no hay ese tope bajo.",
+ "explicacion": "Una IRA te deja meter máximo $7,500 al año en 2026. El plan 401(k) del trabajo permite más ($24,500), pero la mayoría de los hispanos no tiene ese plan en el trabajo. Si trabajas en oficios, un año te va muy bien y otro no, y cuando quieres apartar más, la cuenta te dice que no. En un IUL no hay ese tope bajo: tú decides cuánto poner, y el único tope es el 10% de crecimiento de un año (con piso cero). Ese dinero que no cabe en la IRA, a 30 años y al 10%, puede valer más de $450,000.",
+ "datos": [
+  {
+   "dato": "Límite de aporte anual a una IRA en 2026",
+   "valor": 7500,
+   "unidad": "$",
+   "fuente": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500"
+  },
+  {
+   "dato": "Límite de aporte anual a un 401(k) en 2026",
+   "valor": 24500,
+   "unidad": "$",
+   "fuente": "https://www.irs.gov/newsroom/401k-limit-increases-to-24500-for-2026-ira-limit-increases-to-7500"
+  },
+  {
+   "dato": "Límite de aporte anual a una IRA en 2025",
+   "valor": 7000,
+   "unidad": "$",
+   "fuente": "https://worldatwork.org/publications/workspan-daily/irs-announces-401-k-and-ira-contribution-limits-for-2025"
+  },
+  {
+   "dato": "Trabajadores hispanos sin acceso a un plan de retiro en el trabajo (EIG)",
+   "valor": 66,
+   "unidad": "%",
+   "fuente": "https://eig.org/retirement-fast-facts/"
+  },
+  {
+   "dato": "Trabajadores hispanos sin acceso a un plan de retiro en el trabajo (AARP)",
+   "valor": 64,
+   "unidad": "%",
+   "fuente": "https://www.aarp.org/money/retirement/small-company-workers-lack-access-to-savings-plans/"
+  },
+  {
+   "dato": "Promedio que la gente aparta de su sueldo en el plan del trabajo en 2025 (Vanguard)",
+   "valor": 7.6,
+   "unidad": "%",
+   "fuente": "https://workplace.vanguard.com/content/dam/inst/iig-transformation/has/2026/pdf/HowAmericaSaves2026.pdf"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Persona que empieza a los 30 y llega a los 60 (30 años), con $10,000 al año puestos al inicio de cada año, al 10% anual. Valor a los 60 en un IUL.",
+   "expresion": "round(10000*1.1*((1.1**30-1)/0.1),2)",
+   "resultado": 1809434.25
+  },
+  {
+   "descripcion": "Lo mismo, pero con el tope de la IRA ($7,500 al año), de los 30 a los 60 al 10%",
+   "expresion": "round(7500*1.1*((1.1**30-1)/0.1),2)",
+   "resultado": 1357075.69
+  },
+  {
+   "descripcion": "Dinero extra a los 60 por poder meter los $2,500 que no caben en la IRA",
+   "expresion": "round(10000*1.1*((1.1**30-1)/0.1)-7500*1.1*((1.1**30-1)/0.1),2)",
+   "resultado": 452358.56
+  },
+  {
+   "descripcion": "Total que pones de tu bolsillo en 30 años con $10,000 al año",
+   "expresion": "round(10000*30,2)",
+   "resultado": 300000
+  },
+  {
+   "descripcion": "Total que pones de tu bolsillo en 30 años con $7,500 al año",
+   "expresion": "round(7500*30,2)",
+   "resultado": 225000
+  },
+  {
+   "descripcion": "Aporte extra de tu bolsillo en 30 años (los $2,500 al año que no caben en la IRA)",
+   "expresion": "round(2500*30,2)",
+   "resultado": 75000
+  },
+  {
+   "descripcion": "Ganancia sobre lo aportado con $10,000 al año, a los 60",
+   "expresion": "round(10000*1.1*((1.1**30-1)/0.1)-10000*30,2)",
+   "resultado": 1509434.25
+  }
+ ],
+ "consejo": "Si tus ingresos suben y bajan, no te quedes solo con la IRA. Pregunta por un IUL con un agente con licencia: ahí tú decides cuánto poner cada año, más en los años buenos y menos en los malos, y el único tope es el 10% de crecimiento de un año, con piso cero. Pide que te enseñen la proyección con costos incluidos, cuánto aportar al año según tu edad y cuánto es el máximo que te aceptan.",
+ "que_no_decir": [
+  "No digas que el IUL 'no tiene ningún límite' sin aclarar que la prima la define la póliza, lo que te apruebe la aseguradora y las reglas del IRS.",
+  "No prometas que el dinero crece 10% todos los años: 10% es el máximo de un buen año y un año malo vale 0%.",
+  "No digas que los $1.8 millones o los $452,000 están garantizados: es una proyección con 10% parejo, sin restar costos de la póliza.",
+  "No digas que la IRA o el 401(k) son malos: tienen otras ventajas (impuestos, aporte del patrón) y eso se debe respetar.",
+  "No digas que un IUL es una cuenta de retiro del IRS ni que no tiene reglas de impuestos.",
+  "No inventes que la IRA no se puede abrir: el punto es el tope de $7,500 al año."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "No hay límite bajo como en otras cuentas de retiro: en un IUL puedes poner más.",
+ "gancho_pedido": "No hay límite bajo como en otras cuentas de retiro: en un IUL puedes poner más.",
+ "ganchos_recientes": [
+  "Todos conocemos una familia / que hizo una rifa para un funeral. / Ninguna quería hacerla. / Al final te digo cuántos boletos",
+  "Veinte años aprendiendo tu oficio con esa mano, / y para el seguro vale lo mismo que cualquiera. / Al final te digo la frase exacta / que tienes que buscar en tu póliza.",
+  "Si te divorcias a los 50, / tu retiro se parte en dos. / Pero esa mitad no se mueve sola. / Al final te digo las cuatro letras del papel.",
+  "El seguro de vida es lo único / que pagas esperando no usarlo. / Por eso muchos papás lo sueltan. / Pero hay partes que sí puedes usar.",
+  "Cuidas casco, botas y guantes. / Pero tu oído se gasta sin dolor, / y tu vista también. / Nadie en la obra te avisa.",
+  "Meses buenos y meses malos: / tu retiro no tiene que pagarse igual. / Casi todos lo dejan en el mes flojo. / Al final te digo las dos preguntas",
+  "Si tienes seguro en el trabajo, / tu familia puede cobrar la mitad. / Y tu patrón no te lo avisa. / Al final te digo las tres cosas",
+  "El polvo de la obra no duele hoy. / Se queda en tus pulmones por años. / Y cuando por fin se nota, / ya no tiene cura."
+ ]
+}

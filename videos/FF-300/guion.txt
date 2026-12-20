@@ -1,0 +1,47 @@
+# FF-300 · Finanzas Familiares · EST-01 · El seguro del trabajo que se encoge
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Trabajadores del sector privado con acceso a seguro de vida por el trabajo (BLS, marzo 2026) = 59 % · https://www.bls.gov/news.release/ebs2.htm
+# Fuente: Porcentaje al que suele bajar el monto del seguro de grupo a los 65 años (guía de Brown & Brown citada por Benely) = 65 % · https://benely.com/group-term-life/
+# Fuente: Porcentaje al que suele bajar el monto del seguro de grupo a los 70 años (misma fuente) = 50 % · https://benely.com/group-term-life/
+# Fuente: Seguro básico del patrón: normalmente de 1 a 2 veces el sueldo anual, a veces un tope fijo de $50,000 = 1 veces el sueldo (mínimo típico) · https://lifeinsureguide.com/group-vs-individual-life/
+# Fuente: Ejemplo de un plan real: el beneficio baja a 65% del sueldo entre los 65 y 69 años, a 45% entre los 70 y 74, y a 35% a los 75 o más = 45 % (a los 70 a 74 años) · https://www2.dmba.com/StaticContent/View?id=0000018b-abea-dc28-adbb-afeb0ea30000
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Si tienes *seguro en el trabajo*,
+tu familia puede cobrar *la mitad*.
+Y tu patrón no te lo avisa.
+Al final te digo las *tres cosas*
+que tienes que pedirle *por escrito*.
+Se llama el seguro que *se encoge*.
+Digamos que tu seguro paga *un año* de sueldo.
+Son [12|doce] meses de *renta y comida*.
+Suena a *suficiente*, ¿verdad?
+Pero aquí viene lo que *nadie te dice*.
+Muchas pólizas de grupo *bajan por edad*.
+A los [65|sesenta y cinco], pagan solo [65%|sesenta y cinco por ciento].
+Son [$32,500|treinta y dos mil quinientos dólares].
+A los [70|setenta], pagan solo la *mitad*:
+[$25,000|veinticinco mil dólares], o sea [6|seis] meses de sueldo.
+Y tu familia sigue gastando *lo mismo*.
+Cada plan tiene su propia *tabla*.
+Y [4|cuatro] de cada [10|diez] trabajadores
+ni siquiera tienen *ese seguro*.
+Ahora sí, las *tres cosas* por escrito:
+Uno: cuánto paga *hoy*.
+Dos: si *baja con la edad*.
+Tres: si puedes *conservarlo* cuando salgas.
+Luego suma lo que tu familia gasta *al año*.
+Si falta, ese hueco se cubre con un seguro
+que sea *tuyo*, no de tu patrón.
+Es un [IUL|a yu el], un *seguro de vida indexado*.
+Protege a tu *familia* si tú faltas,
+y no depende de tu *edad*.
+Tu dinero puede crecer *hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde*: tiene *piso cero*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien tiene *seguro del trabajo*.

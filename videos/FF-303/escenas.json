@@ -1,0 +1,729 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: viuda soltera con $15,000 de sueldo y su cheque de Seguro Social que saca $100,000 de una cuenta de retiro, con impuestos federales de 2025. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 3,
+  "fondo": "cuadricula",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu viuda",
+   "contador": "seguro |no es ingreso",
+   "elementos": [
+    {
+     "id": "e",
+     "que": "persona",
+     "x": 25,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "pelo",
+     "etiqueta": "TU ESPOSA",
+     "cambia": {
+      "en": [
+       1,
+       "ingreso"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "id": "s",
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 72,
+     "y": 40,
+     "tam": 32,
+     "etiqueta": "EL SEGURO",
+     "en": [
+      0,
+      "seguro"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "NO ES INGRESO",
+     "color": "verde",
+     "x": 72,
+     "y": 40,
+     "en": [
+      1,
+      "ingreso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "el costo",
+   "contador": "impuesto |$20,000",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 25,
+     "y": 30,
+     "tam": 30,
+     "etiqueta": "TU RETIRO",
+     "en": [
+      2,
+      "Pero"
+     ]
+    },
+    {
+     "id": "b",
+     "que": "objeto",
+     "objeto": "banco",
+     "x": 74,
+     "y": 30,
+     "tam": 30,
+     "etiqueta": "EL IRS",
+     "en": [
+      3,
+      "costar"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "c",
+     "a": "b",
+     "en": [
+      3,
+      "costar"
+     ],
+     "hasta": [
+      3,
+      "20,000"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "-$20,000",
+     "x": 50,
+     "y": 70,
+     "tam": 12,
+     "color": "principal",
+     "etiqueta": "para el IRS",
+     "en": [
+      3,
+      "20,000"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    4
+   ],
+   "capitulo": "el papel",
+   "contador": "papel |al final",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Tu seguro",
+     "en": [
+      4
+     ],
+     "renglones": [
+      {
+       "texto": "Hoja del beneficiario",
+       "valor": "???",
+       "en": [
+        4,
+        "papel"
+       ]
+      },
+      {
+       "texto": "Nombre escrito",
+       "valor": "???",
+       "en": [
+        5,
+        "nombre"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       5,
+       "escrito"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 26,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "etiqueta": "TÚ"
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    6
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "RETIRO",
+    "GOLPE"
+   ],
+   "en": [
+    6,
+    "retiro"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "ella gana |$15,000",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Ingreso de ella",
+     "en": [
+      7
+     ],
+     "renglones": [
+      {
+       "texto": "Sueldo",
+       "valor": "$15,000",
+       "en": [
+        7,
+        "15,000"
+       ]
+      },
+      {
+       "texto": "Seguro Social",
+       "valor": "cada mes",
+       "en": [
+        8,
+        "cheque"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 93,
+     "tam": 28,
+     "cara": "neutro",
+     "gorro": "pelo",
+     "etiqueta": "ELLA",
+     "en": [
+      7,
+      "Piensa"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 72,
+     "y": 78,
+     "en": [
+      9,
+      "paga"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "el retiro",
+   "contador": "retiro |$100,000",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "e",
+     "que": "persona",
+     "x": 22,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "pelo",
+     "etiqueta": "ELLA"
+    },
+    {
+     "id": "r",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 32,
+     "tam": 30,
+     "etiqueta": "TU RETIRO",
+     "en": [
+      11,
+      "retiro"
+     ]
+    },
+    {
+     "que": "cifra",
+     "contar": true,
+     "valor": 100000,
+     "prefijo": "$",
+     "x": 62,
+     "y": 72,
+     "tam": 9,
+     "color": "principal",
+     "en": [
+      10,
+      "necesita"
+     ],
+     "hasta": [
+      10,
+      "ya"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "r",
+     "a": "e",
+     "en": [
+      11,
+      "saca"
+     ],
+     "hasta": [
+      11,
+      "retiro"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "SE SUMA",
+     "color": "rojo",
+     "x": 72,
+     "y": 32,
+     "en": [
+      12,
+      "suma"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "su cheque",
+   "contador": "Seguro Social |hasta 85%",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 50,
+     "y": 28,
+     "tam": 30,
+     "etiqueta": "SEGURO SOCIAL"
+    },
+    {
+     "que": "sello",
+     "texto": "GRAVABLE",
+     "color": "rojo",
+     "x": 50,
+     "y": 28,
+     "en": [
+      14,
+      "gravable"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "85%",
+     "x": 50,
+     "y": 66,
+     "tam": 13,
+     "color": "principal",
+     "etiqueta": "hasta",
+     "en": [
+      15,
+      "85"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    16
+   ],
+   "capitulo": "lo que queda",
+   "contador": "IRS |$20,000",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "banco",
+     "x": 75,
+     "y": 30,
+     "tam": 28,
+     "etiqueta": "EL IRS",
+     "en": [
+      16
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "-$20,000",
+     "x": 75,
+     "y": 62,
+     "tam": 9,
+     "color": "principal",
+     "en": [
+      16,
+      "20,000"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 28,
+     "y": 95,
+     "tam": 50,
+     "valor": 79661,
+     "max": 100000,
+     "prefijo": "$",
+     "color": "gris",
+     "etiqueta": "LE QUEDAN",
+     "en": [
+      17,
+      "quedan"
+     ],
+     "hasta": [
+      17,
+      "80,000"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    18
+   ],
+   "capitulo": "la salida",
+   "contador": "IUL |piso cero",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "x": 50,
+     "y": 13,
+     "tam": 8,
+     "color": "principal",
+     "en": [
+      18,
+      "Ahora"
+     ],
+     "sale": [
+      20,
+      "Es"
+     ]
+    },
+    {
+     "que": "grafica",
+     "inicio": 2,
+     "final": 10,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "hasta 10% al año",
+     "x": 50,
+     "y": 88,
+     "en": [
+      20,
+      "crecer"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "x": 50,
+     "y": 13,
+     "tam": 8,
+     "color": "verde",
+     "en": [
+      21,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    22
+   ],
+   "capitulo": "protección",
+   "contador": "beneficio |por muerte",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "f",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 28,
+     "y": 62,
+     "tam": 34,
+     "etiqueta": "TU FAMILIA"
+    },
+    {
+     "id": "b",
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 72,
+     "y": 36,
+     "tam": 28,
+     "etiqueta": "BENEFICIO",
+     "en": [
+      22,
+      "recibe"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "b",
+     "a": "f",
+     "en": [
+      22,
+      "recibe"
+     ],
+     "hasta": [
+      22,
+      "muerte"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "NO ES INGRESO",
+     "color": "verde",
+     "x": 72,
+     "y": 36,
+     "en": [
+      23,
+      "ingreso"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 72,
+     "y": 78,
+     "en": [
+      24,
+      "queda"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    25
+   ],
+   "capitulo": "el premio",
+   "contador": "impuesto |$0",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "$0",
+    "etiqueta": "de impuesto",
+    "en": [
+     25,
+     "0"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "A SALVO",
+    "en": [
+     25,
+     "dinero"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "qué hacer",
+   "contador": [
+    {
+     "en": [
+      27
+     ],
+     "texto": "paso |1 de 3"
+    },
+    {
+     "en": [
+      28
+     ],
+     "texto": "paso |2 de 3"
+    },
+    {
+     "en": [
+      29
+     ],
+     "texto": "paso |3 de 3"
+    }
+   ],
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      27,
+      "Ahora"
+     ],
+     "items": [
+      {
+       "texto": "Hoja del beneficiario",
+       "en": [
+        27,
+        "hoja"
+       ]
+      },
+      {
+       "texto": "Su nombre bien escrito",
+       "en": [
+        28,
+        "nombre"
+       ]
+      },
+      {
+       "texto": "Un seguro de buen tamaño",
+       "en": [
+        29,
+        "seguro"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 24,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "en": [
+      27,
+      "Ahora"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "el link",
+   "contador": "link |en biografía",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Tu link aquí",
+     "x": 26,
+     "y": 50,
+     "en": [
+      30,
+      "Si"
+     ]
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "x": 74,
+     "y": 25,
+     "tam": 6,
+     "color": "principal",
+     "en": [
+      31,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      31,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 68,
+     "tam": 28,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      33,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    34
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    34,
+    "Sígueme"
+   ],
+   "compartir": [
+    35,
+    "compártelo"
+   ]
+  }
+ ]
+}

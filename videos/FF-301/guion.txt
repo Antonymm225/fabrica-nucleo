@@ -1,0 +1,55 @@
+# FF-301 · Finanzas Familiares · EST-01 · El polvo que se cobra después
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Trabajadores de construcción expuestos al polvo de sílice cristalina respirable (OSHA) = 2000000 trabajadores · https://www.osha.gov/sites/default/files/publications/OSHA3681.pdf
+# Fuente: Total de trabajadores expuestos a sílice en Estados Unidos (construcción y otras industrias) = 2300000 trabajadores · https://www.lung.org/lung-health-diseases/lung-disease-lookup/silicosis/learn-about-silicosis
+# Fuente: Tiempo mínimo típico entre empezar a respirar el polvo y que se reconozca la silicosis = 10 años · https://stacks.cdc.gov/view/cdc/189614/cdc_189614_DS1.pdf
+# Fuente: Tiempo máximo típico entre empezar a respirar el polvo y que se reconozca la silicosis = 30 años · https://stacks.cdc.gov/view/cdc/189614/cdc_189614_DS1.pdf
+# Fuente: La silicosis no tiene cura; el tratamiento no revierte el daño al pulmón = 0 curas · https://www.lung.org/lung-health-diseases/lung-disease-lookup/silicosis/learn-about-silicosis
+# Fuente: Muertes por año relacionadas con sílice que OSHA proyecta prevenir con su norma = 642 muertes por año · https://www.congress.gov/crs-product/R44476
+# Fuente: Edad mediana de 52 trabajadores de California con silicosis por piedra artificial (51 eran inmigrantes latinos) = 45 años · http://publichealth.lacounty.gov/silicosis/docs/Fazio_2023.pdf
+# Fuente: Porcentaje de esos casos de California que fueron fatales = 19 % · http://publichealth.lacounty.gov/silicosis/docs/Fazio_2023.pdf
+# Fuente: Edad mediana al morir en esos casos de California = 46 años · http://publichealth.lacounty.gov/silicosis/docs/Fazio_2023.pdf
+# Fuente: Casos de silicosis en trabajadores de piedra artificial reportados en CDC (2017-2019), incluidas las primeras dos muertes en EE. UU. = 18 casos · https://www.cdc.gov/mmwr/volumes/68/wr/mm6838a1.htm
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+El *polvo* de la obra no duele hoy.
+Se queda en tus *pulmones* por años.
+Y cuando por fin se nota,
+ya no tiene *cura*.
+Al final te digo el *renglón* de tu póliza
+que tienes que pedir por escrito.
+Se llama el polvo de *sílice*.
+Sale al cortar *concreto*, piedra o ladrillo.
+No se ve, no huele, no *avisa*.
+Unos [2 millones|dos millones] de trabajadores
+de *construcción* lo respiran sin saberlo.
+Y aquí viene lo que nadie te dice:
+aunque dejes el oficio, el *daño* se queda.
+Suele tardar entre [10|diez] y [30|treinta] años.
+Digamos que empiezas a trabajar joven.
+Lo notas entre los [35|treinta y cinco] y los [55|cincuenta y cinco].
+Con piedra de cuarzo artificial, llega *antes*.
+En California, esos casos tenían unos [45|cuarenta y cinco] años.
+Es la edad de más *gastos* en casa,
+y te pueden faltar unos [20|veinte] años de trabajo.
+Primero, protege el *pulmón*: agua o aspiradora con filtro
+al cortar, y un respirador bien ajustado.
+OSHA exige que tu *patrón* te los dé.
+Segundo, ¿quién paga la casa
+si el pulmón te saca de la *obra*?
+Ahí entra el [IUL|a yu el], un *seguro de vida indexado*.
+Es tuyo y crece *hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, tiene *piso cero*.
+Y algunos permiten usar parte *en vida*
+si te da una enfermedad *crónica*, *crítica* o terminal.
+Ahora sí, el *renglón* que te dije:
+pide por escrito cómo la póliza define
+una enfermedad crónica, y cómo se resta
+de lo que recibiría tu familia.
+Comenta la palabra [IUL|a yu el]
+y te mando el *link*.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien respira *polvo* de obra.

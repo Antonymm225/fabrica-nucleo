@@ -1,0 +1,110 @@
+{
+ "titulo": "El seguro del trabajo que se encoge",
+ "angulo": "Crees que el seguro del trabajo es una cantidad fija, pero muchas pólizas de grupo la recortan por edad (a 65% a los 65 y a 50% a los 70), y 4 de cada 10 trabajadores ni siquiera tienen uno.",
+ "explicacion": "Solo 59% de los trabajadores del sector privado tiene acceso a un seguro de vida por el trabajo, así que unos 4 de cada 10 no tienen ninguno. El que sí lo tiene suele recibir de 1 a 2 veces su sueldo. Además, muchas pólizas de grupo bajan el monto por edad: es común que baje a 65% a los 65 años y a 50% a los 70. Con un sueldo de $50,000, tu seguro de $50,000 hoy es un año de sueldo. A los 70 son $25,000, que es medio año. Tu familia sigue gastando lo mismo, y el seguro del patrón no lo decidiste tú ni lo controlas tú.",
+ "datos": [
+  {
+   "dato": "Trabajadores del sector privado con acceso a seguro de vida por el trabajo (BLS, marzo 2026)",
+   "valor": 59,
+   "unidad": "%",
+   "fuente": "https://www.bls.gov/news.release/ebs2.htm"
+  },
+  {
+   "dato": "Porcentaje al que suele bajar el monto del seguro de grupo a los 65 años (guía de Brown & Brown citada por Benely)",
+   "valor": 65,
+   "unidad": "%",
+   "fuente": "https://benely.com/group-term-life/"
+  },
+  {
+   "dato": "Porcentaje al que suele bajar el monto del seguro de grupo a los 70 años (misma fuente)",
+   "valor": 50,
+   "unidad": "%",
+   "fuente": "https://benely.com/group-term-life/"
+  },
+  {
+   "dato": "Seguro básico del patrón: normalmente de 1 a 2 veces el sueldo anual, a veces un tope fijo de $50,000",
+   "valor": 1,
+   "unidad": "veces el sueldo (mínimo típico)",
+   "fuente": "https://lifeinsureguide.com/group-vs-individual-life/"
+  },
+  {
+   "dato": "Ejemplo de un plan real: el beneficio baja a 65% del sueldo entre los 65 y 69 años, a 45% entre los 70 y 74, y a 35% a los 75 o más",
+   "valor": 45,
+   "unidad": "% (a los 70 a 74 años)",
+   "fuente": "https://www2.dmba.com/StaticContent/View?id=0000018b-abea-dc28-adbb-afeb0ea30000"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Trabajadores sin acceso a seguro de vida por el trabajo, de cada 100",
+   "expresion": "100-59",
+   "resultado": 41
+  },
+  {
+   "descripcion": "Seguro de grupo de 1 vez un sueldo de $50,000, a los 65 años (65%)",
+   "expresion": "50000*0.65",
+   "resultado": 32500.0
+  },
+  {
+   "descripcion": "El mismo seguro a los 70 años (50%)",
+   "expresion": "50000*0.50",
+   "resultado": 25000.0
+  },
+  {
+   "descripcion": "Dólares que pierde el seguro entre hoy y los 65 años",
+   "expresion": "50000-50000*0.65",
+   "resultado": 17500.0
+  },
+  {
+   "descripcion": "Dólares que pierde el seguro entre hoy y los 70 años",
+   "expresion": "50000-50000*0.50",
+   "resultado": 25000.0
+  },
+  {
+   "descripcion": "Meses de sueldo que cubre el seguro de $50,000 hoy (sueldo de $50,000 al año)",
+   "expresion": "round(50000/(50000/12),2)",
+   "resultado": 12.0
+  },
+  {
+   "descripcion": "Meses de sueldo que cubre a los 70 años",
+   "expresion": "round(25000/(50000/12),2)",
+   "resultado": 6.0
+  }
+ ],
+ "consejo": "Pide por escrito a tu patrón o a recursos humanos tres cosas: cuánto paga el seguro hoy, si baja con la edad y si te dejan conservarlo cuando salgas. Después suma lo que tu familia gasta en un año y compáralo con ese monto. Si falta, ese hueco se cubre con un seguro que sea tuyo y no dependa del patrón ni de tu edad. Un IUL es la salida: su protección es tuya, el dinero que se junta no tiene tope y crece hasta un 10% al año con piso cero.",
+ "que_no_decir": [
+  "No decir que el seguro del trabajo no sirve o que es malo. Es un buen extra, pero no alcanza solo.",
+  "No decir que todas las pólizas de grupo bajan a 65% y 50%: es lo común, no una regla de ley. Cada plan tiene su propia tabla.",
+  "No usar el 59% como si fuera el dato de hispanos o de empresas chicas: es de todo el sector privado.",
+  "No prometer que el IUL crece 10% cada año: 10% es el máximo de un año, y un año malo vale 0%.",
+  "No repetir los datos de videos anteriores (1 vez el sueldo, los 31 días para conservarlo, $450,000 corto, el seguro que se va al cambiar de trabajo).",
+  "No dar cifras de proyección ni de retiro del IUL."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "El error más caro del seguro del trabajo: creer que es suficiente.",
+ "gancho_pedido": "El error más caro del seguro del trabajo: creer que es suficiente.",
+ "ganchos_recientes": [
+  "Tu herramienta más cara no está en la troca. / Son tus manos, y no tienen refacción. / Y casi nadie las protege. / Al final te digo las tres preguntas",
+  "Trabajó toda la vida en tu casa, / pero para el Seguro Social cotizó cero. / Su cheque sale del tuyo, / y es la mitad o menos.",
+  "Todos conocemos una familia / que hizo una rifa para un funeral. / Ninguna quería hacerla. / Al final te digo cuántos boletos",
+  "Veinte años aprendiendo tu oficio con esa mano, / y para el seguro vale lo mismo que cualquiera. / Al final te digo la frase exacta / que tienes que buscar en tu póliza.",
+  "Si te divorcias a los 50, / tu retiro se parte en dos. / Pero esa mitad no se mueve sola. / Al final te digo las cuatro letras del papel.",
+  "El seguro de vida es lo único / que pagas esperando no usarlo. / Por eso muchos papás lo sueltan. / Pero hay partes que sí puedes usar.",
+  "Cuidas casco, botas y guantes. / Pero tu oído se gasta sin dolor, / y tu vista también. / Nadie en la obra te avisa.",
+  "Meses buenos y meses malos: / tu retiro no tiene que pagarse igual. / Casi todos lo dejan en el mes flojo. / Al final te digo las dos preguntas"
+ ]
+}

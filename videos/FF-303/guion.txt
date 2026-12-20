@@ -1,0 +1,48 @@
+# FF-303 · Finanzas Familiares · EST-01 · El seguro no cuenta como ingreso
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: El beneficio por muerte de un seguro de vida, pagado a un beneficiario, generalmente no es ingreso gravable federal (los intereses que genere después sí lo son) = 0 $ de impuesto sobre la renta federal sobre el beneficio · https://www.irs.gov/taxtopics/tc403
+# Fuente: Límite de ingreso provisional para soltero/viudo a partir del cual el Seguro Social empieza a ser gravable (hasta 50%) = 25000 $ · https://www.irs.gov/publications/p915
+# Fuente: Límite de ingreso provisional a partir del cual hasta 85% del Seguro Social es gravable (soltero) = 34000 $ · https://www.irs.gov/publications/p915
+# Fuente: Porcentaje máximo del Seguro Social que puede ser gravable = 85 % · https://www.irs.gov/publications/p915
+# Fuente: Deducción estándar 2025, soltero = 15750 $ · https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2025
+# Fuente: Tasas 2025 soltero: 10% hasta $11,925; 12% hasta $48,475; 22% hasta $103,350; 24% hasta $197,300 = 24 % (tasa que toca el último tramo del ejemplo) · https://www.irs.gov/newsroom/irs-releases-tax-inflation-adjustments-for-tax-year-2025
+# Fuente: Los pagos de seguro de vida por muerte son pocas veces gravables; solo los intereses o los pagos a plazos con intereses lo son = 0 $ de impuesto sobre el principal · https://www.moneygeek.com/insurance/life/is-life-insurance-taxable/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+El *seguro* que le dejas a tu viuda
+no cuenta como *ingreso* ante el IRS.
+Pero ese mismo dinero, sacado del *retiro*,
+le puede costar más de [$20,000|veinte mil dólares].
+Al final te digo qué *papel* revisar hoy,
+y el *nombre* que debe estar escrito.
+Se llama el *retiro de golpe*.
+Piensa en ella con [$15,000|quince mil dólares] de sueldo
+y un cheque de *Seguro Social* cada mes.
+Con eso, su *Seguro Social* no paga impuesto.
+Pero necesita [$100,000|cien mil dólares] ya,
+y los saca de tu *cuenta de retiro*.
+Ese dinero se suma a su *ingreso*.
+Y aquí viene lo que *nadie* te dice:
+su *Seguro Social* también se vuelve gravable,
+hasta en un [85%|ochenta y cinco por ciento].
+El IRS se lleva más de [$20,000|veinte mil dólares].
+Y a ella le quedan unos [$80,000|ochenta mil dólares].
+Ahora, el mismo dinero en un [IUL|a yu el],
+un *seguro de vida indexado*.
+Es tuyo, puede crecer *hasta un* [10%|diez por ciento] al año.
+Tiene *piso cero*: no pierde si el mercado cae.
+Si faltas, tu familia recibe un *beneficio por muerte*.
+Para el IRS, no es *ingreso* de ella.
+Su *Seguro Social* queda donde estaba,
+y sobre ese dinero paga [$0|cero dólares].
+Solo los *intereses* que gane después pagan impuesto.
+Ahora sí, el *papel*: la hoja del *beneficiario*.
+Revisa que el *nombre* de tu esposa esté escrito.
+Pide un seguro que evite el *retiro de golpe*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien solo ahorra en su *retiro*.

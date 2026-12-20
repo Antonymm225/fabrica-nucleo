@@ -1,0 +1,56 @@
+{
+ "titulo": "La tarde en que se decide",
+ "angulo": "Años de decir «luego lo veo», y la decisión se toma en una sola tarde, cuando la muerte de alguien cercano te la pone enfrente. Esa tarde es la peor para decidir con calma.",
+ "explicacion": "Casi nadie compra seguro de vida porque lo planeó. LIMRA, la asociación de la industria que estudia a los compradores, encontró que la muerte de un amigo o familiar está entre los eventos que más se asocian con comprar un seguro permanente. Es decir, muchas veces la decisión no la toma un plan, la toma un golpe. El seguro era igual de necesario el año pasado. Lo que cambió fue el miedo. La salida es decidir hoy, con calma y en la mesa de tu casa, y no el día del velorio de alguien.",
+ "datos": [
+  {
+   "dato": "LIMRA (estudio de compradores recientes de seguro de vida): la muerte de un amigo o familiar es uno de los eventos de vida más asociados con comprar seguro de vida permanente. Casarse, tener un hijo u obtener seguro de grupo en el trabajo se asocian más con el seguro temporal. Es un hallazgo cualitativo, sin porcentaje.",
+   "valor": 0,
+   "unidad": "sin cifra (hallazgo cualitativo)",
+   "fuente": "https://www.limra.com/en/research/research-abstracts-public/2017/who-buys-what-and-why--the-purchase-funnel-series/"
+  },
+  {
+   "dato": "LIMRA (mismo estudio): del total de compradores recientes, solo 12% reemplazó un seguro que ya tenía. La mayoría de los compradores recientes no tenía seguro de vida antes, y 1 de cada 4 agregó cobertura a la que ya tenía.",
+   "valor": 12,
+   "unidad": "%",
+   "fuente": "https://www.limra.com/en/research/research-abstracts-public/2017/who-buys-what-and-why--the-purchase-funnel-series/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [],
+ "consejo": "No esperes a que alguien cercano falte para decidir. Haz hoy tres cosas en una sola sentada, con tu esposa o con quien dependa de ti. Primero, suma lo que gasta tu casa cada mes. Segundo, pide cotización del IUL de protección de la familia mientras estás sano y tranquilo. Tercero, escribe a tu beneficiario. Decidir en frío cuesta menos que decidir en luto.",
+ "que_no_decir": [
+  "No digas que la gente compra seguro «por miedo», ni uses el dolor de nadie para presionar la venta.",
+  "No presentes el dato de LIMRA como una cifra o un porcentaje. Es un hallazgo cualitativo de un estudio de 2017.",
+  "No prometas que el precio sube después de una muerte cercana. Lo que sube con los años es la edad, y un diagnóstico puede cerrar la puerta. Esto último hay que sustentarlo con otra fuente antes de decirlo.",
+  "No afirmes que «la mayoría compra después de un funeral». La fuente solo dice que ese evento se asocia más con el seguro permanente.",
+  "No prometas aprobación ni rapidez. La aprobación depende de la salud y de la aseguradora.",
+  "No repitas las cifras del hook de otros videos (10 años de sueldo, 18 meses, $255 del Seguro Social)."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "comenta",
+ "idea": "La gente tarda años en sacar un seguro, y lo decide en una tarde cuando alguien cercano muere.",
+ "gancho_pedido": "La gente tarda años en sacar un seguro, y lo decide en una tarde cuando alguien cercano muere.",
+ "ganchos_recientes": [
+  "Si te enfermas y te llega dinero, / muchos creen que el IRS se lleva su parte. / En general, no es así. / Al final te digo los dos papeles",
+  "«Ya es tarde para ahorrar» / es la frase que más cara te sale. / Mira la cuenta de 10 años. / Al final te digo cuánto dinero",
+  "El dueño de casa no perdona la renta / ni siquiera por luto. / Si faltas a la mitad de tu contrato, / la renta sigue corriendo.",
+  "El adelanto por enfermedad no se devuelve, / pero se lo quitan a tu familia. / Al final te digo la pregunta / de siete palabras que casi nadie hace.",
+  "Tu esposa probablemente va a vivir más que tú. / Y tu retiro tiene que alcanzarle a ella. / Cuando faltas, se pierde un cheque entero. / Al final te digo tres números",
+  "Los biles del hospital de tus últimos días / también llegan, aunque tú ya no estés. / Y normalmente cobran antes que tu familia. / Al final te digo el papel con un nombre",
+  "¿Y si no te mueres, / pero tu cuerpo ya no aguanta el trabajo? / Si tu seguro solo paga al morir, / ahí no te paga nada.",
+  "Pagaron los dos Seguro Social toda la vida. / Pero cuando muere uno, llega un solo cheque. / Los cheques no se juntan: se acaba uno. / Al final te enseño una resta de dos números"
+ ]
+}

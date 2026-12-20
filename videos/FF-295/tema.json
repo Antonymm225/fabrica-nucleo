@@ -1,0 +1,60 @@
+{
+ "titulo": "La mano que la tabla no entiende",
+ "angulo": "Para el seguro del trabajo tu mano vale lo mismo que la de cualquiera, pero para ti es toda tu carrera, y lo que no puedes hacer con ella no lo paga nadie.",
+ "explicacion": "La mayoría de las lesiones de trabajo se resuelven en pocos días: la mediana general fue de 6 días. Por eso nadie planea para la lesión larga. Pero una mano lastimada en un oficio no es un descanso corto: es perder la herramienta con la que ganas. La compensación del trabajo, cuando aplica, paga según una tabla por la parte del cuerpo, no según lo que tú ganabas con ella. Veinte años de práctica no entran en esa tabla. (Pendiente: confirmar la tabla de un estado con fuente oficial antes de afirmar cifras.)",
+ "datos": [
+  {
+   "dato": "Mediana de días fuera del trabajo por lesiones y enfermedades con días de ausencia, todos los casos, 2015 (BLS). Es un dato general, no de manos; se usa solo como contraste.",
+   "valor": 6,
+   "unidad": "días",
+   "fuente": "https://www.bls.gov/news.release/pdf/osh2.pdf"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Ejemplo hipotético, no es un dato de fuente: sueldo de $1,100 a la semana durante 26 semanas (6 meses) sin poder usar la mano para el oficio",
+   "expresion": "1100*26",
+   "resultado": 28600
+  },
+  {
+   "descripcion": "Ejemplo hipotético: lo mismo, pero 52 semanas (un año) sin poder volver al oficio completo",
+   "expresion": "1100*52",
+   "resultado": 57200
+  }
+ ],
+ "consejo": "Antes de que pase: 1) pregunta si tienes compensación del trabajo o si tu patrón no te cubre, y qué te paga por una mano; 2) ten un colchón de varios meses de gastos; 3) revisa si tu seguro de vida incluye adelanto en vida por enfermedad crónica, crítica o terminal, y qué dice la póliza sobre lo que cubre.",
+ "que_no_decir": [
+  "No decir que el IUL paga por una lesión de mano o por accidente, porque el beneficio en vida es por enfermedad crónica, crítica o terminal, según la póliza.",
+  "No dar cifras de la tabla de compensación hasta verificarlas con fuente oficial de un estado.",
+  "No prometer que el seguro del trabajo te paga tu sueldo completo.",
+  "No presentar el ejemplo de $1,100 a la semana como dato de una fuente: es hipotético.",
+  "No repetir los ángulos de FF-292 (manos sin refacción, lesión común en jóvenes) ni de FF-064 y FF-097 (el cheque del seguro del trabajo es menos que tu sueldo)."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "Una mano lastimada puede acabar con veinte años de oficio.",
+ "gancho_pedido": "Una mano lastimada puede acabar con veinte años de oficio.",
+ "ganchos_recientes": [
+  "Tu esposa probablemente va a vivir más que tú. / Y tu retiro tiene que alcanzarle a ella. / Cuando faltas, se pierde un cheque entero. / Al final te digo tres números",
+  "Los biles del hospital de tus últimos días / también llegan, aunque tú ya no estés. / Y normalmente cobran antes que tu familia. / Al final te digo el papel con un nombre",
+  "¿Y si no te mueres, / pero tu cuerpo ya no aguanta el trabajo? / Si tu seguro solo paga al morir, / ahí no te paga nada.",
+  "Pagaron los dos Seguro Social toda la vida. / Pero cuando muere uno, llega un solo cheque. / Los cheques no se juntan: se acaba uno. / Al final te enseño una resta de dos números",
+  "Años diciendo «luego lo veo», / y lo decides en una sola tarde. / Y esa tarde es la peor para decidir. / Al final te digo tres cosas para hoy.",
+  "Tu herramienta más cara no está en la troca. / Son tus manos, y no tienen refacción. / Y casi nadie las protege. / Al final te digo las tres preguntas",
+  "Trabajó toda la vida en tu casa, / pero para el Seguro Social cotizó cero. / Su cheque sale del tuyo, / y es la mitad o menos.",
+  "Todos conocemos una familia / que hizo una rifa para un funeral. / Ninguna quería hacerla. / Al final te digo cuántos boletos"
+ ]
+}

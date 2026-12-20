@@ -1,0 +1,548 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: funeral de $8,300 con comisiones de 5% y 2.9% por donación; el costo varía por estado y servicio. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 0,
+  "fondo": "liso",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "la rifa",
+   "contador": "funeral |en rifa",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 28,
+     "y": 50,
+     "tam": 32
+    },
+    {
+     "que": "texto",
+     "texto": "UNA RIFA",
+     "x": 72,
+     "y": 30,
+     "tam": 7,
+     "color": "principal",
+     "en": [
+      1,
+      "rifa"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 72,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "en": [
+      2,
+      "Ninguna"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "los boletos",
+   "contador": "boletos |¿cuántos?",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 50,
+     "y": 62,
+     "tam": 36,
+     "etiqueta": "TU FAMILIA"
+    },
+    {
+     "que": "texto",
+     "texto": "¿CUÁNTOS BOLETOS?",
+     "x": 50,
+     "y": 22,
+     "tam": 6,
+     "color": "principal",
+     "en": [
+      3,
+      "boletos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "COLECTA",
+    "FUNERAL"
+   ],
+   "en": [
+    5,
+    "colecta"
+   ],
+   "entrada": "corte"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    8
+   ],
+   "capitulo": "una de tres",
+   "contador": "meta |no se cumple",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 20,
+     "y": 95,
+     "tam": 26,
+     "cara": "feliz",
+     "gorro": "casco"
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 26,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "ropa": 2
+    },
+    {
+     "que": "persona",
+     "x": 80,
+     "y": 95,
+     "tam": 26,
+     "cara": "feliz",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "etiqueta": "NO LLEGA",
+     "cambia": {
+      "en": [
+       10,
+       "meta"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "cifra",
+     "texto": "1 de 3",
+     "x": 50,
+     "y": 38,
+     "tam": 13,
+     "color": "principal",
+     "etiqueta": "no llega a su meta",
+     "en": [
+      9,
+      "una"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    11
+   ],
+   "capitulo": "el funeral",
+   "contador": "colecta |en línea",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Colecta en línea",
+     "en": [
+      11
+     ],
+     "renglones": [
+      {
+       "texto": "Funeral",
+       "valor": "$8,300",
+       "en": [
+        12,
+        "8,300"
+       ]
+      },
+      {
+       "texto": "Comisión plataforma",
+       "valor": "5%",
+       "en": [
+        13,
+        "comisión"
+       ]
+      },
+      {
+       "texto": "Comisión tarjeta",
+       "valor": "2.9%",
+       "en": [
+        13,
+        "donación"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       13,
+       "comisión"
+      ],
+      "texto": "¡OJO!"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    14
+   ],
+   "capitulo": "lo que juntas",
+   "contador": "juntar |$9,000",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "torre",
+     "x": 24,
+     "y": 95,
+     "tam": 45,
+     "valor": 8300,
+     "max": 9012,
+     "prefijo": "$",
+     "etiqueta": "FUNERAL",
+     "en": [
+      14,
+      "quedar"
+     ],
+     "hasta": [
+      14,
+      "8,300"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 76,
+     "y": 95,
+     "tam": 45,
+     "valor": 9012,
+     "max": 9012,
+     "prefijo": "$",
+     "etiqueta": "A JUNTAR",
+     "color": "gris",
+     "en": [
+      15,
+      "juntar"
+     ],
+     "hasta": [
+      15,
+      "9,000"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "+$700",
+     "x": 50,
+     "y": 24,
+     "tam": 9,
+     "color": "gris",
+     "etiqueta": "comisiones",
+     "en": [
+      16,
+      "700"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    17
+   ],
+   "capitulo": "en pleno duelo",
+   "contador": "familia |en duelo",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "pelo",
+     "piel": 1,
+     "ropa": 4
+    },
+    {
+     "que": "persona",
+     "x": 72,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "piel": 2,
+     "en": [
+      17,
+      "familia"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Y si no llegamos a la meta?",
+     "piensa": true,
+     "cola": 1,
+     "x": 30,
+     "y": 25,
+     "en": [
+      18,
+      "saber"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    19
+   ],
+   "capitulo": "la salida",
+   "contador": "seguro |de vida",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 22,
+     "y": 93,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "texto",
+     "texto": "IUL: SEGURO DE VIDA",
+     "x": 50,
+     "y": 18,
+     "tam": 5,
+     "color": "principal",
+     "en": [
+      20,
+      "IUL"
+     ]
+    },
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 76,
+     "y": 58,
+     "tam": 32,
+     "en": [
+      21,
+      "nombre"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "yo",
+     "a": "fam",
+     "en": [
+      22,
+      "recibe"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    23
+   ],
+   "capitulo": "tu dinero",
+   "contador": "crece |hasta 10%",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "grafica",
+     "x": 50,
+     "y": 90,
+     "tam": 60,
+     "inicio": 1,
+     "final": 10,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "hasta 10% al año",
+     "hasta": [
+      24,
+      "año"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 85,
+     "y": 22,
+     "en": [
+      26,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "tu familia",
+   "contador": "sin |rifas",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 27,
+     "y": 52,
+     "tam": 34,
+     "etiqueta": "TU FAMILIA"
+    },
+    {
+     "que": "texto",
+     "texto": "SIN RIFAS",
+     "x": 73,
+     "y": 40,
+     "tam": 6,
+     "color": "verde",
+     "en": [
+      28,
+      "alguien"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 73,
+     "y": 72,
+     "en": [
+      28,
+      "boleto"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    29
+   ],
+   "capitulo": "el número",
+   "contador": "boletos |900+",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "900+",
+    "etiqueta": "boletos de $10",
+    "en": [
+     29,
+     "900"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "FAMILIA",
+    "en": [
+     31,
+     "familia"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    33
+   ],
+   "capitulo": "el link",
+   "contador": "asesor |certificado",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aplica a tu IUL",
+     "x": 28,
+     "y": 50
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "x": 72,
+     "y": 22,
+     "tam": 7,
+     "color": "principal",
+     "en": [
+      34,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      34,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 68,
+     "tam": 28,
+     "en": [
+      36,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    37
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    37,
+    "Sígueme"
+   ],
+   "compartir": [
+    38,
+    "compártelo"
+   ]
+  }
+ ]
+}

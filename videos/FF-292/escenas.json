@@ -1,0 +1,602 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: las lesiones de mano son entre 6.6% y 28.6% de las que llegan a emergencias; no es tu probabilidad personal. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 4,
+  "fondo": "rayas",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu herramienta",
+   "contador": "tus |manos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 25,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "casco",
+     "cambia": {
+      "en": [
+       1,
+       "manos"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "id": "t",
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 72,
+     "y": 34,
+     "tam": 32,
+     "en": [
+      0,
+      "troca"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "t",
+     "en": [
+      1,
+      "Son"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "TUS MANOS",
+     "color": "principal",
+     "x": 72,
+     "y": 70,
+     "tam": 5,
+     "en": [
+      1,
+      "manos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "sin protección",
+   "contador": "tres |preguntas",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 28,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 2
+    },
+    {
+     "que": "texto",
+     "texto": "TRES PREGUNTAS",
+     "color": "principal",
+     "x": 50,
+     "y": 40,
+     "tam": 6,
+     "en": [
+      3,
+      "tres"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "la trampa",
+   "contador": "manos |solas",
+   "filas": [
+    "MANOS",
+    "SOLAS"
+   ],
+   "en": [
+    5,
+    "manos"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "lo que aseguras",
+   "contador": "aseguras |la troca",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 25,
+     "y": 32,
+     "tam": 30,
+     "etiqueta": "ASEGURADA"
+    },
+    {
+     "que": "check",
+     "x": 25,
+     "y": 68,
+     "en": [
+      6,
+      "aseguras"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "tienda",
+     "x": 75,
+     "y": 32,
+     "tam": 30,
+     "etiqueta": "HERRAMIENTAS",
+     "en": [
+      7,
+      "herramientas"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 28,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "cambia": {
+      "en": [
+       8,
+       "repone"
+      ],
+      "cara": "preocupado"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "el estudio",
+   "contador": "lesiones |de mano",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 50,
+     "y": 74,
+     "tam": 28,
+     "etiqueta": "EMERGENCIAS"
+    },
+    {
+     "que": "cifra",
+     "texto": "6.6% a 28.6%",
+     "x": 50,
+     "y": 36,
+     "tam": 9,
+     "color": "principal",
+     "etiqueta": "son de mano",
+     "en": [
+      10,
+      "6.6"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    12
+   ],
+   "capitulo": "quién se lastima",
+   "contador": "edad |de trabajo",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 94,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "OBRERO JOVEN",
+     "cambia": {
+      "en": [
+       13,
+       "jóvenes"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "texto",
+     "texto": "NO ES SOLO DE VIEJOS",
+     "color": "principal",
+     "x": 68,
+     "y": 42,
+     "tam": 4.5,
+     "en": [
+      12,
+      "nadie"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "MEJOR EDAD",
+     "color": "tinta",
+     "x": 68,
+     "y": 64,
+     "tam": 5,
+     "en": [
+      14,
+      "mejor"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "una opción",
+   "contador": "sin manos |no produce",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "t2",
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 24,
+     "y": 30,
+     "tam": 30
+    },
+    {
+     "que": "tacha",
+     "sobre": "t2",
+     "en": [
+      15,
+      "produce"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 28,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "cambia": {
+      "en": [
+       16,
+       "opción"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "color": "principal",
+     "x": 74,
+     "y": 28,
+     "tam": 8,
+     "en": [
+      16,
+      "IUL"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "SEGURO DE VIDA",
+     "color": "tinta",
+     "x": 74,
+     "y": 46,
+     "tam": 3.5,
+     "en": [
+      17,
+      "seguro"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    18
+   ],
+   "capitulo": "tu dinero",
+   "contador": "crece |hasta 10%",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 40,
+     "final": 100,
+     "barras": 8,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON LOS AÑOS",
+     "etiqueta": "piso cero: nunca baja",
+     "x": 50,
+     "y": 88,
+     "hasta": [
+      20,
+      "cero"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "hasta 10%",
+     "x": 50,
+     "y": 18,
+     "tam": 10,
+     "color": "verde",
+     "etiqueta": "al año",
+     "en": [
+      18,
+      "10"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    21
+   ],
+   "capitulo": "en vida",
+   "contador": "beneficio |en vida",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "EN VIDA",
+    "etiqueta": "beneficios si te enfermas",
+    "en": [
+     21,
+     "beneficios"
+    ]
+   },
+   "cae": {
+    "objeto": "hospital",
+    "letrero": "ADELANTO",
+    "en": [
+     24,
+     "adelantarte"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    25
+   ],
+   "capitulo": "la letra chiquita",
+   "contador": "ojo |la póliza",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Tu póliza",
+     "en": [
+      25
+     ],
+     "renglones": [
+      {
+       "texto": "Cualquier lesión de mano",
+       "valor": "No",
+       "en": [
+        25,
+        "cualquier"
+       ]
+      },
+      {
+       "texto": "Enfermedad según póliza",
+       "valor": "Depende",
+       "en": [
+        26,
+        "defina"
+       ]
+      },
+      {
+       "texto": "Adelanto vs. familia",
+       "valor": "Se resta",
+       "en": [
+        27,
+        "resta"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 2,
+      "en": [
+       27,
+       "resta"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "preocupado",
+     "gorro": "gorra"
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    28
+   ],
+   "capitulo": "qué preguntar",
+   "contador": "tres |preguntas",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 30,
+     "y": 95,
+     "tam": 24,
+     "cara": "feliz",
+     "gorro": "casco"
+    },
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      28
+     ],
+     "items": [
+      {
+       "texto": "1. ¿Cómo define cada enfermedad?",
+       "en": [
+        29,
+        "define"
+       ]
+      },
+      {
+       "texto": "2. ¿Cuánto dinero te adelanta?",
+       "en": [
+        30,
+        "adelanta"
+       ]
+      },
+      {
+       "texto": "3. ¿Cuánto le resta a tu familia?",
+       "en": [
+        31,
+        "resta"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "check",
+     "x": 75,
+     "y": 82,
+     "en": [
+      31,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "tus manos",
+   "contador": "tu |ingreso",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 94,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 50,
+     "tam": 30,
+     "etiqueta": "TU INGRESO",
+     "en": [
+      32,
+      "ingreso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    33
+   ],
+   "capitulo": "qué hacer",
+   "contador": "link |en biografía",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "c",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Link en mi biografía",
+     "x": 28,
+     "y": 48
+    },
+    {
+     "id": "f",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 52,
+     "tam": 30,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      36,
+      "familia"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "c",
+     "a": "f",
+     "en": [
+      34,
+      "link"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    37
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    37,
+    "Sígueme"
+   ],
+   "compartir": [
+    38,
+    "compártelo"
+   ]
+  }
+ ]
+}

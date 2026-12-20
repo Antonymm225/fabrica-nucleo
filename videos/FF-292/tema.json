@@ -1,0 +1,79 @@
+{
+ "titulo": "Tus manos, la herramienta sin refacción",
+ "angulo": "Aseguras la troca y las herramientas, pero la lesión de mano, que es de las más comunes y le pega a trabajadores jóvenes, no tiene quien te la reponga: sin manos, la troca y las herramientas no producen.",
+ "explicacion": "Tu troca la aseguras porque la ley te obliga. Tus herramientas las puedes reponer en una tarde. Tus manos no tienen refacción. Una revisión de estudios dice que las lesiones de mano son entre 6.6% y 28.6% de las lesiones que llegan a emergencias, y que pegan sobre todo a obreros jóvenes. Es decir, no es un problema de viejos: es de quien está en su mejor edad de trabajo. La salida es ver las manos como el activo que produce el ingreso y protegerlas con un seguro de vida con beneficios en vida, que puede adelantarte dinero si una enfermedad crónica, crítica o terminal te deja sin poder trabajar.",
+ "datos": [
+  {
+   "dato": "Mínimo del rango de lesiones de mano entre todas las lesiones que llegan a emergencias",
+   "valor": 6.6,
+   "unidad": "%",
+   "fuente": "https://pubmed.ncbi.nlm.nih.gov/38281348/"
+  },
+  {
+   "dato": "Máximo del rango de lesiones de mano entre todas las lesiones que llegan a emergencias",
+   "valor": 28.6,
+   "unidad": "%",
+   "fuente": "https://pubmed.ncbi.nlm.nih.gov/38281348/"
+  },
+  {
+   "dato": "Parte de las lesiones musculoesqueléticas que son de mano",
+   "valor": 28,
+   "unidad": "%",
+   "fuente": "https://pubmed.ncbi.nlm.nih.gov/38281348/"
+  },
+  {
+   "dato": "Las lesiones de mano afectan sobre todo a obreros hombres jóvenes (dato cualitativo; la fuente no da cifra)",
+   "valor": 1,
+   "unidad": "sí=1",
+   "fuente": "https://www.sciencedirect.com/science/article/abs/pii/S0020138324000184"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "En una cuadrilla de 8, cuántos equivaldrían al 28.6% (extremo alto del rango, solo ilustrativo de la proporción en emergencias, no una probabilidad personal)",
+   "expresion": "round(8*0.286,2)",
+   "resultado": 2.29
+  },
+  {
+   "descripcion": "28% de las lesiones musculoesqueléticas equivale a 1 de cada cuántas",
+   "expresion": "round(1/0.28,2)",
+   "resultado": 3.57
+  }
+ ],
+ "consejo": "Haz una lista de lo que aseguras (troca, herramientas, casa) y pregúntate qué asegura el ingreso que sale de tus manos. Antes de producir, hay que conseguir y verificar las cifras de BLS y de compensación del trabajo. Después, pide a un agente con licencia una póliza de vida con beneficios en vida (enfermedad crónica, crítica o terminal) y pregunta por escrito cómo define cada una, cuánto adelanta y cuánto le resta a lo que cobraría tu familia.",
+ "que_no_decir": [
+  "Que 28.6% es tu probabilidad de lastimarte la mano: es la parte de lesiones en emergencias, no un riesgo personal.",
+  "Que el seguro de vida paga por cualquier lesión de mano o accidente: los beneficios en vida dependen de enfermedad crónica, crítica o terminal según la póliza.",
+  "Cifras de costo por reclamo, días perdidos o prótesis sin fuente verificada.",
+  "Que las manos 'valen' un monto fijo en dólares.",
+  "Prometer aprobación, montos de adelanto o que el adelanto sea gratis: se resta de lo que cobraría la familia.",
+  "Repetir ideas de ingreso perdido, espalda, Seguro Social o compensación del trabajo ya cubiertas."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "Tu herramienta de trabajo más cara no está en la troca: son tus manos.",
+ "gancho_pedido": "Tu herramienta de trabajo más cara no está en la troca: son tus manos.",
+ "ganchos_recientes": [
+  "«Ya es tarde para ahorrar» / es la frase que más cara te sale. / Mira la cuenta de 10 años. / Al final te digo cuánto dinero",
+  "El dueño de casa no perdona la renta / ni siquiera por luto. / Si faltas a la mitad de tu contrato, / la renta sigue corriendo.",
+  "El adelanto por enfermedad no se devuelve, / pero se lo quitan a tu familia. / Al final te digo la pregunta / de siete palabras que casi nadie hace.",
+  "Tu esposa probablemente va a vivir más que tú. / Y tu retiro tiene que alcanzarle a ella. / Cuando faltas, se pierde un cheque entero. / Al final te digo tres números",
+  "Los biles del hospital de tus últimos días / también llegan, aunque tú ya no estés. / Y normalmente cobran antes que tu familia. / Al final te digo el papel con un nombre",
+  "¿Y si no te mueres, / pero tu cuerpo ya no aguanta el trabajo? / Si tu seguro solo paga al morir, / ahí no te paga nada.",
+  "Pagaron los dos Seguro Social toda la vida. / Pero cuando muere uno, llega un solo cheque. / Los cheques no se juntan: se acaba uno. / Al final te enseño una resta de dos números",
+  "Años diciendo «luego lo veo», / y lo decides en una sola tarde. / Y esa tarde es la peor para decidir. / Al final te digo tres cosas para hoy."
+ ]
+}

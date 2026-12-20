@@ -1,0 +1,51 @@
+# FF-293 · Finanzas Familiares · EST-01 · El cheque de tu esposa
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Cheque promedio mensual de un trabajador retirado en el Seguro Social (septiembre 2025) = 2009.5 $ · https://www.ssa.gov/policy/docs/quickfacts/stat_snapshot/2025-09.html
+# Fuente: Máximo del beneficio de esposa a la edad completa de retiro, como porcentaje del beneficio del trabajador = 50 % · https://www.maximizemysocialsecurity.com/blog/social-security-spousal-benefits-what-you-need-to-know
+# Fuente: Porcentaje del beneficio del trabajador que recibe la esposa si lo pide a los 62 (con edad completa de 67) = 32.5 % · https://www.maximizemysocialsecurity.com/blog/social-security-spousal-benefits-what-you-need-to-know
+# Fuente: Condición: la esposa no puede cobrar el beneficio de esposa hasta que el trabajador haya pedido su propio beneficio de retiro o incapacidad = 1 condición (1 = sí aplica) · https://moneyinstructor.com/money/social-security/social-security-spousal-benefits-guide/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Trabajó toda la vida en tu casa,
+pero para el *Seguro Social* cotizó *cero*.
+Su cheque sale del *tuyo*,
+y es la *mitad* o menos.
+Al final te digo dónde ves su *número*.
+Se llama el *beneficio de esposa*.
+Si ella nunca trabajó fuera de casa,
+cobra según lo que *tú* aportaste.
+El cheque promedio es de casi [$2,010|dos mil diez dólares].
+A ella le tocarían casi
+[$1,005|mil cinco dólares] al *mes*.
+Pero aquí viene lo que *nadie* te dice.
+No puede cobrar *ni un dólar*
+hasta que *tú* pidas tu cheque.
+Y si lo pide *antes de tiempo*,
+baja a [$653|seiscientos cincuenta y tres dólares] al mes.
+Al año, pasa de [$12,057|doce mil cincuenta y siete]
+a [$7,837|siete mil ochocientos treinta y siete] por *año*.
+Es el *súper* y los *biles* que no alcanzan.
+Por eso ella necesita un *ahorro propio*,
+a nombre de *ella*.
+Una opción es un [IUL|a yu el],
+un *seguro de vida indexado*.
+Es *suyo* y crece *hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde* por esa caída.
+Tiene *piso cero*.
+Si empieza a los [35|treinta y cinco] y aparta
+una cantidad fija cada mes, durante [30|treinta] años,
+podría llegar a más de [$540,000|quinientos cuarenta mil dólares]
+para su *retiro*,
+y depende de cuándo *empiece*.
+Ahora sí, la *página*: [ssa.gov|ese ese a punto gov].
+Crea tu cuenta y mira *tu cheque*.
+El tuyo sale de lo que *aportaste*.
+Saca la mitad: eso es lo que *le toca*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien tiene esposa *ama de casa*.

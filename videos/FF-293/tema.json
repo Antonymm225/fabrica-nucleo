@@ -1,0 +1,116 @@
+{
+ "titulo": "Su cheque es la mitad del tuyo",
+ "angulo": "Tu esposa trabajó toda la vida en casa, pero para el Seguro Social no cotizó nada: lo máximo que cobra es la mitad de tu cheque, y solo cuando tú ya cobras.",
+ "explicacion": "Si tu esposa no trabajó fuera de casa, no tiene historial propio en el Seguro Social. Cobra un beneficio de esposa, que se calcula con lo que tú cotizaste. Ese beneficio es como máximo el 50% de tu cheque a la edad completa de retiro (67 para casi todos). Si ella lo pide a los 62, baja a 32.5%. Y no puede cobrarlo hasta que tú pidas el tuyo. Si el cheque promedio es $2,009.50, a ella le tocarían cerca de $1,004.75 como máximo. A los 62, serían $653.09.",
+ "datos": [
+  {
+   "dato": "Cheque promedio mensual de un trabajador retirado en el Seguro Social (septiembre 2025)",
+   "valor": 2009.5,
+   "unidad": "$",
+   "fuente": "https://www.ssa.gov/policy/docs/quickfacts/stat_snapshot/2025-09.html"
+  },
+  {
+   "dato": "Máximo del beneficio de esposa a la edad completa de retiro, como porcentaje del beneficio del trabajador",
+   "valor": 50,
+   "unidad": "%",
+   "fuente": "https://www.maximizemysocialsecurity.com/blog/social-security-spousal-benefits-what-you-need-to-know"
+  },
+  {
+   "dato": "Porcentaje del beneficio del trabajador que recibe la esposa si lo pide a los 62 (con edad completa de 67)",
+   "valor": 32.5,
+   "unidad": "%",
+   "fuente": "https://www.maximizemysocialsecurity.com/blog/social-security-spousal-benefits-what-you-need-to-know"
+  },
+  {
+   "dato": "Condición: la esposa no puede cobrar el beneficio de esposa hasta que el trabajador haya pedido su propio beneficio de retiro o incapacidad",
+   "valor": 1,
+   "unidad": "condición (1 = sí aplica)",
+   "fuente": "https://moneyinstructor.com/money/social-security/social-security-spousal-benefits-guide/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Beneficio máximo de esposa (50%) con el cheque promedio, por mes",
+   "expresion": "round(2009.50*0.5,2)",
+   "resultado": 1004.75
+  },
+  {
+   "descripcion": "Beneficio de esposa si lo pide a los 62 (32.5%), por mes",
+   "expresion": "round(2009.50*0.325,2)",
+   "resultado": 653.09
+  },
+  {
+   "descripcion": "Beneficio máximo de esposa por año",
+   "expresion": "round(2009.50*0.5*12,2)",
+   "resultado": 12057.0
+  },
+  {
+   "descripcion": "Beneficio de esposa a los 62 por año",
+   "expresion": "round(2009.50*0.325*12,2)",
+   "resultado": 7837.05
+  },
+  {
+   "descripcion": "Lo que le falta a ella al mes frente al cheque completo del esposo (con el 50%)",
+   "expresion": "round(2009.50-2009.50*0.5,2)",
+   "resultado": 1004.75
+  },
+  {
+   "descripcion": "Proyección: ahorro propio de $250 al mes ($3,000 al año, aporte al inicio de cada año) en un IUL al 10% anual, de los 35 a los 65 años (30 años)",
+   "expresion": "round(3000*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 542830.27
+  },
+  {
+   "descripcion": "Total que aporta de su bolsillo en esos 30 años",
+   "expresion": "3000*30",
+   "resultado": 90000
+  },
+  {
+   "descripcion": "Ganancia por interés (proyección menos aportes)",
+   "expresion": "round(3000*((1.1**30-1)/0.1)*1.1-3000*30,2)",
+   "resultado": 452830.27
+  }
+ ],
+ "consejo": "Haz la cuenta en casa: pide tu estado de cuenta en ssa.gov/myaccount y calcula cuánto le tocaría a tu esposa (máximo la mitad de tu cheque, y solo cuando tú cobras). Después abre un ahorro a nombre de ella. Cada mes aparta una cantidad fija, aunque sea $250, en un IUL. Ahí el dinero crece con interés compuesto hasta un 10% al año, con piso cero, y es de ella. Mientras más joven empiece, más trabaja el tiempo por ella.",
+ "que_no_decir": [
+  "No prometas que el IUL va a dar 10% cada año: 10% es el máximo de un buen año, no una tasa fija.",
+  "No digas que la esposa 'no tiene derecho' al Seguro Social: sí tiene el beneficio de esposa, solo que es la mitad como máximo.",
+  "No uses el cheque de $2,009.50 como si fuera el cheque de su familia: es el promedio nacional, el de ustedes depende de lo que tú cotizaste.",
+  "No hables de la pensión de viuda: es otro beneficio y otro tema (ya cubierto en videos anteriores).",
+  "No digas que la proyección de $542,830.27 es garantizada: es una proyección al 10% anual.",
+  "No prometas que el beneficio de esposa se puede pedir sin que el esposo haya pedido el suyo.",
+  "No des consejo legal ni de inmigración sobre quién califica; invita a revisar el caso en ssa.gov o con un agente con licencia."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "La mujer que no trabajó fuera de casa cobra del Seguro Social según lo que cotizó el esposo.",
+ "gancho_pedido": "La mujer que no trabajó fuera de casa cobra del Seguro Social según lo que cotizó el esposo.",
+ "ganchos_recientes": [
+  "El dueño de casa no perdona la renta / ni siquiera por luto. / Si faltas a la mitad de tu contrato, / la renta sigue corriendo.",
+  "El adelanto por enfermedad no se devuelve, / pero se lo quitan a tu familia. / Al final te digo la pregunta / de siete palabras que casi nadie hace.",
+  "Tu esposa probablemente va a vivir más que tú. / Y tu retiro tiene que alcanzarle a ella. / Cuando faltas, se pierde un cheque entero. / Al final te digo tres números",
+  "Los biles del hospital de tus últimos días / también llegan, aunque tú ya no estés. / Y normalmente cobran antes que tu familia. / Al final te digo el papel con un nombre",
+  "¿Y si no te mueres, / pero tu cuerpo ya no aguanta el trabajo? / Si tu seguro solo paga al morir, / ahí no te paga nada.",
+  "Pagaron los dos Seguro Social toda la vida. / Pero cuando muere uno, llega un solo cheque. / Los cheques no se juntan: se acaba uno. / Al final te enseño una resta de dos números",
+  "Años diciendo «luego lo veo», / y lo decides en una sola tarde. / Y esa tarde es la peor para decidir. / Al final te digo tres cosas para hoy.",
+  "Tu herramienta más cara no está en la troca. / Son tus manos, y no tienen refacción. / Y casi nadie las protege. / Al final te digo las tres preguntas"
+ ]
+}

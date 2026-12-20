@@ -1,0 +1,129 @@
+{
+ "titulo": "La rifa que no es plan",
+ "angulo": "Juntar dinero entre conocidos para un funeral parece solidaridad segura, pero es un plan que falla: cerca de 1 de cada 3 campañas no llega a su meta, el costo de las comisiones obliga a juntar más de lo que cuesta el funeral, y la familia lo hace en pleno duelo.",
+ "explicacion": "Hacer una rifa, colecta o campaña en línea para un funeral es tan común que GoFundMe dijo que 13% de sus campañas de 2017 eran memoriales. Una encuesta de 2015 encontró que 17% de los adultos de 20 a 39 años había usado internet para pedir o dar dinero para un funeral. Pero juntar dinero no está garantizado: un funerario que ve estas campañas dice que cerca de un tercio no llega a su meta. Además, las plataformas cobran comisión, así que para quedar con $8,300 netos hay que juntar más de $9,000. Y el funeral se tiene que pagar mientras la familia aún está en duelo, sin saber si la meta se va a cumplir.",
+ "datos": [
+  {
+   "dato": "Porcentaje de campañas de GoFundMe creadas en 2017 descritas como memoriales (incluye funerales)",
+   "valor": 13,
+   "unidad": "%",
+   "fuente": "https://www.wral.com/archive/17606793/?version=amp"
+  },
+  {
+   "dato": "Porcentaje de adultos de 20 a 39 años que usó internet para pedir o dar dinero para arreglos de funeral (encuesta FAMIC 2015)",
+   "valor": 17,
+   "unidad": "%",
+   "fuente": "https://www.wral.com/archive/17606793/?version=amp"
+  },
+  {
+   "dato": "Fracción aproximada de campañas de funeral que no llegan a su meta, según un funerario que las ha visto (estimación, no estudio nacional)",
+   "valor": 33.33,
+   "unidad": "%",
+   "fuente": "https://www.keefefuneralhome.com/dont-make-these-four-crowdfunded-funeral-mistakes"
+  },
+  {
+   "dato": "Tasa de éxito general de campañas de GoFundMe, menor a la mitad (éxito = llegar a la meta)",
+   "valor": 50,
+   "unidad": "% (tope: menos de)",
+   "fuente": "https://arxiv.org/pdf/2001.05446"
+  },
+  {
+   "dato": "Comisión de una plataforma de funeral (FundTheFuneral) sobre lo recaudado",
+   "valor": 5,
+   "unidad": "%",
+   "fuente": "https://www.wral.com/archive/17606793/?version=amp"
+  },
+  {
+   "dato": "Comisión estándar de tarjeta de crédito sobre cada donación",
+   "valor": 2.9,
+   "unidad": "%",
+   "fuente": "https://www.wral.com/archive/17606793/?version=amp"
+  },
+  {
+   "dato": "Costo mediano de un funeral con velorio y entierro (cifra ya usada por la marca en FF-021/FF-093; confirmar en NFDA antes de publicar)",
+   "valor": 8300,
+   "unidad": "$",
+   "fuente": "https://nfda.org/news/statistics"
+  },
+  {
+   "dato": "Dinero anual que GoFundMe genera para gastos de funeral (según el funerario citado)",
+   "valor": 330000000,
+   "unidad": "$",
+   "fuente": "https://www.keefefuneralhome.com/dont-make-these-four-crowdfunded-funeral-mistakes"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Comisión total (5% + 2.9%) sobre $8,300 juntados",
+   "expresion": "round(8300*(0.05+0.029),2)",
+   "resultado": 655.7
+  },
+  {
+   "descripcion": "Neto que queda si juntas exactamente $8,300 con esas comisiones",
+   "expresion": "round(8300-8300*(0.05+0.029),2)",
+   "resultado": 7644.3
+  },
+  {
+   "descripcion": "Cuánto hay que juntar para que queden $8,300 netos",
+   "expresion": "round(8300/(1-0.05-0.029),2)",
+   "resultado": 9011.95
+  },
+  {
+   "descripcion": "Dinero extra que hay que juntar solo por las comisiones",
+   "expresion": "round(8300/(1-0.05-0.029)-8300,2)",
+   "resultado": 711.95
+  },
+  {
+   "descripcion": "Boletos de rifa de $10 necesarios para juntar $8,300 (sin comisiones)",
+   "expresion": "round(8300/10,2)",
+   "resultado": 830.0
+  },
+  {
+   "descripcion": "Boletos de rifa de $10 para quedar con $8,300 netos tras comisiones",
+   "expresion": "round(8300/(1-0.05-0.029)/10,2)",
+   "resultado": 901.2
+  },
+  {
+   "descripcion": "Familias de cada 3 que no llegan a la meta, aprox.",
+   "expresion": "round(3*(1/3),2)",
+   "resultado": 1.0
+  }
+ ],
+ "consejo": "No dejes el funeral de tu familia a una rifa o colecta: pregúntate hoy cuántos boletos o donaciones tendría que vender tu familia para pagar $8,300 y si estarían dispuestos a hacerlo en medio del duelo. Un seguro de vida con beneficiario nombrado (como el IUL: crece hasta 10% al año con piso cero) deja ese dinero listo, a nombre de quien tú escribas, sin depender de que 900 personas compren un boleto. Pide cotización para tu edad y tu familia.",
+ "que_no_decir": [
+  "Que la mayoría de las campañas fracasa (la cifra de 1 de cada 3 es una estimación de un funerario; el '90% fracasa' viene de un estudio chico y no se debe usar)",
+  "Que una rifa o campaña es mala o que no se debe ayudar a una familia: es solidaridad valiosa, solo que no es un plan",
+  "Prometer que el seguro paga el mismo día o que cubre todo sin revisar la póliza",
+  "Dar el precio exacto del seguro de vida sin cotización",
+  "Hablar de cuánto se junta en el IUL ni de proyecciones de ahorro",
+  "Repetir los $6,440 al mes de FF-033, el papeleo de FF-219 o las preguntas del funeral de FF-264",
+  "Decir que el costo del funeral es una cifra fija: varía por estado y por servicio"
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "Todos conocemos una familia que hizo una rifa para un funeral. Ninguna quería hacerla.",
+ "gancho_pedido": "Todos conocemos una familia que hizo una rifa para un funeral. Ninguna quería hacerla.",
+ "ganchos_recientes": [
+  "El adelanto por enfermedad no se devuelve, / pero se lo quitan a tu familia. / Al final te digo la pregunta / de siete palabras que casi nadie hace.",
+  "Tu esposa probablemente va a vivir más que tú. / Y tu retiro tiene que alcanzarle a ella. / Cuando faltas, se pierde un cheque entero. / Al final te digo tres números",
+  "Los biles del hospital de tus últimos días / también llegan, aunque tú ya no estés. / Y normalmente cobran antes que tu familia. / Al final te digo el papel con un nombre",
+  "¿Y si no te mueres, / pero tu cuerpo ya no aguanta el trabajo? / Si tu seguro solo paga al morir, / ahí no te paga nada.",
+  "Pagaron los dos Seguro Social toda la vida. / Pero cuando muere uno, llega un solo cheque. / Los cheques no se juntan: se acaba uno. / Al final te enseño una resta de dos números",
+  "Años diciendo «luego lo veo», / y lo decides en una sola tarde. / Y esa tarde es la peor para decidir. / Al final te digo tres cosas para hoy.",
+  "Tu herramienta más cara no está en la troca. / Son tus manos, y no tienen refacción. / Y casi nadie las protege. / Al final te digo las tres preguntas",
+  "Trabajó toda la vida en tu casa, / pero para el Seguro Social cotizó cero. / Su cheque sale del tuyo, / y es la mitad o menos."
+ ]
+}

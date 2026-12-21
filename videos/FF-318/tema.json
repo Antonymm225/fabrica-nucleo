@@ -1,0 +1,83 @@
+{
+ "titulo": "Trabajar a los 70 no es gusto",
+ "angulo": "Creemos que el que trabaja a los 70 es porque le gusta, pero en la encuesta que encontré, más personas dicen que trabajan por necesidad (27%) que por elección (18%).",
+ "explicacion": "Se ve bonito: el abuelo que sigue activo. Pero muchos no se quedan por gusto, se quedan porque no pueden dejar de cobrar. En una encuesta nacional de ResumeBuilder, 27% dijo que trabajar es necesario porque no puede pagar el retiro, y solo 18% dijo que es por elección. Un cuerpo de oficio, en techo, jardín u obra, rara vez aguanta hasta los 70. La salida es apartar un poco cada mes desde joven, para que el retiro sea decisión tuya y no del bolsillo.",
+ "datos": [
+  {
+   "dato": "Personas mayores que dicen que trabajar es necesario porque no pueden pagar el retiro (encuesta ResumeBuilder/Pollfish, nacional)",
+   "valor": 27,
+   "unidad": "%",
+   "fuente": "https://www.resumebuilder.com/retirement-realities/"
+  },
+  {
+   "dato": "Personas mayores que dicen que trabajar es principalmente una elección y no una necesidad (misma encuesta)",
+   "valor": 18,
+   "unidad": "%",
+   "fuente": "https://www.resumebuilder.com/retirement-realities/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Total aportado: $200 al mes (=$2,400 al año) durante 30 años, de los 35 a los 65",
+   "expresion": "200*12*30",
+   "resultado": 72000
+  },
+  {
+   "descripcion": "Valor a los 65 con 10% anual, aporte de $2,400 al inicio de cada año, 30 años",
+   "expresion": "round(2400*(((1+0.10)**30-1)/0.10)*(1+0.10),2)",
+   "resultado": 434264.4
+  },
+  {
+   "descripcion": "Ganancia por interés (valor final menos lo aportado)",
+   "expresion": "round(2400*(((1+0.10)**30-1)/0.10)*(1+0.10)-72000,2)",
+   "resultado": 362264.4
+  },
+  {
+   "descripcion": "Parte del total que es interés y no aporte tuyo",
+   "expresion": "round((2400*(((1+0.10)**30-1)/0.10)*(1+0.10)-72000)/(2400*(((1+0.10)**30-1)/0.10)*(1+0.10))*100,2)",
+   "resultado": 83.42
+  }
+ ],
+ "consejo": "Aparta una cantidad fija cada mes desde ahora, aunque sea chica, antes de gastar lo demás. Pon la meta de dejar el techo a los 65 (o antes), no a los 70. Revisa con un agente licenciado si un IUL (crece hasta 10% al año, piso cero) encaja en tu plan, y que te muestre las cifras por escrito.",
+ "que_no_decir": [
+  "No decir que todos los que trabajan a los 70 lo hacen por necesidad: en la encuesta, 18% dice que es elección y hay otros motivos.",
+  "No presentar el 10% como tasa fija ni garantizada: es el máximo de un buen año, y un mal año vale 0%.",
+  "No prometer que $434,264 es seguro: es una proyección con 10% todos los años.",
+  "No usar cifras del BLS, EBRI ni Seguro Social sin verificarlas primero.",
+  "No decir que el IUL sustituye al Seguro Social ni que no tiene costos o reglas.",
+  "No dar a entender que ahorrar $200 al mes sea fácil para todos."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "Los mayores que siguen trabajando a los 70 no lo hacen por gusto.",
+ "gancho_pedido": "Los mayores que siguen trabajando a los 70 no lo hacen por gusto.",
+ "ganchos_recientes": [
+  "Si faltas a los cinco años de ahorrar, / tu familia recibe solo $24,000. / Hay una pregunta de siete palabras / que te dice si tu plan te protege.",
+  "El seguro de vida no es para ti. / Y por eso casi nadie lo saca a tiempo. / Hay una pregunta que cambia esto. / Al final te la digo, palabra por palabra.",
+  "El mejor día para sacar beneficios en vida / es un día en que estás sano. / Al final te digo las tres preguntas / que debes pedir por escrito.",
+  "Si ahorras tu retiro en el banco, / tu familia solo recibe lo que alcanzaste a juntar. / Al final te digo las dos columnas / que tienes que pedir lado a lado.",
+  "A los mayores les da más miedo / quedarse sin dinero que morirse. / Hay un papel de tres renglones / que le quita ese miedo a tu familia.",
+  "Sobrevivir al cáncer es buena noticia. / Volver a tu oficio igual, no siempre se puede. / Al final te digo las dos palabras / que debes buscar en tu póliza.",
+  "Uno de cada tres retirados / vive casi solo del Seguro Social. / En Estados Unidos, según el Censo, son 36%. / Al final te digo una resta de dos números",
+  "Después de una enfermedad grave, / la mayoría regresa al trabajo ganando menos. / Y las cuentas de la casa / regresan completas."
+ ]
+}

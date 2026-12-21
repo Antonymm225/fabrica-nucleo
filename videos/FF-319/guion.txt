@@ -1,0 +1,57 @@
+# FF-319 · Finanzas Familiares · EST-01 · El puesto guardado sin sueldo
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Semanas de permiso con puesto protegido por la ley FMLA (sin sueldo) = 12 semanas · https://www.dol.gov/agencies/whd/fact-sheets/28-fmla
+# Fuente: Empleados mínimos del patrón cerca de tu lugar de trabajo (dentro de 75 millas) para que aplique la ley = 50 empleados · https://www.dol.gov/agencies/whd/fact-sheets/28-fmla
+# Fuente: Meses mínimos con el mismo patrón para calificar = 12 meses · https://www.dol.gov/agencies/whd/fact-sheets/28-fmla
+# Fuente: Horas mínimas trabajadas en el último año para calificar = 1250 horas · https://www.dol.gov/agencies/whd/fact-sheets/28-fmla
+# Fuente: Porcentaje de empleados en EE. UU. que califica para FMLA = 56 % · https://www.dol.gov/sites/dolgov/files/OASP/evaluation/pdf/WHD_FMLA2018PB1WhoIsEligible_StudyBrief_Aug2020.pdf
+# Fuente: Empleados que no califican solo porque su lugar de trabajo es muy chico = 15 % · https://www.dol.gov/sites/dolgov/files/OASP/evaluation/pdf/WHD_FMLA2018PB1WhoIsEligible_StudyBrief_Aug2020.pdf
+# Fuente: Empleados que no califican solo por pocas horas o poco tiempo con el patrón = 21 % · https://www.dol.gov/sites/dolgov/files/OASP/evaluation/pdf/WHD_FMLA2018PB1WhoIsEligible_StudyBrief_Aug2020.pdf
+# Fuente: Empleados que no califican por ambas razones (tiempo/horas y tamaño del lugar) = 7 % · https://www.dol.gov/sites/dolgov/files/OASP/evaluation/pdf/WHD_FMLA2018PB1WhoIsEligible_StudyBrief_Aug2020.pdf
+# Fuente: Tasa de elegibilidad de trabajadores hispanos (estimación de diversitydatakids.org) = 41 % · https://www.diversitydatakids.org/research-library/data-visualization/unequal-access-fmla-leave-persists
+# Fuente: Empleados que necesitaron permiso y no lo tomaron porque no podían pagar el permiso sin sueldo = 66 % · https://www.dol.gov/sites/dolgov/files/OASP/evaluation/pdf/WHD_FMLA2018SurveyResults_FinalReport_Aug2020.pdf
+# Fuente: Trabajadores de bajo sueldo que tomaron permiso y dicen que perdieron el trabajo o el ascenso por tomarlo = 20 % · https://www.dol.gov/sites/dolgov/files/OASP/evaluation/pdf/WHD_FMLA2018SurveyResults_FinalReport_Aug2020.pdf
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Tu patrón te puede guardar el *puesto*
+y no pagarte ni un *dólar*.
+Y en un negocio chico, ni el puesto.
+Hay tres números que deciden
+si tu *puesto* está a salvo.
+Al final te los digo, uno por uno.
+Se llama el *permiso* [FMLA|efe eme ele a].
+Si te enfermas de algo serio,
+la ley te da hasta [12|doce] *semanas*.
+Pero ese permiso no paga *nada*.
+Y aquí viene lo que nadie te dice:
+más de *cuatro* de cada diez empleados
+en Estados Unidos ni *califican*.
+Imagina que cobras mil por *semana*.
+[12|doce] *semanas* sin cheque
+son [$12,000|doce mil dólares] que no entran.
+Son *meses* de renta y de biles.
+Dos de cada tres que lo necesitan
+ni lo toman, porque *no pueden pagarlo*.
+Ahora sí, los tres *números*:
+[50|cincuenta] empleados cerca de tu *trabajo*,
+[12|doce] meses con el mismo *patrón*,
+y [1,250|mil doscientas cincuenta] *horas* en el último año.
+Si te falta uno, la ley no te *cubre*.
+Hoy mismo, pregunta por escrito:
+¿Yo califico para la [FMLA|efe eme ele a]?
+Y verifica tu caso con el *Departamento del Trabajo*.
+Para ese hueco sin cheque existe el [IUL|a yu el],
+un *seguro de vida indexado*.
+Tiene *beneficios en vida*:
+si te da una enfermedad *crónica*, *crítica* o *terminal*,
+puedes recibir dinero *mientras vives*.
+Es tuyo, y crece *hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde* por esa caída.
+Tiene *piso cero*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien nunca preguntó si *califica*.

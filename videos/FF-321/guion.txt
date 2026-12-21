@@ -1,0 +1,54 @@
+# FF-321 · Finanzas Familiares · EST-01 · Incapacidad: paga una parte, pocas semanas
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Trabajadores privados con acceso a incapacidad de corto plazo (BLS, 2022) = 43 % · https://www.bls.gov/news.release/archives/ebs2_09222022.pdf
+# Fuente: Acceso en 2024 según una fuente de seguros que cita al BLS (otra fuente dice 44%) = 45 % · https://www.disabilityinsurancestatistics.com/
+# Fuente: Trabajadores en empresas con menos de 100 empleados con acceso a incapacidad de corto plazo = 31 % · https://www.asppa-net.org/news/2025/9/strong-private-sector-retirement-plan-coverage-says-bls/
+# Fuente: Trabajadores del 25% con salarios más bajos con acceso (2020) = 19 % · https://www.bls.gov/opub/ted/2020/short-term-and-long-term-disability-insurance-for-civilian-workers-in-2020.htm
+# Fuente: Mediana del porcentaje del sueldo que reemplaza la incapacidad de corto plazo = 60 % · https://www.cnbc.com/2016/10/18/dont-blow-off-benefits-season-it-could-cost-you.html
+# Fuente: Mediana de duración máxima de los beneficios = 6 meses (26 semanas) · https://www.congress.gov/crs-product/R46948
+# Fuente: Estados que obligan a tener seguro de incapacidad temporal (CA, HI, NJ, NY, RI) = 5 estados · https://www.footholdamerica.com/blog/state-disability-insurance-in-the-usa/
+# Fuente: Nueva York: pago máximo por semana (50% del sueldo, hasta 26 semanas) = 170 $ · https://mosey.com/blog/states-with-disability-insurance/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Si un día no puedes *trabajar*,
+tu *incapacidad* paga solo una parte,
+y solo por unas *pocas semanas*.
+Y menos de la mitad la tiene.
+Al final te digo las *cuatro preguntas*
+que debes hacerle a tu *patrón*.
+Se llama *incapacidad de corto plazo*.
+Es un beneficio del *patrón*,
+no una ley en casi *todo el país*.
+Solo [5|cinco] estados la *obligan*.
+En empresas chicas, solo [31%|treinta y uno por ciento] la tiene.
+Si tu plan paga cerca de [60%|sesenta por ciento],
+te llegan [$600|seiscientos dólares] a la *semana*.
+Pero aquí viene lo que *nadie* te dice:
+tu *sueldo* era más, y te faltan [$400|cuatrocientos].
+Y la *renta* te sigue llegando completa.
+Además, el plan se acaba
+normalmente a los [6|seis] *meses*.
+En Nueva York pagan solo [$170|ciento setenta] por semana.
+Ahí te faltan [$830|ochocientos treinta] cada *semana*.
+Ahora sí, las *cuatro preguntas*:
+Uno: ¿tengo *incapacidad* de corto plazo?
+Dos: ¿qué *porcentaje* de mi sueldo paga?
+Tres: ¿cuántas *semanas* me pagan?
+Cuatro: ¿cuánto *espera* antes de pagar?
+Pídelas por *escrito*.
+Si la respuesta es *no* o *poco*,
+ahí entra el [IUL|a yu el],
+un *seguro de vida indexado*.
+Es tuyo, y puede crecer
+*hasta un* [10%|diez por ciento] al año,
+con *piso cero* si el mercado cae.
+Y si te da una enfermedad *crónica*,
+*crítica* o *terminal*,
+puedes adelantar parte del seguro, en *vida*.
+Comenta la palabra [IUL|a yu el]
+y te mando el *link*.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien cobra *solo si trabaja*.

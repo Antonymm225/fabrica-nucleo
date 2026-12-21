@@ -1,0 +1,617 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: $200 al mes durante 30 años, con 10% de crecimiento cada año. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 0,
+  "fondo": "cuadricula",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "los mayores",
+   "contador": "trabajo |por gusto",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 92,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "etiqueta": "EL MAYOR",
+     "cambia": {
+      "en": [
+       1,
+       "gusto"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "id": "g",
+     "que": "texto",
+     "texto": "POR GUSTO",
+     "x": 72,
+     "y": 30,
+     "tam": 5,
+     "color": "tinta",
+     "en": [
+      1,
+      "por"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "g",
+     "en": [
+      1,
+      "gusto"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 72,
+     "tam": 22,
+     "etiqueta": "TU BOLSILLO",
+     "en": [
+      3,
+      "bolsillo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    4
+   ],
+   "capitulo": "la trampa",
+   "contador": "retiro |forzado",
+   "filas": [
+    "RETIRO",
+    "FORZADO"
+   ],
+   "en": [
+    4,
+    "forzado"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    5
+   ],
+   "capitulo": "la encuesta",
+   "contador": "encuesta |nacional",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 70,
+     "y": 92,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "etiqueta": "EL ABUELO",
+     "cambia": {
+      "en": [
+       6,
+       "encuesta"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "¡Sigo activo!",
+     "piensa": false,
+     "cola": -1,
+     "x": 70,
+     "y": 22,
+     "en": [
+      5,
+      "abuelo"
+     ],
+     "sale": [
+      6,
+      "encuesta"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "Estados Unidos",
+     "x": 27,
+     "y": 48,
+     "tam": 4.5,
+     "color": "tinta",
+     "en": [
+      6,
+      "Estados"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    7
+   ],
+   "capitulo": "lo que dicen",
+   "contador": "necesidad |27%",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Encuesta nacional",
+     "en": [
+      7
+     ],
+     "renglones": [
+      {
+       "texto": "Trabaja por necesidad",
+       "valor": "27%",
+       "en": [
+        7,
+        "27"
+       ]
+      },
+      {
+       "texto": "Trabaja por elección",
+       "valor": "18%",
+       "en": [
+        9,
+        "18"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 0,
+      "en": [
+       8,
+       "retiro"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 24,
+     "cara": "preocupado",
+     "gorro": "sombrero"
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "tu cuerpo",
+   "contador": "oficio |cuerpo",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 92,
+     "tam": 36,
+     "cara": "neutro",
+     "gorro": "casco",
+     "ropa": 1,
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       12,
+       "aguanta"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "texto",
+     "texto": "tu oficio",
+     "x": 68,
+     "y": 28,
+     "tam": 4.5,
+     "color": "principal",
+     "en": [
+      11,
+      "techo"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "no aguanta",
+     "x": 68,
+     "y": 58,
+     "tam": 5,
+     "color": "gris",
+     "en": [
+      12,
+      "aguanta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "la salida",
+   "contador": "retiro |tuyo",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 92,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       14,
+       "tuya"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "Necesito el cheque",
+     "piensa": false,
+     "cola": -1,
+     "x": 26,
+     "y": 22,
+     "en": [
+      13,
+      "quedan"
+     ],
+     "sale": [
+      14,
+      "decisión"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "x": 72,
+     "y": 38,
+     "tam": 9,
+     "color": "principal",
+     "en": [
+      15,
+      "IUL"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "seguro indexado",
+     "x": 72,
+     "y": 58,
+     "tam": 3.6,
+     "color": "tinta",
+     "en": [
+      16,
+      "seguro"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    17
+   ],
+   "capitulo": "el IUL",
+   "contador": "crece |hasta 10%",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 92,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 4,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "texto",
+     "texto": "hasta un",
+     "x": 72,
+     "y": 14,
+     "tam": 4,
+     "color": "tinta",
+     "en": [
+      18,
+      "hasta"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "10%",
+     "x": 72,
+     "y": 32,
+     "tam": 10,
+     "color": "verde",
+     "en": [
+      18,
+      "10"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "cae el mercado",
+     "x": 72,
+     "y": 52,
+     "tam": 3.6,
+     "color": "gris",
+     "en": [
+      19,
+      "mercado"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "piso 0%",
+     "x": 72,
+     "y": 72,
+     "tam": 8,
+     "color": "tinta",
+     "en": [
+      20,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "tu retiro",
+   "contador": "apartas |cada mes",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 2400,
+     "final": 434264,
+     "barras": 12,
+     "desdeTexto": "HOY",
+     "hastaTexto": "AL RETIRO",
+     "etiqueta": "para tu retiro",
+     "x": 50,
+     "y": 88,
+     "en": [
+      21,
+      "empiezas"
+     ],
+     "hasta": [
+      24,
+      "434,000"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "sin fallar",
+     "x": 26,
+     "y": 16,
+     "tam": 5,
+     "color": "principal",
+     "en": [
+      22,
+      "fallar"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    25
+   ],
+   "capitulo": "tu parte",
+   "contador": "pones |$72,000",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 20,
+     "y": 92,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 3,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "torre",
+     "x": 62,
+     "y": 95,
+     "tam": 50,
+     "valor": 72000,
+     "max": 72000,
+     "prefijo": "$",
+     "etiqueta": "TÚ PONES",
+     "en": [
+      26,
+      "pones"
+     ],
+     "hasta": [
+      26,
+      "72,000"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    27
+   ],
+   "capitulo": "el tiempo",
+   "contador": "más del |80%",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "80%",
+    "etiqueta": "pone el tiempo",
+    "en": [
+     28,
+     "80"
+    ]
+   },
+   "cae": {
+    "objeto": "alcancia",
+    "letrero": "RETIRO",
+    "en": [
+     29,
+     "tiempo"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "qué hacer",
+   "contador": "tu retiro |tu fecha",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 10,
+     "en": [
+      30
+     ],
+     "items": [
+      {
+       "texto": "Empieza lo antes que puedas",
+       "en": [
+        30,
+        "cuándo"
+       ]
+      },
+      {
+       "texto": "Aparta primero, antes de gastar",
+       "en": [
+        31,
+        "primero"
+       ]
+      },
+      {
+       "texto": "Ponle fecha a dejar el oficio",
+       "en": [
+        33,
+        "oficio"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 22,
+     "cara": "feliz",
+     "gorro": "casco"
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    34
+   ],
+   "capitulo": "da el paso",
+   "contador": "tu familia |primero",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aplica aquí",
+     "x": 28,
+     "y": 42
+    },
+    {
+     "id": "lnk",
+     "que": "texto",
+     "texto": "LINK",
+     "x": 72,
+     "y": 26,
+     "tam": 8,
+     "color": "principal",
+     "en": [
+      35,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lnk",
+     "en": [
+      35,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 72,
+     "tam": 30,
+     "en": [
+      37,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    38
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    38,
+    "Sígueme"
+   ],
+   "compartir": [
+    39,
+    "compártelo"
+   ]
+  }
+ ]
+}

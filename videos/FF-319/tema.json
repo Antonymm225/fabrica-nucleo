@@ -1,0 +1,144 @@
+{
+ "titulo": "El puesto guardado sin sueldo",
+ "angulo": "La ley federal te guarda el puesto hasta 12 semanas si te enfermas, pero no te paga ni un dólar, y en un negocio chico o con menos de un año de trabajo ni el puesto está garantizado.",
+ "explicacion": "La ley FMLA le da a un trabajador hasta 12 semanas de permiso por una enfermedad seria, y es sin sueldo. Solo aplica si tu patrón tiene 50 empleados o más cerca de tu lugar de trabajo (a menos de 75 millas), si llevas 12 meses con él y si trabajaste al menos 1,250 horas en el último año. Muchos oficios (roofing, jardinería, construcción) trabajan en negocios chicos o cambian de patrón seguido, y por eso quedan fuera. Solo 56% de los empleados en Estados Unidos califica, y entre los hispanos la cifra baja a cerca de 41%. Y aun si calificas, 12 semanas sin cheque son miles de dólares que nadie te repone.",
+ "datos": [
+  {
+   "dato": "Semanas de permiso con puesto protegido por la ley FMLA (sin sueldo)",
+   "valor": 12,
+   "unidad": "semanas",
+   "fuente": "https://www.dol.gov/agencies/whd/fact-sheets/28-fmla"
+  },
+  {
+   "dato": "Empleados mínimos del patrón cerca de tu lugar de trabajo (dentro de 75 millas) para que aplique la ley",
+   "valor": 50,
+   "unidad": "empleados",
+   "fuente": "https://www.dol.gov/agencies/whd/fact-sheets/28-fmla"
+  },
+  {
+   "dato": "Meses mínimos con el mismo patrón para calificar",
+   "valor": 12,
+   "unidad": "meses",
+   "fuente": "https://www.dol.gov/agencies/whd/fact-sheets/28-fmla"
+  },
+  {
+   "dato": "Horas mínimas trabajadas en el último año para calificar",
+   "valor": 1250,
+   "unidad": "horas",
+   "fuente": "https://www.dol.gov/agencies/whd/fact-sheets/28-fmla"
+  },
+  {
+   "dato": "Porcentaje de empleados en EE. UU. que califica para FMLA",
+   "valor": 56,
+   "unidad": "%",
+   "fuente": "https://www.dol.gov/sites/dolgov/files/OASP/evaluation/pdf/WHD_FMLA2018PB1WhoIsEligible_StudyBrief_Aug2020.pdf"
+  },
+  {
+   "dato": "Empleados que no califican solo porque su lugar de trabajo es muy chico",
+   "valor": 15,
+   "unidad": "%",
+   "fuente": "https://www.dol.gov/sites/dolgov/files/OASP/evaluation/pdf/WHD_FMLA2018PB1WhoIsEligible_StudyBrief_Aug2020.pdf"
+  },
+  {
+   "dato": "Empleados que no califican solo por pocas horas o poco tiempo con el patrón",
+   "valor": 21,
+   "unidad": "%",
+   "fuente": "https://www.dol.gov/sites/dolgov/files/OASP/evaluation/pdf/WHD_FMLA2018PB1WhoIsEligible_StudyBrief_Aug2020.pdf"
+  },
+  {
+   "dato": "Empleados que no califican por ambas razones (tiempo/horas y tamaño del lugar)",
+   "valor": 7,
+   "unidad": "%",
+   "fuente": "https://www.dol.gov/sites/dolgov/files/OASP/evaluation/pdf/WHD_FMLA2018PB1WhoIsEligible_StudyBrief_Aug2020.pdf"
+  },
+  {
+   "dato": "Tasa de elegibilidad de trabajadores hispanos (estimación de diversitydatakids.org)",
+   "valor": 41,
+   "unidad": "%",
+   "fuente": "https://www.diversitydatakids.org/research-library/data-visualization/unequal-access-fmla-leave-persists"
+  },
+  {
+   "dato": "Empleados que necesitaron permiso y no lo tomaron porque no podían pagar el permiso sin sueldo",
+   "valor": 66,
+   "unidad": "%",
+   "fuente": "https://www.dol.gov/sites/dolgov/files/OASP/evaluation/pdf/WHD_FMLA2018SurveyResults_FinalReport_Aug2020.pdf"
+  },
+  {
+   "dato": "Trabajadores de bajo sueldo que tomaron permiso y dicen que perdieron el trabajo o el ascenso por tomarlo",
+   "valor": 20,
+   "unidad": "%",
+   "fuente": "https://www.dol.gov/sites/dolgov/files/OASP/evaluation/pdf/WHD_FMLA2018SurveyResults_FinalReport_Aug2020.pdf"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Sueldo que no entra en 12 semanas de permiso sin pago, si ganas $1,000 por semana (ejemplo ilustrativo)",
+   "expresion": "12*1000",
+   "resultado": 12000
+  },
+  {
+   "descripcion": "Sueldo que no entra en 12 semanas si ganas $800 por semana (ejemplo ilustrativo)",
+   "expresion": "12*800",
+   "resultado": 9600
+  },
+  {
+   "descripcion": "Porcentaje de empleados que NO califica para FMLA",
+   "expresion": "100-56",
+   "resultado": 44
+  },
+  {
+   "descripcion": "Porcentaje de hispanos que NO califica (estimación)",
+   "expresion": "100-41",
+   "resultado": 59
+  },
+  {
+   "descripcion": "Horas por semana que equivalen a 1,250 horas al año",
+   "expresion": "round(1250/52,2)",
+   "resultado": 24.04
+  },
+  {
+   "descripcion": "Cuántos de cada 10 empleados no califican",
+   "expresion": "round(10*(100-56)/100,1)",
+   "resultado": 4.4
+  }
+ ],
+ "consejo": "Antes de que pase algo, pregúntale por escrito a tu patrón o a quien lleva la nómina: ¿cuántos empleados tiene la empresa?, ¿yo califico para el permiso FMLA?, ¿mi seguro médico sigue si falto? Si tu patrón es chico o llevas menos de un año, asume que tu puesto no está protegido. Aun si calificas, el permiso no paga nada. Por eso los beneficios en vida del IUL (crónica, crítica o terminal) sirven para llenar el hueco: el dinero que sí te llega a ti durante los meses sin cheque. Haz hoy la cuenta de cuánto cobras por semana, multiplícala por 12 y compárala con lo que tienes ahorrado.",
+ "que_no_decir": [
+  "Que la ley te paga durante el permiso (no paga nada).",
+  "Que a todos los trabajadores los protege la FMLA (califica solo 56%).",
+  "Que el patrón puede despedirte sin más si faltas (algunos estados y leyes como la ADA pueden dar otra protección; no afirmes nada sin verificar tu caso).",
+  "Que el IUL es un seguro de desempleo o que paga todas las incapacidades.",
+  "Prometer que el beneficio en vida se aprueba en cualquier enfermedad (depende de la póliza y de cómo defina cada enfermedad).",
+  "Dar el 41% de elegibilidad hispana como cifra oficial del gobierno (es estimación de diversitydatakids.org).",
+  "Presentar los $1,000 por semana como el sueldo de todos (es un ejemplo).",
+  "Mezclar este video con la espera de 5 meses del Seguro Social ni con las cifras de otros videos de la marca.",
+  "Dar consejo legal; remite a verificar con el Departamento del Trabajo (DOL) o un abogado laboral."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "El patrón puede guardarte el puesto unas semanas sin pagarte, y en negocios chicos ni eso.",
+ "gancho_pedido": "El patrón puede guardarte el puesto unas semanas sin pagarte, y en negocios chicos ni eso.",
+ "ganchos_recientes": [
+  "El seguro de vida no es para ti. / Y por eso casi nadie lo saca a tiempo. / Hay una pregunta que cambia esto. / Al final te la digo, palabra por palabra.",
+  "El mejor día para sacar beneficios en vida / es un día en que estás sano. / Al final te digo las tres preguntas / que debes pedir por escrito.",
+  "Si ahorras tu retiro en el banco, / tu familia solo recibe lo que alcanzaste a juntar. / Al final te digo las dos columnas / que tienes que pedir lado a lado.",
+  "A los mayores les da más miedo / quedarse sin dinero que morirse. / Hay un papel de tres renglones / que le quita ese miedo a tu familia.",
+  "Sobrevivir al cáncer es buena noticia. / Volver a tu oficio igual, no siempre se puede. / Al final te digo las dos palabras / que debes buscar en tu póliza.",
+  "Uno de cada tres retirados / vive casi solo del Seguro Social. / En Estados Unidos, según el Censo, son 36%. / Al final te digo una resta de dos números",
+  "Después de una enfermedad grave, / la mayoría regresa al trabajo ganando menos. / Y las cuentas de la casa / regresan completas.",
+  "Los mayores que siguen trabajando / no lo hacen por gusto. / Al final te digo qué parte / de tu retiro no sale de tu bolsillo."
+ ]
+}

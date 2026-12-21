@@ -1,0 +1,81 @@
+{
+ "titulo": "El plan de trabajar siempre",
+ "angulo": "'Trabajaré siempre' suena a plan, pero solo 19 de cada 100 personas de 65 o más trabajan: ese plan lo cancelan casi siempre otros, no tú.",
+ "explicacion": "Mucha gente dice 'yo voy a trabajar hasta que me muera', como el abuelo que empaca bolsas. Pero según el BLS, solo 19.2% de las personas de 65 años o más trabaja o busca trabajo; los otros 80.8 de cada 100 ya salieron. Trabajar siempre depende de que haya trabajo, patrón y cuerpo, y tú no controlas ninguno de los tres. Un plan que depende de eso no es plan, es una esperanza. La salida es un ahorro que trabaje solo: con $150 al mes desde los 35, a 10% anual, llegas a los 65 con unos $325,698, y más de $271,000 serían interés.",
+ "datos": [
+  {
+   "dato": "Tasa de participación laboral de personas de 65 años o más en EE. UU. (diciembre 2024, BLS)",
+   "valor": 19.2,
+   "unidad": "%",
+   "fuente": "https://eyeonhousing.org/2025/01/demographic-analysis-of-labor-force-participation-rate/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "De cada 100 personas de 65 o más, cuántas NO trabajan ni buscan trabajo",
+   "expresion": "100-19.2",
+   "resultado": 80.8
+  },
+  {
+   "descripcion": "Aporte anual: $150 al mes durante 12 meses",
+   "expresion": "150*12",
+   "resultado": 1800
+  },
+  {
+   "descripcion": "Total aportado de los 35 a los 65 (30 años)",
+   "expresion": "1800*30",
+   "resultado": 54000
+  },
+  {
+   "descripcion": "Valor a los 65: $1,800 al inicio de cada año, 30 años, 10% anual con interés anual",
+   "expresion": "round(1800*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 325698.17
+  },
+  {
+   "descripcion": "Parte del total que es interés y no aporte tuyo",
+   "expresion": "round(1800*((1.1**30-1)/0.1)*1.1-54000,2)",
+   "resultado": 271698.17
+  }
+ ],
+ "consejo": "No dependas de 'trabajar siempre'. Aparta algo fijo cada mes, aunque sean $150, desde hoy, en un ahorro que crezca con interés compuesto. Es un IUL que crece hasta 10% al año, con piso cero. Así tu retiro no depende de que alguien te contrate a los 70.",
+ "que_no_decir": [
+  "Que el IUL garantiza 10% cada año: es el máximo de un buen año, y un mal año vale 0%.",
+  "Que $325,698 es una promesa: es una proyección con 10% fijo para ilustrar.",
+  "Burlarse de los mayores que trabajan: algunos lo eligen y a otros les gusta.",
+  "Afirmar que nadie puede trabajar después de los 65: el dato es 19.2%, no cero.",
+  "Citar cifras del Seguro Social o de empleos específicos de los mayores sin verificarlas primero."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "El abuelo que empaca bolsas en el supermercado tenía un plan: trabajar siempre.",
+ "gancho_pedido": "El abuelo que empaca bolsas en el supermercado tenía un plan: trabajar siempre.",
+ "ganchos_recientes": [
+  "El mejor día para sacar beneficios en vida / es un día en que estás sano. / Al final te digo las tres preguntas / que debes pedir por escrito.",
+  "Si ahorras tu retiro en el banco, / tu familia solo recibe lo que alcanzaste a juntar. / Al final te digo las dos columnas / que tienes que pedir lado a lado.",
+  "A los mayores les da más miedo / quedarse sin dinero que morirse. / Hay un papel de tres renglones / que le quita ese miedo a tu familia.",
+  "Sobrevivir al cáncer es buena noticia. / Volver a tu oficio igual, no siempre se puede. / Al final te digo las dos palabras / que debes buscar en tu póliza.",
+  "Uno de cada tres retirados / vive casi solo del Seguro Social. / En Estados Unidos, según el Censo, son 36%. / Al final te digo una resta de dos números",
+  "Después de una enfermedad grave, / la mayoría regresa al trabajo ganando menos. / Y las cuentas de la casa / regresan completas.",
+  "Los mayores que siguen trabajando / no lo hacen por gusto. / Al final te digo qué parte / de tu retiro no sale de tu bolsillo.",
+  "Tu patrón te puede guardar el puesto / y no pagarte ni un dólar. / Y en un negocio chico, ni el puesto. / Hay tres números que deciden"
+ ]
+}

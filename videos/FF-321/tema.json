@@ -1,0 +1,150 @@
+{
+ "titulo": "La incapacidad de corto plazo: parte del sueldo, pocas semanas",
+ "angulo": "Crees que 'incapacidad del trabajo' te cubre mientras te enfermas, pero menos de la mitad de los trabajadores la tiene, y quien la tiene cobra solo cerca de 60% y máximo unas 26 semanas.",
+ "explicacion": "La incapacidad de corto plazo es un beneficio del patrón, no una ley en casi todo el país. Menos de la mitad de los trabajadores privados la tiene, y menos aún en empresas chicas o con sueldos bajos. Si la tienes, lo normal es que pague cerca de 60% de tu sueldo y se acabe a las 26 semanas. Solo cinco estados obligan a tenerla, y en Nueva York el tope es de $170 por semana. Una enfermedad larga se pasa de ese límite, y la renta sigue llegando completa.",
+ "datos": [
+  {
+   "dato": "Trabajadores privados con acceso a incapacidad de corto plazo (BLS, 2022)",
+   "valor": 43,
+   "unidad": "%",
+   "fuente": "https://www.bls.gov/news.release/archives/ebs2_09222022.pdf"
+  },
+  {
+   "dato": "Acceso en 2024 según una fuente de seguros que cita al BLS (otra fuente dice 44%)",
+   "valor": 45,
+   "unidad": "%",
+   "fuente": "https://www.disabilityinsurancestatistics.com/"
+  },
+  {
+   "dato": "Trabajadores en empresas con menos de 100 empleados con acceso a incapacidad de corto plazo",
+   "valor": 31,
+   "unidad": "%",
+   "fuente": "https://www.asppa-net.org/news/2025/9/strong-private-sector-retirement-plan-coverage-says-bls/"
+  },
+  {
+   "dato": "Trabajadores del 25% con salarios más bajos con acceso (2020)",
+   "valor": 19,
+   "unidad": "%",
+   "fuente": "https://www.bls.gov/opub/ted/2020/short-term-and-long-term-disability-insurance-for-civilian-workers-in-2020.htm"
+  },
+  {
+   "dato": "Mediana del porcentaje del sueldo que reemplaza la incapacidad de corto plazo",
+   "valor": 60,
+   "unidad": "%",
+   "fuente": "https://www.cnbc.com/2016/10/18/dont-blow-off-benefits-season-it-could-cost-you.html"
+  },
+  {
+   "dato": "Mediana de duración máxima de los beneficios",
+   "valor": 6,
+   "unidad": "meses (26 semanas)",
+   "fuente": "https://www.congress.gov/crs-product/R46948"
+  },
+  {
+   "dato": "Estados que obligan a tener seguro de incapacidad temporal (CA, HI, NJ, NY, RI)",
+   "valor": 5,
+   "unidad": "estados",
+   "fuente": "https://www.footholdamerica.com/blog/state-disability-insurance-in-the-usa/"
+  },
+  {
+   "dato": "Nueva York: pago máximo por semana (50% del sueldo, hasta 26 semanas)",
+   "valor": 170,
+   "unidad": "$",
+   "fuente": "https://mosey.com/blog/states-with-disability-insurance/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Ejemplo: sueldo semanal de $1,000; pago de incapacidad al 60%",
+   "expresion": "1000*0.6",
+   "resultado": 600.0
+  },
+  {
+   "descripcion": "Lo que falta cada semana con el plan al 60%",
+   "expresion": "1000-1000*0.6",
+   "resultado": 400.0
+  },
+  {
+   "descripcion": "Total que pagaría el plan en 26 semanas",
+   "expresion": "600*26",
+   "resultado": 15600.0
+  },
+  {
+   "descripcion": "Sueldo que dejas de cobrar en 26 semanas",
+   "expresion": "1000*26",
+   "resultado": 26000.0
+  },
+  {
+   "descripcion": "Hueco total en 26 semanas aun con el plan",
+   "expresion": "1000*26-600*26",
+   "resultado": 10400.0
+  },
+  {
+   "descripcion": "Nueva York: % del sueldo de $1,000 que cubre el tope de $170",
+   "expresion": "170/1000*100",
+   "resultado": 17.0
+  },
+  {
+   "descripcion": "Nueva York: lo que falta cada semana",
+   "expresion": "1000-170",
+   "resultado": 830.0
+  },
+  {
+   "descripcion": "Nueva York: total pagado en 26 semanas",
+   "expresion": "170*26",
+   "resultado": 4420.0
+  },
+  {
+   "descripcion": "Nueva York: hueco total en 26 semanas",
+   "expresion": "1000*26-170*26",
+   "resultado": 21580.0
+  },
+  {
+   "descripcion": "% de trabajadores privados SIN acceso (con 45% de acceso)",
+   "expresion": "100-45",
+   "resultado": 55
+  },
+  {
+   "descripcion": "% sin acceso en empresas de menos de 100 empleados",
+   "expresion": "100-31",
+   "resultado": 69
+  }
+ ],
+ "consejo": "Pregunta hoy en tu trabajo, por escrito: ¿tengo incapacidad de corto plazo?, ¿cuánto % de mi sueldo paga?, ¿cuántas semanas?, ¿cuánto espera antes de pagar? Si la respuesta es 'no' o 'poco', calcula tu hueco semanal. Después platica con un agente de seguros sobre cómo un IUL con beneficios en vida puede ayudarte a cubrir ese hueco si una enfermedad crónica, crítica o terminal te deja sin trabajar. El beneficio depende de la póliza y de cómo defina cada enfermedad.",
+ "que_no_decir": [
+  "Que todos los trabajadores tienen incapacidad de corto plazo",
+  "Que el patrón está obligado a darla en todo el país (solo 5 estados la obligan)",
+  "Una cifra de acceso solo para construcción o roofing (no la encontré)",
+  "Que el 60% y las 26 semanas aplican a todos los planes (son medianas; hay planes de 12 a 52 semanas)",
+  "Que el IUL paga siempre ante cualquier enfermedad o que cubre todo el sueldo",
+  "Que el beneficio en vida es dinero extra: sale del seguro que le toca a tu familia",
+  "Proyecciones de ahorro o retiro, o cuánto se junta en el IUL",
+  "Que la incapacidad de corto plazo y la compensación del trabajo (workers' comp) son lo mismo"
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "comenta",
+ "idea": "La incapacidad de corto plazo del trabajo, cuando existe, paga solo una parte y por pocas semanas.",
+ "gancho_pedido": "La incapacidad de corto plazo del trabajo, cuando existe, paga solo una parte y por pocas semanas.",
+ "ganchos_recientes": [
+  "Si ahorras tu retiro en el banco, / tu familia solo recibe lo que alcanzaste a juntar. / Al final te digo las dos columnas / que tienes que pedir lado a lado.",
+  "A los mayores les da más miedo / quedarse sin dinero que morirse. / Hay un papel de tres renglones / que le quita ese miedo a tu familia.",
+  "Sobrevivir al cáncer es buena noticia. / Volver a tu oficio igual, no siempre se puede. / Al final te digo las dos palabras / que debes buscar en tu póliza.",
+  "Uno de cada tres retirados / vive casi solo del Seguro Social. / En Estados Unidos, según el Censo, son 36%. / Al final te digo una resta de dos números",
+  "Después de una enfermedad grave, / la mayoría regresa al trabajo ganando menos. / Y las cuentas de la casa / regresan completas.",
+  "Los mayores que siguen trabajando / no lo hacen por gusto. / Al final te digo qué parte / de tu retiro no sale de tu bolsillo.",
+  "Tu patrón te puede guardar el puesto / y no pagarte ni un dólar. / Y en un negocio chico, ni el puesto. / Hay tres números que deciden",
+  "El abuelo que empaca bolsas en el súper / tenía un plan: trabajar siempre. / Al final te digo cuánto de tu retiro / puede juntarse solo, sin que tú trabajes."
+ ]
+}

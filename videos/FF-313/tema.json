@@ -1,0 +1,120 @@
+{
+ "titulo": "Ahorro en el banco: solo lo que alcanzaste a juntar",
+ "angulo": "Una cuenta de ahorros solo tiene lo que ya depositaste, y si faltas a mitad de camino tu familia recibe solo eso. Un IUL puede dejarle un monto contratado desde el primer día.",
+ "explicacion": "Ahorras $300 al mes (a los 35) para el retiro. Si llegas a los 65, el plan de ahorro funciona. Pero según el Seguro Social, 17 de cada 100 hombres que hoy tienen 20 años no llegan a los 67. Si faltas a los 50, en el banco tu familia recibe lo que depositaste más unos centavos de interés, unos $55,716. Un IUL tiene un beneficio por fallecimiento que se fija en el contrato desde el inicio, y el valor en efectivo crece hasta 10% al año con piso en cero. Así, el mismo ahorro no depende de que llegues a viejo.",
+ "datos": [
+  {
+   "dato": "Tasa promedio nacional de una cuenta de ahorros (FDIC), noviembre 2026",
+   "valor": 0.39,
+   "unidad": "%",
+   "fuente": "https://www.fool.com/money/research/average-savings-account-interest-rate/"
+  },
+  {
+   "dato": "Probabilidad de que un hombre de 20 años con empleo cubierto muera antes de los 67 (SSA, proyección)",
+   "valor": 17,
+   "unidad": "%",
+   "fuente": "https://www.ssa.gov/oact/NOTES/ran6/an2026-6.pdf"
+  },
+  {
+   "dato": "Probabilidad de que una mujer en la misma situación muera antes de los 67 (SSA)",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://www.ssa.gov/oact/NOTES/ran6/an2026-6.pdf"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Total que pones de tu bolsillo en 15 años ($3,600 al año, de los 35 a los 50)",
+   "expresion": "3600*15",
+   "resultado": 54000
+  },
+  {
+   "descripcion": "Cuenta de ahorros al 0.39% si faltas a los 50 (aporte al inicio de cada año, 15 años)",
+   "expresion": "round(3600*(1.0039)*((1.0039)**15-1)/0.0039,2)",
+   "resultado": 55715.86
+  },
+  {
+   "descripcion": "Interés que te pagó el banco en 15 años",
+   "expresion": "round(55715.86-54000,2)",
+   "resultado": 1715.86
+  },
+  {
+   "descripcion": "Valor en efectivo de un IUL al 10% a los 50 (15 años, mismo aporte; solo el valor en efectivo, sin contar el beneficio por fallecimiento)",
+   "expresion": "round(3600*1.1*(1.1**15-1)/0.1,2)",
+   "resultado": 125819.03
+  },
+  {
+   "descripcion": "Diferencia en valor en efectivo a los 50, IUL contra banco",
+   "expresion": "round(125819.03-55715.86,2)",
+   "resultado": 70103.17
+  },
+  {
+   "descripcion": "Ejemplo ilustrativo: beneficio por fallecimiento de $500,000 menos lo que dejaría el banco a los 50 (el monto real y el costo dependen de edad, salud y cotización)",
+   "expresion": "round(500000-55715.86,2)",
+   "resultado": 444284.14
+  },
+  {
+   "descripcion": "Veces que el ejemplo de $500,000 supera al ahorro del banco a los 50",
+   "expresion": "round(500000/55715.86,2)",
+   "resultado": 8.97
+  },
+  {
+   "descripcion": "Si llegas a los 65 (30 años): lo que pones tú en total",
+   "expresion": "3600*30",
+   "resultado": 108000
+  },
+  {
+   "descripcion": "Si llegas a los 65: banco al 0.39%",
+   "expresion": "round(3600*(1.0039)*((1.0039)**30-1)/0.0039,2)",
+   "resultado": 114781.59
+  },
+  {
+   "descripcion": "Si llegas a los 65: IUL al 10% (valor en efectivo, escenario máximo)",
+   "expresion": "round(3600*1.1*(1.1**30-1)/0.1,2)",
+   "resultado": 651396.33
+  }
+ ],
+ "consejo": "Pide una cotización de IUL a un agente con licencia. Que te muestre dos números lado a lado: el beneficio por fallecimiento desde el día uno y el valor en efectivo año por año. Pregunta cuánto cuesta para tu edad y salud, y qué parte de las cifras está garantizada y cuál es proyección. Compara contra lo que tu familia recibiría hoy si faltas, y decide con eso.",
+ "que_no_decir": [
+  "Que el 10% es fijo o está garantizado: es el máximo de un buen año. Un mal año vale 0%, no pérdida, y el promedio real casi siempre queda por debajo de 10%.",
+  "Que el beneficio de $500,000 es una cifra real de una póliza: es un ejemplo ilustrativo. El monto real y el costo dependen de edad, salud y cotización.",
+  "Que el IUL es solo ahorro o 'mejor que el banco' en todos los casos: tiene costos y cargos, y hay que dejarlo crecer varios años.",
+  "Que la cuenta de ahorros es mala: el banco sirve para el colchón de emergencia.",
+  "Prometer que vas a morir joven o asustar con la muerte: el dato es que 17 de cada 100 hombres no llegan a los 67, no que te va a pasar a ti.",
+  "Repetir las cifras de otros videos: 1 de cada 6 hombres sin llegar a los 67 y los $24,000 del año 5 (FF-310). Aquí se usa otro ejemplo, de los 35 a los 50.",
+  "Dar impuestos como garantía: el valor en efectivo y el beneficio por fallecimiento dependen de cómo esté armada la póliza."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "Si no llegas al retiro, tu ahorro en el banco es lo que haya. Con un IUL, tu familia recibe mucho más.",
+ "gancho_pedido": "Si no llegas al retiro, tu ahorro en el banco es lo que haya. Con un IUL, tu familia recibe mucho más.",
+ "ganchos_recientes": [
+  "A los 40, casi nadie ha hecho / la cuenta de lo que vale su trabajo. / Y el seguro de tu trabajo / cubre apenas un pedacito de eso.",
+  "Tu corazón no espera a los cincuenta. / Presión y colesterol altos antes de los 40 / siguen contando aunque después te cuides. / Y un mes después de un infarto,",
+  "Dejas tu cuenta de retiro a tus hijos, / y el IRS cobra primero. / Un seguro de vida, en cambio, / generalmente llega sin impuesto sobre la renta.",
+  "Si ganas $50,000 al año, / vas a ganar más de $1,000,000 antes de retirarte. / Y ese millón no tiene ningún papel / que lo proteja si tú faltas.",
+  "Muchos hombres que trabajan en la obra / ya traen un diagnóstico guardado. / Y siguen trabajando como si nada. / Al final te digo las tres palabras",
+  "Si faltas a los cinco años de ahorrar, / tu familia recibe solo $24,000. / Hay una pregunta de siete palabras / que te dice si tu plan te protege.",
+  "El seguro de vida no es para ti. / Y por eso casi nadie lo saca a tiempo. / Hay una pregunta que cambia esto. / Al final te la digo, palabra por palabra.",
+  "El mejor día para sacar beneficios en vida / es un día en que estás sano. / Al final te digo las tres preguntas / que debes pedir por escrito."
+ ]
+}

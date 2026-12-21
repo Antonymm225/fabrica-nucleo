@@ -1,0 +1,50 @@
+# FF-316 · Finanzas Familiares · EST-01 · Uno de cada tres vive del Seguro Social
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Adultos mayores que reciben al menos 90% de su ingreso del Seguro Social (estimado de la encuesta CPS del Censo, citado por CBPP) = 36 % · https://www.cbpp.org/sites/default/files/2-25-26socsec.pdf
+# Fuente: Adultos mayores que reciben al menos la mitad de su ingreso del Seguro Social (misma estimación CPS) = 65 % · https://www.cbpp.org/sites/default/files/2-25-26socsec.pdf
+# Fuente: Visión con datos administrativos: cerca de 1 de cada 7 jubilados depende del Seguro Social para al menos 90% de su ingreso (cifra aproximada, 14%) = 14 % · https://www.cbpp.org/research/social-security/key-principles-for-strengthening-social-security
+# Fuente: Hispanos mayores beneficiarios que dependían del Seguro Social para 90% o más de su ingreso en 2002, contra 34% del total (dato antiguo, usar solo como contexto) = 51 % · https://cbpp.org/sites/default/files/archive/6-28-05socsec3.htm
+# Fuente: Beneficio mensual promedio de un trabajador retirado en pago actual (tabla SSA; confirmar columna) = 1975 $ · https://www.ssa.gov/policy/docs/chartbooks/fast_facts/2025/fast_facts25.pdf
+# Fuente: Beneficio mensual máximo al llegar a la edad plena de retiro en 2025 = 4018 $ · https://www.ssa.gov/policy/docs/chartbooks/fast_facts/2025/fast_facts25.pdf
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Uno de cada tres retirados
+vive casi solo del *Seguro Social*.
+En Estados Unidos, según el Censo, son [36%|treinta y seis por ciento].
+Al final te digo una *resta* de dos números
+que te dice cuánto te *falta* a ti.
+Se llama el *hueco del retiro*.
+El Seguro Social es la *base*,
+pero nunca fue tu *único ingreso*.
+Digamos que tu cheque es de [$1,975|mil novecientos setenta y cinco] al mes.
+Y para cubrir tus gastos,
+te faltan [$1,525|mil quinientos veinticinco] cada *mes*.
+Pero aquí viene lo que nadie cuenta:
+en un año, ese *hueco* son [$18,300|dieciocho mil trescientos].
+En un retiro largo, son [$366,000|trescientos sesenta y seis mil].
+Y si tú no lo llenas,
+lo llena *tu familia*.
+Si trabajas por *contrato* o en efectivo,
+nadie ahorra esto por ti.
+Y no tienes que apretarte hoy.
+Una salida es el [IUL|a yu el],
+un *seguro de vida indexado*.
+Es tuyo, y tu dinero puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierdes* por esa caída.
+Tiene *piso cero*.
+Si empiezas joven y aportas [$72,000|setenta y dos mil] en total,
+podrías llegar a unos [$434,000|cuatrocientos treinta y cuatro mil].
+Depende de *cuándo* empiezas.
+Ahora sí, la *resta* que te dije:
+lo que gastas al mes, *menos* tu cheque.
+Tu cheque lo ves *gratis* en tu cuenta.
+Ese número es lo que tienes que *llenar*.
+Comenta la palabra [IUL|a yu el]
+y te mando el *link*.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien vive de *un solo cheque*.

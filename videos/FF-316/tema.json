@@ -1,0 +1,133 @@
+{
+ "titulo": "Uno de cada tres vive del Seguro Social",
+ "angulo": "Cerca de 1 de cada 3 retirados (36% según la encuesta del Censo) recibe casi todo su ingreso del Seguro Social, un cheque que nunca se diseñó para ser el único ingreso. Para los hispanos mayores la dependencia ha sido más alta.",
+ "explicacion": "Mucha gente cree que el retiro se arma con varias patas: Seguro Social, ahorros y pensión. Para una buena parte de los retirados solo queda una pata. La encuesta del Censo estima que 36% de los adultos mayores recibe al menos 90% de su ingreso del Seguro Social. Otras fuentes con datos de impuestos dan una cifra menor, cerca de 1 de cada 7, así que el número exacto depende de cómo se mida. En el ejemplo, un cheque promedio de $1,975 contra un gasto de $3,500 deja un hueco de $1,525 al mes que alguien tiene que llenar. Si empiezas a los 30, $200 al mes con 10% anual llenan ese hueco sin apretarte hoy.",
+ "datos": [
+  {
+   "dato": "Adultos mayores que reciben al menos 90% de su ingreso del Seguro Social (estimado de la encuesta CPS del Censo, citado por CBPP)",
+   "valor": 36,
+   "unidad": "%",
+   "fuente": "https://www.cbpp.org/sites/default/files/2-25-26socsec.pdf"
+  },
+  {
+   "dato": "Adultos mayores que reciben al menos la mitad de su ingreso del Seguro Social (misma estimación CPS)",
+   "valor": 65,
+   "unidad": "%",
+   "fuente": "https://www.cbpp.org/sites/default/files/2-25-26socsec.pdf"
+  },
+  {
+   "dato": "Visión con datos administrativos: cerca de 1 de cada 7 jubilados depende del Seguro Social para al menos 90% de su ingreso (cifra aproximada, 14%)",
+   "valor": 14,
+   "unidad": "%",
+   "fuente": "https://www.cbpp.org/research/social-security/key-principles-for-strengthening-social-security"
+  },
+  {
+   "dato": "Hispanos mayores beneficiarios que dependían del Seguro Social para 90% o más de su ingreso en 2002, contra 34% del total (dato antiguo, usar solo como contexto)",
+   "valor": 51,
+   "unidad": "%",
+   "fuente": "https://cbpp.org/sites/default/files/archive/6-28-05socsec3.htm"
+  },
+  {
+   "dato": "Beneficio mensual promedio de un trabajador retirado en pago actual (tabla SSA; confirmar columna)",
+   "valor": 1975,
+   "unidad": "$",
+   "fuente": "https://www.ssa.gov/policy/docs/chartbooks/fast_facts/2025/fast_facts25.pdf"
+  },
+  {
+   "dato": "Beneficio mensual máximo al llegar a la edad plena de retiro en 2025",
+   "valor": 4018,
+   "unidad": "$",
+   "fuente": "https://www.ssa.gov/policy/docs/chartbooks/fast_facts/2025/fast_facts25.pdf"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Cheque promedio del Seguro Social al año",
+   "expresion": "1975*12",
+   "resultado": 23700
+  },
+  {
+   "descripcion": "Hueco mensual si tu gasto es $3,500 (supuesto del ejemplo) y el cheque es $1,975",
+   "expresion": "3500-1975",
+   "resultado": 1525
+  },
+  {
+   "descripcion": "Hueco anual",
+   "expresion": "(3500-1975)*12",
+   "resultado": 18300
+  },
+  {
+   "descripcion": "Hueco total en 20 años de retiro, sin contar inflación",
+   "expresion": "(3500-1975)*12*20",
+   "resultado": 366000
+  },
+  {
+   "descripcion": "Aportes totales: $200 al mes ($2,400 al año, al inicio de cada año) de los 30 a los 60, 30 años",
+   "expresion": "2400*30",
+   "resultado": 72000
+  },
+  {
+   "descripcion": "Valor a los 60 con 10% anual, aporte al inicio de cada año, 30 años",
+   "expresion": "round(2400*(((1+0.10)**30-1)/0.10)*(1+0.10),2)",
+   "resultado": 434264.22
+  },
+  {
+   "descripcion": "Ganancia por interés compuesto (no la aportaste tú)",
+   "expresion": "round(2400*(((1+0.10)**30-1)/0.10)*(1+0.10)-72000,2)",
+   "resultado": 362264.22
+  },
+  {
+   "descripcion": "Porcentaje del total que es ganancia",
+   "expresion": "round((2400*(((1+0.10)**30-1)/0.10)*(1+0.10)-72000)/(2400*(((1+0.10)**30-1)/0.10)*(1+0.10))*100,2)",
+   "resultado": 83.42
+  },
+  {
+   "descripcion": "Cuántos años del hueco de $18,300 cubre el ahorro de $434,264.22, sin contar crecimiento después de los 60",
+   "expresion": "round(434264.22/18300,2)",
+   "resultado": 23.73
+  }
+ ],
+ "consejo": "Haz la cuenta de tu hueco: lo que gastas al mes menos tu cheque estimado del Seguro Social (lo ves gratis en tu cuenta de ssa.gov/myaccount). Ese hueco es lo que tú tienes que llenar. Empieza con una cantidad que no te asfixie, por ejemplo $200 al mes, y pon el dinero a crecer con interés compuesto. Un seguro de vida indexado (IUL) con piso cero es una forma de hacerlo. Si trabajas por contrato o te pagan en efectivo, nadie lo hace por ti.",
+ "que_no_decir": [
+  "No decir que exactamente 1 de cada 3 retirados vive solo del Seguro Social. Es 36% en la encuesta del Censo y menos en datos de impuestos: decir «según la encuesta del Censo».",
+  "No usar el dato de 51% de hispanos como cifra actual: es de 2002.",
+  "No prometer que el 10% es fijo: es el máximo de un buen año. Un año malo vale 0%, y el promedio real suele quedar por debajo.",
+  "No decir que $434,264.22 está garantizado ni que alcanza para todos: es una proyección con 10% todos los años, y $3,500 al mes es un supuesto.",
+  "No repetir el 40% de reemplazo, el recorte de 2033-2034 ni el cheque que apenas paga la renta: ya están en videos anteriores.",
+  "No dar consejo de impuestos ni prometer retiros sin impuesto en este video.",
+  "No decir que el Seguro Social «no sirve»: es la base. El punto es que sola no alcanza."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "comenta",
+ "idea": "Uno de cada tres retirados vive casi solo del Seguro Social.",
+ "gancho_pedido": "Uno de cada tres retirados vive casi solo del Seguro Social.",
+ "ganchos_recientes": [
+  "Si ganas $50,000 al año, / vas a ganar más de $1,000,000 antes de retirarte. / Y ese millón no tiene ningún papel / que lo proteja si tú faltas.",
+  "Muchos hombres que trabajan en la obra / ya traen un diagnóstico guardado. / Y siguen trabajando como si nada. / Al final te digo las tres palabras",
+  "Si faltas a los cinco años de ahorrar, / tu familia recibe solo $24,000. / Hay una pregunta de siete palabras / que te dice si tu plan te protege.",
+  "El seguro de vida no es para ti. / Y por eso casi nadie lo saca a tiempo. / Hay una pregunta que cambia esto. / Al final te la digo, palabra por palabra.",
+  "El mejor día para sacar beneficios en vida / es un día en que estás sano. / Al final te digo las tres preguntas / que debes pedir por escrito.",
+  "Si ahorras tu retiro en el banco, / tu familia solo recibe lo que alcanzaste a juntar. / Al final te digo las dos columnas / que tienes que pedir lado a lado.",
+  "A los mayores les da más miedo / quedarse sin dinero que morirse. / Hay un papel de tres renglones / que le quita ese miedo a tu familia.",
+  "Sobrevivir al cáncer es buena noticia. / Volver a tu oficio igual, no siempre se puede. / Al final te digo las dos palabras / que debes buscar en tu póliza."
+ ]
+}

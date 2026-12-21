@@ -1,0 +1,137 @@
+{
+ "titulo": "Sobrevivir no es volver al techo",
+ "angulo": "Sobrevivir al cáncer ya es lo más probable (70% a 5 años), pero volver a trabajar no: cerca de 1 de cada 3 sobrevivientes no regresa, y en oficios de fuerza el regreso es todavía más difícil.",
+ "explicacion": "Hoy la mayoría sobrevive al cáncer: 70% sigue vivo 5 años después. Pero sobrevivir no es lo mismo que volver al trabajo de antes. Los estudios encuentran que en promedio solo 63.5% de los sobrevivientes regresa a trabajar. Los sobrevivientes tienen más desempleo que la gente sin cáncer, y los trabajos de fuerza física son los que menos se conservan. Un seguro de vida con beneficios en vida por enfermedad crítica o crónica, si tu póliza los incluye, puede darte dinero justo en ese hueco.",
+ "datos": [
+  {
+   "dato": "Supervivencia relativa a 5 años, todos los cánceres combinados (diagnósticos 2015-2021, EE. UU.)",
+   "valor": 70,
+   "unidad": "%",
+   "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12798275/"
+  },
+  {
+   "dato": "Porcentaje promedio de sobrevivientes que regresa a trabajar (rango de estudios 24% a 94%)",
+   "valor": 63.5,
+   "unidad": "%",
+   "fuente": "https://www.researchgate.net/publication/41190108_Employment_and_work-related_issues_in_cancer_survivors"
+  },
+  {
+   "dato": "Desempleo en sobrevivientes de cáncer (meta-análisis JAMA)",
+   "valor": 33.8,
+   "unidad": "%",
+   "fuente": "https://jamanetwork.com/journals/jama/fullarticle/183387"
+  },
+  {
+   "dato": "Desempleo en personas sin cáncer (mismo meta-análisis JAMA)",
+   "valor": 15.2,
+   "unidad": "%",
+   "fuente": "https://jamanetwork.com/journals/jama/fullarticle/183387"
+  },
+  {
+   "dato": "Riesgo relativo de desempleo en sobrevivientes vs. gente sin cáncer",
+   "valor": 1.37,
+   "unidad": "veces",
+   "fuente": "https://jamanetwork.com/journals/jama/fullarticle/183387"
+  },
+  {
+   "dato": "Riesgo de desempleo de sobrevivientes en EE. UU. vs. Europa",
+   "valor": 1.5,
+   "unidad": "veces",
+   "fuente": "https://www.researchgate.net/publication/24022716_Cancer_Survivors_and_Unemployment_A_Meta-analysis_and_Meta-regression"
+  },
+  {
+   "dato": "Sobrevivientes de oficios físicamente exigentes: hasta este % menos probables de tener empleo 2-3 años después del diagnóstico",
+   "valor": 20,
+   "unidad": "%",
+   "fuente": "https://dx.doi.org/10.1093/occmed/kqp086"
+  },
+  {
+   "dato": "Autónomas con cáncer de mama que regresaron a trabajar a 2 años: oficios de oficina (white collar)",
+   "valor": 89,
+   "unidad": "%",
+   "fuente": "https://www.nature.com/articles/s41598-026-41157-3"
+  },
+  {
+   "dato": "Autónomas con cáncer de mama que regresaron a trabajar a 2 años: oficios manuales (blue collar)",
+   "valor": 79,
+   "unidad": "%",
+   "fuente": "https://www.nature.com/articles/s41598-026-41157-3"
+  },
+  {
+   "dato": "Meta-análisis de 43 estudios: el trabajo manual se asoció con menor probabilidad de regresar a trabajar (OR)",
+   "valor": 1.25,
+   "unidad": "OR",
+   "fuente": "https://www.researchgate.net/publication/407121930_Risk_factors_for_return_to_work_in_workers_who_experienced_cancer_a_systematic_review_with_meta-analysis"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Porcentaje promedio de sobrevivientes que NO regresa a trabajar",
+   "expresion": "100-63.5",
+   "resultado": 36.5
+  },
+  {
+   "descripcion": "De cada 10 sobrevivientes, cuántos no regresan (promedio)",
+   "expresion": "round(10*(100-63.5)/100,2)",
+   "resultado": 3.65
+  },
+  {
+   "descripcion": "De cada 10 sobrevivientes, cuántos sí regresan (promedio)",
+   "expresion": "round(10*63.5/100,2)",
+   "resultado": 6.35
+  },
+  {
+   "descripcion": "Diferencia en puntos de desempleo: sobrevivientes vs. sin cáncer",
+   "expresion": "round(33.8-15.2,2)",
+   "resultado": 18.6
+  },
+  {
+   "descripcion": "Brecha en puntos de regreso al trabajo a 2 años: oficina vs. oficio manual (autónomas, cáncer de mama)",
+   "expresion": "89-79",
+   "resultado": 10
+  },
+  {
+   "descripcion": "De cada 100 autónomas en oficio manual, cuántas no habían regresado a los 2 años",
+   "expresion": "100-79",
+   "resultado": 21
+  }
+ ],
+ "consejo": "Antes de que pase algo, pregunta a un agente con licencia si tu seguro de vida trae beneficios en vida por enfermedad crítica, crónica o terminal. Pide por escrito cómo define cada una (por ejemplo, si el cáncer cuenta como enfermedad crítica) y si cuesta extra. Un IUL con ese beneficio te da una salida: puedes usar parte del dinero en vida si te enfermas. Eso incluye el caso de sobrevivir al cáncer y no poder volver al oficio de antes. Un seguro así se contrata estando sano. Mira también si tu patrón ofrece algo parecido, pero recuerda que el del trabajo se pierde si cambias de empleo.",
+ "que_no_decir": [
+  "No digas que el 63.5% es una cifra solo de EE. UU.: es un promedio de muchos estudios en varios países, con un rango de 24% a 94%.",
+  "No digas que 'uno de cada tres roofers no regresa': el 36.5% es un promedio de todos los sobrevivientes, no de los roofers.",
+  "No uses el 79% y el 89% como regla general: salen de un estudio de mujeres autónomas con cáncer de mama.",
+  "No digas que el cáncer siempre te saca del trabajo: muchos regresan, y la mayoría sobrevive.",
+  "No prometas que el IUL paga en caso de cáncer: depende de la póliza, de cómo define 'enfermedad crítica' y del tipo de cáncer.",
+  "No digas que el beneficio en vida es dinero extra: se descuenta de lo que cobraría tu familia.",
+  "No repitas el rango de 45 días a 6 meses de ausencia, las 12 semanas de FMLA, ni la caída de 40% del ingreso, porque ya están en videos anteriores.",
+  "No des cifras de crecimiento ni de ahorro del IUL en este video."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "Sobrevivir a un cáncer es buena noticia. Volver a trabajar igual, no siempre se puede.",
+ "gancho_pedido": "Sobrevivir a un cáncer es buena noticia. Volver a trabajar igual, no siempre se puede.",
+ "ganchos_recientes": [
+  "Dejas tu cuenta de retiro a tus hijos, / y el IRS cobra primero. / Un seguro de vida, en cambio, / generalmente llega sin impuesto sobre la renta.",
+  "Si ganas $50,000 al año, / vas a ganar más de $1,000,000 antes de retirarte. / Y ese millón no tiene ningún papel / que lo proteja si tú faltas.",
+  "Muchos hombres que trabajan en la obra / ya traen un diagnóstico guardado. / Y siguen trabajando como si nada. / Al final te digo las tres palabras",
+  "Si faltas a los cinco años de ahorrar, / tu familia recibe solo $24,000. / Hay una pregunta de siete palabras / que te dice si tu plan te protege.",
+  "El seguro de vida no es para ti. / Y por eso casi nadie lo saca a tiempo. / Hay una pregunta que cambia esto. / Al final te la digo, palabra por palabra.",
+  "El mejor día para sacar beneficios en vida / es un día en que estás sano. / Al final te digo las tres preguntas / que debes pedir por escrito.",
+  "Si ahorras tu retiro en el banco, / tu familia solo recibe lo que alcanzaste a juntar. / Al final te digo las dos columnas / que tienes que pedir lado a lado.",
+  "A los mayores les da más miedo / quedarse sin dinero que morirse. / Hay un papel de tres renglones / que le quita ese miedo a tu familia."
+ ]
+}

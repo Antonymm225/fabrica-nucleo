@@ -1,0 +1,91 @@
+{
+ "titulo": "Volver no es volver igual",
+ "angulo": "Crees que lo difícil de una enfermedad grave es sobrevivir, pero lo que casi nadie cuenta es que volver al trabajo no significa volver al mismo sueldo, y las cuentas de la casa regresan completas.",
+ "explicacion": "Cuando alguien se enferma gravemente y 'ya regresó a trabajar', todos piensan que el problema terminó. La investigación dice otra cosa: los sobrevivientes suelen volver, pero con más probabilidad de trabajar menos o ganar menos que quien nunca se enfermó. La renta, la troca y la comida no bajan cuando baja tu cheque. El hueco no es un mes malo: puede durar años y nadie lo ve como emergencia. Por eso conviene tener dinero que puedas usar en vida, antes de que el cuerpo te obligue a trabajar menos.",
+ "datos": [
+  {
+   "dato": "Noruega (no es EE. UU.): los hombres sobrevivientes de cáncer tienen 27% más riesgo de salir del empleo que hombres sin cáncer (estudio de registros nacionales). Solo sirve como apoyo. Falta conseguir el dato de EE. UU.",
+   "valor": 27,
+   "unidad": "%",
+   "fuente": "https://link.springer.com/article/10.1007/s11764-023-01503-0"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "HIPÓTESIS ilustrativa (no es dato real): sueldo mensual antes de enfermar con $52,000 al año",
+   "expresion": "round(52000/12,2)",
+   "resultado": 4333.33
+  },
+  {
+   "descripcion": "HIPÓTESIS: sueldo mensual si regresas ganando 25% menos",
+   "expresion": "round(52000/12*0.75,2)",
+   "resultado": 3250.0
+  },
+  {
+   "descripcion": "Dinero que dejas de ganar cada mes con ese recorte",
+   "expresion": "round(52000/12*0.25,2)",
+   "resultado": 1083.33
+  },
+  {
+   "descripcion": "Dinero que dejas de ganar en un año",
+   "expresion": "round(52000*0.25,2)",
+   "resultado": 13000.0
+  },
+  {
+   "descripcion": "Dinero que dejas de ganar en 5 años",
+   "expresion": "round(52000*0.25*5,2)",
+   "resultado": 65000.0
+  },
+  {
+   "descripcion": "HIPÓTESIS: gastos fijos de la casa al mes (renta, troca, comida, luz)",
+   "expresion": "3800",
+   "resultado": 3800
+  },
+  {
+   "descripcion": "Lo que te sobraba al mes antes de enfermar",
+   "expresion": "round(52000/12-3800,2)",
+   "resultado": 533.33
+  },
+  {
+   "descripcion": "Lo que te falta al mes después de volver ganando 25% menos",
+   "expresion": "round(3800-52000/12*0.75,2)",
+   "resultado": 550.0
+  }
+ ],
+ "consejo": "No midas tu riesgo por cuánto tardas en volver, sino por cuánto ganarías al volver. Haz la cuenta de tus gastos fijos al mes y pregúntate qué pasa si tu cheque baja 20% o 30%. Pide una cotización de un seguro de vida con beneficios en vida y pregunta qué enfermedades cubre (terminal, crónica o crítica) y cómo se definen. Hazlo mientras estás sano.",
+ "que_no_decir": [
+  "No decir que 'la mayoría gana X% menos' sin una fuente de EE. UU. confirmada",
+  "No usar los números del ejemplo ($52,000, 25%, $3,800) como si fueran estadística real; deben decirse como 'imagina que...'",
+  "No prometer que el seguro de vida paga si te enfermas: depende de la póliza y de cómo defina la enfermedad",
+  "No decir que el IUL crece 10% garantizado: es el máximo de un buen año, y el piso es 0%",
+  "No mencionar retiro ni cuánto se junta en el IUL en este video",
+  "No asustar con diagnósticos ni decir que 'te vas a enfermar'"
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "La mayoría regresa al trabajo después de una enfermedad grave ganando menos.",
+ "gancho_pedido": "La mayoría regresa al trabajo después de una enfermedad grave ganando menos.",
+ "ganchos_recientes": [
+  "Muchos hombres que trabajan en la obra / ya traen un diagnóstico guardado. / Y siguen trabajando como si nada. / Al final te digo las tres palabras",
+  "Si faltas a los cinco años de ahorrar, / tu familia recibe solo $24,000. / Hay una pregunta de siete palabras / que te dice si tu plan te protege.",
+  "El seguro de vida no es para ti. / Y por eso casi nadie lo saca a tiempo. / Hay una pregunta que cambia esto. / Al final te la digo, palabra por palabra.",
+  "El mejor día para sacar beneficios en vida / es un día en que estás sano. / Al final te digo las tres preguntas / que debes pedir por escrito.",
+  "Si ahorras tu retiro en el banco, / tu familia solo recibe lo que alcanzaste a juntar. / Al final te digo las dos columnas / que tienes que pedir lado a lado.",
+  "A los mayores les da más miedo / quedarse sin dinero que morirse. / Hay un papel de tres renglones / que le quita ese miedo a tu familia.",
+  "Sobrevivir al cáncer es buena noticia. / Volver a tu oficio igual, no siempre se puede. / Al final te digo las dos palabras / que debes buscar en tu póliza.",
+  "Uno de cada tres retirados / vive casi solo del Seguro Social. / En Estados Unidos, según el Censo, son 36%. / Al final te digo una resta de dos números"
+ ]
+}

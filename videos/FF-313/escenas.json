@@ -1,0 +1,622 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: ahorras $300 al mes desde los 35; banco al 0.39% e IUL con crecimiento de hasta 10% al año. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 1,
+  "fondo": "cuadricula",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu ahorro",
+   "contador": "ahorro |en el banco",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 18,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       1,
+       "alcanzaste"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "banco",
+     "x": 52,
+     "y": 42,
+     "tam": 28,
+     "etiqueta": "EL BANCO",
+     "en": [
+      0,
+      "banco"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 82,
+     "y": 62,
+     "tam": 26,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      1,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "lo que pedirás",
+   "contador": "pide |2 columnas",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Pídelas por escrito",
+     "renglones": [
+      {
+       "texto": "Columna 1",
+       "valor": "?",
+       "en": [
+        2,
+        "dos"
+       ]
+      },
+      {
+       "texto": "Columna 2",
+       "valor": "?",
+       "en": [
+        3,
+        "lado"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "sorprendido",
+     "gorro": "gorra"
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    4
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "AHORRO",
+    "MEDIAS"
+   ],
+   "en": [
+    4,
+    "ahorro"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    5
+   ],
+   "capitulo": "tu plan",
+   "contador": "ahorras |$300 al mes",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 75,
+     "y": 93,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 28,
+     "y": 25,
+     "tam": 26,
+     "etiqueta": "$300 AL MES",
+     "en": [
+      5,
+      "trescientos"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 28,
+     "y": 68,
+     "tam": 24,
+     "etiqueta": "A LOS 65",
+     "en": [
+      7,
+      "sesenta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "el riesgo",
+   "contador": "faltas |a los 50",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "cifra",
+     "texto": "17 de 100",
+     "x": 50,
+     "y": 38,
+     "tam": 13,
+     "color": "principal",
+     "etiqueta": "NO LLEGAN A 67"
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 26,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "etiqueta": "TÚ",
+     "en": [
+      9,
+      "hombres"
+     ],
+     "cambia": {
+      "en": [
+       12,
+       "faltas"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "texto",
+     "texto": "A LOS 50",
+     "x": 82,
+     "y": 80,
+     "color": "tinta",
+     "en": [
+      12,
+      "cincuenta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "el banco",
+   "contador": "interés |$1,716",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 6,
+     "tam": 84,
+     "titulo": "Cuenta de ahorros",
+     "renglones": [
+      {
+       "texto": "Tú pusiste",
+       "valor": "$54,000",
+       "en": [
+        13,
+        "54,000"
+       ]
+      },
+      {
+       "texto": "Tasa del banco",
+       "valor": "0.39%",
+       "en": [
+        14,
+        "0.39"
+       ]
+      },
+      {
+       "texto": "Interés en 15 años",
+       "valor": "$1,716",
+       "en": [
+        15,
+        "1,716"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 2,
+      "en": [
+       15,
+       "interés"
+      ],
+      "texto": "¡OJO!"
+     },
+     "total": {
+      "texto": "Tu familia recibe",
+      "valor": "$55,716",
+      "en": [
+       16,
+       "55,716"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    17
+   ],
+   "capitulo": "lo que nadie dice",
+   "contador": "ahorro |a medias",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 14,
+     "y": 93,
+     "tam": 30,
+     "cara": "sorprendido",
+     "gorro": "sombrero",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "globo",
+     "texto": "¿Y si yo falto?",
+     "piensa": true,
+     "cola": -1,
+     "x": 32,
+     "y": 20,
+     "en": [
+      18,
+      "puedes"
+     ]
+    },
+    {
+     "id": "ah",
+     "que": "objeto",
+     "objeto": "alcancia",
+     "x": 78,
+     "y": 60,
+     "tam": 26,
+     "etiqueta": "TU AHORRO",
+     "en": [
+      17,
+      "nadie"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "A MEDIAS",
+     "color": "rojo",
+     "x": 78,
+     "y": 60,
+     "en": [
+      18,
+      "faltar"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    19
+   ],
+   "capitulo": "el IUL",
+   "contador": "crece |hasta 10%",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 3600,
+     "final": 651396,
+     "barras": 30,
+     "desdeTexto": "HOY",
+     "hastaTexto": "EN 30 AÑOS",
+     "etiqueta": "HASTA 10% AL AÑO",
+     "x": 50,
+     "y": 85,
+     "en": [
+      19
+     ],
+     "hasta": [
+      22,
+      "año"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    23
+   ],
+   "capitulo": "piso cero",
+   "contador": "piso |0%",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 93,
+     "tam": 32,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "cifra",
+     "texto": "0%",
+     "x": 55,
+     "y": 40,
+     "tam": 14,
+     "color": "verde",
+     "etiqueta": "PISO CERO",
+     "en": [
+      23,
+      "pierde"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 80,
+     "y": 80,
+     "en": [
+      24,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    25
+   ],
+   "capitulo": "tu retiro",
+   "contador": "podrías |$651,000",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "+$651,000",
+    "etiqueta": "para tu retiro",
+    "en": [
+     27,
+     "651,000"
+    ]
+   },
+   "cae": {
+    "objeto": "alcancia",
+    "letrero": "RETIRO",
+    "en": [
+     27,
+     "retiro"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    28
+   ],
+   "capitulo": "contra el banco",
+   "contador": "banco |$114,000",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "torre",
+     "x": 28,
+     "y": 95,
+     "tam": 55,
+     "valor": 651396,
+     "max": 651396,
+     "prefijo": "$",
+     "etiqueta": "IUL",
+     "en": [
+      28,
+      "En"
+     ],
+     "hasta": [
+      28,
+      "banco"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 72,
+     "y": 95,
+     "tam": 55,
+     "valor": 114782,
+     "max": 651396,
+     "prefijo": "$",
+     "color": "gris",
+     "etiqueta": "BANCO",
+     "en": [
+      28,
+      "serían"
+     ],
+     "hasta": [
+      28,
+      "114,000"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "Depende de cuándo empiezas",
+     "x": 50,
+     "y": 12,
+     "color": "tinta",
+     "en": [
+      29,
+      "cuándo"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 50,
+     "y": 70,
+     "tam": 16,
+     "en": [
+      30,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    31
+   ],
+   "capitulo": "qué pedir",
+   "contador": "dos |columnas",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      31
+     ],
+     "items": [
+      {
+       "texto": "Lo que recibe tu familia el día uno",
+       "en": [
+        32,
+        "familia"
+       ]
+      },
+      {
+       "texto": "Lo que vale tu ahorro año por año",
+       "en": [
+        33,
+        "ahorro"
+       ]
+      },
+      {
+       "texto": "Pídelas por escrito, lado a lado",
+       "en": [
+        34,
+        "escrito"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "feliz",
+     "gorro": "casco"
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    35
+   ],
+   "capitulo": "tu siguiente paso",
+   "contador": "link |en biografía",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí está tu link",
+     "x": 28,
+     "y": 45
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "x": 74,
+     "y": 30,
+     "color": "principal",
+     "en": [
+      36,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      36,
+      "biografía"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 75,
+     "tam": 24,
+     "en": [
+      38,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    39
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    39,
+    "Sígueme"
+   ],
+   "compartir": [
+    40,
+    "compártelo"
+   ]
+  }
+ ]
+}

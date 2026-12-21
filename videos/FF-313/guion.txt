@@ -1,0 +1,50 @@
+# FF-313 · Finanzas Familiares · EST-01 · El ahorro a medias
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Tasa promedio nacional de una cuenta de ahorros (FDIC), noviembre 2026 = 0.39 % · https://www.fool.com/money/research/average-savings-account-interest-rate/
+# Fuente: Probabilidad de que un hombre de 20 años con empleo cubierto muera antes de los 67 (SSA, proyección) = 17 % · https://www.ssa.gov/oact/NOTES/ran6/an2026-6.pdf
+# Fuente: Probabilidad de que una mujer en la misma situación muera antes de los 67 (SSA) = 10 % · https://www.ssa.gov/oact/NOTES/ran6/an2026-6.pdf
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Si ahorras tu *retiro* en el banco,
+tu familia solo recibe lo que *alcanzaste a juntar*.
+Al final te digo las *dos columnas*
+que tienes que pedir *lado a lado*.
+Se llama el *ahorro a medias*.
+Ahorras trescientos dólares al mes,
+desde los treinta y cinco años.
+Quieres llegar a los sesenta y cinco
+con tu *retiro* listo.
+Pero [17|diecisiete] de cada cien hombres
+que hoy tienen veinte años
+no llegan a los sesenta y siete.
+Digamos que faltas a los cincuenta.
+Pusiste [$54,000|cincuenta y cuatro mil dólares] de tu *bolsillo*.
+El banco paga [0.39%|cero punto treinta y nueve por ciento].
+En quince años te pagó solo [$1,716|mil setecientos dieciséis] de *interés*.
+Tu familia recibe [$55,716|cincuenta y cinco mil setecientos dieciséis].
+Y aquí viene lo que nadie te dice:
+tu ahorro no sabe que *puedes faltar*.
+Para eso existe el [IUL|a yu el],
+un *seguro de vida indexado*.
+Es *tuyo*, y tu dinero puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde* por esa caída.
+Tiene *piso cero*.
+Con el mismo ahorro desde los treinta y cinco,
+a los sesenta y cinco podrías llegar a unos
+[$651,000|seiscientos cincuenta y un mil dólares] para tu *retiro*.
+En el banco, serían unos [$114,000|ciento catorce mil dólares].
+Depende de *cuándo empiezas*.
+Y si faltas, tu familia *no queda a medias*.
+Ahora sí, las *dos columnas*:
+lo que recibe tu familia el *día uno*,
+y lo que vale tu ahorro *año por año*.
+Pídelas por escrito, *lado a lado*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien ahorra *solo en el banco*.

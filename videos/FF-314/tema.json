@@ -1,0 +1,100 @@
+{
+ "titulo": "El miedo que no tiene plan",
+ "angulo": "El 67% teme más quedarse sin dinero que morir, pero casi la mitad no tiene ni un plan por escrito, y entre los hispanos solo 27.5% de los hogares tiene una cuenta de retiro.",
+ "explicacion": "Según Allianz Life (2026), 67% de los estadounidenses se preocupa más por quedarse sin dinero que por morir, un récord. Aun así, 48% no tiene un plan financiero por escrito. El miedo es igual para todos, pero la preparación no: en 2022, solo 27.5% de los hogares hispanos tenía una cuenta de retiro. El miedo no se arregla con más miedo, se arregla con un aporte automático que empiece hoy. Ejemplo: $250 al mes ($3,000 al año) desde los 35 hasta los 65, con 10% de crecimiento al año, llegan a unos $542,830. De eso, solo $90,000 los pusiste tú.",
+ "datos": [
+  {
+   "dato": "Estadounidenses que se preocupan más por quedarse sin dinero que por morir (Allianz Life, 2026)",
+   "valor": 67,
+   "unidad": "%",
+   "fuente": "https://www.allianzlife.com/about/newsroom/2026-Press-Releases/Fear-Of-Running-Out-of-Money-Over-Death-At-Record-High"
+  },
+  {
+   "dato": "Estadounidenses sin plan financiero por escrito (Allianz Life, 2026)",
+   "valor": 48,
+   "unidad": "%",
+   "fuente": "https://www.allianzlife.com/about/newsroom/2026-Press-Releases/Fear-Of-Running-Out-of-Money-Over-Death-At-Record-High"
+  },
+  {
+   "dato": "Se sienten ansiosos por su futuro financiero cuando sus cuentas de retiro caen por el mercado (Allianz Life, 2026)",
+   "valor": 57,
+   "unidad": "%",
+   "fuente": "https://www.allianzlife.com/about/newsroom/2026-Press-Releases/Fear-Of-Running-Out-of-Money-Over-Death-At-Record-High"
+  },
+  {
+   "dato": "Hogares hispanos o latinos con cuenta de retiro (401k o IRA), el nivel más bajo entre los grupos (Fed SCF 2022, CRS)",
+   "valor": 27.5,
+   "unidad": "%",
+   "fuente": "https://www.congress.gov/crs-product/R48143"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Aporte anual: $250 al mes",
+   "expresion": "250*12",
+   "resultado": 3000
+  },
+  {
+   "descripcion": "Total que aportas en 30 años (de los 35 a los 65)",
+   "expresion": "3000*30",
+   "resultado": 90000
+  },
+  {
+   "descripcion": "Valor a los 65 con 10% anual, aporte al inicio de cada año, 30 años",
+   "expresion": "round(3000*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 542830.27
+  },
+  {
+   "descripcion": "Ganancia por interés (no aportada por ti)",
+   "expresion": "round(3000*((1.1**30-1)/0.1)*1.1-90000,2)",
+   "resultado": 452830.27
+  },
+  {
+   "descripcion": "Porcentaje del total que es ganancia",
+   "expresion": "round((3000*((1.1**30-1)/0.1)*1.1-90000)/(3000*((1.1**30-1)/0.1)*1.1)*100,2)",
+   "resultado": 83.42
+  }
+ ],
+ "consejo": "Convierte el miedo en un número: decide hoy cuánto apartas al mes (aunque sean $250) y haz que salga solo, el mismo día que cobras. Escríbelo en un papel con tu edad de inicio y la edad en que quieres parar. Ahí empieza el plan. Después, pregunta por un IUL: crece hasta 10% al año, con piso cero en los años malos, y lo abres tú sin depender de ningún patrón.",
+ "que_no_decir": [
+  "No prometas que el 10% es fijo o garantizado: es el máximo de un buen año, y un mal año vale 0%.",
+  "No digas que $542,830 es seguro: es una proyección con 10% todos los años.",
+  "No uses el miedo para presionar la venta ni digas que sin IUL te quedas sin retiro.",
+  "No digas que el IUL es una cuenta de retiro ni que no tiene reglas o costos.",
+  "No presentes el 67% como cifra de hispanos: es de todos los estadounidenses.",
+  "No repitas los ejemplos de $300 al mes desde los 45, $400 desde los 40 ni $5 al día."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "El miedo más común de los mayores no es morir: es quedarse sin dinero.",
+ "gancho_pedido": "El miedo más común de los mayores no es morir: es quedarse sin dinero.",
+ "ganchos_recientes": [
+  "Tu corazón no espera a los cincuenta. / Presión y colesterol altos antes de los 40 / siguen contando aunque después te cuides. / Y un mes después de un infarto,",
+  "Dejas tu cuenta de retiro a tus hijos, / y el IRS cobra primero. / Un seguro de vida, en cambio, / generalmente llega sin impuesto sobre la renta.",
+  "Si ganas $50,000 al año, / vas a ganar más de $1,000,000 antes de retirarte. / Y ese millón no tiene ningún papel / que lo proteja si tú faltas.",
+  "Muchos hombres que trabajan en la obra / ya traen un diagnóstico guardado. / Y siguen trabajando como si nada. / Al final te digo las tres palabras",
+  "Si faltas a los cinco años de ahorrar, / tu familia recibe solo $24,000. / Hay una pregunta de siete palabras / que te dice si tu plan te protege.",
+  "El seguro de vida no es para ti. / Y por eso casi nadie lo saca a tiempo. / Hay una pregunta que cambia esto. / Al final te la digo, palabra por palabra.",
+  "El mejor día para sacar beneficios en vida / es un día en que estás sano. / Al final te digo las tres preguntas / que debes pedir por escrito.",
+  "Si ahorras tu retiro en el banco, / tu familia solo recibe lo que alcanzaste a juntar. / Al final te digo las dos columnas / que tienes que pedir lado a lado."
+ ]
+}

@@ -1,0 +1,665 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: ganas $4,333 al mes, tus gastos fijos son $3,800 al mes y regresas ganando 25% menos. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 5,
+  "fondo": "rayas",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "después de enfermar",
+   "contador": "regresas |ganando menos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 92,
+     "tam": 36,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "en": [
+      0,
+      "Después"
+     ],
+     "cambia": {
+      "en": [
+       1,
+       "menos"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 72,
+     "y": 48,
+     "tam": 28,
+     "en": [
+      0,
+      "enfermedad"
+     ],
+     "sale": [
+      1,
+      "trabajo"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 72,
+     "y": 48,
+     "tam": 30,
+     "etiqueta": "LAS CUENTAS",
+     "en": [
+      2,
+      "casa"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    4
+   ],
+   "capitulo": "la promesa",
+   "contador": "una pregunta |de cinco palabras",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 92,
+     "tam": 34,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "en": [
+      4,
+      "Al"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "CINCO PALABRAS",
+     "x": 50,
+     "y": 14,
+     "color": "principal",
+     "en": [
+      5,
+      "cinco"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 50,
+     "tam": 28,
+     "etiqueta": "TU CHEQUE",
+     "en": [
+      6,
+      "cuenta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    7
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "HUECO",
+    "CHEQUE"
+   ],
+   "en": [
+    7,
+    "hueco"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    8
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "ganas |$4,333 al mes",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "Tu mes (ejemplo)",
+     "en": [
+      8
+     ],
+     "renglones": [
+      {
+       "texto": "Sueldo al mes",
+       "valor": "$4,333",
+       "en": [
+        8,
+        "4,333"
+       ]
+      },
+      {
+       "texto": "Gastos fijos al mes",
+       "valor": "$3,800",
+       "en": [
+        9,
+        "3,800"
+       ]
+      },
+      {
+       "texto": "Te sobran al mes",
+       "valor": "$530",
+       "en": [
+        11,
+        "530"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       10,
+       "renta"
+      ],
+      "texto": "¡fijos!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 24,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "en": [
+      11,
+      "Antes"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    12
+   ],
+   "capitulo": "al volver",
+   "contador": "cheque |25% menos",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 16,
+     "y": 95,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "ANTES",
+     "en": [
+      12,
+      "Ahora"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 40,
+     "y": 95,
+     "tam": 55,
+     "valor": 4333,
+     "max": 4333,
+     "prefijo": "$",
+     "en": [
+      12,
+      "Ahora"
+     ],
+     "hasta": [
+      12,
+      "enfermedad"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 63,
+     "y": 95,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "DESPUÉS",
+     "en": [
+      13,
+      "regresas"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 87,
+     "y": 95,
+     "tam": 55,
+     "valor": 3250,
+     "max": 4333,
+     "prefijo": "$",
+     "color": "gris",
+     "en": [
+      13,
+      "ganando"
+     ],
+     "hasta": [
+      13,
+      "menos"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "-$13,000",
+     "x": 50,
+     "y": 20,
+     "tam": 9,
+     "color": "principal",
+     "etiqueta": "al año",
+     "en": [
+      14,
+      "13,000"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    16
+   ],
+   "capitulo": "los años",
+   "contador": "cinco años |$65,000",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "grafica",
+     "x": 50,
+     "y": 85,
+     "inicio": 13000,
+     "final": 65000,
+     "barras": 5,
+     "desdeTexto": "AÑO 1",
+     "hastaTexto": "AÑO 5",
+     "etiqueta": "dejas de ganar",
+     "en": [
+      16,
+      "hueco"
+     ],
+     "hasta": [
+      18,
+      "65,000"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "NADIE LO VE",
+     "x": 50,
+     "y": 12,
+     "color": "principal",
+     "en": [
+      19,
+      "nadie"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "la cuenta",
+   "contador": "la cuenta |gasto menos cheque",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 25,
+     "y": 34,
+     "tam": 30,
+     "etiqueta": "GASTOS $3,800",
+     "en": [
+      20,
+      "Ahora"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 75,
+     "y": 34,
+     "tam": 28,
+     "etiqueta": "CHEQUE $3,250",
+     "en": [
+      21,
+      "cheque"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 26,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "en": [
+      21,
+      "menos"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    22
+   ],
+   "capitulo": "el hueco",
+   "contador": "falta |$550 al mes",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "-$550",
+    "etiqueta": "cada mes",
+    "en": [
+     22,
+     "550"
+    ]
+   },
+   "cae": {
+    "objeto": "casa",
+    "letrero": "TU CASA",
+    "en": [
+     22,
+     "mes"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    23
+   ],
+   "capitulo": "qué hacer",
+   "contador": "dinero |en vida",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "p",
+     "que": "persona",
+     "x": 72,
+     "y": 94,
+     "tam": 36,
+     "cara": "neutro",
+     "gorro": "casco",
+     "ropa": 1,
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       26,
+       "trabajar"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 28,
+     "y": 40,
+     "tam": 32,
+     "etiqueta": "TU DINERO",
+     "en": [
+      23,
+      "dinero"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "c",
+     "a": "p",
+     "en": [
+      24,
+      "usar"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "el IUL",
+   "contador": "el IUL |en vida",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "p2",
+     "que": "persona",
+     "x": 72,
+     "y": 94,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 3,
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       29,
+       "beneficios"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "texto",
+     "texto": "IUL",
+     "x": 28,
+     "y": 12,
+     "tam": 6,
+     "color": "principal",
+     "en": [
+      27,
+      "IUL"
+     ]
+    },
+    {
+     "id": "h",
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 26,
+     "y": 52,
+     "tam": 28,
+     "en": [
+      28,
+      "enfermedad"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "h",
+     "a": "p2",
+     "en": [
+      29,
+      "beneficios"
+     ],
+     "hasta": [
+      29,
+      "póliza"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "la pregunta",
+   "contador": "cinco |palabras",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 30,
+     "y": 94,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 4,
+     "etiqueta": "TÚ",
+     "en": [
+      30,
+      "Ahora"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "CINCO PALABRAS",
+     "x": 72,
+     "y": 62,
+     "color": "principal",
+     "en": [
+      30,
+      "cinco"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Qué enfermedades cubre mi póliza?",
+     "piensa": false,
+     "cola": -1,
+     "x": 48,
+     "y": 22,
+     "en": [
+      31,
+      "Qué"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "piso cero",
+   "contador": "crece |hasta 10%",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "grafica",
+     "x": 50,
+     "y": 85,
+     "inicio": 1,
+     "final": 10,
+     "barras": 10,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON EL TIEMPO",
+     "etiqueta": "hasta 10% al año",
+     "en": [
+      32,
+      "Tu"
+     ],
+     "hasta": [
+      33,
+      "caída"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "x": 50,
+     "y": 14,
+     "color": "verde",
+     "en": [
+      34,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    35
+   ],
+   "capitulo": "tu familia",
+   "contador": "link |en biografía",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Link en mi biografía",
+     "x": 27,
+     "y": 50
+    },
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 73,
+     "y": 58,
+     "tam": 32,
+     "en": [
+      35,
+      "aplicar"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "fam",
+     "en": [
+      36,
+      "link"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    39
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    39,
+    "Sígueme"
+   ],
+   "compartir": [
+    40,
+    "compártelo"
+   ]
+  }
+ ]
+}

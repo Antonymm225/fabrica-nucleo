@@ -1,0 +1,149 @@
+{
+ "titulo": "El corazón no espera a los cincuenta",
+ "angulo": "La presión y el colesterol altos antes de los 40 elevan tu riesgo de enfermedad del corazón aunque después te cuides, y un mes después del evento la mayoría todavía no ha vuelto a trabajar.",
+ "explicacion": "Se piensa que el corazón es cosa de viejos, pero un estudio con seis grupos grandes de seguimiento en Estados Unidos encontró que el colesterol LDL alto de los 18 a los 39 años sube 64% el riesgo de enfermedad coronaria, sin importar cómo estés después. Entre los hispanos de 20 años o más, 51.9% de los hombres tiene alguna enfermedad cardiovascular. Esa cifra incluye la presión alta, y la enfermedad coronaria como tal es 6.8%. Cuando llega un infarto, la revisión de estudios muestra que entre 21.5% y 41.7% ya regresó a trabajar al mes, así que la mayoría sigue sin cobrar. El seguro médico paga al hospital, pero no tu cheque, y ahí entra el beneficio en vida de un seguro de vida con cobertura por enfermedad crítica.",
+ "datos": [
+  {
+   "dato": "Aumento del riesgo de enfermedad coronaria por LDL de 100 mg/dl o más entre los 18 y 39 años, independiente de lo que pase después de los 40",
+   "valor": 64,
+   "unidad": "%",
+   "fuente": "https://escholarship.org/content/qt4v22m1qq/qt4v22m1qq.pdf"
+  },
+  {
+   "dato": "Adultos de 20 a 39 años con colesterol total alto (2021-2023)",
+   "valor": 6.0,
+   "unidad": "%",
+   "fuente": "https://www.cdc.gov/nchs/products/databriefs/db515.htm"
+  },
+  {
+   "dato": "Adultos de 40 a 59 años con colesterol total alto (2021-2023)",
+   "valor": 16.7,
+   "unidad": "%",
+   "fuente": "https://www.cdc.gov/nchs/products/databriefs/db515.htm"
+  },
+  {
+   "dato": "Hombres hispanos de 20 años o más con enfermedad cardiovascular (incluye presión alta), 2017-2020",
+   "valor": 51.9,
+   "unidad": "%",
+   "fuente": "https://professional.heart.org/-/media/phd-files-2/science-news/2/2025-heart-and-stroke-stat-update/factsheets/2025-stats-update-fact-sheet-hispanic-latino-and-cvd.pdf"
+  },
+  {
+   "dato": "Hombres hispanos de 20 años o más con enfermedad coronaria, 2017-2020",
+   "valor": 6.8,
+   "unidad": "%",
+   "fuente": "https://professional.heart.org/-/media/phd-files-2/science-news/2/2025-heart-and-stroke-stat-update/factsheets/2025-stats-update-fact-sheet-hispanic-latino-and-cvd.pdf"
+  },
+  {
+   "dato": "Adultos hispanos con presión alta",
+   "valor": 44,
+   "unidad": "%",
+   "fuente": "https://newsroom.heart.org/news/cardiovascular-disease-tops-cancer-as-leading-cause-of-death-among-hispanic-adults-in-u-s"
+  },
+  {
+   "dato": "Adultos hispanos con obesidad",
+   "valor": 46,
+   "unidad": "%",
+   "fuente": "https://newsroom.heart.org/news/cardiovascular-disease-tops-cancer-as-leading-cause-of-death-among-hispanic-adults-in-u-s"
+  },
+  {
+   "dato": "Adultos hispanos con diabetes tipo 2 (casi el doble que los blancos)",
+   "valor": 15.5,
+   "unidad": "%",
+   "fuente": "https://newsroom.heart.org/news/cardiovascular-disease-tops-cancer-as-leading-cause-of-death-among-hispanic-adults-in-u-s"
+  },
+  {
+   "dato": "Mínimo de pacientes que ya regresó a trabajar un mes después de un infarto (rango de estudios: 21.5% a 41.7%)",
+   "valor": 21.5,
+   "unidad": "%",
+   "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12980106/"
+  },
+  {
+   "dato": "Máximo de pacientes que ya regresó a trabajar un mes después de un infarto",
+   "valor": 41.7,
+   "unidad": "%",
+   "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12980106/"
+  },
+  {
+   "dato": "Mínimo de pacientes que regresó a trabajar al año de un infarto (rango de estudios: 76.9% a 92.7%)",
+   "valor": 76.9,
+   "unidad": "%",
+   "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12980106/"
+  },
+  {
+   "dato": "Máximo de pacientes que regresó a trabajar al año de un infarto",
+   "valor": 92.7,
+   "unidad": "%",
+   "fuente": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12980106/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Veces que sube el colesterol alto de los 20-39 a los 40-59 años",
+   "expresion": "round(16.7/6.0, 2)",
+   "resultado": 2.78
+  },
+  {
+   "descripcion": "Porcentaje que NO ha regresado a trabajar al mes (caso con más regreso)",
+   "expresion": "round(100-41.7, 2)",
+   "resultado": 58.3
+  },
+  {
+   "descripcion": "Porcentaje que NO ha regresado a trabajar al mes (caso con menos regreso)",
+   "expresion": "round(100-21.5, 2)",
+   "resultado": 78.5
+  },
+  {
+   "descripcion": "Porcentaje que sigue sin trabajar al año (caso con más regreso)",
+   "expresion": "round(100-92.7, 2)",
+   "resultado": 7.3
+  },
+  {
+   "descripcion": "Porcentaje que sigue sin trabajar al año (caso con menos regreso)",
+   "expresion": "round(100-76.9, 2)",
+   "resultado": 23.1
+  },
+  {
+   "descripcion": "Ejemplo ilustrativo: sueldo que no entra en 3 meses (13 semanas) si ganas $1,200 por semana",
+   "expresion": "round(1200*13, 2)",
+   "resultado": 15600.0
+  }
+ ],
+ "consejo": "Mídete la presión, el colesterol y el azúcar desde los 30, aunque te sientas bien. Una clínica comunitaria o tu chequeo anual lo hace barato. Ese número de hoy cuenta aunque cambies después. Luego revisa si tu seguro de vida permanente tiene beneficio en vida por enfermedad crítica, que te paga a ti, no al hospital, si te dan un diagnóstico como infarto. Pregunta cómo define la póliza el infarto y qué porcentaje del beneficio se adelanta. Ese adelanto se resta de lo que cobraría tu familia.",
+ "que_no_decir": [
+  "No digas que comer mal o trabajar duro causa el infarto. Los datos muestran riesgo y acumulación, no una causa única.",
+  "No digas que 51.9% de los hombres hispanos tiene infartos o enfermedad del corazón. Esa cifra es de enfermedad cardiovascular en general e incluye la presión alta; la enfermedad coronaria es 6.8%.",
+  "No digas que el colesterol alto es común a los 20 o 30 años. En ese grupo es 6.0%; lo que sorprende es que pese tanto después.",
+  "No prometas que el IUL paga siempre si te dan un diagnóstico de corazón. Depende de la póliza, de cómo define la enfermedad crítica y de la aprobación.",
+  "No digas que el adelanto es dinero extra. Se resta de lo que cobraría tu familia.",
+  "No uses el ejemplo de $15,600 como dato real. Es un ejemplo con un sueldo supuesto de $1,200 por semana.",
+  "No hables de rendimiento, crecimiento ni proyecciones del IUL en este video.",
+  "No repitas cifras de videos anteriores: los 5 meses de espera del Seguro Social, los $3,500 al mes, el tope del seguro médico ni los porcentajes del derrame."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "comenta",
+ "idea": "Las enfermedades del corazón empiezan antes de los cincuenta en mucha gente que trabaja duro y come mal.",
+ "gancho_pedido": "Las enfermedades del corazón empiezan antes de los cincuenta en mucha gente que trabaja duro y come mal.",
+ "ganchos_recientes": [
+  "Cuidas casco, botas y guantes. / Pero tu oído se gasta sin dolor, / y tu vista también. / Nadie en la obra te avisa.",
+  "Meses buenos y meses malos: / tu retiro no tiene que pagarse igual. / Casi todos lo dejan en el mes flojo. / Al final te digo las dos preguntas",
+  "Si tienes seguro en el trabajo, / tu familia puede cobrar la mitad. / Y tu patrón no te lo avisa. / Al final te digo las tres cosas",
+  "El polvo de la obra no duele hoy. / Se queda en tus pulmones por años. / Y cuando por fin se nota, / ya no tiene cura.",
+  "Te fue muy bien este año, / y tu cuenta de retiro te dice no. / Ya no cabe ni un dólar más. / Pero hay otra opción donde tú decides.",
+  "El seguro que le dejas a tu viuda / no cuenta como ingreso ante el IRS. / Pero ese mismo dinero, sacado del retiro, / le puede costar más de $20,000.",
+  "Veinte años trabajando bajo el sol, / y nadie te ha revisado la piel. / Y el que llega tarde es peligroso. / Al final te digo la pregunta exacta",
+  "A los 40, casi nadie ha hecho / la cuenta de lo que vale su trabajo. / Y el seguro de tu trabajo / cubre apenas un pedacito de eso."
+ ]
+}

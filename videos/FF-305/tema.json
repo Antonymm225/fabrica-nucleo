@@ -1,0 +1,122 @@
+{
+ "titulo": "Lo que vale tu trabajo hasta los 67",
+ "angulo": "Tienes asegurada la troca por su valor, pero tu trabajo de aquí a los 67 vale más de $1.4 millones y el seguro del trabajo cubre apenas 4% a 7% de eso.",
+ "explicacion": "A los 40 todavía te faltan unos 27 años de trabajo antes de los 67, la edad completa del Seguro Social para quien nació en 1960 o después. Si tu sueldo es como el de un roofer típico ($55,440 al año), esos años suman cerca de $1.5 millones, sin contar aumentos. Es probable que nunca hayas hecho esa cuenta. El seguro del trabajo suele pagar de una a dos veces tu sueldo anual, así que cubre solo 2 de esos 27 años. Los otros 25 años de sueldo desaparecen si tú faltas, y las cuentas de la casa siguen llegando.",
+ "datos": [
+  {
+   "dato": "Sueldo anual mediano de un roofer en EE. UU. (BLS, mayo 2025)",
+   "valor": 55440,
+   "unidad": "$",
+   "fuente": "https://www.bls.gov/ooh/construction-and-extraction/roofers.htm"
+  },
+  {
+   "dato": "Edad de retiro completo del Seguro Social para nacidos en 1960 o después",
+   "valor": 67,
+   "unidad": "años",
+   "fuente": "https://www.ssa.gov/benefits/retirement/planner/ageincrease.html"
+  },
+  {
+   "dato": "Seguro de vida del trabajo: normalmente de 1 a 2 veces el sueldo anual (máximo típico)",
+   "valor": 2,
+   "unidad": "veces el sueldo",
+   "fuente": "https://www.mutualofomaha.com/advice/life-insurance/costs-and-calculators/is-your-employers-company-group-life-insurance-enough"
+  },
+  {
+   "dato": "Hispanos en EE. UU. que dicen tener seguro de vida (LIMRA 2025)",
+   "valor": 40,
+   "unidad": "%",
+   "fuente": "https://www.limra.com/globalassets/limra-loma/events-learning-and-networking/conferences/2025/limra-annual-conference/session-3-driving-sales-performance-through-consumer-insight-and-adaptive-selling-strategies.pdf"
+  },
+  {
+   "dato": "Método de 'valor de vida humana': proyectar tus ingresos futuros por los años que te faltan hasta el retiro",
+   "valor": 27,
+   "unidad": "años (de los 40 a los 67)",
+   "fuente": "https://www.henssler.com/life-insurance-needs-income-replacement-approach/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Años que faltan de los 40 a los 67",
+   "expresion": "67-40",
+   "resultado": 27
+  },
+  {
+   "descripcion": "Lo que vale tu trabajo de los 40 a los 67 con sueldo de roofer, sin aumentos",
+   "expresion": "55440*27",
+   "resultado": 1496880
+  },
+  {
+   "descripcion": "Seguro del trabajo de 1 vez el sueldo",
+   "expresion": "55440*1",
+   "resultado": 55440
+  },
+  {
+   "descripcion": "Seguro del trabajo de 2 veces el sueldo",
+   "expresion": "55440*2",
+   "resultado": 110880
+  },
+  {
+   "descripcion": "% del valor de tu trabajo que cubre 1 vez el sueldo",
+   "expresion": "round(55440/1496880*100,2)",
+   "resultado": 3.7
+  },
+  {
+   "descripcion": "% del valor de tu trabajo que cubre 2 veces el sueldo",
+   "expresion": "round(110880/1496880*100,2)",
+   "resultado": 7.41
+  },
+  {
+   "descripcion": "Dinero de sueldo sin cubrir aun con 2 veces el sueldo",
+   "expresion": "1496880-110880",
+   "resultado": 1386000
+  },
+  {
+   "descripcion": "Años de sueldo sin cubrir aun con 2 veces el sueldo",
+   "expresion": "27-2",
+   "resultado": 25
+  },
+  {
+   "descripcion": "Sueldo mensual aproximado de un roofer mediano",
+   "expresion": "round(55440/12,2)",
+   "resultado": 4620
+  }
+ ],
+ "consejo": "Haz la cuenta esta semana: tu sueldo anual por los años que te faltan para los 67. Compárala con lo que paga hoy el seguro de tu trabajo y con el seguro que tengas por tu cuenta. La diferencia es lo que tu familia perdería. Ese hueco se cubre con un seguro de vida que sea tuyo, que no dependa del patrón y que alcance para varios años de sueldo, no solo uno o dos. Un IUL puede ser esa salida porque lo abres tú y crece hasta 10% al año con piso cero. Pide una cotización por escrito y compara.",
+ "que_no_decir": [
+  "No decir que necesitas asegurar el 100% de $1.5 millones. Es una medida de cuánto vale tu trabajo, no el monto exacto que debes comprar.",
+  "No prometer que tu familia recibirá $1.5 millones.",
+  "No decir que el seguro del trabajo es malo. Sirve, pero es corto.",
+  "No presentar los $55,440 como el sueldo de la audiencia: es la mediana del BLS para roofers.",
+  "No decir que el cálculo incluye aumentos ni inflación. No los incluye.",
+  "No prometer el 10% de crecimiento como seguro cada año: es el máximo de un buen año, y un mal año vale 0%.",
+  "No dar proyecciones de ahorro, retiro ni cuánto se junta en el IUL.",
+  "No repetir las cifras de otros videos: 10 años de sueldo, $500,000 de seguro, 40 veces el valor de la troca."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "A los cuarenta, casi nadie ha hecho la cuenta de cuánto vale su trabajo de aquí al retiro.",
+ "gancho_pedido": "A los cuarenta, casi nadie ha hecho la cuenta de cuánto vale su trabajo de aquí al retiro.",
+ "ganchos_recientes": [
+  "El seguro de vida es lo único / que pagas esperando no usarlo. / Por eso muchos papás lo sueltan. / Pero hay partes que sí puedes usar.",
+  "Cuidas casco, botas y guantes. / Pero tu oído se gasta sin dolor, / y tu vista también. / Nadie en la obra te avisa.",
+  "Meses buenos y meses malos: / tu retiro no tiene que pagarse igual. / Casi todos lo dejan en el mes flojo. / Al final te digo las dos preguntas",
+  "Si tienes seguro en el trabajo, / tu familia puede cobrar la mitad. / Y tu patrón no te lo avisa. / Al final te digo las tres cosas",
+  "El polvo de la obra no duele hoy. / Se queda en tus pulmones por años. / Y cuando por fin se nota, / ya no tiene cura.",
+  "Te fue muy bien este año, / y tu cuenta de retiro te dice no. / Ya no cabe ni un dólar más. / Pero hay otra opción donde tú decides.",
+  "El seguro que le dejas a tu viuda / no cuenta como ingreso ante el IRS. / Pero ese mismo dinero, sacado del retiro, / le puede costar más de $20,000.",
+  "Veinte años trabajando bajo el sol, / y nadie te ha revisado la piel. / Y el que llega tarde es peligroso. / Al final te digo la pregunta exacta"
+ ]
+}

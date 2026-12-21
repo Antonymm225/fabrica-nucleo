@@ -1,0 +1,57 @@
+# FF-306 · Finanzas Familiares · EST-01 · El corazón no espera a los cincuenta
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Aumento del riesgo de enfermedad coronaria por LDL de 100 mg/dl o más entre los 18 y 39 años, independiente de lo que pase después de los 40 = 64 % · https://escholarship.org/content/qt4v22m1qq/qt4v22m1qq.pdf
+# Fuente: Adultos de 20 a 39 años con colesterol total alto (2021-2023) = 6.0 % · https://www.cdc.gov/nchs/products/databriefs/db515.htm
+# Fuente: Adultos de 40 a 59 años con colesterol total alto (2021-2023) = 16.7 % · https://www.cdc.gov/nchs/products/databriefs/db515.htm
+# Fuente: Hombres hispanos de 20 años o más con enfermedad cardiovascular (incluye presión alta), 2017-2020 = 51.9 % · https://professional.heart.org/-/media/phd-files-2/science-news/2/2025-heart-and-stroke-stat-update/factsheets/2025-stats-update-fact-sheet-hispanic-latino-and-cvd.pdf
+# Fuente: Hombres hispanos de 20 años o más con enfermedad coronaria, 2017-2020 = 6.8 % · https://professional.heart.org/-/media/phd-files-2/science-news/2/2025-heart-and-stroke-stat-update/factsheets/2025-stats-update-fact-sheet-hispanic-latino-and-cvd.pdf
+# Fuente: Adultos hispanos con presión alta = 44 % · https://newsroom.heart.org/news/cardiovascular-disease-tops-cancer-as-leading-cause-of-death-among-hispanic-adults-in-u-s
+# Fuente: Adultos hispanos con obesidad = 46 % · https://newsroom.heart.org/news/cardiovascular-disease-tops-cancer-as-leading-cause-of-death-among-hispanic-adults-in-u-s
+# Fuente: Adultos hispanos con diabetes tipo 2 (casi el doble que los blancos) = 15.5 % · https://newsroom.heart.org/news/cardiovascular-disease-tops-cancer-as-leading-cause-of-death-among-hispanic-adults-in-u-s
+# Fuente: Mínimo de pacientes que ya regresó a trabajar un mes después de un infarto (rango de estudios: 21.5% a 41.7%) = 21.5 % · https://pmc.ncbi.nlm.nih.gov/articles/PMC12980106/
+# Fuente: Máximo de pacientes que ya regresó a trabajar un mes después de un infarto = 41.7 % · https://pmc.ncbi.nlm.nih.gov/articles/PMC12980106/
+# Fuente: Mínimo de pacientes que regresó a trabajar al año de un infarto (rango de estudios: 76.9% a 92.7%) = 76.9 % · https://pmc.ncbi.nlm.nih.gov/articles/PMC12980106/
+# Fuente: Máximo de pacientes que regresó a trabajar al año de un infarto = 92.7 % · https://pmc.ncbi.nlm.nih.gov/articles/PMC12980106/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Tu corazón no espera a los *cincuenta*.
+*Presión* y *colesterol* altos antes de los [40|cuarenta]
+*siguen contando* aunque después te cuides.
+Y un mes después de un infarto,
+la mayoría *todavía no cobra*.
+Al final te digo las *dos preguntas*
+que debes hacerle a tu *seguro de vida*.
+Se llama el *cheque parado*.
+Un estudio en Estados Unidos siguió
+a *seis grupos grandes* de personas.
+Los que tuvieron el *colesterol malo* alto
+entre los [18|dieciocho] y [39|treinta y nueve] años
+tuvieron [64%|sesenta y cuatro por ciento] *más riesgo*
+de enfermedad del *corazón*.
+Y aquí viene lo que *nadie te dice*.
+El *seguro médico* paga al hospital.
+Pero no paga *tu cheque*.
+Un mes después, entre [58%|cincuenta y ocho por ciento]
+y [78%|setenta y ocho por ciento] sigue *sin trabajar*.
+Supón que tu cheque se para
+*tres meses* completos. Son
+[$15,600|quince mil seiscientos dólares] que no entran.
+Eso es la *renta* de varios meses.
+Mídete la *presión* y el *colesterol*
+desde *joven*, aunque te sientas bien.
+Una *clínica comunitaria* lo hace barato.
+Luego mira un [IUL|a yu el],
+un *seguro de vida indexado*.
+Puede traer *beneficios en vida*.
+Si te diagnostican una *enfermedad crítica*,
+como un infarto, el dinero te llega *a ti*.
+Ahora sí, primera: ¿cómo define tu póliza el *infarto*?
+Y segunda: ¿qué porcentaje del beneficio se *adelanta*?
+Ese adelanto se *resta* de lo de tu familia.
+Comenta la palabra [IUL|a yu el]
+y te mando el *link*.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien nunca se mide la *presión*.

@@ -1,0 +1,51 @@
+# FF-305 · Finanzas Familiares · EST-01 · Lo que vale tu trabajo hasta los 67
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Sueldo anual mediano de un roofer en EE. UU. (BLS, mayo 2025) = 55440 $ · https://www.bls.gov/ooh/construction-and-extraction/roofers.htm
+# Fuente: Edad de retiro completo del Seguro Social para nacidos en 1960 o después = 67 años · https://www.ssa.gov/benefits/retirement/planner/ageincrease.html
+# Fuente: Seguro de vida del trabajo: normalmente de 1 a 2 veces el sueldo anual (máximo típico) = 2 veces el sueldo · https://www.mutualofomaha.com/advice/life-insurance/costs-and-calculators/is-your-employers-company-group-life-insurance-enough
+# Fuente: Hispanos en EE. UU. que dicen tener seguro de vida (LIMRA 2025) = 40 % · https://www.limra.com/globalassets/limra-loma/events-learning-and-networking/conferences/2025/limra-annual-conference/session-3-driving-sales-performance-through-consumer-insight-and-adaptive-selling-strategies.pdf
+# Fuente: Método de 'valor de vida humana': proyectar tus ingresos futuros por los años que te faltan hasta el retiro = 27 años (de los 40 a los 67) · https://www.henssler.com/life-insurance-needs-income-replacement-approach/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+A los [40|cuarenta], casi nadie ha hecho
+la cuenta de lo que vale su *trabajo*.
+Y el seguro de tu trabajo
+cubre apenas un *pedacito* de eso.
+Al final te digo el *papel*
+que debes pedirle a tu patrón.
+Se llama el *valor de tu trabajo*.
+A los [40|cuarenta], te faltan [27|veintisiete] años
+para llegar a los [67|sesenta y siete].
+Un roofer típico gana
+[$55,440|cincuenta y cinco mil cuatrocientos cuarenta] al año.
+Multiplícalo por esos [27|veintisiete] años.
+Son casi [$1,500,000|un millón quinientos mil dólares]
+de *trabajo*, sin contar aumentos.
+Y aquí viene lo que nadie te dice:
+el seguro del trabajo paga
+una o [2|dos] veces tu *sueldo*.
+O sea, cubre [2|dos] años de [27|veintisiete].
+Los otros [25|veinticinco] años *desaparecen* si faltas,
+y la *renta* sigue llegando.
+Cada mes faltan unos [$4,620|cuatro mil seiscientos veinte]
+en la mesa de tu *familia*.
+El seguro del trabajo sirve, pero es *corto*.
+Ahora sí, el *papel*:
+pídele a tu patrón el resumen
+de tu *seguro de vida*.
+Ahí dice cuántas veces tu sueldo pagan.
+Compáralo con tus [27|veintisiete] años.
+Esa diferencia es lo que *perdería* tu familia.
+Para cubrirla, necesitas un seguro *tuyo*,
+que no dependa de tu *patrón*.
+Un [IUL|a yu el], un *seguro de vida indexado*,
+si faltas, *protege* a tu familia.
+Es tuyo y crece *hasta un* [10%|diez por ciento] al año,
+y si el mercado cae, tiene *piso cero*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien nunca ha hecho esta *cuenta*.

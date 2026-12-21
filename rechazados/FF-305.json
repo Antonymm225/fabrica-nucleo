@@ -1,0 +1,181 @@
+{
+ "ficha": {
+  "titulo": "Lo que no usas, le queda a tu familia",
+  "angulo": "Casi todos temen que el ahorro del retiro se acabe, pero en la vida real muchos jubilados gastan solo una parte y mueren con dinero sin usar. Ese sobrante se queda en el plan donde lo guardaste, y con un IUL el resultado es muy distinto.",
+  "explicacion": "Planeas el retiro como si fueras a gastar hasta el último dólar. Pero los estudios muestran que mucha gente gasta su ahorro muy despacio, por miedo a que se acabe. Lo que sobra no desaparece: le queda a tu familia. Un IUL deja nombrar beneficiario, y el dinero del seguro de vida que recibe la familia por una muerte, por regla general, no paga impuesto sobre la renta. Así, lo que usas te ayuda a ti en el retiro, y lo que no usas protege a los tuyos.",
+  "datos": [
+   {
+    "dato": "Retiradas con menos de $200,000 en activos (sin contar la casa): gastaron solo cerca de una cuarta parte de lo ahorrado en los primeros 18 años de retiro (mediana, EBRI/Banerjee con datos del Health and Retirement Study)",
+    "valor": 25,
+    "unidad": "%",
+    "fuente": "https://retirementincomejournal.com/article/people-with-pensions-conserve-their-savings-ebri/"
+   },
+   {
+    "dato": "Retirados con entre $200,000 y $500,000: gastaron solo cerca de esta parte de sus activos en los primeros 18 años de retiro",
+    "valor": 27,
+    "unidad": "%",
+    "fuente": "https://www.wesmoss.com/news/the-real-data-about-outliving-retirement-savings/"
+   },
+   {
+    "dato": "Casi una tercera parte de los retirados de la muestra aumentó sus activos durante esos 18 años",
+    "valor": 33,
+    "unidad": "%",
+    "fuente": "https://www.financialplanningassociation.org/article/journal/FEB21-right-sizing-retirement"
+   },
+   {
+    "dato": "Los activos medianos (sin contar la casa) de quienes tienen pensión bajaron solo esto en los primeros 18 años de retiro, contra 34% de quienes no tienen pensión",
+    "valor": 4,
+    "unidad": "%",
+    "fuente": "https://www.cbsnews.com/news/retirees-can-be-too-frugal-with-their-spending/"
+   },
+   {
+    "dato": "El IRS dice que el dinero del seguro de vida que se paga por la muerte de la persona asegurada generalmente no es ingreso gravable (con excepciones, por ejemplo si la póliza se vendió o se transfirió por un precio). Los intereses que gane ese dinero después sí pueden pagar impuesto.",
+    "valor": 0,
+    "unidad": "% de impuesto sobre la renta (por regla general)",
+    "fuente": "https://www.irs.gov/publications/p525"
+   },
+   {
+    "dato": "Un hombre de 65 años vive en promedio hasta cerca de los 83 (tabla del Seguro Social, citada por Boldin). Un promedio no es un tope: muchos viven más y muchos menos.",
+    "valor": 83,
+    "unidad": "años de edad",
+    "fuente": "https://www.boldin.com/retirement/longevity-trends-and-life-expectancy-calculators/"
+   },
+   {
+    "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+    "valor": 10,
+    "unidad": "%",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   },
+   {
+    "dato": "Piso del IUL: no pierde por la caída del mercado",
+    "valor": 0,
+    "unidad": "%",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   },
+   {
+    "dato": "Retiro: 'podrías llegar hasta medio millón'",
+    "valor": 500000,
+    "unidad": "$",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   }
+  ],
+  "calculos": [
+   {
+    "descripcion": "Aporte total de quien empieza a los 35 y ahorra $250 al mes ($3,000 al año) hasta los 65, o sea 30 años",
+    "expresion": "3000*30",
+    "resultado": 90000
+   },
+   {
+    "descripcion": "Proyección al 10% anual a los 65 (aporte al inicio de cada año, interés anual, 30 años). Es una proyección, no una promesa: el 10% es el máximo de un año bueno.",
+    "expresion": "round(3000*1.1*((1.1**30-1)/0.1),2)",
+    "resultado": 542830.4
+   },
+   {
+    "descripcion": "Parte del dinero proyectado que es ganancia y no aporte tuyo",
+    "expresion": "round(3000*1.1*((1.1**30-1)/0.1)-90000,2)",
+    "resultado": 452830.4
+   },
+   {
+    "descripcion": "Parte del total proyectado que es ganancia (porcentaje)",
+    "expresion": "round((3000*1.1*((1.1**30-1)/0.1)-90000)/(3000*1.1*((1.1**30-1)/0.1))*100,2)",
+    "resultado": 83.43
+   },
+   {
+    "descripcion": "Ejemplo ilustrativo: si en los primeros 18 años de retiro usas el 25% de esos $542,830.40 (como la mediana del estudio), lo que no usaste",
+    "expresion": "round(3000*1.1*((1.1**30-1)/0.1)*0.75,2)",
+    "resultado": 407122.8
+   },
+   {
+    "descripcion": "Años de aportes entre los 35 y los 65",
+    "expresion": "65-35",
+    "resultado": 30
+   }
+  ],
+  "consejo": "Cuando planees tu retiro, no pienses solo en cuánto vas a gastar. Piensa también en quién se queda con lo que no gastes. Si abres un IUL, nombra a tu beneficiario por escrito y dile a tu familia dónde está el papel. Pide a un agente con licencia que te muestre en la ilustración de la póliza qué recibe tu familia cuando faltas y qué pasa si sacas dinero antes. Compara siempre con tu plan del trabajo o tu cuenta de retiro: lo que queda ahí también se hereda, pero con impuestos y reglas propias.",
+  "que_no_decir": [
+   "No prometas que el IUL va a crecer 10% cada año: el 10% es el máximo de un año bueno, y un año malo vale 0%, no pérdida.",
+   "No digas que 'todo el dinero acumulado más el seguro' llega a la familia: depende de la póliza. Lo que recibe la familia es el beneficio por fallecimiento, y lo que retiraste o pediste prestado se descuenta.",
+   "No digas que el IUL nunca paga impuestos: el dinero por muerte generalmente no paga impuesto sobre la renta, pero hay excepciones, como la póliza vendida o transferida por un precio, y los intereses que se generen después.",
+   "No digas que los jubilados nunca gastan su ahorro: los estudios muestran que muchos lo gastan despacio y una parte sí lo gasta en gran medida.",
+   "No presentes la proyección de $542,830.40 como garantizada, ni como el beneficio por fallecimiento.",
+   "No pidas que dejen de usar su dinero por miedo a no heredar: el retiro es primero para vivir tú."
+  ],
+  "con_iul": true,
+  "beneficio_iul": "ahorro para el retiro",
+  "cta_iul": "biografia",
+  "idea": "Lo que no usas de tu IUL en el retiro le queda a tu familia.",
+  "gancho_pedido": "Lo que no usas de tu IUL en el retiro le queda a tu familia.",
+  "ganchos_recientes": [
+   "El seguro de vida es lo único / que pagas esperando no usarlo. / Por eso muchos papás lo sueltan. / Pero hay partes que sí puedes usar.",
+   "Cuidas casco, botas y guantes. / Pero tu oído se gasta sin dolor, / y tu vista también. / Nadie en la obra te avisa.",
+   "Meses buenos y meses malos: / tu retiro no tiene que pagarse igual. / Casi todos lo dejan en el mes flojo. / Al final te digo las dos preguntas",
+   "Si tienes seguro en el trabajo, / tu familia puede cobrar la mitad. / Y tu patrón no te lo avisa. / Al final te digo las tres cosas",
+   "El polvo de la obra no duele hoy. / Se queda en tus pulmones por años. / Y cuando por fin se nota, / ya no tiene cura.",
+   "Te fue muy bien este año, / y tu cuenta de retiro te dice no. / Ya no cabe ni un dólar más. / Pero hay otra opción donde tú decides.",
+   "El seguro que le dejas a tu viuda / no cuenta como ingreso ante el IRS. / Pero ese mismo dinero, sacado del retiro, / le puede costar más de $20,000.",
+   "Veinte años trabajando bajo el sol, / y nadie te ha revisado la piel. / Y el que llega tarde es peligroso. / Al final te digo la pregunta exacta"
+  ]
+ },
+ "video": {
+  "ganchos": [
+   "Si ahorras para tu retiro con miedo a gastarlo, / estás dejando de vivir tu retiro. / Y lo que sobra, ¿a quién le queda? / Al final te digo el papel que casi nadie llena.",
+   "Tienes miedo de que tu retiro se acabe. / Pero a muchos jubilados les sobra. / ¿Y sabes a quién le queda? / Al final te digo el papel que casi nadie llena.",
+   "Los estudios saben algo de los jubilados / que tu plan de retiro nunca te cuenta. / Muchos gastan solo una cuarta parte. / Al final te digo el papel que decide quién se queda con el resto.",
+   "Dos jubilados ahorraron lo mismo. / Uno gastó casi todo y el otro dejó dinero sin usar. / ¿Quién se queda con eso? / Al final te digo el papel que lo decide.",
+   "Llega un día en que empiezas a vivir de tu retiro, / y casi nadie decide a quién le queda lo que sobre. / Al final te digo el papel con ese nombre.",
+   "¿Quién se queda con el dinero de tu retiro / que nunca llegaste a gastar? / Casi nadie lo piensa a tiempo. / Al final te digo el papel que lo decide.",
+   "Hay dinero de tu retiro que quizá nunca vas a usar. / Y nadie te avisa a quién le queda. / Al final te digo el papel que casi nadie llena.",
+   "Nunca planees tu retiro / como si fueras a gastar hasta el último dólar. / Los estudios dicen otra cosa. / Al final te digo el papel que casi nadie llena."
+  ],
+  "gancho_elegido": "Tienes miedo de que tu retiro se acabe. / Pero a muchos jubilados les sobra. / ¿Y sabes a quién le queda? / Al final te digo el papel que casi nadie llena. — Frena el scroll porque le dice lo contrario de su miedo (que el ahorro se acabe), deja una pregunta que pica (¿a quién le queda?) y promete un papel concreto que no puede adivinar.",
+  "titulo": "Lo que no usas, le queda a tu familia",
+  "lineas": [
+   "Tienes miedo de que tu *retiro* se acabe.",
+   "Pero a muchos jubilados les *sobra*.",
+   "¿Y sabes a quién le queda?",
+   "Al final te digo el *papel*",
+   "que casi nadie *llena*.",
+   "Se llama el *retiro que sobra*.",
+   "En Estados Unidos, estudiaron a *jubilados*",
+   "que tenían *pocos ahorros*.",
+   "En sus primeros años de retiro,",
+   "gastaron solo cerca del [25%|veinticinco por ciento].",
+   "Y en total, casi una *tercera parte*",
+   "terminó con *más dinero* que al empezar.",
+   "Pero aquí viene lo que *nadie* te dice:",
+   "muchos gastan poquito por puro *miedo*.",
+   "Y dejan el *viaje* a ver a mamá.",
+   "Por eso existe el [IUL|a yu el],",
+   "un *seguro de vida indexado*.",
+   "Es tuyo, y tu dinero puede crecer",
+   "*hasta un* [10%|diez por ciento] al año.",
+   "Si el mercado cae, *no pierde*: *piso cero*.",
+   "Si empiezas a los [35|treinta y cinco]",
+   "con [$250|doscientos cincuenta dólares] al mes,",
+   "durante [30|treinta] años, podrías llegar",
+   "a unos [$540,000|quinientos cuarenta mil dólares].",
+   "De eso, tú pusiste solo [$90,000|noventa mil dólares].",
+   "Lo que uses, es *para ti*.",
+   "Y lo que no uses,",
+   "le queda a tu *familia*,",
+   "como beneficio por *fallecimiento*.",
+   "Por regla general, no paga *impuesto sobre la renta*.",
+   "Ahora sí, el *papel*: *beneficiario*.",
+   "Escribe ahí a quién le queda,",
+   "y dile a tu familia dónde está.",
+   "Pide ver en la *ilustración* qué recibe tu familia,",
+   "y qué pasa si sacas dinero *antes*.",
+   "Si quieres aplicar a un [IUL|a yu el],",
+   "te dejo el *link* en mi biografía.",
+   "Un *asesor certificado* ve tu caso a detalle",
+   "y busca la mejor *opción* para tu familia.",
+   "*Sígueme* para más videos de finanzas,",
+   "y compártelo con quien ahorra para su *retiro*."
+  ],
+  "escenas_json": "[{\"tipo\":\"lienzo\",\"desde\":[0],\"capitulo\":\"tu retiro\",\"contador\":\"miedo |a que se acabe\",\"elementos\":[{\"que\":\"persona\",\"x\":22,\"y\":93,\"tam\":34,\"cara\":\"preocupado\",\"gorro\":\"gorra\",\"cambia\":{\"en\":[1,\"sobra\"],\"cara\":\"sorprendido\"}},{\"que\":\"globo\",\"texto\":\"¿Y si se me acaba?\",\"piensa\":true,\"cola\":-1,\"x\":28,\"y\":14,\"en\":[0,\"miedo\"]},{\"que\":\"objeto\",\"objeto\":\"alcancia\",\"x\":80,\"y\":55,\"tam\":24,\"en\":[0,\"retiro\"]},{\"que\":\"texto\",\"texto\":\"¿A quién le queda?\",\"color\":\"principal\",\"x\":68,\"y\":82,\"en\":[2,\"quién\"]}]},{\"tipo\":\"lienzo\",\"desde\":[3],\"capitulo\":\"el papel\",\"contador\":\"el papel |que nadie llena\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"recibo\",\"x\":50,\"y\":8,\"titulo\":\"El papel\",\"en\":[3],\"renglones\":[{\"texto\":\"Quién lo recibe\",\"valor\":\"¿?\",\"en\":[3,\"papel\"]},{\"texto\":\"Quién lo llena\",\"valor\":\"casi nadie\",\"en\":[4,\"nadie\"]}],\"marca\":{\"fila\":1,\"en\":[4,\"llena\"],\"texto\":\"¡OJO!\"}},{\"que\":\"persona\",\"x\":50,\"y\":95,\"tam\":24,\"cara\":\"neutro\",\"gorro\":\"casco\",\"en\":[4,\"casi\"]}]},{\"tipo\":\"tablero\",\"desde\":[5],\"capitulo\":\"el nombre\",\"filas\":[\"SOBRA\",\"RETIRO\"],\"en\":[5,\"retiro\"],\"entrada\":\"destello\"},{\"tipo\":\"lienzo\",\"desde\":[6],\"capitulo\":\"el estudio\",\"contador\":\"jubilados |con poco\",\"entrada\":\"ola\",\"elementos\":[{\"que\":\"persona\",\"x\":15,\"y\":94,\"tam\":30,\"cara\":\"neutro\",\"gorro\":\"sombrero\",\"etiqueta\":\"JUBILADO\",\"en\":[6,\"Estados\"]},{\"que\":\"objeto\",\"objeto\":\"cartera\",\"x\":38,\"y\":30,\"tam\":24,\"etiqueta\":\"POCO AHORRO\",\"en\":[7,\"pocos\"]},{\"que\":\"objeto\",\"objeto\":\"calendario\",\"x\":75,\"y\":30,\"tam\":24,\"etiqueta\":\"PRIMEROS AÑOS\",\"en\":[8,\"primeros\"]},{\"que\":\"cifra\",\"texto\":\"25%\",\"color\":\"principal\",\"x\":60,\"y\":70,\"tam\":11,\"etiqueta\":\"gastaron\",\"en\":[9,\"25%\"]}]},{\"tipo\":\"lienzo\",\"desde\":[10],\"capitulo\":\"lo que nadie dice\",\"contador\":\"muchos |gastan poco\",\"entrada\":\"destello\",\"elementos\":[{\"que\":\"persona\",\"x\":22,\"y\":94,\"tam\":34,\"cara\":\"feliz\",\"gorro\":\"gorra\",\"ropa\":2,\"en\":[10,\"Y\"],\"cambia\":{\"en\":[13,\"miedo\"],\"cara\":\"preocupado\"}},{\"que\":\"objeto\",\"objeto\":\"billete\",\"x\":80,\"y\":42,\"tam\":22,\"etiqueta\":\"MÁS DINERO\",\"en\":[11,\"dinero\"]},{\"que\":\"texto\",\"texto\":\"Lo que nadie te dice\",\"color\":\"principal\",\"x\":68,\"y\":80,\"tam\":4.5,\"en\":[12,\"nadie\"]},{\"que\":\"globo\",\"texto\":\"Mejor no gasto\",\"piensa\":true,\"cola\":-1,\"x\":26,\"y\":14,\"en\":[13,\"miedo\"]}]},{\"tipo\":\"lienzo\",\"desde\":[14],\"capitulo\":\"el IUL\",\"contador\":\"seguro |indexado\",\"entrada\":\"corte\",\"elementos\":[{\"id\":\"m\",\"que\":\"objeto\",\"objeto\":\"familia\",\"x\":25,\"y\":36,\"tam\":28,\"etiqueta\":\"TU MAMÁ\",\"en\":[14,\"dejan\"]},{\"que\":\"tacha\",\"sobre\":\"m\",\"en\":[14,\"mamá\"]},{\"que\":\"texto\",\"texto\":\"IUL\",\"color\":\"principal\",\"x\":72,\"y\":20,\"tam\":9,\"en\":[15,\"IUL\"]},{\"que\":\"texto\",\"texto\":\"seguro indexado\",\"color\":\"tinta\",\"x\":72,\"y\":36,\"tam\":4,\"en\":[16,\"seguro\"]},{\"que\":\"objeto\",\"objeto\":\"cartera\",\"x\":72,\"y\":72,\"tam\":26,\"etiqueta\":\"ES TUYO\",\"en\":[17,\"tuyo\"]}]},{\"tipo\":\"lienzo\",\"desde\":[18],\"capitulo\":\"cómo crece\",\"contador\":\"crece |hasta 10%\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"cifra\",\"texto\":\"hasta 10%\",\"color\":\"verde\",\"x\":50,\"y\":20,\"tam\":11,\"etiqueta\":\"al año\",\"en\":[18,\"hasta\"]},{\"que\":\"sello\",\"texto\":\"PISO CERO\",\"color\":\"verde\",\"x\":78,\"y\":62,\"en\":[19,\"piso\"]},{\"que\":\"persona\",\"x\":18,\"y\":94,\"tam\":30,\"cara\":\"neutro\",\"gorro\":\"casco\",\"etiqueta\":\"A LOS 35\",\"en\":[20,\"35\"]},{\"que\":\"objeto\",\"objeto\":\"moneda\",\"x\":46,\"y\":76,\"tam\":18,\"etiqueta\":\"$250 AL MES\",\"en\":[21,\"250\"]}]},{\"tipo\":\"lienzo\",\"desde\":[22],\"capitulo\":\"30 años\",\"contador\":\"podrías |$540,000\",\"entrada\":\"destello\",\"elementos\":[{\"que\":\"grafica\",\"inicio\":250,\"final\":542830,\"barras\":15,\"desdeTexto\":\"HOY\",\"hastaTexto\":\"EN 30 AÑOS\",\"etiqueta\":\"$250 al mes\",\"x\":50,\"y\":88,\"en\":[22,\"durante\"],\"hasta\":[23,\"540,000\"],\"sale\":[24,\"pusiste\"]},{\"que\":\"cifra\",\"contar\":true,\"valor\":540000,\"prefijo\":\"$\",\"x\":50,\"y\":14,\"tam\":9,\"etiqueta\":\"podrías llegar\",\"color\":\"verde\",\"en\":[23,\"unos\"],\"hasta\":[23,\"540,000\"]},{\"que\":\"cifra\",\"texto\":\"$90,000\",\"color\":\"gris\",\"x\":50,\"y\":50,\"tam\":9,\"etiqueta\":\"tú pusiste\",\"en\":[24,\"90,000\"]},{\"que\":\"persona\",\"x\":50,\"y\":94,\"tam\":26,\"cara\":\"feliz\",\"gorro\":\"sombrero\",\"etiqueta\":\"PARA TI\",\"en\":[25,\"para\"]}]},{\"tipo\":\"lienzo\",\"desde\":[26],\"capitulo\":\"lo que no usas\",\"contador\":\"beneficio |por fallecimiento\",\"entrada\":\"ola\",\"elementos\":[{\"id\":\"c\",\"que\":\"objeto\",\"objeto\":\"cartera\",\"x\":27,\"y\":32,\"tam\":28,\"etiqueta\":\"TU IUL\",\"en\":[26,\"lo\"]},{\"que\":\"persona\",\"x\":22,\"y\":94,\"tam\":28,\"cara\":\"feliz\",\"gorro\":\"sombrero\",\"etiqueta\":\"TÚ\",\"en\":[26,\"Y\"]},{\"id\":\"f\",\"que\":\"objeto\",\"objeto\":\"familia\",\"x\":72,\"y\":68,\"tam\":32,\"etiqueta\":\"TU FAMILIA\",\"en\":[27,\"tu\"]},{\"que\":\"dinero\",\"de\":\"c\",\"a\":\"f\",\"en\":[27,\"queda\"],\"hasta\":[28,\"fallecimiento\"]}]},{\"tipo\":\"oscura\",\"desde\":[29],\"capitulo\":\"el premio\",\"contador\":\"sobre la renta |0%\",\"entrada\":\"corte\",\"cifra\":{\"texto\":\"0%\",\"etiqueta\":\"impuesto sobre la renta\",\"en\":[29,\"paga\"]},\"cae\":{\"objeto\":\"familia\",\"letrero\":\"FAMILIA\",\"en\":[29,\"renta\"]}},{\"tipo\":\"lienzo\",\"desde\":[30],\"capitulo\":\"qué hacer\",\"contador\":[{\"en\":[30],\"texto\":\"paso |1 de 3\"},{\"en\":[31],\"texto\":\"paso |2 de 3\"},{\"en\":[32],\"texto\":\"paso |3 de 3\"}],\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"lista\",\"x\":50,\"y\":8,\"en\":[30],\"items\":[{\"texto\":\"Nombra a tu beneficiario\",\"en\":[30,\"beneficiario\"]},{\"texto\":\"Escríbelo en el papel\",\"en\":[31,\"Escribe\"]},{\"texto\":\"Dile a tu familia dónde está\",\"en\":[32,\"dile\"]}]},{\"que\":\"persona\",\"x\":50,\"y\":95,\"tam\":22,\"cara\":\"feliz\",\"gorro\":\"gorra\",\"en\":[30,\"Ahora\"]}]},{\"tipo\":\"lienzo\",\"desde\":[33],\"capitulo\":\"antes de firmar\",\"contador\":\"pide |la ilustración\",\"entrada\":\"destello\",\"elementos\":[{\"que\":\"recibo\",\"x\":50,\"y\":8,\"titulo\":\"Ilustración\",\"en\":[33],\"renglones\":[{\"texto\":\"Qué recibe tu familia\",\"valor\":\"¿cuánto?\",\"en\":[33,\"recibe\"]},{\"texto\":\"Si sacas dinero antes\",\"valor\":\"se resta\",\"en\":[34,\"sacas\"]}],\"marca\":{\"fila\":1,\"en\":[34,\"antes\"],\"texto\":\"¡OJO!\"}},{\"que\":\"persona\",\"x\":78,\"y\":95,\"tam\":22,\"cara\":\"preocupado\",\"gorro\":\"casco\",\"etiqueta\":\"TÚ\",\"en\":[34,\"qué\"]}]},{\"tipo\":\"lienzo\",\"desde\":[35],\"capitulo\":\"tu paso\",\"contador\":\"asesor |certificado\",\"entrada\":\"cuadritos\",\"elementos\":[{\"id\":\"cel\",\"que\":\"celular\",\"modo\":\"mensaje\",\"texto\":\"Aquí está el link\",\"x\":28,\"y\":55,\"en\":[35,\"Si\"]},{\"id\":\"lk\",\"que\":\"texto\",\"texto\":\"LINK\",\"color\":\"principal\",\"x\":72,\"y\":26,\"tam\":8,\"en\":[36,\"link\"]},{\"que\":\"flecha\",\"de\":\"cel\",\"a\":\"lk\",\"en\":[36,\"link\"]},{\"que\":\"objeto\",\"objeto\":\"familia\",\"x\":72,\"y\":72,\"tam\":28,\"etiqueta\":\"TU FAMILIA\",\"en\":[38,\"familia\"]}]},{\"tipo\":\"cierre\",\"desde\":[39],\"capitulo\":\"síguenos\",\"contador\":\"finanzas |familiares\",\"entrada\":\"ola\",\"nombre\":\"Finanzas Familiares\",\"sub\":\"dinero claro para tu familia\",\"seguir\":[39,\"Sígueme\"],\"compartir\":[40,\"compártelo\"]}]",
+  "aviso": "Ejemplo: ahorrar $250 al mes durante 30 años, empezando a los 35, con crecimiento de hasta 10% al año. Contenido educativo, no es asesoría financiera."
+ },
+ "errores": [
+  "línea 21: la cifra $250 no sale de la ficha del tema (datos o cálculos)"
+ ]
+}

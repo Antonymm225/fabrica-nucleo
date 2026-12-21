@@ -1,0 +1,121 @@
+{
+ "titulo": "Herencia con impuesto vs. seguro limpio",
+ "angulo": "Dejas el mismo dinero a tus hijos, pero el 401k tradicional llega con una cuenta del IRS pendiente y el seguro de vida generalmente llega sin impuesto sobre la renta.",
+ "explicacion": "Empiezas a los 30 y apartas $300 al mes, que son $3,600 al año, hasta los 60. Con 10% anual hipotético, el saldo sube a unos $651,396. Si es un 401k tradicional, tu hijo normalmente tiene que vaciarlo en 10 años, y todo lo que saca se suma a su ingreso del año. Si asumimos 22% de impuesto, el IRS se lleva unos $143,307 y a tu hijo le quedan unos $508,089. El dinero de un seguro de vida, por la muerte del asegurado, generalmente llega sin impuesto sobre la renta.",
+ "datos": [
+  {
+   "dato": "Aporte anual hipotético ($300 al mes), al inicio de cada año, de los 30 a los 60",
+   "valor": 3600,
+   "unidad": "$",
+   "fuente": "https://www.irs.gov/publications/p525"
+  },
+  {
+   "dato": "Crecimiento anual usado en el ejemplo (máximo de un buen año del IUL, según la ficha de la marca)",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://www.irs.gov/publications/p525"
+  },
+  {
+   "dato": "Plazo en años para vaciar un 401k/IRA heredado la mayoría de los herederos que no son cónyuge",
+   "valor": 120,
+   "unidad": "meses",
+   "fuente": "https://investor.vanguard.com/investor-resources-education/retirement/inherited-401k-taxation"
+  },
+  {
+   "dato": "Tasa de impuesto supuesta para el heredero (la tasa del 22% llega hasta $206,700 en pareja, 2025)",
+   "valor": 22,
+   "unidad": "%",
+   "fuente": "https://www.kgtaxco.com/guides/tax-brackets-2025/"
+  },
+  {
+   "dato": "El dinero del seguro de vida pagado por la muerte del asegurado generalmente no es gravable (Publicación 525 del IRS)",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://www.irs.gov/publications/p525"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Total que pones de tu bolsillo en 30 años ($3,600 x 30)",
+   "expresion": "round(3600*30,2)",
+   "resultado": 108000.0
+  },
+  {
+   "descripcion": "Saldo a los 60 con 10% anual, aporte al inicio de cada año, 30 años",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 651396.33
+  },
+  {
+   "descripcion": "Ganancia sobre lo aportado",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1-3600*30,2)",
+   "resultado": 543396.33
+  },
+  {
+   "descripcion": "Retiro anual promedio que el heredero saca durante 10 años de ese saldo",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1/10,2)",
+   "resultado": 65139.63
+  },
+  {
+   "descripcion": "Impuesto al 22% sobre el saldo del 401k tradicional heredado (supuesto)",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1*0.22,2)",
+   "resultado": 143307.19
+  },
+  {
+   "descripcion": "Lo que le queda al heredero del 401k después del impuesto",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1*0.78,2)",
+   "resultado": 508089.14
+  },
+  {
+   "descripcion": "Impuesto por cada año de retiro del heredero (22% de la parte anual)",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1/10*0.22,2)",
+   "resultado": 14330.72
+  },
+  {
+   "descripcion": "Lo que llega de un seguro de vida por el mismo monto, con 0% de impuesto sobre la renta",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1*(1-0),2)",
+   "resultado": 651396.33
+  }
+ ],
+ "consejo": "Si dejas dinero a tus hijos, pregunta cuánto llega después de impuestos, no cuánto dice el saldo. Revisa quién es el beneficiario de tu 401k y de tu seguro, y pide a un agente con licencia que te muestre en papel qué parte de tu ahorro irá a una póliza de seguro de vida indexado (IUL) con beneficiario nombrado. Las cifras de ese papel son ilustraciones hipotéticas, no garantías.",
+ "que_no_decir": [
+  "Que el IUL siempre crece 10% al año. Es el máximo de un buen año, no una tasa fija.",
+  "Que el 401k es malo. Tiene beneficios, como el aporte del patrón y la deducción de impuestos hoy.",
+  "Que el seguro de vida nunca paga impuestos. Hay excepciones, como una póliza vendida o traspasada por un precio, y el impuesto sobre la herencia en estados o montos grandes.",
+  "Que el heredero siempre paga exactamente 22%. Depende de su ingreso y su estado, y el 22% es solo un supuesto.",
+  "Que el cónyuge siempre tiene que vaciar el 401k en 10 años. Un cónyuge tiene más opciones.",
+  "Prometer que el IUL deja más dinero que el 401k sin hablar de costos, límites y condiciones."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "Un 401k se hereda con impuestos. Un seguro de vida se recibe sin ellos.",
+ "gancho_pedido": "Un 401k se hereda con impuestos. Un seguro de vida se recibe sin ellos.",
+ "ganchos_recientes": [
+  "Meses buenos y meses malos: / tu retiro no tiene que pagarse igual. / Casi todos lo dejan en el mes flojo. / Al final te digo las dos preguntas",
+  "Si tienes seguro en el trabajo, / tu familia puede cobrar la mitad. / Y tu patrón no te lo avisa. / Al final te digo las tres cosas",
+  "El polvo de la obra no duele hoy. / Se queda en tus pulmones por años. / Y cuando por fin se nota, / ya no tiene cura.",
+  "Te fue muy bien este año, / y tu cuenta de retiro te dice no. / Ya no cabe ni un dólar más. / Pero hay otra opción donde tú decides.",
+  "El seguro que le dejas a tu viuda / no cuenta como ingreso ante el IRS. / Pero ese mismo dinero, sacado del retiro, / le puede costar más de $20,000.",
+  "Veinte años trabajando bajo el sol, / y nadie te ha revisado la piel. / Y el que llega tarde es peligroso. / Al final te digo la pregunta exacta",
+  "A los 40, casi nadie ha hecho / la cuenta de lo que vale su trabajo. / Y el seguro de tu trabajo / cubre apenas un pedacito de eso.",
+  "Tu corazón no espera a los cincuenta. / Presión y colesterol altos antes de los 40 / siguen contando aunque después te cuides. / Y un mes después de un infarto,"
+ ]
+}

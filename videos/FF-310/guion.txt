@@ -1,0 +1,49 @@
+# FF-310 · Finanzas Familiares · EST-01 · Retiro que también protege
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Probabilidad de morir entre los 20 años y los 67 (hombres) = 16 % · https://ssa.gov/OACT/NOTES/ran6/an2020-6.pdf
+# Fuente: Probabilidad de morir entre los 20 años y los 67 (todos) = 13 % · https://ssa.gov/OACT/NOTES/ran6/an2020-6.pdf
+# Fuente: Personas de 35 a 44 años con alguna cuenta de retiro = 61.5 % · https://www.congress.gov/crs-product/IF12928
+# Fuente: Saldo mediano de retiro a los 35-44 años, entre quienes tienen cuenta = 45000 $ · https://finance.yahoo.com/news/retirement-savings-stack-ages-35-120000238.html
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Si faltas a los *cinco años* de ahorrar,
+tu familia recibe solo [$24,000|veinticuatro mil dólares].
+Hay una *pregunta* de siete palabras
+que te dice si tu plan te protege.
+Al final te la digo, tal cual.
+Se llama *ahorro solo*.
+Digamos que tienes treinta y cinco años.
+Ahorras trescientos dólares al mes.
+En cinco años pones [$18,000|dieciocho mil dólares].
+A los cuarenta años, tu *cuenta*
+tiene unos [$24,000|veinticuatro mil dólares].
+Y eso es todo lo que recibiría tu *familia*.
+Pero aquí viene lo que *nadie* te dice:
+uno de cada *seis* hombres
+no llega a los [67|sesenta y siete] años.
+Y un ahorro común *solo vale*
+lo que ya pusiste hasta ese día.
+Por eso existe el [IUL|a yu el],
+un *seguro de vida indexado*.
+Es tuyo, y tu dinero puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde* por esa caída.
+Tiene *piso cero*.
+Si empiezas a los treinta y cinco
+con trescientos dólares al mes,
+a los [65|sesenta y cinco] podrías llegar
+a unos [$650,000|seiscientos cincuenta mil dólares].
+Depende de cuánto *aportas*
+y de *desde cuándo* empiezas.
+Ahora sí, las *siete palabras* para tu plan:
+¿Qué recibe mi familia si yo falto?
+Si te contestan solo lo que juntaste,
+ese plan le queda *corto* a tu familia.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien ahorra para su *retiro*.

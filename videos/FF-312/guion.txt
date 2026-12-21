@@ -1,0 +1,56 @@
+# FF-312 · Finanzas Familiares · EST-01 · El día sano del beneficio en vida
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Meses mínimos de espera, según la mayoría de aseguradoras, antes de que te acepten una póliza tradicional después de un infarto (mínimo del rango de 6 a 12) = 6 meses · https://www.moneygeek.com/insurance/life/life-insurance-for-heart-patients/
+# Fuente: Meses máximos de espera después de un infarto (máximo del rango de 6 a 12) = 12 meses · https://www.moneygeek.com/insurance/life/life-insurance-for-heart-patients/
+# Fuente: Años del periodo de beneficio gradual en las pólizas de emisión garantizada: si falta por causa natural, solo se pagan las primas cobradas = 2 años · https://www.moneygeek.com/insurance/life/life-insurance-for-heart-patients/
+# Fuente: Costo mensual, mínimo, de $500,000 de seguro de vida a término para un hombre de 40 años con un historial cardiaco bien controlado (análisis de MoneyGeek 2026, citado por Insureomni) = 52 $ · https://insureomni.com/life-insurance-after-heart-attack/
+# Fuente: Costo mensual, máximo, de $500,000 de seguro de vida a término para un hombre de 40 años con un historial cardiaco bien controlado = 66 $ · https://insureomni.com/life-insurance-after-heart-attack/
+# Fuente: Recargo anual mínimo que suele aplicarse en una póliza de $500,000 por haber tenido un infarto (fuente de menor autoridad, úsese como estimado) = 600 $ · http://mozdex.com/life-insurance-after-heart-attack/
+# Fuente: Recargo anual máximo en una póliza de $500,000 por haber tenido un infarto (fuente de menor autoridad, úsese como estimado) = 1200 $ · http://mozdex.com/life-insurance-after-heart-attack/
+# Fuente: Actividades diarias de las que tienes que no poder hacer al menos 2 para activar el beneficio por enfermedad crónica (bañarte, vestirte, comer, ir al baño, moverte, controlar esfínteres) = 6 actividades · https://insurancy.com/life-insurance/riders/accelerated-death-rider/
+# Fuente: Número de esas actividades que tienes que no poder hacer para calificar = 2 actividades · https://insurancy.com/life-insurance/riders/accelerated-death-rider/
+# Fuente: Porcentaje máximo del beneficio por muerte que se puede adelantar en el rider de enfermedad terminal (según una fuente del sector; varía por póliza) = 75 % · https://insurancy.com/life-insurance/riders/accelerated-death-rider/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+El mejor día para sacar *beneficios en vida*
+es un día en que *estás sano*.
+Al final te digo las *tres preguntas*
+que debes pedir por escrito.
+Se llama *llegar tarde*.
+Un *beneficio en vida* te adelanta dinero
+si te da una enfermedad grave.
+Mucha gente cree que se pide al enfermarse.
+Pero la puerta se abre antes.
+La póliza se solicita con *examen de salud*.
+Si hoy te da un *infarto*,
+la aseguradora te hace esperar
+entre [6|seis] y [12|doce] meses.
+Y luego te acepta con recargo.
+Pero aquí viene lo que *nadie te dice*.
+Hay pólizas que no piden examen,
+pero en los primeros [2|dos] años,
+si faltas, solo devuelven lo *que pagaste*.
+Y para cobrar por enfermedad crónica,
+tienes que no poder hacer [2|dos] de [6|seis]
+*actividades* diarias, como bañarte o vestirte.
+Y ese día, la póliza ya debe estar vigente.
+Por eso el *día sano* es el bueno.
+Una salida es el [IUL|a yu el],
+un *seguro de vida indexado*.
+Según la póliza, trae beneficios en vida
+si te da una enfermedad crónica o terminal.
+Ese adelanto sale de lo que *recibiría tu familia*.
+Es tuyo, y puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde*: tiene *piso cero*.
+Ahora sí, las *tres preguntas*, por escrito:
+Primera: ¿qué beneficios en vida trae?
+Segunda: ¿cuáles *vienen incluidos* y cuáles cuestan extra?
+Tercera: ¿cómo define *cada beneficio*?
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien deja su *salud* para después.

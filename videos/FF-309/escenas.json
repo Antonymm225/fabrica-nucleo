@@ -1,0 +1,679 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: adultos de 45 a 64 años con dos o más condiciones crónicas y presión alta por edad en Estados Unidos. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 3,
+  "fondo": "liso",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "en la obra",
+   "contador": "diagnóstico |guardado",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 28,
+     "y": 92,
+     "tam": 36,
+     "cara": "neutro",
+     "gorro": "casco",
+     "cambia": {
+      "en": [
+       1,
+       "diagnóstico"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 72,
+     "y": 48,
+     "tam": 28,
+     "en": [
+      1,
+      "traen"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "Estoy bien, no tengo nada",
+     "piensa": false,
+     "cola": -1,
+     "x": 30,
+     "y": 22,
+     "en": [
+      2,
+      "siguen"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "tu seguro",
+   "contador": "busca |3 palabras",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 6,
+     "tam": 82,
+     "titulo": "Tu seguro de vida",
+     "en": [
+      3
+     ],
+     "renglones": [
+      {
+       "texto": "Palabra uno",
+       "valor": "???",
+       "en": [
+        3,
+        "tres"
+       ]
+      },
+      {
+       "texto": "Palabra dos",
+       "valor": "???",
+       "en": [
+        3,
+        "palabras"
+       ]
+      },
+      {
+       "texto": "Palabra tres",
+       "valor": "???",
+       "en": [
+        4,
+        "buscar"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 22,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "ropa": 1,
+     "en": [
+      3,
+      "final"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "el problema",
+   "filas": [
+    "VENTANA",
+    "ABIERTA"
+   ],
+   "en": [
+    5,
+    "ventana"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "el orden",
+   "contador": "primero |diagnóstico",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 20,
+     "y": 34,
+     "tam": 26,
+     "etiqueta": "DIAGNÓSTICO"
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 50,
+     "y": 40,
+     "tam": 22,
+     "etiqueta": "AÑOS",
+     "en": [
+      7,
+      "años"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 80,
+     "y": 93,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "etiqueta": "TÚ",
+     "en": [
+      7,
+      "incapacidad"
+     ],
+     "cambia": {
+      "en": [
+       9,
+       "armar"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "check",
+     "x": 80,
+     "y": 40,
+     "en": [
+      9,
+      "armar"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "los datos",
+   "contador": "45 a 64 |años",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 94,
+     "tam": 28,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "45 A 64 AÑOS",
+     "cambia": {
+      "en": [
+       12,
+       "condiciones"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "cifra",
+     "texto": "1 de cada 5",
+     "x": 50,
+     "y": 42,
+     "tam": 11,
+     "color": "principal",
+     "etiqueta": "crónicas",
+     "en": [
+      11,
+      "cada"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "presión alta",
+   "contador": "presión |7% a 65%",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 7,
+     "final": 65,
+     "barras": 8,
+     "desdeTexto": "JÓVENES",
+     "hastaTexto": "MÁS DE 60",
+     "etiqueta": "presión alta",
+     "x": 50,
+     "y": 86,
+     "en": [
+      13,
+      "presión"
+     ],
+     "hasta": [
+      14,
+      "después"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "Más de 9 veces",
+     "color": "principal",
+     "tam": 4.5,
+     "x": 50,
+     "y": 14,
+     "en": [
+      15,
+      "nueve"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    16
+   ],
+   "capitulo": "lo que no dicen",
+   "contador": "seguro |más caro",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 7,
+     "tam": 82,
+     "titulo": "Seguro de vida",
+     "en": [
+      16,
+      "Pero"
+     ],
+     "renglones": [
+      {
+       "texto": "Hoy, sano",
+       "valor": "Más fácil",
+       "en": [
+        16,
+        "viene"
+       ]
+      },
+      {
+       "texto": "Con diagnóstico",
+       "valor": "Más caro",
+       "en": [
+        17,
+        "diagnóstico"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       18,
+       "caro"
+      ],
+      "texto": "¡OJO!"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 22,
+     "cara": "preocupado",
+     "gorro": "casco",
+     "ropa": 4,
+     "en": [
+      17,
+      "asegurarte"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    19
+   ],
+   "capitulo": "dos seguros",
+   "contador": "cobras |en vida",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 25,
+     "y": 48,
+     "tam": 30,
+     "etiqueta": "SOLO SI FALTAS"
+    },
+    {
+     "id": "h",
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 74,
+     "y": 38,
+     "tam": 26,
+     "etiqueta": "EN VIDA",
+     "en": [
+      20,
+      "Otros"
+     ]
+    },
+    {
+     "id": "p",
+     "que": "persona",
+     "x": 74,
+     "y": 93,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 1,
+     "en": [
+      20,
+      "usar"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "h",
+     "a": "p",
+     "en": [
+      20,
+      "dinero"
+     ],
+     "hasta": [
+      21,
+      "enfermas"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    22
+   ],
+   "capitulo": "la clave",
+   "contador": "busca |3 palabras",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "3 palabras",
+    "etiqueta": "en tu póliza",
+    "en": [
+     22,
+     "tres"
+    ]
+   },
+   "cae": {
+    "objeto": "hospital",
+    "letrero": "EN VIDA",
+    "en": [
+     22,
+     "buscas"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    23
+   ],
+   "capitulo": "qué hacer",
+   "contador": "paso |1 y 2",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 8,
+     "en": [
+      23
+     ],
+     "items": [
+      {
+       "texto": "Crónica",
+       "en": [
+        23,
+        "crónica"
+       ]
+      },
+      {
+       "texto": "Crítica",
+       "en": [
+        23,
+        "crítica"
+       ]
+      },
+      {
+       "texto": "Terminal",
+       "en": [
+        23,
+        "terminal"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 95,
+     "tam": 24,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TÚ",
+     "en": [
+      24,
+      "Pide"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 72,
+     "y": 76,
+     "en": [
+      25,
+      "palabras"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    26
+   ],
+   "capitulo": "otra salida",
+   "contador": "hasta |10% al año",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "texto",
+     "texto": "Otra salida: el IUL",
+     "color": "principal",
+     "tam": 4.5,
+     "x": 50,
+     "y": 13,
+     "en": [
+      26
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "hasta 10%",
+     "x": 50,
+     "y": 34,
+     "tam": 8,
+     "color": "verde",
+     "etiqueta": "al año",
+     "en": [
+      28,
+      "10%"
+     ]
+    },
+    {
+     "id": "cr",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 27,
+     "y": 66,
+     "tam": 22,
+     "etiqueta": "ES TUYO",
+     "en": [
+      28,
+      "tuyo"
+     ]
+    },
+    {
+     "que": "sello",
+     "texto": "PISO CERO",
+     "color": "verde",
+     "x": 27,
+     "y": 66,
+     "en": [
+      29,
+      "piso"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 78,
+     "y": 95,
+     "tam": 26,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 3,
+     "en": [
+      27,
+      "seguro"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "en vida",
+   "contador": "beneficio |en vida",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "p2",
+     "que": "persona",
+     "x": 26,
+     "y": 92,
+     "tam": 34,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 2,
+     "cambia": {
+      "en": [
+       31,
+       "grave"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "id": "h2",
+     "que": "objeto",
+     "objeto": "hospital",
+     "x": 74,
+     "y": 42,
+     "tam": 30,
+     "etiqueta": "EN VIDA",
+     "en": [
+      30,
+      "beneficios"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "h2",
+     "a": "p2",
+     "en": [
+      30,
+      "beneficios"
+     ],
+     "hasta": [
+      31,
+      "grave"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "da el paso",
+   "contador": "asesor |certificado",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí está tu link",
+     "x": 28,
+     "y": 52
+    },
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 55,
+     "tam": 30,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      34,
+      "asesor"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "fam",
+     "en": [
+      35,
+      "mejor"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    36
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    36,
+    "Sígueme"
+   ],
+   "compartir": [
+    37,
+    "compártelo"
+   ]
+  }
+ ]
+}

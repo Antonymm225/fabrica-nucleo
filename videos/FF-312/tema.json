@@ -1,0 +1,152 @@
+{
+ "titulo": "El día sano del beneficio en vida",
+ "angulo": "El adelanto por enfermedad no se compra el día que te enfermas: si esperas al diagnóstico, la aseguradora te pospone o te encarece la póliza, o solo te queda una póliza que no paga completo los primeros 2 años.",
+ "explicacion": "Mucha gente piensa en el beneficio en vida como algo que se pide cuando llega la enfermedad. Pero la puerta se abre antes: la póliza con ese beneficio se solicita con examen de salud. Después de un infarto, la mayoría de las aseguradoras pospone tu solicitud entre 6 y 12 meses, y luego la aprueba con recargo. Las pólizas sin examen existen, pero en los primeros 2 años solo te devuelven lo que pagaste si faltas por causa natural. Para cobrar por enfermedad crónica, normalmente tienes que estar incapacitado para 2 de 6 actividades diarias, así que la póliza ya debe estar vigente cuando eso pase.",
+ "datos": [
+  {
+   "dato": "Meses mínimos de espera, según la mayoría de aseguradoras, antes de que te acepten una póliza tradicional después de un infarto (mínimo del rango de 6 a 12)",
+   "valor": 6,
+   "unidad": "meses",
+   "fuente": "https://www.moneygeek.com/insurance/life/life-insurance-for-heart-patients/"
+  },
+  {
+   "dato": "Meses máximos de espera después de un infarto (máximo del rango de 6 a 12)",
+   "valor": 12,
+   "unidad": "meses",
+   "fuente": "https://www.moneygeek.com/insurance/life/life-insurance-for-heart-patients/"
+  },
+  {
+   "dato": "Años del periodo de beneficio gradual en las pólizas de emisión garantizada: si falta por causa natural, solo se pagan las primas cobradas",
+   "valor": 2,
+   "unidad": "años",
+   "fuente": "https://www.moneygeek.com/insurance/life/life-insurance-for-heart-patients/"
+  },
+  {
+   "dato": "Costo mensual, mínimo, de $500,000 de seguro de vida a término para un hombre de 40 años con un historial cardiaco bien controlado (análisis de MoneyGeek 2026, citado por Insureomni)",
+   "valor": 52,
+   "unidad": "$",
+   "fuente": "https://insureomni.com/life-insurance-after-heart-attack/"
+  },
+  {
+   "dato": "Costo mensual, máximo, de $500,000 de seguro de vida a término para un hombre de 40 años con un historial cardiaco bien controlado",
+   "valor": 66,
+   "unidad": "$",
+   "fuente": "https://insureomni.com/life-insurance-after-heart-attack/"
+  },
+  {
+   "dato": "Recargo anual mínimo que suele aplicarse en una póliza de $500,000 por haber tenido un infarto (fuente de menor autoridad, úsese como estimado)",
+   "valor": 600,
+   "unidad": "$",
+   "fuente": "http://mozdex.com/life-insurance-after-heart-attack/"
+  },
+  {
+   "dato": "Recargo anual máximo en una póliza de $500,000 por haber tenido un infarto (fuente de menor autoridad, úsese como estimado)",
+   "valor": 1200,
+   "unidad": "$",
+   "fuente": "http://mozdex.com/life-insurance-after-heart-attack/"
+  },
+  {
+   "dato": "Actividades diarias de las que tienes que no poder hacer al menos 2 para activar el beneficio por enfermedad crónica (bañarte, vestirte, comer, ir al baño, moverte, controlar esfínteres)",
+   "valor": 6,
+   "unidad": "actividades",
+   "fuente": "https://insurancy.com/life-insurance/riders/accelerated-death-rider/"
+  },
+  {
+   "dato": "Número de esas actividades que tienes que no poder hacer para calificar",
+   "valor": 2,
+   "unidad": "actividades",
+   "fuente": "https://insurancy.com/life-insurance/riders/accelerated-death-rider/"
+  },
+  {
+   "dato": "Porcentaje máximo del beneficio por muerte que se puede adelantar en el rider de enfermedad terminal (según una fuente del sector; varía por póliza)",
+   "valor": 75,
+   "unidad": "%",
+   "fuente": "https://insurancy.com/life-insurance/riders/accelerated-death-rider/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Costo anual de $500,000 de seguro a término con historial cardiaco controlado, mínimo (40 años)",
+   "expresion": "52*12",
+   "resultado": 624
+  },
+  {
+   "descripcion": "Costo anual de $500,000 de seguro a término con historial cardiaco controlado, máximo (40 años)",
+   "expresion": "66*12",
+   "resultado": 792
+  },
+  {
+   "descripcion": "Recargo por infarto acumulado en 10 años, mínimo",
+   "expresion": "600*10",
+   "resultado": 6000
+  },
+  {
+   "descripcion": "Recargo por infarto acumulado en 10 años, máximo",
+   "expresion": "1200*10",
+   "resultado": 12000
+  },
+  {
+   "descripcion": "Recargo por infarto acumulado en 20 años, mínimo",
+   "expresion": "600*20",
+   "resultado": 12000
+  },
+  {
+   "descripcion": "Recargo por infarto acumulado en 20 años, máximo",
+   "expresion": "1200*20",
+   "resultado": 24000
+  },
+  {
+   "descripcion": "Porcentaje de las 6 actividades diarias que basta no poder hacer para calificar",
+   "expresion": "round(2/6*100,2)",
+   "resultado": 33.33
+  },
+  {
+   "descripcion": "Del seguro de $500,000, el máximo adelantable en terminal si el rider permite 75%",
+   "expresion": "500000*0.75",
+   "resultado": 375000
+  },
+  {
+   "descripcion": "Lo que queda para la familia en ese caso",
+   "expresion": "500000-500000*0.75",
+   "resultado": 125000
+  }
+ ],
+ "consejo": "Solicita el seguro con beneficios en vida mientras estás sano, antes de cualquier diagnóstico. Cuando cotices, pregunta tres cosas por escrito: qué beneficios en vida trae la póliza (terminal, crónica, crítica), cuáles vienen incluidos y cuáles cuestan extra, y cómo define cada una. Responde el examen de salud con la verdad. Guarda la póliza y dile a tu familia dónde está.",
+ "que_no_decir": [
+  "No prometas que el IUL te aprueba aunque ya estés enfermo.",
+  "No digas que el adelanto es dinero extra: sale del beneficio de tu familia.",
+  "No prometas que todas las pólizas traen beneficios en vida ni que todas los traen gratis; depende de la póliza y de la aseguradora.",
+  "No des cifras de recargo como precios fijos: son estimados y dependen de cada caso.",
+  "No digas que después de un infarto o de un cáncer es imposible asegurarse; sí se puede, pero con espera y a mayor costo.",
+  "No hables de impuestos del adelanto como si fueran seguros para todos.",
+  "No inventes un porcentaje de rechazo: no encontré una cifra confiable.",
+  "Verificar antes de grabar: si el rider de enfermedad crónica o crítica del IUL puede añadirse después de emitida la póliza. No pude confirmarlo en la búsqueda."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "El mejor día para sacar beneficios en vida es un día en que estás sano.",
+ "gancho_pedido": "El mejor día para sacar beneficios en vida es un día en que estás sano.",
+ "ganchos_recientes": [
+  "Veinte años trabajando bajo el sol, / y nadie te ha revisado la piel. / Y el que llega tarde es peligroso. / Al final te digo la pregunta exacta",
+  "A los 40, casi nadie ha hecho / la cuenta de lo que vale su trabajo. / Y el seguro de tu trabajo / cubre apenas un pedacito de eso.",
+  "Tu corazón no espera a los cincuenta. / Presión y colesterol altos antes de los 40 / siguen contando aunque después te cuides. / Y un mes después de un infarto,",
+  "Dejas tu cuenta de retiro a tus hijos, / y el IRS cobra primero. / Un seguro de vida, en cambio, / generalmente llega sin impuesto sobre la renta.",
+  "Si ganas $50,000 al año, / vas a ganar más de $1,000,000 antes de retirarte. / Y ese millón no tiene ningún papel / que lo proteja si tú faltas.",
+  "Muchos hombres que trabajan en la obra / ya traen un diagnóstico guardado. / Y siguen trabajando como si nada. / Al final te digo las tres palabras",
+  "Si faltas a los cinco años de ahorrar, / tu familia recibe solo $24,000. / Hay una pregunta de siete palabras / que te dice si tu plan te protege.",
+  "El seguro de vida no es para ti. / Y por eso casi nadie lo saca a tiempo. / Hay una pregunta que cambia esto. / Al final te la digo, palabra por palabra."
+ ]
+}

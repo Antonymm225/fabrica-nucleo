@@ -1,0 +1,120 @@
+{
+ "titulo": "El seguro que no es para ti",
+ "angulo": "La gente deja el seguro de vida para después porque lo siente como algo suyo, pero es el único seguro que nunca vas a cobrar tú: lo cobra quien se queda.",
+ "explicacion": "El seguro de la troca y el de la casa los usas tú. El de vida no lo cobras jamás: lo cobra tu familia. Por eso se siente lejano y se deja para después. En una encuesta de LIMRA y Life Happens, 55% de los que no tienen seguro dice que piensa sacarlo en el futuro. Pero 1 de cada 5 dice que simplemente no ha tenido tiempo. Y 54% dice que su familia dependería de ese dinero si falta quien trae el sueldo, pero solo 29% dice que su familia estaría segura por más de 2 años.",
+ "datos": [
+  {
+   "dato": "Adultos que dicen que su familia dependería del seguro de vida si falta quien trae el sueldo (encuesta 2026)",
+   "valor": 54,
+   "unidad": "%",
+   "fuente": "https://www.limra.com/siteassets/newsroom/liam/2026/facts-about-life-insurance.pdf"
+  },
+  {
+   "dato": "Adultos que dicen que su familia seguiría segura económicamente más de 2 años si falta quien trae el sueldo (encuesta 2026)",
+   "valor": 29,
+   "unidad": "%",
+   "fuente": "https://www.limra.com/siteassets/newsroom/liam/2026/facts-about-life-insurance.pdf"
+  },
+  {
+   "dato": "Personas sin seguro de vida que dicen que piensan sacarlo en el futuro (encuesta 2023)",
+   "valor": 55,
+   "unidad": "%",
+   "fuente": "https://insurancenewsnet.com/innarticle/studies-look-at-how-consumers-value-life-insurance-or-dont"
+  },
+  {
+   "dato": "Personas con seguro de vida que desearían haberlo sacado antes (encuesta 2023)",
+   "valor": 23,
+   "unidad": "%",
+   "fuente": "https://insurancenewsnet.com/innarticle/studies-look-at-how-consumers-value-life-insurance-or-dont"
+  },
+  {
+   "dato": "Personas sin seguro o con seguro insuficiente que dicen que no lo han comprado porque 'no han tenido tiempo' (encuesta 2023)",
+   "valor": 20,
+   "unidad": "%",
+   "fuente": "https://www.limra.com/en/newsroom/industry-trends/2023/three-misconceptions-may-deter-americans-from-getting-the-life-insurance-they-need/"
+  },
+  {
+   "dato": "Más de 100 millones de estadounidenses creen que no tienen suficiente seguro de vida (encuesta 2023)",
+   "valor": 100,
+   "unidad": "millones de personas",
+   "fuente": "https://www.limra.com/en/newsroom/industry-trends/2023/three-misconceptions-may-deter-americans-from-getting-the-life-insurance-they-need/"
+  },
+  {
+   "dato": "Personas sin seguro que dicen que no están seguras de cuánto necesitan o qué tipo comprar (encuesta 2014, dato más viejo)",
+   "valor": 37,
+   "unidad": "%",
+   "fuente": "https://www.limra.com/en/newsroom/industry-trends/2014/if-i-could-only-get-around-to-it/"
+  },
+  {
+   "dato": "Americanos que ven el seguro de vida solo como dinero para entierro y gastos finales",
+   "valor": 25,
+   "unidad": "%",
+   "fuente": "https://www.limra.com/en/newsroom/industry-trends/2023/three-misconceptions-may-deter-americans-from-getting-the-life-insurance-they-need/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "De cada 100 adultos, cuántos NO tendrían a su familia segura más de 2 años si falta quien trae el sueldo",
+   "expresion": "100-29",
+   "resultado": 71
+  },
+  {
+   "descripcion": "Diferencia en puntos entre quienes dicen que su familia dependería del seguro (54%) y quienes dicen que estarían seguros más de 2 años (29%)",
+   "expresion": "54-29",
+   "resultado": 25
+  },
+  {
+   "descripcion": "De cada 100 personas sin seguro, cuántas dicen que piensan sacarlo algún día",
+   "expresion": "100*0.55",
+   "resultado": 55
+  },
+  {
+   "descripcion": "De cada 100 personas sin seguro o con seguro insuficiente, cuántas dicen que no han tenido tiempo",
+   "expresion": "100*0.20",
+   "resultado": 20
+  },
+  {
+   "descripcion": "De cada 100 personas con seguro, cuántas desearían haberlo sacado antes",
+   "expresion": "100*0.23",
+   "resultado": 23
+  }
+ ],
+ "consejo": "Cambia la pregunta: no es '¿me quiero asegurar?', sino '¿quién se queda con las cuentas si yo falto?'. Escribe los nombres de quienes dependen de tu cheque (esposa, hijos, mamá allá). Esta semana pide una cotización y apunta el monto que necesitan para la renta, la troca y la comida. Fija una fecha para decidir, no 'luego lo veo'.",
+ "que_no_decir": [
+  "No decir que el seguro de vida es una inversión para ti en este video.",
+  "No dar cifras de lo que se junta o crece en el IUL, ni proyecciones de ahorro o retiro.",
+  "No repetir datos ya usados: 4 de cada 10 sin cobertura suficiente, adivinar el precio, $1 al día, el seguro del patrón de 1 vez el sueldo.",
+  "No afirmar que 'todos' dejan el seguro para después: son encuestas y es un porcentaje, no todos.",
+  "No presentar la cifra de 2014 (37% no sabe cuánto necesita) como si fuera actual.",
+  "No asustar ni hablar de la muerte con morbo: tono de papá a papá.",
+  "No prometer que el IUL paga siempre ni que cubre todo; hay condiciones de la póliza.",
+  "No decir que la encuesta es de hispanos: son datos de adultos en Estados Unidos en general."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "comenta",
+ "idea": "El seguro de vida no es para ti. Y por eso casi nadie lo saca a tiempo.",
+ "gancho_pedido": "El seguro de vida no es para ti. Y por eso casi nadie lo saca a tiempo.",
+ "ganchos_recientes": [
+  "El seguro que le dejas a tu viuda / no cuenta como ingreso ante el IRS. / Pero ese mismo dinero, sacado del retiro, / le puede costar más de $20,000.",
+  "Veinte años trabajando bajo el sol, / y nadie te ha revisado la piel. / Y el que llega tarde es peligroso. / Al final te digo la pregunta exacta",
+  "A los 40, casi nadie ha hecho / la cuenta de lo que vale su trabajo. / Y el seguro de tu trabajo / cubre apenas un pedacito de eso.",
+  "Tu corazón no espera a los cincuenta. / Presión y colesterol altos antes de los 40 / siguen contando aunque después te cuides. / Y un mes después de un infarto,",
+  "Dejas tu cuenta de retiro a tus hijos, / y el IRS cobra primero. / Un seguro de vida, en cambio, / generalmente llega sin impuesto sobre la renta.",
+  "Si ganas $50,000 al año, / vas a ganar más de $1,000,000 antes de retirarte. / Y ese millón no tiene ningún papel / que lo proteja si tú faltas.",
+  "Muchos hombres que trabajan en la obra / ya traen un diagnóstico guardado. / Y siguen trabajando como si nada. / Al final te digo las tres palabras",
+  "Si faltas a los cinco años de ahorrar, / tu familia recibe solo $24,000. / Hay una pregunta de siete palabras / que te dice si tu plan te protege."
+ ]
+}

@@ -1,0 +1,595 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: encuestas de adultos en Estados Unidos: 54% dice que su familia dependería del seguro de vida y 29% que estaría segura más de 2 años. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 5,
+  "fondo": "puntos",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "seguro de vida",
+   "contador": "seguro |de vida",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 24,
+     "y": 93,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       1,
+       "nadie"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 62,
+     "tam": 32,
+     "en": [
+      0,
+      "vida"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Cuál será la pregunta?",
+     "piensa": true,
+     "cola": -1,
+     "x": 26,
+     "y": 24,
+     "en": [
+      2,
+      "pregunta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    4
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "SEGURO",
+    "AJENO"
+   ],
+   "en": [
+    4,
+    "ajeno"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    5
+   ],
+   "capitulo": "quién cobra",
+   "contador": "lo cobra |otro",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "tu",
+     "que": "persona",
+     "x": 20,
+     "y": 94,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "objeto",
+     "objeto": "troca",
+     "x": 26,
+     "y": 30,
+     "tam": 28,
+     "en": [
+      5,
+      "troca"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "casa",
+     "x": 74,
+     "y": 30,
+     "tam": 26,
+     "en": [
+      6,
+      "casa"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "tu",
+     "en": [
+      7,
+      "jamás"
+     ]
+    },
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 76,
+     "y": 74,
+     "tam": 26,
+     "etiqueta": "QUIEN SE QUEDA",
+     "en": [
+      8,
+      "queda"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "lo dejas",
+   "contador": "luego |lo saco",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 78,
+     "y": 94,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "piel": 2,
+     "etiqueta": "SIN SEGURO"
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 20,
+     "y": 52,
+     "tam": 18,
+     "en": [
+      10,
+      "después"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "55%",
+     "x": 22,
+     "y": 80,
+     "tam": 9,
+     "color": "principal",
+     "en": [
+      11,
+      "55"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "Luego lo saco",
+     "piensa": true,
+     "cola": 1,
+     "x": 72,
+     "y": 14,
+     "en": [
+      12,
+      "piensa"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "encuesta",
+   "contador": "encuesta |adultos",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 94,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "casco",
+     "ropa": 1,
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       15,
+       "54"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "cifra",
+     "texto": "20%",
+     "x": 28,
+     "y": 28,
+     "tam": 11,
+     "color": "tinta",
+     "en": [
+      13,
+      "20"
+     ],
+     "sale": [
+      14,
+      "nadie"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "54%",
+     "x": 72,
+     "y": 28,
+     "tam": 11,
+     "color": "principal",
+     "en": [
+      15,
+      "54"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 70,
+     "tam": 28,
+     "en": [
+      16,
+      "dinero"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    17
+   ],
+   "capitulo": "sin tu sueldo",
+   "contador": "familia |sin ingreso",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 4,
+     "piel": 1
+    },
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 6,
+     "tam": 84,
+     "titulo": "Si falta tu sueldo",
+     "en": [
+      17
+     ],
+     "renglones": [
+      {
+       "texto": "Su familia dependería",
+       "valor": "54%",
+       "en": [
+        17
+       ]
+      },
+      {
+       "texto": "Segura más de 2 años",
+       "valor": "29%",
+       "en": [
+        17,
+        "29"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       18,
+       "años"
+      ],
+      "texto": "¡OJO!"
+     },
+     "total": {
+      "texto": "Renta de octubre",
+      "valor": "¿quién?",
+      "en": [
+       19,
+       "renta"
+      ]
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    20
+   ],
+   "capitulo": "la salida",
+   "contador": "seguro |indexado",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 22,
+     "y": 94,
+     "tam": 32,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       22,
+       "faltas"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "id": "iul",
+     "que": "texto",
+     "texto": "IUL",
+     "x": 50,
+     "y": 14,
+     "tam": 7,
+     "color": "principal",
+     "en": [
+      20,
+      "IUL"
+     ]
+    },
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 64,
+     "tam": 32,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      23,
+      "familia"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "iul",
+     "a": "fam",
+     "en": [
+      23,
+      "recibir"
+     ],
+     "hasta": [
+      23,
+      "seguir"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    24
+   ],
+   "capitulo": "piso cero",
+   "contador": "piso |0%",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "0%",
+    "etiqueta": "piso: no pierde",
+    "en": [
+     24,
+     "cero"
+    ]
+   },
+   "cae": {
+    "objeto": "familia",
+    "letrero": "FAMILIA",
+    "en": [
+     25,
+     "pierde"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "la pregunta",
+   "contador": "tú |decides",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 94,
+     "tam": 36,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       28,
+       "Quién"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "globo",
+     "texto": "¿Quién se queda con las cuentas si yo falto?",
+     "piensa": false,
+     "cola": -1,
+     "x": 30,
+     "y": 22,
+     "en": [
+      28,
+      "Quién"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 74,
+     "y": 58,
+     "tam": 28,
+     "etiqueta": "LAS CUENTAS",
+     "en": [
+      28,
+      "cuentas"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    29
+   ],
+   "capitulo": "qué hacer",
+   "contador": "tu tarea |esta semana",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 5,
+     "piel": 3
+    },
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 6,
+     "en": [
+      29
+     ],
+     "items": [
+      {
+       "texto": "Nombres de quienes dependen",
+       "en": [
+        29,
+        "nombres"
+       ]
+      },
+      {
+       "texto": "Tu esposa, tus hijos",
+       "en": [
+        30,
+        "esposa"
+       ]
+      },
+      {
+       "texto": "Tu mamá allá",
+       "en": [
+        30,
+        "mamá"
+       ]
+      },
+      {
+       "texto": "Una fecha para decidir",
+       "en": [
+        31,
+        "fecha"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    33
+   ],
+   "capitulo": "tu caso",
+   "contador": "comenta |IUL",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "IUL",
+     "x": 28,
+     "y": 62
+    },
+    {
+     "que": "globo",
+     "texto": "IUL",
+     "piensa": false,
+     "cola": 1,
+     "x": 28,
+     "y": 16,
+     "en": [
+      33,
+      "IUL"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 62,
+     "tam": 32,
+     "en": [
+      36,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    37
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    37,
+    "Sígueme"
+   ],
+   "compartir": [
+    38,
+    "compártelo"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,105 @@
+{
+ "titulo": "Retiro que también protege",
+ "angulo": "Un plan de retiro común solo tiene lo que has juntado hasta hoy: si faltas al año 5, tu familia recibe unos $24,000, y 1 de cada 6 hombres no llega a los 67.",
+ "explicacion": "Casi todos piensan en el retiro como algo que pasa si llegas vivo a los 65. Pero según el Seguro Social, 16% de los hombres muere antes de los 67. Una cuenta de ahorro solo vale lo que has puesto hasta ese día. Con $300 al mes desde los 35, a los 40 tendrías unos $24,176, y a los 65, $651,396 al 10% anual. El IUL junta las dos cosas: ahorro que crece para tu retiro (hasta 10% al año, piso cero) y un seguro de vida que protege a tu familia desde el primer día si no llegas.",
+ "datos": [
+  {
+   "dato": "Probabilidad de morir entre los 20 años y los 67 (hombres)",
+   "valor": 16,
+   "unidad": "%",
+   "fuente": "https://ssa.gov/OACT/NOTES/ran6/an2020-6.pdf"
+  },
+  {
+   "dato": "Probabilidad de morir entre los 20 años y los 67 (todos)",
+   "valor": 13,
+   "unidad": "%",
+   "fuente": "https://ssa.gov/OACT/NOTES/ran6/an2020-6.pdf"
+  },
+  {
+   "dato": "Personas de 35 a 44 años con alguna cuenta de retiro",
+   "valor": 61.5,
+   "unidad": "%",
+   "fuente": "https://www.congress.gov/crs-product/IF12928"
+  },
+  {
+   "dato": "Saldo mediano de retiro a los 35-44 años, entre quienes tienen cuenta",
+   "valor": 45000,
+   "unidad": "$",
+   "fuente": "https://finance.yahoo.com/news/retirement-savings-stack-ages-35-120000238.html"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Aportes totales al año 5 (empieza a los 35, $3,600 al año)",
+   "expresion": "3600*5",
+   "resultado": 18000
+  },
+  {
+   "descripcion": "Cuenta a los 40 (5 años, 10% anual, aporte al inicio del año)",
+   "expresion": "round(3600*((1.1**5-1)/0.1)*1.1,2)",
+   "resultado": 24176.2
+  },
+  {
+   "descripcion": "Cuenta a los 45 (10 años)",
+   "expresion": "round(3600*((1.1**10-1)/0.1)*1.1,2)",
+   "resultado": 63112.2
+  },
+  {
+   "descripcion": "Aportes totales a los 65 (30 años)",
+   "expresion": "3600*30",
+   "resultado": 108000
+  },
+  {
+   "descripcion": "Cuenta a los 65 (30 años al 10%)",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 651396.33
+  },
+  {
+   "descripcion": "Ganancia a los 65 (cuenta menos aportes)",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1-108000,2)",
+   "resultado": 543396.33
+  }
+ ],
+ "consejo": "Antes de abrir cualquier plan de retiro, pregúntate: «¿qué recibe mi familia si falto el año 5?». Si la respuesta es solo lo que he juntado, pídele a un agente con licencia que te cotice un IUL. Compara cuánto crece tu ahorro y cuánto protege a tu familia desde el primer día, con tu edad y tu aporte reales.",
+ "que_no_decir": [
+  "Que el 10% es una tasa fija o garantizada: es el máximo de un buen año, y un año malo vale 0%.",
+  "Que $651,396 es una promesa: es una proyección ilustrativa al 10% constante.",
+  "Que el IUL es mejor que el 401(k) para todos, o que reemplaza todo otro ahorro.",
+  "Inventar el monto del beneficio de fallecimiento: depende de edad, salud y póliza.",
+  "Prometer que no hay costos, límites o reglas: hay que leer la póliza.",
+  "Asustar con la muerte: el tono es protección, de papá a papá."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "Un plan de retiro que además protege a tu familia si no llegas al retiro.",
+ "gancho_pedido": "Un plan de retiro que además protege a tu familia si no llegas al retiro.",
+ "ganchos_recientes": [
+  "Te fue muy bien este año, / y tu cuenta de retiro te dice no. / Ya no cabe ni un dólar más. / Pero hay otra opción donde tú decides.",
+  "El seguro que le dejas a tu viuda / no cuenta como ingreso ante el IRS. / Pero ese mismo dinero, sacado del retiro, / le puede costar más de $20,000.",
+  "Veinte años trabajando bajo el sol, / y nadie te ha revisado la piel. / Y el que llega tarde es peligroso. / Al final te digo la pregunta exacta",
+  "A los 40, casi nadie ha hecho / la cuenta de lo que vale su trabajo. / Y el seguro de tu trabajo / cubre apenas un pedacito de eso.",
+  "Tu corazón no espera a los cincuenta. / Presión y colesterol altos antes de los 40 / siguen contando aunque después te cuides. / Y un mes después de un infarto,",
+  "Dejas tu cuenta de retiro a tus hijos, / y el IRS cobra primero. / Un seguro de vida, en cambio, / generalmente llega sin impuesto sobre la renta.",
+  "Si ganas $50,000 al año, / vas a ganar más de $1,000,000 antes de retirarte. / Y ese millón no tiene ningún papel / que lo proteja si tú faltas.",
+  "Muchos hombres que trabajan en la obra / ya traen un diagnóstico guardado. / Y siguen trabajando como si nada. / Al final te digo las tres palabras"
+ ]
+}

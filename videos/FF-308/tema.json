@@ -1,0 +1,87 @@
+{
+ "titulo": "El millón que casi nadie ha asegurado",
+ "angulo": "Casi nadie se siente millonario, pero con $50,000 al año tu trabajo hasta los 67 ya vale más de un millón, y es lo único grande que tienes sin ningún papel que lo proteja.",
+ "explicacion": "Tú no te sientes como alguien que va a ganar un millón. Pero es pura suma: $50,000 al año, durante los años que te faltan para los 67, que es la edad completa del Seguro Social si naciste en 1960 o después. A los 45 todavía te faltan 22 años, y son $1,100,000. A los 35 son 32 años, y son $1,600,000. Eso ni cuenta aumentos. Ese dinero es el que paga la casa, la troca y la escuela de tus hijos, y deja de llegar el día que tú faltas. Un seguro de vida con beneficiario es la forma de poner a ese ingreso un papel que lo proteja.",
+ "datos": [
+  {
+   "dato": "Edad de retiro completo del Seguro Social para quien nació en 1960 o después",
+   "valor": 67,
+   "unidad": "años",
+   "fuente": "https://www.elderlawanswers.com/why-the-social-security-retirement-age-is-now-67-not-65-21078"
+  },
+  {
+   "dato": "Sueldo anual del ejemplo (supuesto de la marca, sin aumentos)",
+   "valor": 50000,
+   "unidad": "$",
+   "fuente": "https://www.elderlawanswers.com/why-the-social-security-retirement-age-is-now-67-not-65-21078"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Años que le faltan a alguien de 45 años para los 67",
+   "expresion": "67-45",
+   "resultado": 22
+  },
+  {
+   "descripcion": "Lo que ganas de aquí a los 67 si tienes 45 años y ganas $50,000 al año",
+   "expresion": "50000*22",
+   "resultado": 1100000
+  },
+  {
+   "descripcion": "Años que le faltan a alguien de 35 años para los 67",
+   "expresion": "67-35",
+   "resultado": 32
+  },
+  {
+   "descripcion": "Lo que ganas de aquí a los 67 si tienes 35 años y ganas $50,000 al año",
+   "expresion": "50000*32",
+   "resultado": 1600000
+  },
+  {
+   "descripcion": "Sueldo mensual de $50,000 al año",
+   "expresion": "round(50000/12,2)",
+   "resultado": 4166.67
+  },
+  {
+   "descripcion": "Porcentaje de lo que vas a ganar (a los 35) que cubre un seguro del trabajo de 1 año de sueldo",
+   "expresion": "round(50000/1600000*100,2)",
+   "resultado": 3.13
+  }
+ ],
+ "consejo": "Haz la cuenta de tu propio millón: tu sueldo anual por los años que te faltan para los 67. Compara ese número con lo que hoy protege a tu familia, que suele ser el seguro del trabajo. Luego cotiza un seguro de vida indexado (IUL) con beneficiario nombrado para cubrir la diferencia. Es el que sigue contigo aunque cambies de patrón, y su dinero crece hasta un 10% al año con piso cero.",
+ "que_no_decir": [
+  "No prometas que el sueldo va a ser exactamente $50,000 todos los años ni que vas a trabajar hasta los 67",
+  "No digas que el seguro reemplaza todo el millón ni que tu familia recibirá el millón completo",
+  "No uses tasas de crecimiento ni proyecciones de ahorro del IUL en este video",
+  "No digas que eres millonario ni que ya tienes ese dinero: es un ingreso futuro que depende de que sigas trabajando",
+  "No repitas cifras de videos anteriores, como la de $1.4 millones hasta los 67 ni los números del seguro del trabajo de 1 vez el sueldo",
+  "No asustes con la muerte: habla de proteger el ingreso que sostiene la casa"
+ ],
+ "con_iul": true,
+ "beneficio_iul": "protección de la familia si tú faltas",
+ "cta_iul": "biografia",
+ "idea": "Si ganas cincuenta mil al año, vas a ganar más de un millón antes de retirarte. Eso es lo que hay que proteger.",
+ "gancho_pedido": "Si ganas cincuenta mil al año, vas a ganar más de un millón antes de retirarte. Eso es lo que hay que proteger.",
+ "ganchos_recientes": [
+  "Si tienes seguro en el trabajo, / tu familia puede cobrar la mitad. / Y tu patrón no te lo avisa. / Al final te digo las tres cosas",
+  "El polvo de la obra no duele hoy. / Se queda en tus pulmones por años. / Y cuando por fin se nota, / ya no tiene cura.",
+  "Te fue muy bien este año, / y tu cuenta de retiro te dice no. / Ya no cabe ni un dólar más. / Pero hay otra opción donde tú decides.",
+  "El seguro que le dejas a tu viuda / no cuenta como ingreso ante el IRS. / Pero ese mismo dinero, sacado del retiro, / le puede costar más de $20,000.",
+  "Veinte años trabajando bajo el sol, / y nadie te ha revisado la piel. / Y el que llega tarde es peligroso. / Al final te digo la pregunta exacta",
+  "A los 40, casi nadie ha hecho / la cuenta de lo que vale su trabajo. / Y el seguro de tu trabajo / cubre apenas un pedacito de eso.",
+  "Tu corazón no espera a los cincuenta. / Presión y colesterol altos antes de los 40 / siguen contando aunque después te cuides. / Y un mes después de un infarto,",
+  "Dejas tu cuenta de retiro a tus hijos, / y el IRS cobra primero. / Un seguro de vida, en cambio, / generalmente llega sin impuesto sobre la renta."
+ ]
+}

@@ -1,0 +1,90 @@
+{
+ "titulo": "El diagnóstico llega antes que la incapacidad",
+ "angulo": "La enfermedad no te saca del trabajo de golpe: el diagnóstico llega años antes, y esa ventana es el momento de armar la protección, no cuando ya no puedes trabajar.",
+ "explicacion": "Mucha gente cree que la enfermedad grave es cosa de viejos y que llega de sorpresa. Los datos del CDC muestran que a los 45–64 años 1 de cada 5 adultos ya tiene dos o más condiciones crónicas diagnosticadas. La hipertensión pasa de 7% en los jóvenes a 65% después de los 60. O sea, el cuerpo avisa antes: primero viene el diagnóstico y después, a veces, la incapacidad. Esa ventana entre uno y otro es el tiempo para revisar si tu seguro de vida te permite usar dinero en vida si te enfermas. [Pendiente: confirmar la cifra de 'la mitad de los hombres a los 50' con datos NHIS/NHANES por sexo y edad antes de usarla como gancho.]",
+ "datos": [
+  {
+   "dato": "Adultos de 45 a 64 años con dos o más condiciones crónicas diagnosticadas (2009-2010, NHIS)",
+   "valor": 21,
+   "unidad": "%",
+   "fuente": "https://www.cdc.gov/nchs/products/databriefs/db100.htm"
+  },
+  {
+   "dato": "Adultos de 65 o más con dos o más condiciones crónicas diagnosticadas (2009-2010)",
+   "valor": 45,
+   "unidad": "%",
+   "fuente": "https://www.cdc.gov/nchs/data/databriefs/db100.pdf"
+  },
+  {
+   "dato": "Prevalencia de hipertensión en adultos de 18 a 39 años",
+   "valor": 7,
+   "unidad": "%",
+   "fuente": "https://www.cdc.gov/nchs/products/databriefs/db263.htm"
+  },
+  {
+   "dato": "Prevalencia de hipertensión en adultos de 60 años o más",
+   "valor": 65,
+   "unidad": "%",
+   "fuente": "https://www.cdc.gov/nchs/products/databriefs/db263.htm"
+  },
+  {
+   "dato": "Adultos en EE.UU. con hipertensión",
+   "valor": 31,
+   "unidad": "%",
+   "fuente": "https://www.cdc.gov/nchs/products/databriefs/db263.htm"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Cuántas veces más común es la hipertensión después de los 60 que entre los 18 y 39 años",
+   "expresion": "round(65/7, 2)",
+   "resultado": 9.29
+  },
+  {
+   "descripcion": "Adultos de 45 a 64 años que NO tienen dos o más condiciones (porcentaje)",
+   "expresion": "100-21",
+   "resultado": 79
+  },
+  {
+   "descripcion": "Cuántas veces sube el porcentaje de dos o más condiciones al pasar de 45-64 años a 65 o más",
+   "expresion": "round(45/21, 2)",
+   "resultado": 2.14
+  }
+ ],
+ "consejo": "Revisa hoy, mientras estás sano, si tu seguro de vida incluye beneficios en vida por enfermedad crónica, crítica o terminal, y cuánto dinero podrías usar. Pide la póliza por escrito. Si no la tienes, cotiza una antes de que llegue un diagnóstico, porque con un diagnóstico asegurarte es más difícil y más caro.",
+ "que_no_decir": [
+  "Que la mitad de los hombres a los 50 tiene una condición diagnosticada, hasta confirmarlo con una fuente por sexo y edad",
+  "Que un diagnóstico significa que ya no puedes trabajar",
+  "Que el IUL cura o evita enfermedades",
+  "Que todos los seguros de vida pagan en vida si te enfermas: depende de la póliza y de cómo defina cada enfermedad",
+  "Que con un diagnóstico ya no puedes comprar seguro: puede ser más caro o negarse, pero no siempre",
+  "Cualquier cifra de cuánto crece o se junta en el IUL"
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "A los cincuenta, la mitad de los hombres ya tiene una condición de salud diagnosticada.",
+ "gancho_pedido": "A los cincuenta, la mitad de los hombres ya tiene una condición de salud diagnosticada.",
+ "ganchos_recientes": [
+  "El polvo de la obra no duele hoy. / Se queda en tus pulmones por años. / Y cuando por fin se nota, / ya no tiene cura.",
+  "Te fue muy bien este año, / y tu cuenta de retiro te dice no. / Ya no cabe ni un dólar más. / Pero hay otra opción donde tú decides.",
+  "El seguro que le dejas a tu viuda / no cuenta como ingreso ante el IRS. / Pero ese mismo dinero, sacado del retiro, / le puede costar más de $20,000.",
+  "Veinte años trabajando bajo el sol, / y nadie te ha revisado la piel. / Y el que llega tarde es peligroso. / Al final te digo la pregunta exacta",
+  "A los 40, casi nadie ha hecho / la cuenta de lo que vale su trabajo. / Y el seguro de tu trabajo / cubre apenas un pedacito de eso.",
+  "Tu corazón no espera a los cincuenta. / Presión y colesterol altos antes de los 40 / siguen contando aunque después te cuides. / Y un mes después de un infarto,",
+  "Dejas tu cuenta de retiro a tus hijos, / y el IRS cobra primero. / Un seguro de vida, en cambio, / generalmente llega sin impuesto sobre la renta.",
+  "Si ganas $50,000 al año, / vas a ganar más de $1,000,000 antes de retirarte. / Y ese millón no tiene ningún papel / que lo proteja si tú faltas."
+ ]
+}

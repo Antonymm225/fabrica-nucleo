@@ -1,0 +1,115 @@
+{
+ "titulo": "Tu propio cheque de retiro",
+ "angulo": "Hoy tu cheque llega solo cada semana; en el retiro el patrón eres tú, y cada cheque que te pagas sale de una cuenta que tuviste que llenar antes.",
+ "explicacion": "Toda tu vida alguien te depositó el sueldo. En el retiro ese cheque sale de tu propia cuenta: cada pago baja el saldo y nadie lo repone. Si quieres pagarte $3,000 al mes durante 25 años, necesitas haber juntado $900,000 sin contar nada más. Con aportes al inicio de cada año a 10% de crecimiento máximo, empezar a los 35 y llegar a los 60 pide unos $8,319 al año, y casi 77% del dinero sería crecimiento, no aporte tuyo. El IUL entra como el lugar donde ese ahorro crece con interés compuesto, con piso cero en los años malos.",
+ "datos": [
+  {
+   "dato": "Gasto anual promedio de los hogares de 55 años o más en EE. UU. (BLS, 2023); es lo que cuesta vivir, no lo que tú necesitas sacar de tu ahorro",
+   "valor": 69217,
+   "unidad": "$",
+   "fuente": "https://www.bls.gov/opub/reports/consumer-expenditures/2023/"
+  },
+  {
+   "dato": "Gasto anual promedio de todos los hogares de EE. UU. (BLS, 2023)",
+   "valor": 77280,
+   "unidad": "$",
+   "fuente": "https://www.bls.gov/opub/reports/consumer-expenditures/2023/"
+  },
+  {
+   "dato": "SUPUESTO del ejemplo (no es dato de fuente): cheque mensual que tendrías que pagarte de tu ahorro, es decir, lo que falta después del Seguro Social",
+   "valor": 3000,
+   "unidad": "$",
+   "fuente": "https://www.ssa.gov/oact/STATS/table4c6.html"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Gasto mensual promedio de un hogar de 55 años o más (BLS 2023)",
+   "expresion": "round(69217/12,2)",
+   "resultado": 5768.08
+  },
+  {
+   "descripcion": "Cheque que te pagas al año: $3,000 por 12 meses",
+   "expresion": "3000*12",
+   "resultado": 36000
+  },
+  {
+   "descripcion": "Total que sacas en 25 años (de los 60 a los 85), sin contar crecimiento, que es el ahorro mínimo a juntar",
+   "expresion": "3000*12*25",
+   "resultado": 900000
+  },
+  {
+   "descripcion": "Factor de crecimiento de aportes al inicio de cada año, 25 años al 10% (de los 35 a los 60)",
+   "expresion": "round(1.1*((1.1**25-1)/0.1),2)",
+   "resultado": 108.18
+  },
+  {
+   "descripcion": "Aporte anual para llegar a $900,000 a los 60 si empiezas a los 35 (al 10% máximo)",
+   "expresion": "round(900000/(1.1*((1.1**25-1)/0.1)),2)",
+   "resultado": 8319.33
+  },
+  {
+   "descripcion": "Aporte mensual equivalente",
+   "expresion": "round(900000/(1.1*((1.1**25-1)/0.1))/12,2)",
+   "resultado": 693.28
+  },
+  {
+   "descripcion": "Total que aportas de tu bolsillo en 25 años",
+   "expresion": "round(8319.33*25,2)",
+   "resultado": 207983.25
+  },
+  {
+   "descripcion": "Parte que pone el crecimiento (ganancia, no aporte tuyo)",
+   "expresion": "round(900000-8319.33*25,2)",
+   "resultado": 692016.75
+  },
+  {
+   "descripcion": "Porcentaje del dinero final que es crecimiento",
+   "expresion": "round((900000-8319.33*25)/900000*100,2)",
+   "resultado": 76.89
+  }
+ ],
+ "consejo": "Haz la cuenta al revés: decide cuánto cheque mensual necesitas pagarte después del Seguro Social, multiplica por 12 y por los años que quieres cubrir, y ese es el monto a juntar. Luego fija un aporte automático mensual para llegar ahí y pregunta por un IUL, donde ese ahorro crece con interés compuesto hasta 10% anual con piso cero.",
+ "que_no_decir": [
+  "No prometas que el IUL siempre da 10%: es el máximo de un buen año, un año malo vale 0%.",
+  "No digas que $3,000 al mes es lo que todos necesitan: es un ejemplo, no un dato.",
+  "No presentes los $8,319 al año como garantizados: es una proyección al 10% máximo.",
+  "No digas que el Seguro Social desaparece.",
+  "No uses el 40%, los $1,975, la regla del 4% ni mil al mes = $300,000: ya están en videos anteriores.",
+  "No cites esperanza de vida ni cheque promedio sin verificar la fuente.",
+  "No des asesoría fiscal ni prometas que el retiro del IUL no paga impuestos en todos los casos."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "El día que te retires, te vas a pagar el sueldo tú mismo. ¿De dónde?",
+ "gancho_pedido": "El día que te retires, te vas a pagar el sueldo tú mismo. ¿De dónde?",
+ "ganchos_recientes": [
+  "Si un día no puedes trabajar, / tu incapacidad paga solo una parte, / y solo por unas pocas semanas. / Y menos de la mitad la tiene.",
+  "Retirarse no es dejar de trabajar. / Es poder escoger si trabajas o no. / Al final te digo el papel / que debes pedir por escrito.",
+  "Un seguro de vida que solo paga / si te mueres es medio seguro. / Y la otra mitad, la enfermedad, / casi nadie te la cuenta.",
+  "¿Cuánto necesitas juntar para retirarte? / La cuenta es una multiplicación. / Pero casi todos usan el número equivocado. / Al final te digo por cuánto multiplicas,",
+  "Para sacar $2,000 al mes en tu retiro, / necesitas juntar mucho más de lo que crees. / Casi nadie hace esta cuenta a tiempo. / Al final te digo cuánto apartar al año",
+  "Tu retiro tiene tres patas: / Seguro Social, ahorro y lo tuyo. / A la mayoría le faltan dos. / Al final te digo cuánto cheque",
+  "Tu patrón no te ofrece plan de retiro, / y tampoco te va a avisar que te falta. / Al final te digo la pregunta / de cinco palabras que tienes que hacerle.",
+  "Si te atrasas con la renta, te llega carta. / Si te atrasas con tu retiro, nadie te avisa. / Ni tu patrón, ni el banco, ni el gobierno. / Al final te digo la cuenta exacta"
+ ]
+}

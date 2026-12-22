@@ -1,0 +1,116 @@
+{
+ "titulo": "La carta que nunca llega",
+ "angulo": "Para tu salud, tu troca y tu casa siempre llega un aviso, pero nadie te manda una carta que diga que vas atrasado con tu retiro, y el Seguro Social solo empieza a mandar su estado de cuenta en papel hasta los 60.",
+ "explicacion": "Si te atrasas con la tarjeta o con la renta, te llega un aviso. Con el retiro no pasa nada: ni el patrón, ni el banco, ni el gobierno te avisan que vas atrasado. El Seguro Social manda su estado de cuenta en papel solo a quien tiene 60 años o más y no ha cobrado ni abierto su cuenta en línea. Fidelity da una meta simple: 1 vez tu sueldo ahorrado a los 30 y 8 veces a los 60. Con $200 al mes desde los 30, al 10% anual (que es el máximo de un buen año, no una tasa fija), llegas a los 60 con $434,264.22, de los cuales solo $72,000 salieron de tu bolsillo.",
+ "datos": [
+  {
+   "dato": "Edad desde la que el SSA manda automáticamente el estado de cuenta en papel (solo si no cobras aún y no tienes cuenta en línea)",
+   "valor": 60,
+   "unidad": "años",
+   "fuente": "https://www.congress.gov/crs-product/R47183"
+  },
+  {
+   "dato": "Meta de Fidelity: veces tu sueldo ahorrado a los 30",
+   "valor": 1,
+   "unidad": "x sueldo",
+   "fuente": "https://www.boldin.com/retirement/how-much-should-you-have-saved-by-age/"
+  },
+  {
+   "dato": "Meta de Fidelity: veces tu sueldo ahorrado a los 40",
+   "valor": 3,
+   "unidad": "x sueldo",
+   "fuente": "https://www.boldin.com/retirement/how-much-should-you-have-saved-by-age/"
+  },
+  {
+   "dato": "Meta de Fidelity: veces tu sueldo ahorrado a los 60",
+   "valor": 8,
+   "unidad": "x sueldo",
+   "fuente": "https://www.boldin.com/retirement/how-much-should-you-have-saved-by-age/"
+  },
+  {
+   "dato": "Meta de Fidelity: veces tu sueldo ahorrado a los 67",
+   "valor": 10,
+   "unidad": "x sueldo",
+   "fuente": "https://www.boldin.com/retirement/how-much-should-you-have-saved-by-age/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Aporte anual de $200 al mes",
+   "expresion": "200*12",
+   "resultado": 2400
+  },
+  {
+   "descripcion": "Total que pones de tu bolsillo de los 30 a los 60 (30 años)",
+   "expresion": "2400*30",
+   "resultado": 72000
+  },
+  {
+   "descripcion": "Valor a los 60 con $2,400 al año al inicio de cada año, 10% anual, 30 años",
+   "expresion": "round(2400*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 434264.22
+  },
+  {
+   "descripcion": "Ganancia (crecimiento) dentro de ese total",
+   "expresion": "round(2400*((1.1**30-1)/0.1)*1.1-72000,2)",
+   "resultado": 362264.22
+  },
+  {
+   "descripcion": "Meta Fidelity a los 30 con sueldo de $50,000 (1 vez)",
+   "expresion": "50000*1",
+   "resultado": 50000
+  },
+  {
+   "descripcion": "Meta Fidelity a los 60 con sueldo de $50,000 (8 veces)",
+   "expresion": "50000*8",
+   "resultado": 400000
+  },
+  {
+   "descripcion": "Meta Fidelity a los 67 con sueldo de $50,000 (10 veces)",
+   "expresion": "50000*10",
+   "resultado": 500000
+  }
+ ],
+ "consejo": "No esperes aviso de nadie. Hoy mismo crea tu cuenta gratis en ssa.gov (my Social Security) para ver tu historial. Pon un recordatorio cada cumpleaños: ¿cuánto tengo ahorrado contra 1 vez mi sueldo a los 30, 3 a los 40, 6 a los 50? Si vas atrasado, arranca con un aporte automático mensual (por ejemplo $200) en un ahorro que crezca con interés compuesto, como un IUL. Platica con un agente con licencia para ver si te conviene.",
+ "que_no_decir": [
+  "No prometas que el 10% es fijo: es el máximo de un buen año, y un año malo vale 0%, no pérdida.",
+  "No digas que $434,264.22 es seguro ni garantizado: es una proyección con el 10% cada año.",
+  "No digas que el Seguro Social 'nunca' te manda nada: solo a los 60 o más, y si no abriste tu cuenta en línea.",
+  "No uses las metas de Fidelity como ley ni como diagnóstico personal: son una regla de referencia.",
+  "No compares empezar a los 30 contra empezar tarde: ya está en videos hechos.",
+  "No digas que el IUL es una cuenta de retiro del IRS ni hables de impuestos o préstamos, que son temas de otros videos."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "Nadie te va a mandar una carta diciendo que vas atrasado con tu retiro.",
+ "gancho_pedido": "Nadie te va a mandar una carta diciendo que vas atrasado con tu retiro.",
+ "ganchos_recientes": [
+  "El abuelo que empaca bolsas en el súper / tenía un plan: trabajar siempre. / Al final te digo cuánto de tu retiro / puede juntarse solo, sin que tú trabajes.",
+  "Si un día no puedes trabajar, / tu incapacidad paga solo una parte, / y solo por unas pocas semanas. / Y menos de la mitad la tiene.",
+  "Retirarse no es dejar de trabajar. / Es poder escoger si trabajas o no. / Al final te digo el papel / que debes pedir por escrito.",
+  "Un seguro de vida que solo paga / si te mueres es medio seguro. / Y la otra mitad, la enfermedad, / casi nadie te la cuenta.",
+  "¿Cuánto necesitas juntar para retirarte? / La cuenta es una multiplicación. / Pero casi todos usan el número equivocado. / Al final te digo por cuánto multiplicas,",
+  "Para sacar $2,000 al mes en tu retiro, / necesitas juntar mucho más de lo que crees. / Casi nadie hace esta cuenta a tiempo. / Al final te digo cuánto apartar al año",
+  "Tu retiro tiene tres patas: / Seguro Social, ahorro y lo tuyo. / A la mayoría le faltan dos. / Al final te digo cuánto cheque",
+  "Tu patrón no te ofrece plan de retiro, / y tampoco te va a avisar que te falta. / Al final te digo la pregunta / de cinco palabras que tienes que hacerle."
+ ]
+}

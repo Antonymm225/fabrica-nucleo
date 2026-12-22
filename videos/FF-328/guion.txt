@@ -1,0 +1,50 @@
+# FF-328 · Finanzas Familiares · EST-01 · La carta que nunca llega
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Edad desde la que el SSA manda automáticamente el estado de cuenta en papel (solo si no cobras aún y no tienes cuenta en línea) = 60 años · https://www.congress.gov/crs-product/R47183
+# Fuente: Meta de Fidelity: veces tu sueldo ahorrado a los 30 = 1 x sueldo · https://www.boldin.com/retirement/how-much-should-you-have-saved-by-age/
+# Fuente: Meta de Fidelity: veces tu sueldo ahorrado a los 40 = 3 x sueldo · https://www.boldin.com/retirement/how-much-should-you-have-saved-by-age/
+# Fuente: Meta de Fidelity: veces tu sueldo ahorrado a los 60 = 8 x sueldo · https://www.boldin.com/retirement/how-much-should-you-have-saved-by-age/
+# Fuente: Meta de Fidelity: veces tu sueldo ahorrado a los 67 = 10 x sueldo · https://www.boldin.com/retirement/how-much-should-you-have-saved-by-age/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Si te atrasas con la *renta*, te llega *carta*.
+Si te atrasas con tu *retiro*, nadie te avisa.
+Ni tu *patrón*, ni el banco, ni el gobierno.
+Al final te digo la *cuenta exacta*
+que debes hacer en cada *cumpleaños*.
+Se llama la *carta que nunca llega*.
+Atrasado con la *tarjeta*, te llaman.
+Atrasado con la *troca*, te la quitan.
+Atrasado con tu *retiro*, puro silencio.
+El Seguro Social sí manda *estado de cuenta*,
+pero en papel solo a los [60|sesenta],
+y solo si no abriste tu *cuenta en línea*.
+Mientras tanto, los años siguen *corriendo*.
+Una salida es el [IUL|a yu el],
+un *seguro de vida indexado*.
+Es tuyo, y tu dinero puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde* por esa caída.
+Tiene *piso cero*.
+Si empiezas a los *treinta*, con [$2,400|dos mil cuatrocientos dólares] al año,
+a los [60|sesenta] podrías llegar a unos
+[$434,000|cuatrocientos treinta y cuatro mil] para tu *retiro*.
+Pero aquí viene lo que *nadie* te dice:
+de ese total, solo [$72,000|setenta y dos mil]
+salieron de tu *bolsillo*.
+El resto sería *crecimiento*, no tu sudor.
+Ahora sí, la *cuenta de cumpleaños*:
+una vez tu sueldo a los treinta,
+tres veces a los cuarenta,
+y ocho veces a los [60|sesenta].
+Es una regla de *referencia*, no una ley.
+Si vas abajo, arranca con un *aporte automático*.
+No esperes aviso de *nadie*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien espera una *carta*.

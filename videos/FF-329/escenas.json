@@ -1,0 +1,646 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: cheque de $3,000 al mes por 25 años; aportes desde los 35 con crecimiento de hasta 10% al año. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 5,
+  "fondo": "liso",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu retiro",
+   "contador": "tu sueldo |tú mismo",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 28,
+     "y": 92,
+     "tam": 36,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       2,
+       "dónde"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 58,
+     "tam": 30,
+     "etiqueta": "TU SUELDO",
+     "en": [
+      1,
+      "sueldo"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿De dónde sale?",
+     "piensa": true,
+     "cola": -1,
+     "x": 30,
+     "y": 22,
+     "en": [
+      2,
+      "dónde"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    3
+   ],
+   "capitulo": "el número",
+   "contador": "tu cuenta |¿cuánto?",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "alcancia",
+     "x": 50,
+     "y": 22,
+     "tam": 28,
+     "etiqueta": "TU CUENTA",
+     "en": [
+      3,
+      "final"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "$ ? ? ?",
+     "x": 50,
+     "y": 58,
+     "tam": 12,
+     "color": "principal",
+     "etiqueta": "el número exacto",
+     "en": [
+      3,
+      "número"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "la trampa",
+   "filas": [
+    "TU",
+    "PATRON"
+   ],
+   "en": [
+    5,
+    "patrón"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "hoy y mañana",
+   "contador": "cheque |solo",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "p4",
+     "que": "persona",
+     "x": 22,
+     "y": 92,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "cambia": {
+      "en": [
+       8,
+       "Ese"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "billete",
+     "x": 22,
+     "y": 34,
+     "tam": 24,
+     "etiqueta": "TU CHEQUE",
+     "entra": "cae",
+     "en": [
+      6,
+      "cheque"
+     ],
+     "sale": [
+      8,
+      "Ese"
+     ]
+    },
+    {
+     "id": "a4",
+     "que": "objeto",
+     "objeto": "alcancia",
+     "x": 76,
+     "y": 40,
+     "tam": 30,
+     "etiqueta": "TU CUENTA",
+     "en": [
+      8,
+      "cuenta"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "a4",
+     "a": "p4",
+     "en": [
+      8,
+      "sale"
+     ],
+     "hasta": [
+      9,
+      "saldo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    10
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "cheque |$3,000",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "preocupado",
+     "gorro": "casco"
+    },
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 6,
+     "tam": 82,
+     "titulo": "Tu cheque de retiro",
+     "en": [
+      11
+     ],
+     "renglones": [
+      {
+       "texto": "Al mes",
+       "valor": "$3,000",
+       "en": [
+        11,
+        "3,000"
+       ]
+      },
+      {
+       "texto": "Al año",
+       "valor": "$36,000",
+       "en": [
+        12,
+        "36,000"
+       ]
+      },
+      {
+       "texto": "Años de retiro",
+       "valor": "25",
+       "en": [
+        13,
+        "veinticinco"
+       ]
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    14
+   ],
+   "capitulo": "lo que no sabes",
+   "contador": "cuenta |vacía",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "cv",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 50,
+     "y": 16,
+     "tam": 22,
+     "etiqueta": "CUENTA VACÍA",
+     "en": [
+      14,
+      "cuenta"
+     ]
+    },
+    {
+     "que": "tacha",
+     "sobre": "cv",
+     "en": [
+      14,
+      "sale"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "77%",
+     "x": 50,
+     "y": 52,
+     "tam": 11,
+     "color": "principal",
+     "etiqueta": "no lo pones tú",
+     "en": [
+      16,
+      "77"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 22,
+     "cara": "preocupado",
+     "gorro": "sombrero",
+     "cambia": {
+      "en": [
+       15,
+       "nadie"
+      ],
+      "cara": "sorprendido"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    18
+   ],
+   "capitulo": "el tiempo",
+   "contador": "empiezas |temprano",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 28,
+     "y": 42,
+     "tam": 32,
+     "etiqueta": "EL TIEMPO"
+    },
+    {
+     "que": "persona",
+     "x": 72,
+     "y": 92,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "TÚ",
+     "en": [
+      19,
+      "empiezas"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 28,
+     "y": 80,
+     "en": [
+      19,
+      "temprano"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Dónde la hago crecer?",
+     "piensa": true,
+     "cola": 1,
+     "x": 72,
+     "y": 20,
+     "en": [
+      20,
+      "dónde"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    21
+   ],
+   "capitulo": "el IUL",
+   "contador": "crece |hasta 10%",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "alcancia",
+     "x": 50,
+     "y": 62,
+     "tam": 34,
+     "etiqueta": "TU IUL",
+     "en": [
+      21,
+      "IUL"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "HASTA 10% AL AÑO",
+     "x": 50,
+     "y": 18,
+     "tam": 5,
+     "color": "verde",
+     "en": [
+      23,
+      "hasta"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 84,
+     "y": 70,
+     "en": [
+      22,
+      "tuyo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    24
+   ],
+   "capitulo": "piso cero",
+   "contador": "piso |0%",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "grafica",
+     "x": 50,
+     "y": 88,
+     "inicio": 8319,
+     "final": 900000,
+     "barras": 12,
+     "desdeTexto": "HOY",
+     "hastaTexto": "A LOS 60",
+     "etiqueta": "nunca baja",
+     "en": [
+      24,
+      "mercado"
+     ],
+     "hasta": [
+      25,
+      "cero"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "PISO CERO",
+     "x": 50,
+     "y": 12,
+     "tam": 6,
+     "color": "verde",
+     "en": [
+      25,
+      "piso"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    26
+   ],
+   "capitulo": "el número",
+   "contador": "necesitas |$900,000",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "+$900,000",
+    "etiqueta": "en tu cuenta",
+    "en": [
+     27,
+     "900,000"
+    ]
+   },
+   "cae": {
+    "objeto": "alcancia",
+    "letrero": "RETIRO",
+    "en": [
+     27,
+     "sesenta"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    30
+   ],
+   "capitulo": "desde los 35",
+   "contador": "aportas |$693 al mes",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "p11",
+     "que": "persona",
+     "x": 20,
+     "y": 92,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "A LOS 35"
+    },
+    {
+     "que": "cifra",
+     "texto": "$693",
+     "x": 50,
+     "y": 26,
+     "tam": 11,
+     "color": "principal",
+     "etiqueta": "al mes",
+     "en": [
+      31,
+      "693"
+     ]
+    },
+    {
+     "id": "a11",
+     "que": "objeto",
+     "objeto": "alcancia",
+     "x": 80,
+     "y": 68,
+     "tam": 26,
+     "etiqueta": "A LOS 60",
+     "en": [
+      32,
+      "sesenta"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "p11",
+     "a": "a11",
+     "en": [
+      31,
+      "693"
+     ],
+     "hasta": [
+      32,
+      "llegar"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    33
+   ],
+   "capitulo": "quién pone qué",
+   "contador": "juntas |$900,000",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "torre",
+     "x": 28,
+     "y": 95,
+     "tam": 52,
+     "valor": 208000,
+     "max": 692000,
+     "prefijo": "$",
+     "etiqueta": "TU APORTE",
+     "en": [
+      33,
+      "bolsillo"
+     ],
+     "hasta": [
+      33,
+      "208,000"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 72,
+     "y": 95,
+     "tam": 52,
+     "valor": 692000,
+     "max": 692000,
+     "prefijo": "$",
+     "etiqueta": "CRECIMIENTO",
+     "en": [
+      34,
+      "demás"
+     ],
+     "hasta": [
+      34,
+      "692,000"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    35
+   ],
+   "capitulo": "tu siguiente paso",
+   "contador": "link |biografía",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Link en mi biografía",
+     "x": 26,
+     "y": 50
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "x": 74,
+     "y": 26,
+     "tam": 6,
+     "color": "principal",
+     "en": [
+      36,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      36,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 70,
+     "tam": 30,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      38,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    39
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    39,
+    "Sígueme"
+   ],
+   "compartir": [
+    40,
+    "compártelo"
+   ]
+  }
+ ]
+}

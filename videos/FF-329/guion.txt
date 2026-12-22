@@ -1,0 +1,50 @@
+# FF-329 · Finanzas Familiares · EST-01 · Tu propio cheque de retiro
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Gasto anual promedio de los hogares de 55 años o más en EE. UU. (BLS, 2023); es lo que cuesta vivir, no lo que tú necesitas sacar de tu ahorro = 69217 $ · https://www.bls.gov/opub/reports/consumer-expenditures/2023/
+# Fuente: Gasto anual promedio de todos los hogares de EE. UU. (BLS, 2023) = 77280 $ · https://www.bls.gov/opub/reports/consumer-expenditures/2023/
+# Fuente: SUPUESTO del ejemplo (no es dato de fuente): cheque mensual que tendrías que pagarte de tu ahorro, es decir, lo que falta después del Seguro Social = 3000 $ · https://www.ssa.gov/oact/STATS/table4c6.html
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+El día que te *retires*,
+te vas a pagar el *sueldo* tú mismo.
+¿De dónde va a salir ese *cheque*?
+Al final te digo el *número* exacto
+que debe tener tu cuenta ese día.
+Se llama *ser tu propio patrón*.
+Hoy tu cheque llega *solo*,
+cada semana, sin que hagas *nada*.
+Ese día, el cheque sale de *tu cuenta*.
+Y cada pago *baja* el saldo.
+Nadie lo *repone*.
+Digamos que quieres pagarte [$3,000|tres mil dólares] al mes.
+Son [$36,000|treinta y seis mil dólares] al *año*,
+durante veinticinco años de *retiro*.
+Si la cuenta está *vacía*, el cheque no sale.
+Pero aquí viene lo que *nadie* te dice:
+casi [77%|setenta y siete por ciento] de esa cuenta
+no sale de *tu bolsillo*.
+Lo pone el *tiempo*,
+si empiezas *temprano*.
+¿Y dónde la haces *crecer*?
+En un [IUL|a yu el], un *seguro de vida indexado*.
+Es *tuyo*, y tu dinero puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde* por esa caída.
+Tiene *piso cero*.
+Ahora sí, el *número* exacto:
+A los sesenta necesitas [$900,000|novecientos mil dólares].
+Con eso, tu cheque de [$3,000|tres mil dólares]
+sale veinticinco años *sin parar*.
+Si empiezas a los treinta y cinco,
+con unos [$693|seiscientos noventa y tres] al mes,
+a los sesenta podrías *llegar* a esa cuenta.
+De tu bolsillo salen unos [$208,000|doscientos ocho mil].
+Lo demás, [$692,000|seiscientos noventa y dos mil], lo pone el *crecimiento*.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien sueña con *retirarse*.

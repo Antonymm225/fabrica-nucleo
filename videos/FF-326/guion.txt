@@ -1,0 +1,46 @@
+# FF-326 · Finanzas Familiares · EST-01 · Las tres patas del retiro
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Cheque mensual promedio del Seguro Social para un trabajador jubilado, diciembre 2024 = 1975 $ · https://www.ssa.gov/policy/docs/statcomps/supplement/2025/supplement25.pdf
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Tu retiro tiene *tres patas*:
+Seguro Social, ahorro y *lo tuyo*.
+A la mayoría le *faltan dos*.
+Al final te digo cuánto *cheque*
+te suma la *tercera pata* al mes.
+Se llama el *retiro de una pata*.
+La primera pata es el *Seguro Social*.
+El cheque promedio: [$1,975|mil novecientos setenta y cinco] al mes.
+¿Con eso pagas tu *renta* y comida?
+La segunda es el ahorro del *trabajo*,
+y en oficios y *empresas chicas*,
+muchas veces *no existe*.
+Pero aquí viene lo que *nadie te dice*:
+la tercera pata no depende de *ningún patrón*.
+Un *ahorro* tuyo que tú abres.
+Es un [IUL|a yu el], un *seguro de vida indexado*.
+Es tuyo, y tu dinero puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierdes* por esa caída.
+Tiene *piso cero*.
+Si empiezas hoy y ahorras
+[$3,000|tres mil dólares] al año, *tres décadas*,
+podrías llegar a unos
+[$542,000|quinientos cuarenta y dos mil dólares] para tu *retiro*.
+De tu bolsillo salen solo [$90,000|noventa mil dólares].
+Y depende de *cuándo empieces*.
+Ahora sí, el cheque de la *tercera pata*:
+sacando el [4%|cuatro por ciento] al año,
+son cerca de [$1,800|mil ochocientos dólares] al *mes*.
+Súmalo al *Seguro Social*:
+casi [$3,800|tres mil ochocientos dólares] al mes.
+Casi el *doble* que con una pata.
+Arma tu mesa con *tres patas*.
+Comenta la palabra [IUL|a yu el]
+y te mando el *link*.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien solo espera el *Seguro Social*.

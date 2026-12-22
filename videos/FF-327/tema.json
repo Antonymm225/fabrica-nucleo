@@ -1,0 +1,88 @@
+{
+ "titulo": "Nadie te avisa que no hay plan",
+ "angulo": "Ningún patrón está obligado por ley federal a ofrecerte un 401(k), ni a avisarte que no lo tiene: si no te lo ofrecen, el retiro no existe hasta que tú lo abras.",
+ "explicacion": "Mucha gente cree que si el patrón no habla del retiro, es porque no hay nada que hacer, o que la ley obliga a las empresas a tener un plan. No es así. Ninguna ley federal obliga a un patrón privado a ofrecer un 401(k). Y no hay ningún aviso que te diga que te estás quedando sin plan. Para el patrón, ese silencio es normal. Para ti son años de ahorro que no se juntan. La salida no depende de él: abres tú un ahorro propio con crecimiento, como un IUL, que no necesita patrón.",
+ "datos": [
+  {
+   "dato": "Porcentaje de trabajadores de la industria privada con acceso a un plan de retiro en el trabajo (marzo 2023, BLS). Es decir, 3 de cada 10 no tienen acceso.",
+   "valor": 70,
+   "unidad": "%",
+   "fuente": "https://www.bls.gov/spotlight/2024/celebrating-50-years-of-protected-retirement-plans/home.htm"
+  },
+  {
+   "dato": "Aproximadamente 4 de cada 10 trabajadores siguen sin acceso a un plan de retiro en el trabajo (datos del Censo, según el reporte de 401k Specialist). Cifra por verificar en la fuente.",
+   "valor": 40,
+   "unidad": "%",
+   "fuente": "https://401kspecialistmag.com/4-in-10-working-americans-lack-retirement-plan-access-census-bureau-data-shows/"
+  },
+  {
+   "dato": "No hay ley federal que obligue a un patrón privado a ofrecer un 401(k). Solo algunos estados exigen ofrecer algún plan. Es una regla, no una cifra: valor 0 solo como marcador.",
+   "valor": 0,
+   "unidad": "$",
+   "fuente": "https://www.hrcloud.com/resources/glossary/401k-plan"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Aportes totales de $200 al mes ($2,400 al año) de los 30 a los 60 años (30 años)",
+   "expresion": "2400*30",
+   "resultado": 72000
+  },
+  {
+   "descripcion": "Valor a los 60 años con 10% anual, aporte de $2,400 al inicio de cada año, interés anual, 30 años",
+   "expresion": "round(2400*(((1+0.10)**30-1)/0.10)*(1+0.10),2)",
+   "resultado": 434264.22
+  },
+  {
+   "descripcion": "Parte que es ganancia por interés y no aporte tuyo",
+   "expresion": "round(2400*(((1+0.10)**30-1)/0.10)*(1+0.10)-72000,2)",
+   "resultado": 362264.22
+  },
+  {
+   "descripcion": "Lo que equivale al día el aporte de $2,400 al año",
+   "expresion": "round(2400/365,2)",
+   "resultado": 6.58
+  }
+ ],
+ "consejo": "No esperes a que el patrón te hable del retiro: pregúntale hoy en una frase si hay plan. Si la respuesta es no, abre tú tu propio ahorro para el retiro. Cotiza un IUL con un agente con licencia y empieza con una cantidad que puedas sostener, por ejemplo $200 al mes. Mientras más pronto lo hagas, más años trabajan por ti.",
+ "que_no_decir": [
+  "No digas que el patrón hace algo ilegal por no ofrecer 401(k): no está obligado a nivel federal.",
+  "No prometas que el IUL siempre crece 10%: es el máximo de un buen año, y un año malo vale 0%.",
+  "No presentes $434,264 como garantizado: es una proyección con 10% todos los años.",
+  "No digas que 'todos' los patrones chicos no ofrecen plan.",
+  "No uses la cifra de 'más de la mitad de los hispanos sin plan' ni la comparación 'empezar antes vs. tarde': ya están en videos hechos."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "El patrón que no te ofrece 401k no te va a avisar que te falta algo.",
+ "gancho_pedido": "El patrón que no te ofrece 401k no te va a avisar que te falta algo.",
+ "ganchos_recientes": [
+  "Tu patrón te puede guardar el puesto / y no pagarte ni un dólar. / Y en un negocio chico, ni el puesto. / Hay tres números que deciden",
+  "El abuelo que empaca bolsas en el súper / tenía un plan: trabajar siempre. / Al final te digo cuánto de tu retiro / puede juntarse solo, sin que tú trabajes.",
+  "Si un día no puedes trabajar, / tu incapacidad paga solo una parte, / y solo por unas pocas semanas. / Y menos de la mitad la tiene.",
+  "Retirarse no es dejar de trabajar. / Es poder escoger si trabajas o no. / Al final te digo el papel / que debes pedir por escrito.",
+  "Un seguro de vida que solo paga / si te mueres es medio seguro. / Y la otra mitad, la enfermedad, / casi nadie te la cuenta.",
+  "¿Cuánto necesitas juntar para retirarte? / La cuenta es una multiplicación. / Pero casi todos usan el número equivocado. / Al final te digo por cuánto multiplicas,",
+  "Para sacar $2,000 al mes en tu retiro, / necesitas juntar mucho más de lo que crees. / Casi nadie hace esta cuenta a tiempo. / Al final te digo cuánto apartar al año",
+  "Tu retiro tiene tres patas: / Seguro Social, ahorro y lo tuyo. / A la mayoría le faltan dos. / Al final te digo cuánto cheque"
+ ]
+}

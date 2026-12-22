@@ -1,0 +1,149 @@
+{
+ "ficha": {
+  "titulo": "Nadie te avisa que el retiro lo abres tú",
+  "angulo": "Ninguna ley federal obliga al patrón a ofrecerte un plan de retiro, ni a avisarte que no lo tienes: si no hay plan, nadie te dice que el hueco es tuyo y que puedes abrir tu propia cuenta sin permiso del patrón.",
+  "explicacion": "Muchos creen que si el patrón no ofrece 401(k) es porque no hay nada que hacer, o que el patrón debería avisarte. La ley federal no lo obliga a ofrecer un plan, y por eso tampoco te avisa. El silencio no significa que estés al día: significa que tu retiro no empezó. Puedes abrir tú mismo una cuenta de retiro individual (IRA), que en 2025 permite aportar hasta $7,000 al año. El ejemplo: $200 al mes desde los 33 hasta los 63, con 10% anual, llegan a unos $434,264, y solo $72,000 salen de tu bolsillo.",
+  "datos": [
+   {
+    "dato": "Límite de aporte anual a una IRA en 2025 (menores de 50 años). PENDIENTE DE VERIFICAR",
+    "valor": 7000,
+    "unidad": "$",
+    "fuente": "https://www.irs.gov/newsroom/401k-limit-increases-to-23500-for-2025-ira-limit-remains-at-7000"
+   },
+   {
+    "dato": "La ley federal (ERISA) no obliga al patrón a ofrecer un plan de retiro; es voluntario. PENDIENTE DE VERIFICAR (dato cualitativo, sin cifra)",
+    "valor": 0,
+    "unidad": "% de patrones obligados por ley federal",
+    "fuente": "https://www.dol.gov/general/topic/retirement/typesofplans"
+   },
+   {
+    "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+    "valor": 10,
+    "unidad": "%",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   },
+   {
+    "dato": "Piso del IUL: no pierde por la caída del mercado",
+    "valor": 0,
+    "unidad": "%",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   },
+   {
+    "dato": "Retiro: 'podrías llegar hasta medio millón'",
+    "valor": 500000,
+    "unidad": "$",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   }
+  ],
+  "calculos": [
+   {
+    "descripcion": "Aporte total propio: $2,400 al año (o $200 al mes) durante 30 años (de los 33 a los 63)",
+    "expresion": "2400*30",
+    "resultado": 72000
+   },
+   {
+    "descripcion": "Valor a los 63 con aporte al inicio de cada año, 10% anual, 30 años",
+    "expresion": "round(2400*(((1.1**30)-1)/0.1)*1.1,2)",
+    "resultado": 434264.22
+   },
+   {
+    "descripcion": "Ganancia (interés) = valor final menos lo aportado",
+    "expresion": "round(2400*(((1.1**30)-1)/0.1)*1.1-72000,2)",
+    "resultado": 362264.22
+   },
+   {
+    "descripcion": "Cuántas veces es el valor final contra lo aportado",
+    "expresion": "round(434264.22/72000,2)",
+    "resultado": 6.03
+   },
+   {
+    "descripcion": "Qué parte del límite IRA de $7,000 se usa con $2,400 al año",
+    "expresion": "round(2400/7000*100,2)",
+    "resultado": 34.29
+   }
+  ],
+  "consejo": "Pregúntale a tu patrón una sola cosa: «¿tenemos plan de retiro?». Si dice que no, no esperes a que te avise. Abre tú una cuenta de retiro (IRA) o un seguro de vida indexado (IUL) con aporte automático, aunque empieces con $200 al mes. Un IUL crece hasta 10% al año, con piso cero en los años malos. Eso sí, pide a un agente con licencia que te explique costos y límites de la póliza antes de firmar.",
+  "que_no_decir": [
+   "No digas que el patrón está obligado a ofrecer 401(k) ni que hace algo ilegal al no ofrecerlo.",
+   "No prometas que el 10% es una tasa fija: es el máximo de un buen año, y un año malo vale 0%.",
+   "No digas que $434,264 está garantizado: es una proyección con 10% todos los años.",
+   "No presentes el IUL como mejor que la IRA en todo caso, ni como inversión sin costos.",
+   "No repitas las cifras de FF-101 (más de la mitad de hispanos sin plan) ni los ejemplos de $300, $400, $100 al mes o $5 al día.",
+   "No des el límite de $7,000 como permanente: cambia con el año y con la edad."
+  ],
+  "con_iul": true,
+  "beneficio_iul": "ahorro para el retiro",
+  "cta_iul": "biografia",
+  "idea": "El patrón que no te ofrece 401k no te va a avisar que te falta algo.",
+  "gancho_pedido": "El patrón que no te ofrece 401k no te va a avisar que te falta algo.",
+  "ganchos_recientes": [
+   "Tu patrón te puede guardar el puesto / y no pagarte ni un dólar. / Y en un negocio chico, ni el puesto. / Hay tres números que deciden",
+   "El abuelo que empaca bolsas en el súper / tenía un plan: trabajar siempre. / Al final te digo cuánto de tu retiro / puede juntarse solo, sin que tú trabajes.",
+   "Si un día no puedes trabajar, / tu incapacidad paga solo una parte, / y solo por unas pocas semanas. / Y menos de la mitad la tiene.",
+   "Retirarse no es dejar de trabajar. / Es poder escoger si trabajas o no. / Al final te digo el papel / que debes pedir por escrito.",
+   "Un seguro de vida que solo paga / si te mueres es medio seguro. / Y la otra mitad, la enfermedad, / casi nadie te la cuenta.",
+   "¿Cuánto necesitas juntar para retirarte? / La cuenta es una multiplicación. / Pero casi todos usan el número equivocado. / Al final te digo por cuánto multiplicas,",
+   "Para sacar $2,000 al mes en tu retiro, / necesitas juntar mucho más de lo que crees. / Casi nadie hace esta cuenta a tiempo. / Al final te digo cuánto apartar al año",
+   "Tu retiro tiene tres patas: / Seguro Social, ahorro y lo tuyo. / A la mayoría le faltan dos. / Al final te digo cuánto cheque"
+  ]
+ },
+ "video": {
+  "ganchos": [
+   "Si tu patrón no te ofrece plan de retiro, / nadie te va a avisar que te falta algo. / Al final te digo las cuatro palabras que tienes que preguntarle. [El error de hoy]",
+   "Que tu patrón no diga nada del retiro / no significa que estés al día. / Significa que tu retiro no ha empezado. Al final te digo la pregunta exacta. [La contradicción]",
+   "Tu patrón sabe algo de tu retiro / que no tiene ninguna obligación de decirte. / Al final te digo las cuatro palabras que lo hacen hablar. [El secreto del otro lado]",
+   "Dos roofers, el mismo patrón sin plan de retiro. / Al retirarse, uno tiene ahorro y el otro no tiene nada. / Te cuento qué hizo el primero. [Dos personas]",
+   "Cada año que tu patrón se queda callado, / tu retiro sigue en cero. / Al final te digo la pregunta de cuatro palabras. [El reloj]",
+   "¿Quién te avisa que no tienes retiro? / Nadie. Ni tu patrón. / Al final te digo qué pregunta le cambia todo. [La pregunta que pica]",
+   "Hay una cuenta de retiro que puedes abrir tú / y que nadie te va a avisar que existe. / Al final te digo la pregunta que hay que hacer primero. [Lo que te deben]",
+   "Nunca esperes a que tu patrón te hable del retiro. / No tiene que hacerlo, y no lo va a hacer. / Al final te digo las cuatro palabras que sí debes decirle. [La frase prohibida]"
+  ],
+  "gancho_elegido": "Si tu patrón no te ofrece plan de retiro, nadie te va a avisar que te falta algo. Frena el scroll porque habla de él y de algo que le pasa hoy sin darse cuenta (nadie le avisa), y el open loop promete algo concreto: cuatro palabras exactas.",
+  "titulo": "El retiro lo abres tú",
+  "lineas": [
+   "Si tu patrón no te ofrece *plan de retiro*,",
+   "nadie te va a *avisar* que te falta algo.",
+   "Y ese hueco no es de él, es *tuyo*.",
+   "Al final te digo las *cuatro palabras*",
+   "que tienes que preguntarle a tu patrón.",
+   "Se llama el *retiro en blanco*.",
+   "En Estados Unidos, la ley federal",
+   "no obliga al patrón a ofrecerte",
+   "*ninguna cuenta* de retiro.",
+   "Y como no tiene que ofrecerla,",
+   "tampoco tiene que *avisarte*.",
+   "Su silencio no dice que estás *al día*.",
+   "Dice que tu retiro *no ha empezado*.",
+   "Pero aquí viene lo que *nadie* te dice:",
+   "tú puedes abrir tu propia *cuenta de retiro*,",
+   "sin pedirle *permiso* a nadie.",
+   "Una opción es un [IUL|a yu el],",
+   "un *seguro de vida indexado*.",
+   "Es tuyo, y tu dinero puede crecer",
+   "*hasta un* [10%|diez por ciento] al año.",
+   "Si el mercado cae, *no pierde* por esa caída.",
+   "Tiene *piso cero*.",
+   "Digamos que empiezas a los [33|treinta y tres]",
+   "y apartas [$200|doscientos dólares] al *mes*.",
+   "Treinta años después, podrías llegar",
+   "a unos [$434,000|cuatrocientos treinta y cuatro mil dólares].",
+   "De tu bolsillo salen solo [$72,000|setenta y dos mil dólares].",
+   "Son más de [6|seis] veces lo que *pusiste*.",
+   "Ahora sí, las *cuatro palabras*:",
+   "«¿Tenemos *plan de retiro*?»",
+   "Si dice que no, no esperes *aviso*.",
+   "Empieza tú, aunque sea *poquito*.",
+   "Si quieres aplicar a un [IUL|a yu el],",
+   "te dejo el *link* en mi biografía.",
+   "Un *asesor certificado* ve tu caso a detalle",
+   "y busca la mejor *opción* para tu familia.",
+   "*Sígueme* para más videos de finanzas,",
+   "y compártelo con quien trabaja *sin plan*."
+  ],
+  "escenas_json": "[{\"tipo\":\"lienzo\",\"desde\":[0],\"capitulo\":\"tu patrón\",\"contador\":\"tu retiro |sin aviso\",\"elementos\":[{\"que\":\"persona\",\"x\":25,\"y\":95,\"tam\":36,\"cara\":\"neutro\",\"gorro\":\"casco\",\"etiqueta\":\"TÚ\",\"cambia\":{\"en\":[1,\"falta\"],\"cara\":\"preocupado\"}},{\"que\":\"persona\",\"x\":75,\"y\":95,\"tam\":36,\"cara\":\"neutro\",\"gorro\":\"sombrero\",\"ropa\":3,\"piel\":2,\"etiqueta\":\"TU PATRÓN\",\"en\":[0,\"patrón\"]},{\"que\":\"globo\",\"texto\":\"¿Y mi retiro?\",\"piensa\":true,\"cola\":1,\"x\":27,\"y\":22,\"en\":[2,\"hueco\"]}]},{\"tipo\":\"lienzo\",\"desde\":[3],\"capitulo\":\"la pregunta\",\"contador\":\"pregunta |de 4 palabras\",\"entrada\":\"corte\",\"elementos\":[{\"que\":\"persona\",\"x\":22,\"y\":95,\"tam\":30,\"cara\":\"neutro\",\"gorro\":\"gorra\",\"ropa\":1,\"etiqueta\":\"TÚ\"},{\"que\":\"cifra\",\"texto\":\"4\",\"etiqueta\":\"palabras\",\"x\":50,\"y\":38,\"tam\":13,\"color\":\"principal\",\"en\":[3,\"cuatro\"]},{\"que\":\"persona\",\"x\":80,\"y\":95,\"tam\":30,\"cara\":\"neutro\",\"gorro\":\"sombrero\",\"ropa\":3,\"piel\":2,\"etiqueta\":\"TU PATRÓN\",\"en\":[4,\"patrón\"]}]},{\"tipo\":\"tablero\",\"desde\":[5],\"capitulo\":\"el nombre\",\"contador\":\"retiro |en blanco\",\"filas\":[\"RETIRO\",\"BLANCO\"],\"en\":[5,\"retiro\"],\"entrada\":\"destello\"},{\"tipo\":\"lienzo\",\"desde\":[6],\"capitulo\":\"la ley\",\"contador\":\"ley |federal\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"recibo\",\"x\":50,\"y\":8,\"tam\":82,\"titulo\":\"Ley federal\",\"en\":[6],\"renglones\":[{\"texto\":\"Plan de retiro\",\"valor\":\"Opcional\",\"en\":[7,\"obliga\"]},{\"texto\":\"Aviso al empleado\",\"valor\":\"Ninguno\",\"en\":[8,\"cuenta\"]}],\"marca\":{\"fila\":0,\"en\":[8,\"cuenta\"],\"texto\":\"¡OJO!\"}},{\"que\":\"persona\",\"x\":50,\"y\":95,\"tam\":24,\"cara\":\"neutro\",\"gorro\":\"sombrero\",\"ropa\":3,\"piel\":2,\"etiqueta\":\"TU PATRÓN\",\"en\":[7,\"patrón\"]}]},{\"tipo\":\"lienzo\",\"desde\":[9],\"capitulo\":\"su silencio\",\"contador\":\"tu retiro |en cero\",\"entrada\":\"ola\",\"elementos\":[{\"que\":\"persona\",\"x\":25,\"y\":95,\"tam\":34,\"cara\":\"neutro\",\"gorro\":\"sombrero\",\"ropa\":3,\"piel\":2,\"etiqueta\":\"TU PATRÓN\"},{\"que\":\"globo\",\"texto\":\"...\",\"piensa\":false,\"cola\":1,\"x\":25,\"y\":22,\"en\":[10,\"tampoco\"]},{\"que\":\"objeto\",\"objeto\":\"alcancia\",\"x\":72,\"y\":55,\"tam\":30,\"etiqueta\":\"TU RETIRO\",\"en\":[12,\"retiro\"]},{\"que\":\"sello\",\"texto\":\"EN CERO\",\"color\":\"rojo\",\"x\":72,\"y\":55,\"en\":[12,\"empezado\"]}]},{\"tipo\":\"lienzo\",\"desde\":[13],\"capitulo\":\"lo que nadie dice\",\"contador\":\"abre |tu cuenta\",\"entrada\":\"corte\",\"elementos\":[{\"que\":\"persona\",\"x\":50,\"y\":95,\"tam\":36,\"cara\":\"sorprendido\",\"gorro\":\"gorra\",\"ropa\":2,\"etiqueta\":\"TÚ\",\"cambia\":{\"en\":[14,\"abrir\"],\"cara\":\"feliz\"}},{\"que\":\"globo\",\"texto\":\"Yo abro mi cuenta\",\"piensa\":false,\"cola\":1,\"x\":50,\"y\":22,\"en\":[14,\"abrir\"]},{\"que\":\"objeto\",\"objeto\":\"cartera\",\"x\":17,\"y\":58,\"tam\":26,\"etiqueta\":\"TU CUENTA\",\"en\":[14,\"cuenta\"]},{\"que\":\"texto\",\"texto\":\"SIN PERMISO\",\"color\":\"principal\",\"tam\":4.5,\"x\":82,\"y\":58,\"en\":[15,\"permiso\"]}]},{\"tipo\":\"lienzo\",\"desde\":[16],\"capitulo\":\"una opción\",\"contador\":\"IUL |hasta 10%\",\"entrada\":\"destello\",\"elementos\":[{\"que\":\"grafica\",\"inicio\":1000,\"final\":10000,\"barras\":10,\"desdeTexto\":\"HOY\",\"hastaTexto\":\"CON LOS AÑOS\",\"etiqueta\":\"IUL: hasta 10% al año\",\"x\":50,\"y\":90,\"hasta\":[19,\"año\"]}]},{\"tipo\":\"lienzo\",\"desde\":[20],\"capitulo\":\"piso cero\",\"contador\":\"piso |cero\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"persona\",\"x\":28,\"y\":95,\"tam\":36,\"cara\":\"preocupado\",\"gorro\":\"casco\",\"etiqueta\":\"TÚ\",\"cambia\":{\"en\":[21,\"piso\"],\"cara\":\"feliz\"}},{\"que\":\"objeto\",\"objeto\":\"moneda\",\"x\":72,\"y\":52,\"tam\":28,\"etiqueta\":\"TU DINERO\",\"en\":[20,\"mercado\"]},{\"que\":\"sello\",\"texto\":\"PISO CERO\",\"color\":\"verde\",\"x\":72,\"y\":52,\"en\":[21,\"piso\"]}]},{\"tipo\":\"lienzo\",\"desde\":[22],\"capitulo\":\"el ejemplo\",\"contador\":\"aportas |$200 al mes\",\"entrada\":\"ola\",\"elementos\":[{\"que\":\"persona\",\"x\":50,\"y\":95,\"tam\":36,\"cara\":\"feliz\",\"gorro\":\"casco\",\"ropa\":4,\"etiqueta\":\"TÚ\"},{\"que\":\"objeto\",\"objeto\":\"calendario\",\"x\":18,\"y\":50,\"tam\":24,\"etiqueta\":\"A LOS 33\",\"en\":[22,\"33\"]},{\"que\":\"objeto\",\"objeto\":\"billete\",\"x\":82,\"y\":50,\"tam\":22,\"etiqueta\":\"$200 AL MES\",\"en\":[23,\"200\"]}]},{\"tipo\":\"oscura\",\"desde\":[24],\"capitulo\":\"tu retiro\",\"contador\":\"al retiro |$434,000\",\"entrada\":\"corte\",\"cifra\":{\"texto\":\"+$434,000\",\"etiqueta\":\"treinta años después\",\"en\":[25,\"unos\"]},\"cae\":{\"objeto\":\"alcancia\",\"letrero\":\"RETIRO\",\"en\":[25,\"434,000\"]}},{\"tipo\":\"lienzo\",\"desde\":[26],\"capitulo\":\"la cuenta\",\"contador\":\"tú pones |$72,000\",\"entrada\":\"destello\",\"elementos\":[{\"que\":\"torre\",\"x\":28,\"y\":95,\"tam\":55,\"valor\":72000,\"max\":434264,\"prefijo\":\"$\",\"color\":\"gris\",\"etiqueta\":\"LO QUE PONES\",\"en\":[26,\"bolsillo\"],\"hasta\":[26,\"72,000\"]},{\"que\":\"torre\",\"x\":72,\"y\":95,\"tam\":55,\"valor\":434264,\"max\":434264,\"prefijo\":\"$\",\"etiqueta\":\"LO QUE JUNTAS\",\"en\":[27,\"veces\"],\"hasta\":[27,\"pusiste\"]}]},{\"tipo\":\"lienzo\",\"desde\":[28],\"capitulo\":\"la pregunta\",\"contador\":[{\"en\":[28],\"texto\":\"paso |1 de 2\"},{\"en\":[30],\"texto\":\"paso |2 de 2\"}],\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"persona\",\"x\":25,\"y\":95,\"tam\":34,\"cara\":\"neutro\",\"gorro\":\"gorra\",\"ropa\":1,\"etiqueta\":\"TÚ\",\"cambia\":{\"en\":[31,\"Empieza\"],\"cara\":\"feliz\"}},{\"que\":\"globo\",\"texto\":\"¿Tenemos plan de retiro?\",\"piensa\":false,\"cola\":1,\"x\":28,\"y\":22,\"en\":[29,\"Tenemos\"]},{\"que\":\"persona\",\"x\":75,\"y\":95,\"tam\":34,\"cara\":\"neutro\",\"gorro\":\"sombrero\",\"ropa\":3,\"piel\":2,\"etiqueta\":\"TU PATRÓN\",\"en\":[30,\"dice\"]},{\"que\":\"check\",\"x\":50,\"y\":62,\"en\":[31,\"Empieza\"]}]},{\"tipo\":\"lienzo\",\"desde\":[32],\"capitulo\":\"da el paso\",\"contador\":\"te dejo |el link\",\"entrada\":\"ola\",\"elementos\":[{\"id\":\"cel\",\"que\":\"celular\",\"modo\":\"mensaje\",\"texto\":\"Aplica con el link\",\"x\":27,\"y\":55},{\"id\":\"fam\",\"que\":\"objeto\",\"objeto\":\"familia\",\"x\":73,\"y\":55,\"tam\":34,\"etiqueta\":\"TU FAMILIA\",\"en\":[35,\"familia\"]},{\"que\":\"flecha\",\"de\":\"cel\",\"a\":\"fam\",\"en\":[33,\"link\"]}]},{\"tipo\":\"cierre\",\"desde\":[36],\"capitulo\":\"síguenos\",\"contador\":\"finanzas |familiares\",\"entrada\":\"ola\",\"nombre\":\"Finanzas Familiares\",\"sub\":\"dinero claro para tu familia\",\"seguir\":[36,\"Sígueme\"],\"compartir\":[37,\"compártelo\"]}]",
+  "aviso": "Ejemplo: $200 al mes desde los 33 por treinta años, con 10% anual todos los años. Contenido educativo, no es asesoría financiera."
+ },
+ "errores": [
+  "línea 23: la cifra $200 no sale de la ficha del tema (datos o cálculos)"
+ ]
+}

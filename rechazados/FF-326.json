@@ -1,0 +1,184 @@
+{
+ "ficha": {
+  "titulo": "Las tres patas del retiro",
+  "angulo": "Casi todos creen que el retiro es el Seguro Social, pero fue diseñado como una banca de tres patas y hoy a la mayoría solo le queda una.",
+  "explicacion": "El retiro se pensó como una banca de tres patas: Seguro Social, pensión del trabajo y ahorro propio. La pensión casi ya no existe y el Seguro Social reemplaza cerca del 40% de tu sueldo. El cheque promedio de un jubilado es de unos $2,013 al mes. Si tu casa gasta $3,500 al mes, ese cheque cubre solo el 57.5% y quedan $1,487 al mes sin pagar. Lo que falta lo pone tu ahorro propio, y esa pata la armas tú. Tres mil dólares al año desde los 30, al 10% anual, llegan a unos $542,830 a los 60.",
+  "datos": [
+   {
+    "dato": "El Seguro Social está diseñado para reemplazar cerca del 40% del ingreso previo al retiro",
+    "valor": 40,
+    "unidad": "%",
+    "fuente": "https://finance.yahoo.com/markets/articles/us-retirement-3-legged-stool-134500714.html"
+   },
+   {
+    "dato": "Trabajadores con acceso a una pensión",
+    "valor": 18,
+    "unidad": "%",
+    "fuente": "https://finance.yahoo.com/markets/articles/us-retirement-3-legged-stool-134500714.html"
+   },
+   {
+    "dato": "Pago promedio mensual del Seguro Social a jubilados (noviembre 2025, SSA)",
+    "valor": 2013,
+    "unidad": "$",
+    "fuente": "https://www.fool.com/retirement/2025/12/22/average-social-security-benefit-for-retirees/"
+   },
+   {
+    "dato": "Trabajadores hispanos del sector privado que participan en un plan de retiro del trabajo",
+    "valor": 31.9,
+    "unidad": "%",
+    "fuente": "https://www.troweprice.com/content/dam/retirement-plan-services/pdfs/insights/retirement-market-outlook/Retirement_Market_Outlook_FullArticle.pdf"
+   },
+   {
+    "dato": "Ahorro total recomendado por Vanguard, incluyendo el aporte del patrón",
+    "valor": 12,
+    "unidad": "%",
+    "fuente": "https://finance.yahoo.com/markets/articles/us-retirement-3-legged-stool-134500714.html"
+   },
+   {
+    "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+    "valor": 10,
+    "unidad": "%",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   },
+   {
+    "dato": "Piso del IUL: no pierde por la caída del mercado",
+    "valor": 0,
+    "unidad": "%",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   },
+   {
+    "dato": "Retiro: 'podrías llegar hasta medio millón'",
+    "valor": 500000,
+    "unidad": "$",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   }
+  ],
+  "calculos": [
+   {
+    "descripcion": "Cheque promedio del Seguro Social al año",
+    "expresion": "2013*12",
+    "resultado": 24156
+   },
+   {
+    "descripcion": "Gasto mensual de ejemplo de la casa menos el cheque promedio: lo que falta cada mes",
+    "expresion": "3500-2013",
+    "resultado": 1487
+   },
+   {
+    "descripcion": "Qué porcentaje del gasto cubre el Seguro Social",
+    "expresion": "round(2013/3500*100,2)",
+    "resultado": 57.51
+   },
+   {
+    "descripcion": "Lo que falta cada año",
+    "expresion": "(3500-2013)*12",
+    "resultado": 17844
+   },
+   {
+    "descripcion": "Ahorro de $250 al mes ($3,000 al año, al inicio de cada año), empezando a los 30 y llegando a los 60, al 10% anual",
+    "expresion": "round(3000*((1.1**30-1)/0.1)*1.1,2)",
+    "resultado": 542830.27
+   },
+   {
+    "descripcion": "Total que aportas de tu bolsillo en 30 años",
+    "expresion": "3000*30",
+    "resultado": 90000
+   },
+   {
+    "descripcion": "Ganancia por interés compuesto (lo que no pusiste tú)",
+    "expresion": "round(3000*((1.1**30-1)/0.1)*1.1-90000,2)",
+    "resultado": 452830.27
+   },
+   {
+    "descripcion": "Repartido sin crecimiento adicional en 25 años, lo que sale al mes de esa cuenta",
+    "expresion": "round(3000*((1.1**30-1)/0.1)*1.1/(25*12),2)",
+    "resultado": 1809.43
+   }
+  ],
+  "consejo": "Haz la cuenta de las tres patas: cuánto gastas al mes, cuánto te da el Seguro Social (puedes ver tu cálculo en tu cuenta my Social Security en ssa.gov) y cuánto falta. Si tu patrón no ofrece plan, la pata del ahorro la abres tú. Un IUL (seguro de vida indexado) crece hasta 10% al año con piso cero, así que un mal año no te baja. Empieza con una cantidad que puedas sostener, como $250 al mes, y automatízala.",
+  "que_no_decir": [
+   "No prometer que el IUL siempre rinde 10%: el 10% es el máximo de un buen año, y un mal año vale 0%.",
+   "No decir que el Seguro Social se va a acabar: el mensaje es que solo es una pata.",
+   "No presentar los $542,830 como garantizados: es una proyección con 10% todos los años.",
+   "No decir que $3,500 al mes es el gasto de todos: es un ejemplo.",
+   "No decir que el IUL sustituye al Seguro Social, ni dar asesoría fiscal o de inversión personalizada.",
+   "No usar la cifra del 40% contra 70% ni el hueco del 30% como eje: ya se usó en videos anteriores.",
+   "No decir que el IUL no tiene costos ni condiciones: tiene cargos y reglas de la póliza."
+  ],
+  "con_iul": true,
+  "beneficio_iul": "ahorro para el retiro",
+  "cta_iul": "comenta",
+  "idea": "Tu retiro tiene tres patas: Seguro Social, ahorro y lo tuyo. A la mayoría le faltan dos.",
+  "gancho_pedido": "Tu retiro tiene tres patas: Seguro Social, ahorro y lo tuyo. A la mayoría le faltan dos.",
+  "ganchos_recientes": [
+   "Los mayores que siguen trabajando / no lo hacen por gusto. / Al final te digo qué parte / de tu retiro no sale de tu bolsillo.",
+   "Tu patrón te puede guardar el puesto / y no pagarte ni un dólar. / Y en un negocio chico, ni el puesto. / Hay tres números que deciden",
+   "El abuelo que empaca bolsas en el súper / tenía un plan: trabajar siempre. / Al final te digo cuánto de tu retiro / puede juntarse solo, sin que tú trabajes.",
+   "Si un día no puedes trabajar, / tu incapacidad paga solo una parte, / y solo por unas pocas semanas. / Y menos de la mitad la tiene.",
+   "Retirarse no es dejar de trabajar. / Es poder escoger si trabajas o no. / Al final te digo el papel / que debes pedir por escrito.",
+   "Un seguro de vida que solo paga / si te mueres es medio seguro. / Y la otra mitad, la enfermedad, / casi nadie te la cuenta.",
+   "¿Cuánto necesitas juntar para retirarte? / La cuenta es una multiplicación. / Pero casi todos usan el número equivocado. / Al final te digo por cuánto multiplicas,",
+   "Para sacar $2,000 al mes en tu retiro, / necesitas juntar mucho más de lo que crees. / Casi nadie hace esta cuenta a tiempo. / Al final te digo cuánto apartar al año"
+  ]
+ },
+ "video": {
+  "ganchos": [
+   "Error de hoy: Si crees que tu retiro es el Seguro Social, / te falta casi toda la banca. / Al final te digo cuánto puede juntar la pata que armas tú.",
+   "Contradicción: Tu retiro es una banca con tres patas. / Y a la mayoría solo le queda una. / Al final te digo cuánto puede juntar la pata que armas tú.",
+   "Secreto del otro lado: Quien pensó el retiro lo armó con tres patas. / A ti solo te dejaron una. / Al final te digo cuál arma tu bolsillo.",
+   "Dos personas: Dos roofers cobran lo mismo. / Uno se retira sobre tres patas, el otro sobre una. / Al final te digo cuál es la diferencia.",
+   "El reloj: Si tienes treinta años, / te quedan treinta para armar la pata que falta. / Al final te digo cuánto puede juntar.",
+   "Pregunta que pica: ¿Cuánto te paga el Seguro Social al mes? / Dos mil trece dólares. ¿Y cuánto gasta tu casa? / Al final te digo cuánto falta y cómo se cubre.",
+   "Lo que te deben: Hay dos patas de tu retiro que nadie te avisó que faltan. / Al final te digo cuál arma tu bolsillo.",
+   "Frase prohibida: Nunca digas 'yo me retiro con el Seguro Social' / sin hacer antes esta cuenta. / Al final te digo cuánto te falta cada mes."
+  ],
+  "gancho_elegido": "Tu retiro es una banca con tres patas, y a la mayoría solo le queda una: es el gancho pedido por el equipo, usa una imagen que se entiende a la primera sobre su propio retiro, y la promesa de un número que no se adivina (cuánto puede juntar la pata que arma él) lo hace quedarse hasta el final.",
+  "titulo": "Las tres patas del retiro",
+  "lineas": [
+   "Tu retiro es una *banca* con tres patas.",
+   "Y a la mayoría solo le queda *una*.",
+   "Al final te digo cuánto puede juntar",
+   "la pata que armas *tú*, y desde cuándo.",
+   "Se llama la *banca de tres patas*.",
+   "La primera pata: el *Seguro Social*.",
+   "Su cheque promedio es [$2,013|dos mil trece dólares] al *mes*.",
+   "La segunda: la *pensión* del trabajo.",
+   "Solo [18%|dieciocho por ciento] de los trabajadores tienen *acceso*.",
+   "Casi todos nos quedamos con *una pata*.",
+   "Si tu casa gasta [$3,500|tres mil quinientos dólares] al mes,",
+   "ese *cheque* no te alcanza.",
+   "Pero aquí viene lo que *nadie* te dice:",
+   "te faltan [$1,487|mil cuatrocientos ochenta y siete dólares] cada *mes*.",
+   "Eso lo cubres con *ahorro*, o *trabajando*.",
+   "La tercera pata es tu *ahorro propio*.",
+   "Y esa no la arma *tu patrón*.",
+   "Una opción es el [IUL|a yu el],",
+   "un *seguro de vida indexado*.",
+   "Es *tuyo*, y puede crecer",
+   "*hasta un* [10%|diez por ciento] al año.",
+   "Si el mercado cae, *no pierde* por esa caída.",
+   "Tiene *piso cero*.",
+   "Ahora sí, lo que junta *tu pata*:",
+   "Si empiezas a los [30|treinta] con [$250|doscientos cincuenta dólares] al mes,",
+   "a los [60|sesenta] podrías llegar",
+   "a unos [$542,000|quinientos cuarenta y dos mil dólares] para tu *retiro*.",
+   "De tu bolsillo salen solo [$90,000|noventa mil dólares].",
+   "Repartido en [25|veinticinco] años, son [$1,809|mil ochocientos nueve dólares] al mes.",
+   "Más de lo que te *faltaba*.",
+   "Depende de cuándo *empieces*.",
+   "Comenta la palabra [IUL|a yu el]",
+   "y te mando el *link*.",
+   "Un *asesor certificado* ve tu caso a detalle",
+   "y busca la mejor *opción* para tu familia.",
+   "*Sígueme* para más videos de finanzas,",
+   "y compártelo con quien confía en el *Seguro Social*."
+  ],
+  "escenas_json": "[{\"tipo\":\"lienzo\",\"desde\":[0],\"capitulo\":\"tu retiro\",\"contador\":\"retiro |3 patas\",\"elementos\":[{\"que\":\"persona\",\"x\":25,\"y\":93,\"tam\":30,\"cara\":\"preocupado\",\"gorro\":\"casco\",\"etiqueta\":\"TÚ\",\"cambia\":{\"en\":[1,\"una\"],\"cara\":\"sorprendido\"}},{\"que\":\"texto\",\"texto\":\"RETIRO: TRES PATAS\",\"x\":50,\"y\":16,\"color\":\"principal\",\"en\":[0,\"retiro\"]},{\"que\":\"cifra\",\"texto\":\"1 de 3\",\"x\":50,\"y\":46,\"tam\":10,\"etiqueta\":\"pata que queda\",\"color\":\"principal\",\"en\":[1,\"queda\"]},{\"que\":\"objeto\",\"objeto\":\"alcancia\",\"x\":75,\"y\":80,\"tam\":18,\"etiqueta\":\"LA PATA TUYA\",\"en\":[3,\"pata\"]}]},{\"tipo\":\"tablero\",\"desde\":[4],\"capitulo\":\"el nombre\",\"contador\":\"retiro |3 patas\",\"filas\":[\"TRES\",\"PATAS\"],\"en\":[4,\"banca\"],\"entrada\":\"destello\"},{\"tipo\":\"lienzo\",\"desde\":[5],\"capitulo\":\"pata uno\",\"contador\":\"Seguro Social |$2,013\",\"entrada\":\"corte\",\"elementos\":[{\"que\":\"objeto\",\"objeto\":\"billete\",\"x\":30,\"y\":26,\"tam\":28,\"etiqueta\":\"SEGURO SOCIAL\"},{\"que\":\"cifra\",\"contar\":true,\"valor\":2013,\"prefijo\":\"$\",\"x\":50,\"y\":62,\"tam\":11,\"etiqueta\":\"al mes\",\"color\":\"principal\",\"en\":[6,\"2,013\"],\"hasta\":[6,\"mes\"]}]},{\"tipo\":\"lienzo\",\"desde\":[7],\"capitulo\":\"pata dos\",\"contador\":\"pensión |solo 18%\",\"entrada\":\"cuadritos\",\"elementos\":[{\"id\":\"p\",\"que\":\"objeto\",\"objeto\":\"cartera\",\"x\":28,\"y\":66,\"tam\":26,\"etiqueta\":\"PENSIÓN\"},{\"que\":\"cifra\",\"texto\":\"18%\",\"x\":50,\"y\":22,\"tam\":11,\"etiqueta\":\"tiene pensión\",\"color\":\"principal\",\"en\":[8,\"18%\"]},{\"que\":\"persona\",\"x\":76,\"y\":94,\"tam\":28,\"cara\":\"preocupado\",\"gorro\":\"gorra\",\"ropa\":2,\"en\":[8,\"trabajadores\"]},{\"que\":\"tacha\",\"sobre\":\"p\",\"en\":[9,\"quedamos\"]}]},{\"tipo\":\"lienzo\",\"desde\":[10],\"capitulo\":\"tu casa\",\"contador\":\"gasto |$3,500\",\"entrada\":\"ola\",\"elementos\":[{\"que\":\"objeto\",\"objeto\":\"casa\",\"x\":25,\"y\":26,\"tam\":28,\"etiqueta\":\"TU CASA\"},{\"id\":\"ch\",\"que\":\"objeto\",\"objeto\":\"billete\",\"x\":75,\"y\":26,\"tam\":24,\"etiqueta\":\"CHEQUE\",\"en\":[11,\"cheque\"]},{\"que\":\"texto\",\"texto\":\"GASTO MAYOR QUE EL CHEQUE\",\"x\":50,\"y\":62,\"color\":\"tinta\",\"en\":[11,\"cheque\"]},{\"que\":\"tacha\",\"sobre\":\"ch\",\"en\":[11,\"alcanza\"]}]},{\"tipo\":\"lienzo\",\"desde\":[12],\"capitulo\":\"la cuenta\",\"contador\":\"falta |$1,487\",\"entrada\":\"destello\",\"elementos\":[{\"que\":\"recibo\",\"x\":50,\"y\":6,\"tam\":82,\"titulo\":\"Tu casa en un mes\",\"en\":[12],\"renglones\":[{\"texto\":\"Gasto de tu casa\",\"valor\":\"$3,500\",\"en\":[12]},{\"texto\":\"Cheque Seguro Social\",\"valor\":\"$2,013\",\"en\":[12,\"nadie\"]},{\"texto\":\"Te faltan\",\"valor\":\"$1,487\",\"en\":[13,\"1,487\"]}],\"marca\":{\"fila\":2,\"en\":[13,\"mes\"],\"texto\":\"¡OJO!\"}},{\"que\":\"persona\",\"x\":50,\"y\":96,\"tam\":20,\"cara\":\"preocupado\",\"gorro\":\"casco\",\"cambia\":{\"en\":[13,\"1,487\"],\"cara\":\"sorprendido\"}}]},{\"tipo\":\"lienzo\",\"desde\":[14],\"capitulo\":\"pata tres\",\"contador\":\"ahorro |tuyo\",\"entrada\":\"corte\",\"elementos\":[{\"que\":\"persona\",\"x\":20,\"y\":94,\"tam\":30,\"cara\":\"preocupado\",\"gorro\":\"casco\",\"etiqueta\":\"TÚ\"},{\"que\":\"globo\",\"texto\":\"¿Ahorro o seguir trabajando?\",\"piensa\":true,\"cola\":-1,\"x\":34,\"y\":20,\"en\":[14,\"cubres\"]},{\"que\":\"objeto\",\"objeto\":\"alcancia\",\"x\":72,\"y\":42,\"tam\":26,\"etiqueta\":\"TU AHORRO\",\"en\":[15,\"ahorro\"]},{\"id\":\"pat\",\"que\":\"persona\",\"x\":84,\"y\":94,\"tam\":24,\"cara\":\"neutro\",\"gorro\":\"sombrero\",\"ropa\":3,\"etiqueta\":\"TU PATRÓN\",\"en\":[16,\"arma\"]},{\"que\":\"tacha\",\"sobre\":\"pat\",\"en\":[16,\"patrón\"]}]},{\"tipo\":\"lienzo\",\"desde\":[17],\"capitulo\":\"el IUL\",\"contador\":\"seguro |indexado\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"cifra\",\"texto\":\"IUL\",\"x\":50,\"y\":28,\"tam\":14,\"etiqueta\":\"seguro indexado\",\"color\":\"principal\"},{\"que\":\"persona\",\"x\":30,\"y\":94,\"tam\":30,\"cara\":\"feliz\",\"gorro\":\"gorra\",\"ropa\":1,\"etiqueta\":\"TÚ\",\"en\":[19,\"tuyo\"]},{\"que\":\"check\",\"x\":72,\"y\":78,\"en\":[19,\"tuyo\"]}]},{\"tipo\":\"lienzo\",\"desde\":[20],\"capitulo\":\"cómo crece\",\"contador\":\"piso |cero\",\"entrada\":\"ola\",\"elementos\":[{\"que\":\"texto\",\"texto\":\"HASTA 10% AL AÑO\",\"x\":50,\"y\":8,\"color\":\"principal\",\"en\":[20,\"hasta\"]},{\"que\":\"grafica\",\"inicio\":2,\"final\":12,\"barras\":10,\"desdeTexto\":\"HOY\",\"hastaTexto\":\"EN 30 AÑOS\",\"etiqueta\":\"tu dinero\",\"x\":50,\"y\":88,\"en\":[20,\"hasta\"],\"hasta\":[22,\"cero\"]},{\"que\":\"texto\",\"texto\":\"PISO CERO\",\"x\":50,\"y\":17,\"color\":\"verde\",\"en\":[22,\"piso\"]}]},{\"tipo\":\"oscura\",\"desde\":[23],\"capitulo\":\"tu pata\",\"contador\":\"a los 60 |$542,000\",\"entrada\":\"corte\",\"cifra\":{\"texto\":\"+$542,000\",\"etiqueta\":\"a los 60 años\",\"en\":[25,\"llegar\"]},\"cae\":{\"objeto\":\"alcancia\",\"letrero\":\"TU PATA\",\"en\":[26,\"542,000\"]}},{\"tipo\":\"lienzo\",\"desde\":[27],\"capitulo\":\"lo que pones\",\"contador\":\"tú pones |$90,000\",\"entrada\":\"destello\",\"elementos\":[{\"que\":\"objeto\",\"objeto\":\"cartera\",\"x\":25,\"y\":22,\"tam\":26,\"etiqueta\":\"TU BOLSILLO\"},{\"que\":\"cifra\",\"texto\":\"$90,000\",\"x\":50,\"y\":58,\"tam\":11,\"etiqueta\":\"solo pones\",\"color\":\"principal\",\"en\":[27,\"90,000\"]},{\"que\":\"objeto\",\"objeto\":\"alcancia\",\"x\":75,\"y\":22,\"tam\":26,\"etiqueta\":\"TU RETIRO\",\"en\":[28,\"Repartido\"]}]},{\"tipo\":\"lienzo\",\"desde\":[29],\"capitulo\":\"contra tu hueco\",\"contador\":\"al mes |$1,809\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"torre\",\"x\":72,\"y\":95,\"tam\":52,\"valor\":1809,\"max\":1809,\"prefijo\":\"$\",\"etiqueta\":\"TU PATA\",\"en\":[29,\"Más\"],\"hasta\":[29,\"faltaba\"]},{\"que\":\"torre\",\"x\":28,\"y\":95,\"tam\":52,\"valor\":1487,\"max\":1809,\"prefijo\":\"$\",\"color\":\"gris\",\"etiqueta\":\"TE FALTABAN\",\"en\":[29,\"que\"],\"hasta\":[29,\"faltaba\"]},{\"que\":\"texto\",\"texto\":\"DEPENDE DE CUÁNDO EMPIECES\",\"x\":50,\"y\":12,\"color\":\"principal\",\"en\":[30,\"Depende\"]}]},{\"tipo\":\"lienzo\",\"desde\":[31],\"capitulo\":\"siguiente paso\",\"contador\":\"palabra |IUL\",\"entrada\":\"corte\",\"elementos\":[{\"que\":\"celular\",\"modo\":\"mensaje\",\"texto\":\"Aquí te mando el link\",\"x\":30,\"y\":56},{\"que\":\"globo\",\"texto\":\"IUL\",\"piensa\":false,\"cola\":1,\"x\":30,\"y\":16,\"en\":[31,\"IUL\"]},{\"que\":\"objeto\",\"objeto\":\"familia\",\"x\":72,\"y\":56,\"tam\":34,\"etiqueta\":\"TU FAMILIA\",\"en\":[33,\"caso\"]}]},{\"tipo\":\"cierre\",\"desde\":[35],\"capitulo\":\"síguenos\",\"contador\":\"finanzas |familiares\",\"entrada\":\"ola\",\"nombre\":\"Finanzas Familiares\",\"sub\":\"dinero claro para tu familia\",\"seguir\":[35,\"Sígueme\"],\"compartir\":[36,\"compártelo\"]}]",
+  "aviso": "Ejemplo: $250 al mes ($3,000 al año) de los 30 a los 60 años, con 10% de crecimiento todos los años. Contenido educativo, no es asesoría financiera."
+ },
+ "errores": [
+  "línea 10: la cifra $3,500 no sale de la ficha del tema (datos o cálculos)",
+  "línea 24: la cifra $250 no sale de la ficha del tema (datos o cálculos)",
+  "línea 28: la cifra 25 no sale de la ficha del tema (datos o cálculos)"
+ ]
+}

@@ -1,0 +1,195 @@
+{
+ "ficha": {
+  "titulo": "La carta que nunca llega",
+  "angulo": "Para el Seguro Social y el IRS tu retiro no existe hasta que lo abres: nadie te avisa que vas atrasado, y solo 35% de los adultos cree que va bien.",
+  "explicacion": "Si te atrasas con la renta o con la tarjeta, te llega un aviso. Con el retiro no llega nada. No hay carta, no hay llamada, no hay multa por no ahorrar. Según la Reserva Federal, solo 35% de los adultos que aún no se retiran cree que su plan de retiro va por buen camino. Y según EBRI, casi la mitad de los trabajadores nunca ha intentado calcular cuánto va a necesitar. El atraso se descubre a los 60, cuando ya no hay tiempo. Por eso la cuenta la tienes que hacer tú y automatizar el ahorro. Ejemplo: $250 al mes (3,000 al año) desde los 35 hasta los 65, con 10% de crecimiento al año, aportando al inicio de cada año.",
+  "datos": [
+   {
+    "dato": "Porcentaje de adultos no retirados que cree que su plan de ahorro para el retiro va por buen camino (2024)",
+    "valor": 35,
+    "unidad": "%",
+    "fuente": "https://www.federalreserve.gov/publications/files/2024-report-economic-well-being-us-households-202505.pdf"
+   },
+   {
+    "dato": "Porcentaje de trabajadores que ellos o su pareja han intentado calcular cuánto necesitan para el retiro (2025). El resto no lo ha hecho",
+    "valor": 54,
+    "unidad": "%",
+    "fuente": "https://www.ebri.org/docs/default-source/rcs/2025-rcs/rcs_25-fs-3_prep.pdf"
+   },
+   {
+    "dato": "Meta de Fidelity: ahorrar 1 vez tu sueldo a los 30, 3 veces a los 40, 6 a los 50, 8 a los 60 y 10 a los 67",
+    "valor": 10,
+    "unidad": "veces el sueldo a los 67",
+    "fuente": "https://www.fidelity.com/viewpoints/retirement/how-much-do-i-need-to-retire"
+   },
+   {
+    "dato": "Porcentaje del ingreso que Fidelity sugiere ahorrar cada año, incluyendo lo que ponga el patrón",
+    "valor": 15,
+    "unidad": "%",
+    "fuente": "https://www.fidelity.com/viewpoints/retirement/how-much-do-i-need-to-retire"
+   },
+   {
+    "dato": "Porcentaje de adultos de 55 a 64 años con cuentas de retiro con ventajas fiscales (2024)",
+    "valor": 70,
+    "unidad": "%",
+    "fuente": "https://www.federalreserve.gov/publications/files/2024-report-economic-well-being-us-households-202505.pdf"
+   },
+   {
+    "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+    "valor": 10,
+    "unidad": "%",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   },
+   {
+    "dato": "Piso del IUL: no pierde por la caída del mercado",
+    "valor": 0,
+    "unidad": "%",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   },
+   {
+    "dato": "Retiro: 'podrías llegar hasta medio millón'",
+    "valor": 500000,
+    "unidad": "$",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   }
+  ],
+  "calculos": [
+   {
+    "descripcion": "Porcentaje de adultos que NO cree ir bien con su retiro (100 menos 35)",
+    "expresion": "round(100-35,2)",
+    "resultado": 65.0
+   },
+   {
+    "descripcion": "Porcentaje de trabajadores que no ha intentado calcular cuánto necesita (100 menos 54)",
+    "expresion": "round(100-54,2)",
+    "resultado": 46.0
+   },
+   {
+    "descripcion": "Ahorro anual sugerido por Fidelity (15%) para un sueldo de $50,000",
+    "expresion": "round(50000*0.15,2)",
+    "resultado": 7500.0
+   },
+   {
+    "descripcion": "Ahorro mensual equivalente a ese 15%",
+    "expresion": "round(50000*0.15/12,2)",
+    "resultado": 625.0
+   },
+   {
+    "descripcion": "Meta de 10 veces el sueldo de $50,000 a los 67",
+    "expresion": "round(50000*10,2)",
+    "resultado": 500000.0
+   },
+   {
+    "descripcion": "Aportes propios: $3,000 al año por 30 años (de los 35 a los 65)",
+    "expresion": "round(3000*30,2)",
+    "resultado": 90000.0
+   },
+   {
+    "descripcion": "Valor a los 65 de $3,000 al inicio de cada año, 30 años, al 10% anual",
+    "expresion": "round(3000*((1.1**30-1)/0.1)*1.1,2)",
+    "resultado": 542830.27
+   },
+   {
+    "descripcion": "Ganancia sobre lo aportado a los 65",
+    "expresion": "round(3000*((1.1**30-1)/0.1)*1.1-90000,2)",
+    "resultado": 452830.27
+   },
+   {
+    "descripcion": "Valor a los 40 (después de 5 años) de la misma aportación",
+    "expresion": "round(3000*((1.1**5-1)/0.1)*1.1,2)",
+    "resultado": 20146.83
+   },
+   {
+    "descripcion": "Valor a los 55 (después de 20 años)",
+    "expresion": "round(3000*((1.1**20-1)/0.1)*1.1,2)",
+    "resultado": 189007.5
+   }
+  ],
+  "consejo": "Hoy, haz tres cosas. Uno: apunta tu edad y cuánto ahorrado tienes para el retiro, aparte de la casa y la troca. Dos: compara con la meta de Fidelity (1 vez tu sueldo a los 30, 3 a los 40, 6 a los 50). Tres: si estás corto, no esperes la carta. Programa un depósito automático el mismo día que cobras. Pregunta por un IUL, un seguro de vida indexado con piso cero, como una forma de ahorro que crece hasta 10% al año y sale solo.",
+  "que_no_decir": [
+   "No prometas que el 10% es seguro cada año: es el máximo de un buen año, y un mal año vale 0%.",
+   "No digas que $542,830 está garantizado: es una proyección al 10% anual.",
+   "No digas que el IRS o el Seguro Social te multan por no ahorrar. Es falso, y el punto es que nadie te avisa.",
+   "No digas que el IUL es una cuenta de retiro, ni que 'todos' van atrasados.",
+   "No uses las cifras de empezar tarde contra empezar temprano, de Seguro Social 40% ni de patrón sin plan, porque ya salieron en otros videos.",
+   "No des a entender que Fidelity o la Reserva Federal recomiendan el IUL."
+  ],
+  "con_iul": true,
+  "beneficio_iul": "ahorro para el retiro",
+  "cta_iul": "biografia",
+  "idea": "Nadie te va a mandar una carta diciendo que vas atrasado con tu retiro.",
+  "gancho_pedido": "Nadie te va a mandar una carta diciendo que vas atrasado con tu retiro.",
+  "ganchos_recientes": [
+   "El abuelo que empaca bolsas en el súper / tenía un plan: trabajar siempre. / Al final te digo cuánto de tu retiro / puede juntarse solo, sin que tú trabajes.",
+   "Si un día no puedes trabajar, / tu incapacidad paga solo una parte, / y solo por unas pocas semanas. / Y menos de la mitad la tiene.",
+   "Retirarse no es dejar de trabajar. / Es poder escoger si trabajas o no. / Al final te digo el papel / que debes pedir por escrito.",
+   "Un seguro de vida que solo paga / si te mueres es medio seguro. / Y la otra mitad, la enfermedad, / casi nadie te la cuenta.",
+   "¿Cuánto necesitas juntar para retirarte? / La cuenta es una multiplicación. / Pero casi todos usan el número equivocado. / Al final te digo por cuánto multiplicas,",
+   "Para sacar $2,000 al mes en tu retiro, / necesitas juntar mucho más de lo que crees. / Casi nadie hace esta cuenta a tiempo. / Al final te digo cuánto apartar al año",
+   "Tu retiro tiene tres patas: / Seguro Social, ahorro y lo tuyo. / A la mayoría le faltan dos. / Al final te digo cuánto cheque",
+   "Tu patrón no te ofrece plan de retiro, / y tampoco te va a avisar que te falta. / Al final te digo la pregunta / de cinco palabras que tienes que hacerle."
+  ]
+ },
+ "video": {
+  "ganchos": [
+   "Si esperas una carta que te avise / que vas atrasado con tu retiro, / nunca te va a llegar. / Pero hay una carta que sí puedes mandarte.",
+   "Si te atrasas con la renta, te llega un aviso. / Si te atrasas con tu retiro, nadie te escribe. / Al final te digo la carta de tres renglones / que sí puedes mandarte.",
+   "Para el IRS y el Seguro Social, tu retiro no existe / hasta que tú lo abres. / Y nadie te avisa que vas atrasado. / Al final te digo qué abrir primero.",
+   "Dos roofers se atrasan: uno con la renta, otro con el retiro. / A uno le llega una carta, al otro no. / A los sesenta, solo uno se entera. / Al final te digo cómo enterarte antes.",
+   "La carta que dice que vas atrasado con tu retiro / llega a los sesenta, y es tarde. / Pero hay otra carta que puedes mandarte hoy. / Al final te digo qué dice.",
+   "¿Quién te avisa si vas atrasado con tu retiro? / Nadie. / Ni llamada, ni multa, ni carta. / Al final te digo cómo avisarte tú.",
+   "Hay una carta que nadie te va a mandar, / y es la más importante para tu familia. / Al final te digo cómo escribirla tú.",
+   "Nunca digas «ya me van a avisar» con tu retiro, / porque nadie te va a avisar. / Al final te digo qué hacer en su lugar."
+  ],
+  "gancho_elegido": "Gancho 1 (el error de hoy), pulido desde la idea del equipo: «Si vas atrasado con tu retiro, nadie te va a mandar una carta». Frena el scroll porque habla de algo que el trabajador sí conoce (los avisos de la renta y la tarjeta) y le dice que con su retiro el silencio es el problema; el open loop promete algo que no se adivina: una carta de tres renglones que sí puede mandarse él mismo.",
+  "titulo": "La carta que nunca llega",
+  "lineas": [
+   "Si vas atrasado con tu *retiro*,",
+   "nadie te va a mandar una *carta*.",
+   "Pero hay una carta que *sí* puedes mandarte.",
+   "Al final te digo qué dice,",
+   "en *tres renglones*.",
+   "Se llama el *atraso callado*.",
+   "Si te atrasas con la *renta* o la tarjeta,",
+   "te llega un *aviso*.",
+   "Con el retiro no llega *nada*.",
+   "Ni llamada, ni multa, ni *carta*.",
+   "Aquí en Estados Unidos, solo [35%|treinta y cinco por ciento]",
+   "de los adultos cree que va *bien*.",
+   "Y casi la mitad nunca *calculó*",
+   "cuánto va a necesitar para *retirarse*.",
+   "Pero aquí viene lo que *nadie* te dice:",
+   "el atraso se descubre a los [60|sesenta].",
+   "Cuando ya no hay *tiempo*.",
+   "Por eso la cuenta la haces *tú*,",
+   "y el ahorro tiene que salir *solo*.",
+   "Existe el [IUL|a yu el], un *seguro de vida indexado*.",
+   "Es tuyo, y tu dinero puede crecer",
+   "*hasta un* [10%|diez por ciento] al año.",
+   "Si el mercado cae, *no pierde* por esa caída.",
+   "Tiene *piso cero*.",
+   "Si empiezas a los [35|treinta y cinco]",
+   "y pones [$90,000|noventa mil dólares] en [30|treinta] años,",
+   "a los [65|sesenta y cinco] podrías llegar",
+   "a unos [$542,000|quinientos cuarenta y dos mil dólares].",
+   "Lo demás sería *crecimiento*, no tu bolsillo.",
+   "Depende de *cuándo* empieces y cuánto aportes.",
+   "Ahora sí, tu carta de *tres renglones*:",
+   "Uno: apunta tu *edad* y cuánto llevas ahorrado.",
+   "Dos: la *meta* es ahorrar",
+   "cerca del [15%|quince por ciento] de tu *sueldo*.",
+   "Tres: programa un depósito *automático* el día que cobras.",
+   "Si quieres aplicar a un [IUL|a yu el],",
+   "te dejo el *link* en mi biografía.",
+   "Un *asesor certificado* ve tu caso a detalle",
+   "y busca la mejor *opción* para tu familia.",
+   "*Sígueme* para más videos de finanzas,",
+   "y compártelo con quien espera *una carta*."
+  ],
+  "escenas_json": "[{\"tipo\":\"lienzo\",\"desde\":[0],\"capitulo\":\"tu retiro\",\"contador\":\"retiro |sin aviso\",\"elementos\":[{\"que\":\"persona\",\"x\":26,\"y\":93,\"tam\":36,\"cara\":\"neutro\",\"gorro\":\"casco\",\"etiqueta\":\"TÚ\",\"cambia\":{\"en\":[1,\"carta\"],\"cara\":\"preocupado\"}},{\"id\":\"cel\",\"que\":\"celular\",\"modo\":\"mensaje\",\"texto\":\"Vas atrasado\",\"x\":72,\"y\":40,\"en\":[0,\"retiro\"]},{\"que\":\"tacha\",\"sobre\":\"cel\",\"en\":[1,\"nadie\"]}]},{\"tipo\":\"lienzo\",\"desde\":[2],\"capitulo\":\"tu carta\",\"contador\":\"carta |tres renglones\",\"entrada\":\"destello\",\"elementos\":[{\"que\":\"recibo\",\"x\":50,\"y\":6,\"tam\":82,\"titulo\":\"Tu carta\",\"en\":[2],\"renglones\":[{\"texto\":\"Primer renglón\",\"valor\":\"¿?\",\"en\":[3,\"dice\"]},{\"texto\":\"Segundo renglón\",\"valor\":\"¿?\",\"en\":[4,\"tres\"]},{\"texto\":\"Tercer renglón\",\"valor\":\"¿?\",\"en\":[4,\"renglones\"]}]},{\"que\":\"persona\",\"x\":50,\"y\":96,\"tam\":24,\"cara\":\"neutro\",\"gorro\":\"gorra\",\"cambia\":{\"en\":[2,\"mandarte\"],\"cara\":\"feliz\"}}]},{\"tipo\":\"tablero\",\"desde\":[5],\"capitulo\":\"el problema\",\"contador\":\"retiro |sin aviso\",\"filas\":[\"ATRASO\",\"CALLADO\"],\"en\":[5,\"atraso\"],\"entrada\":\"destello\"},{\"tipo\":\"lienzo\",\"desde\":[6],\"capitulo\":\"dos avisos\",\"contador\":\"renta |sí avisa\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"persona\",\"x\":25,\"y\":94,\"tam\":28,\"cara\":\"preocupado\",\"gorro\":\"gorra\",\"ropa\":2},{\"que\":\"objeto\",\"objeto\":\"casa\",\"x\":25,\"y\":32,\"tam\":24,\"etiqueta\":\"LA RENTA\",\"en\":[6,\"renta\"]},{\"que\":\"celular\",\"modo\":\"mensaje\",\"texto\":\"Pago atrasado\",\"x\":75,\"y\":30,\"en\":[7,\"aviso\"]},{\"id\":\"ret\",\"que\":\"objeto\",\"objeto\":\"alcancia\",\"x\":75,\"y\":74,\"tam\":22,\"etiqueta\":\"TU RETIRO\",\"en\":[8,\"retiro\"]},{\"que\":\"tacha\",\"sobre\":\"ret\",\"en\":[9,\"carta\"]}]},{\"tipo\":\"lienzo\",\"desde\":[10],\"capitulo\":\"los números\",\"contador\":\"adultos |35% bien\",\"entrada\":\"corte\",\"elementos\":[{\"que\":\"persona\",\"x\":25,\"y\":94,\"tam\":30,\"cara\":\"neutro\",\"gorro\":\"sombrero\",\"ropa\":3,\"cambia\":{\"en\":[12,\"calculó\"],\"cara\":\"preocupado\"}},{\"que\":\"cifra\",\"texto\":\"35%\",\"etiqueta\":\"cree que va bien\",\"color\":\"verde\",\"x\":50,\"y\":24,\"tam\":10,\"en\":[10,\"35%\"]},{\"que\":\"texto\",\"texto\":\"¿Cuánto necesito?\",\"color\":\"tinta\",\"x\":70,\"y\":70,\"tam\":4.5,\"en\":[13,\"necesitar\"]}]},{\"tipo\":\"lienzo\",\"desde\":[14],\"capitulo\":\"a los 60\",\"contador\":\"edad |60 años\",\"entrada\":\"ola\",\"elementos\":[{\"que\":\"persona\",\"x\":28,\"y\":94,\"tam\":34,\"cara\":\"neutro\",\"gorro\":\"gorra\",\"cambia\":{\"en\":[16,\"tiempo\"],\"cara\":\"preocupado\"}},{\"que\":\"objeto\",\"objeto\":\"calendario\",\"x\":72,\"y\":30,\"tam\":28,\"etiqueta\":\"60 AÑOS\",\"en\":[15,\"60\"]},{\"que\":\"texto\",\"texto\":\"SIN TIEMPO\",\"color\":\"gris\",\"x\":72,\"y\":66,\"tam\":5,\"en\":[16,\"tiempo\"]}]},{\"tipo\":\"lienzo\",\"desde\":[17],\"capitulo\":\"la salida\",\"contador\":\"ahorro |automático\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"persona\",\"x\":22,\"y\":94,\"tam\":34,\"cara\":\"feliz\",\"gorro\":\"casco\",\"etiqueta\":\"TÚ\"},{\"que\":\"globo\",\"texto\":\"La cuenta la hago yo\",\"piensa\":false,\"cola\":-1,\"x\":30,\"y\":20,\"en\":[17,\"cuenta\"]},{\"id\":\"c\",\"que\":\"objeto\",\"objeto\":\"cartera\",\"x\":82,\"y\":45,\"tam\":20,\"en\":[18,\"ahorro\"]},{\"id\":\"a\",\"que\":\"objeto\",\"objeto\":\"alcancia\",\"x\":82,\"y\":76,\"tam\":20,\"en\":[18,\"salir\"]},{\"que\":\"dinero\",\"de\":\"c\",\"a\":\"a\",\"en\":[18,\"salir\"],\"hasta\":[18,\"solo\"]}]},{\"tipo\":\"lienzo\",\"desde\":[19],\"capitulo\":\"el IUL\",\"contador\":\"crece |hasta 10%\",\"entrada\":\"destello\",\"elementos\":[{\"que\":\"grafica\",\"inicio\":0,\"final\":542830,\"barras\":12,\"desdeTexto\":\"HOY\",\"hastaTexto\":\"EN 30 AÑOS\",\"etiqueta\":\"IUL piso cero\",\"x\":50,\"y\":88,\"en\":[19],\"hasta\":[22,\"caída\"]}]},{\"tipo\":\"lienzo\",\"desde\":[23],\"capitulo\":\"tu ejemplo\",\"contador\":\"aportas |$90,000\",\"entrada\":\"corte\",\"elementos\":[{\"que\":\"persona\",\"x\":22,\"y\":94,\"tam\":32,\"cara\":\"feliz\",\"gorro\":\"casco\",\"ropa\":1,\"etiqueta\":\"A LOS 35\"},{\"que\":\"texto\",\"texto\":\"PONES $90,000\",\"color\":\"principal\",\"x\":68,\"y\":62,\"tam\":5,\"en\":[25,\"90,000\"]},{\"que\":\"objeto\",\"objeto\":\"calendario\",\"x\":72,\"y\":28,\"tam\":26,\"etiqueta\":\"A LOS 65\",\"en\":[26,\"65\"]}]},{\"tipo\":\"oscura\",\"desde\":[27],\"capitulo\":\"tu retiro\",\"contador\":\"podrías llegar |$542,000\",\"entrada\":\"corte\",\"cifra\":{\"texto\":\"$542,000\",\"etiqueta\":\"a los 65\",\"en\":[27,\"542,000\"]},\"cae\":{\"objeto\":\"alcancia\",\"letrero\":\"RETIRO\",\"en\":[28,\"crecimiento\"]}},{\"tipo\":\"lienzo\",\"desde\":[30],\"capitulo\":\"tu carta\",\"contador\":[{\"en\":[30],\"texto\":\"tu carta |3 renglones\"},{\"en\":[31],\"texto\":\"paso |1 de 3\"},{\"en\":[32],\"texto\":\"paso |2 de 3\"}],\"entrada\":\"ola\",\"elementos\":[{\"que\":\"lista\",\"x\":50,\"y\":8,\"en\":[30],\"items\":[{\"texto\":\"Apunta tu edad y lo ahorrado\",\"en\":[31,\"apunta\"]},{\"texto\":\"Ahorra cerca del 15% de tu sueldo\",\"en\":[32,\"meta\"]}]},{\"que\":\"persona\",\"x\":50,\"y\":95,\"tam\":22,\"cara\":\"neutro\",\"gorro\":\"gorra\",\"cambia\":{\"en\":[33,\"sueldo\"],\"cara\":\"feliz\"}}]},{\"tipo\":\"lienzo\",\"desde\":[34],\"capitulo\":\"paso tres\",\"contador\":\"paso |3 de 3\",\"entrada\":\"destello\",\"elementos\":[{\"que\":\"persona\",\"x\":75,\"y\":94,\"tam\":32,\"cara\":\"feliz\",\"gorro\":\"gorra\",\"ropa\":2,\"etiqueta\":\"TÚ\"},{\"id\":\"c\",\"que\":\"objeto\",\"objeto\":\"cartera\",\"x\":25,\"y\":28,\"tam\":24,\"etiqueta\":\"TU CHEQUE\",\"en\":[34,\"depósito\"]},{\"id\":\"a\",\"que\":\"objeto\",\"objeto\":\"alcancia\",\"x\":25,\"y\":72,\"tam\":22,\"etiqueta\":\"AHORRO\",\"en\":[34,\"depósito\"]},{\"que\":\"dinero\",\"de\":\"c\",\"a\":\"a\",\"en\":[34,\"automático\"],\"hasta\":[34,\"cobras\"]},{\"que\":\"check\",\"x\":75,\"y\":48,\"en\":[34,\"cobras\"]}]},{\"tipo\":\"lienzo\",\"desde\":[35],\"capitulo\":\"tu familia\",\"contador\":\"asesor |certificado\",\"entrada\":\"cuadritos\",\"elementos\":[{\"id\":\"cel\",\"que\":\"celular\",\"modo\":\"mensaje\",\"texto\":\"Aplica a tu IUL\",\"x\":28,\"y\":42},{\"id\":\"lnk\",\"que\":\"texto\",\"texto\":\"EL LINK\",\"color\":\"principal\",\"x\":72,\"y\":25,\"tam\":6,\"en\":[36,\"link\"]},{\"que\":\"flecha\",\"de\":\"cel\",\"a\":\"lnk\",\"en\":[36,\"link\"]},{\"que\":\"objeto\",\"objeto\":\"familia\",\"x\":72,\"y\":72,\"tam\":30,\"en\":[38,\"familia\"]}]},{\"tipo\":\"cierre\",\"desde\":[39],\"capitulo\":\"síguenos\",\"contador\":\"finanzas |familiares\",\"entrada\":\"ola\",\"nombre\":\"Finanzas Familiares\",\"sub\":\"dinero claro para tu familia\",\"seguir\":[39,\"Sígueme\"],\"compartir\":[40,\"compártelo\"]}]",
+  "aviso": "Ejemplo: $3,000 al año desde los 35 hasta los 65, con un crecimiento de hasta 10% al año, aportando al inicio de cada año. Contenido educativo, no es asesoría financiera."
+ },
+ "errores": [
+  "línea 25: la cifra 30 no sale de la ficha del tema (datos o cálculos)"
+ ]
+}

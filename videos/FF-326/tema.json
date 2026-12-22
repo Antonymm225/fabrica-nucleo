@@ -1,0 +1,98 @@
+{
+ "titulo": "Las tres patas del retiro",
+ "angulo": "Casi todos planean el retiro con una sola pata, el Seguro Social, y ese cheque promedio de $1,975 al mes es solo una de las tres patas que sostienen el retiro.",
+ "explicacion": "El retiro es como una mesa de tres patas. La primera es el Seguro Social: el cheque promedio de un jubilado es de $1,975 al mes. La segunda es el ahorro del plan del trabajo, y en oficios y empresas chicas muchas veces no existe. La tercera es lo tuyo: un ahorro propio que tú abres y que no depende de ningún patrón. Si ahorras $250 al mes, es decir $3,000 al año, de los 35 a los 65 con 10% al año, juntas unos $542,830. Eso te daría cerca de $1,809 al mes si sacas el 4% al año. Sumado al Seguro Social, serían unos $3,784 al mes, más que el doble que con una sola pata.",
+ "datos": [
+  {
+   "dato": "Cheque mensual promedio del Seguro Social para un trabajador jubilado, diciembre 2024",
+   "valor": 1975,
+   "unidad": "$",
+   "fuente": "https://www.ssa.gov/policy/docs/statcomps/supplement/2025/supplement25.pdf"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Aporte anual: $250 al mes durante 12 meses",
+   "expresion": "250*12",
+   "resultado": 3000
+  },
+  {
+   "descripcion": "Total que pones de tu bolsillo de los 35 a los 65 (30 años)",
+   "expresion": "3000*30",
+   "resultado": 90000
+  },
+  {
+   "descripcion": "Valor a los 65 con 10% anual, aporte al inicio de cada año, 30 años",
+   "expresion": "round(3000*(((1.1**30)-1)/0.1)*1.1,2)",
+   "resultado": 542830.27
+  },
+  {
+   "descripcion": "Ganancia sobre lo aportado",
+   "expresion": "round(3000*(((1.1**30)-1)/0.1)*1.1-90000,2)",
+   "resultado": 452830.27
+  },
+  {
+   "descripcion": "Retiro anual con regla del 4% (supuesto ilustrativo, no garantía)",
+   "expresion": "round(542830.27*0.04,2)",
+   "resultado": 21713.21
+  },
+  {
+   "descripcion": "Ingreso mensual de la pata de ahorro propio con la regla del 4%",
+   "expresion": "round(542830.27*0.04/12,2)",
+   "resultado": 1809.43
+  },
+  {
+   "descripcion": "Seguro Social al año (cheque promedio x 12)",
+   "expresion": "1975*12",
+   "resultado": 23700
+  },
+  {
+   "descripcion": "Ingreso mensual combinado: Seguro Social más ahorro propio",
+   "expresion": "round(1975+542830.27*0.04/12,2)",
+   "resultado": 3784.43
+  }
+ ],
+ "consejo": "Haz tu mesa de tres patas. Pregunta en tu trabajo si hay plan de retiro y, si no hay, abre uno tú. Aparta un monto fijo cada mes, aunque sea $250. Pide una cotización de IUL para tener un ahorro propio que no dependa de ningún patrón. Revisa tu cuenta en ssa.gov para ver que tus años de trabajo estén reportados.",
+ "que_no_decir": [
+  "No prometas que el 10% es lo que se gana cada año: es el máximo de un buen año, y un año malo vale 0%.",
+  "No digas que el retiro de $1,809 al mes está garantizado: la regla del 4% es un supuesto ilustrativo.",
+  "No digas que el Seguro Social desaparece.",
+  "No digas que el IUL reemplaza el plan del trabajo ni que es la única opción.",
+  "No prometas rendimientos ni impuestos específicos sin aclarar que dependen de la póliza.",
+  "Aclara que 'lo tuyo' es el ahorro propio (el IUL). Esa interpretación es mía, porque el tema del equipo no define la tercera pata.",
+  "Esta investigación tuvo un límite de búsqueda y solo pude verificar la cifra de $1,975 del Seguro Social. Falta confirmar con fuente seria cuántos hispanos o trabajadores de oficios no tienen plan en el trabajo, pero esas cifras ya aparecen en videos anteriores y no deben repetirse."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "comenta",
+ "idea": "Tu retiro tiene tres patas: Seguro Social, ahorro y lo tuyo. A la mayoría le faltan dos.",
+ "gancho_pedido": "Tu retiro tiene tres patas: Seguro Social, ahorro y lo tuyo. A la mayoría le faltan dos.",
+ "ganchos_recientes": [
+  "Los mayores que siguen trabajando / no lo hacen por gusto. / Al final te digo qué parte / de tu retiro no sale de tu bolsillo.",
+  "Tu patrón te puede guardar el puesto / y no pagarte ni un dólar. / Y en un negocio chico, ni el puesto. / Hay tres números que deciden",
+  "El abuelo que empaca bolsas en el súper / tenía un plan: trabajar siempre. / Al final te digo cuánto de tu retiro / puede juntarse solo, sin que tú trabajes.",
+  "Si un día no puedes trabajar, / tu incapacidad paga solo una parte, / y solo por unas pocas semanas. / Y menos de la mitad la tiene.",
+  "Retirarse no es dejar de trabajar. / Es poder escoger si trabajas o no. / Al final te digo el papel / que debes pedir por escrito.",
+  "Un seguro de vida que solo paga / si te mueres es medio seguro. / Y la otra mitad, la enfermedad, / casi nadie te la cuenta.",
+  "¿Cuánto necesitas juntar para retirarte? / La cuenta es una multiplicación. / Pero casi todos usan el número equivocado. / Al final te digo por cuánto multiplicas,",
+  "Para sacar $2,000 al mes en tu retiro, / necesitas juntar mucho más de lo que crees. / Casi nadie hace esta cuenta a tiempo. / Al final te digo cuánto apartar al año"
+ ]
+}

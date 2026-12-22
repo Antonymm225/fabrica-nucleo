@@ -1,0 +1,133 @@
+{
+ "titulo": "La cuenta del retiro: gasto por 25",
+ "angulo": "Casi nadie sabe cuánto necesita para retirarse, pero la meta se calcula con una sola multiplicación, y se hace sobre lo que le falta después del Seguro Social, no sobre todo el gasto.",
+ "explicacion": "La regla del 25 dice que necesitas juntar 25 veces lo que te falta cada año para vivir. Sale del retiro del 4%: sacas el 4% del ahorro cada año y, en simulaciones históricas, te dura unos 30 años. Primero restas tu Seguro Social al gasto del año, y esa diferencia se multiplica por 25. Con un gasto de $48,000 y un cheque promedio de $2,036 al mes, el hueco es $23,568 y la meta es $589,200. Si empiezas a los 37 y llegas a los 67, esa meta se junta con unos $271 al mes, suponiendo que el ahorro crezca 10% al año.",
+ "datos": [
+  {
+   "dato": "Cheque promedio mensual de un jubilado del Seguro Social, 2025 (SSA)",
+   "valor": 2036,
+   "unidad": "$",
+   "fuente": "https://www.ssa.gov/policy/docs/chartbooks/fast_facts/2025/fast_facts25.pdf"
+  },
+  {
+   "dato": "Múltiplo de la regla: ahorrar 25 veces el gasto anual (equivale a retirar 4% al año)",
+   "valor": 25,
+   "unidad": "veces",
+   "fuente": "https://en.wikipedia.org/wiki/4%25_rule"
+  },
+  {
+   "dato": "Retiro anual de la regla clásica",
+   "valor": 4,
+   "unidad": "%",
+   "fuente": "https://en.wikipedia.org/wiki/4%25_rule"
+  },
+  {
+   "dato": "La regla se basó en simulaciones de periodos de retiro de 30 años con datos históricos de EE. UU.",
+   "valor": 30,
+   "unidad": "años",
+   "fuente": "https://en.wikipedia.org/wiki/4%25_rule"
+  },
+  {
+   "dato": "Saldo típico de retiro de hogares hispanos de 55 a 64 años que sí tienen cuenta (2019)",
+   "valor": 105000,
+   "unidad": "$",
+   "fuente": "https://www.epi.org/publication/chapter-2-retirement/"
+  },
+  {
+   "dato": "Porcentaje de hogares hispanos de 55 a 64 años con alguna cuenta de retiro (2019)",
+   "valor": 29.5,
+   "unidad": "%",
+   "fuente": "https://www.epi.org/publication/chapter-2-retirement/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Seguro Social promedio al año",
+   "expresion": "2036*12",
+   "resultado": 24432
+  },
+  {
+   "descripcion": "Hueco anual: gasto de $48,000 menos Seguro Social",
+   "expresion": "48000-2036*12",
+   "resultado": 23568
+  },
+  {
+   "descripcion": "Meta de ahorro: hueco por 25",
+   "expresion": "round((48000-2036*12)*25,2)",
+   "resultado": 589200
+  },
+  {
+   "descripcion": "Comprobación: el 4% de la meta devuelve el hueco anual",
+   "expresion": "round(589200*0.04,2)",
+   "resultado": 23568
+  },
+  {
+   "descripcion": "Factor de crecimiento de 30 aportes anuales al inicio de cada año al 10% (de 37 a 67 años)",
+   "expresion": "round(((1+0.1)**30-1)/0.1*1.1,4)",
+   "resultado": 180.9434
+  },
+  {
+   "descripcion": "Aporte anual necesario para llegar a $589,200 a los 67 si empiezas a los 37",
+   "expresion": "round(589200/(((1+0.1)**30-1)/0.1*1.1),2)",
+   "resultado": 3256.27
+  },
+  {
+   "descripcion": "Aporte mensual equivalente",
+   "expresion": "round(589200/(((1+0.1)**30-1)/0.1*1.1)/12,2)",
+   "resultado": 271.36
+  },
+  {
+   "descripcion": "Total que pones de tu bolsillo en 30 años",
+   "expresion": "round(589200/(((1+0.1)**30-1)/0.1*1.1)*30,2)",
+   "resultado": 97687.99
+  },
+  {
+   "descripcion": "Parte de la meta que es ganancia del interés y no aporte tuyo",
+   "expresion": "round(589200-589200/(((1+0.1)**30-1)/0.1*1.1)*30,2)",
+   "resultado": 491512.01
+  }
+ ],
+ "consejo": "Haz la cuenta en tres pasos. Uno: anota cuánto gastas al año. Dos: réstale lo que te daría el Seguro Social (en su cuenta en ssa.gov/myaccount). Tres: multiplica lo que falta por 25. Esa es tu meta. Después divide la meta entre los años que te quedan para ver cuánto apartar al mes, y automatiza ese aporte. Un IUL (crece hasta 10% al año, piso cero) es una forma de guardar ese aporte mensual.",
+ "que_no_decir": [
+  "No prometas que el 10% está garantizado: es el máximo de un buen año, no una tasa fija, y un año malo vale 0%.",
+  "No digas que el 4% o el 25 son una ley o una garantía: son una regla práctica basada en simulaciones históricas de 30 años, y quien se retira antes de los 65 puede necesitar más.",
+  "No digas que $589,200 es la meta para todos: es solo el ejemplo con $48,000 de gasto y el cheque promedio del Seguro Social.",
+  "No digas que el IUL rinde lo mismo que la bolsa ni que no tiene costos.",
+  "No presentes los $271 al mes como una promesa: es una proyección con 10% constante, y el resultado real puede ser menor.",
+  "No repitas las comparaciones de empezar a los 30 contra empezar a los 45 ni el dato de que el Seguro Social paga el 40% de tu sueldo, porque ya están en videos anteriores.",
+  "No digas que el seguro de vida sustituye por completo la planeación del retiro ni que es la única salida."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "¿Cuánto necesitas juntar para retirarte? La cuenta se hace con una multiplicación.",
+ "gancho_pedido": "¿Cuánto necesitas juntar para retirarte? La cuenta se hace con una multiplicación.",
+ "ganchos_recientes": [
+  "Uno de cada tres retirados / vive casi solo del Seguro Social. / En Estados Unidos, según el Censo, son 36%. / Al final te digo una resta de dos números",
+  "Después de una enfermedad grave, / la mayoría regresa al trabajo ganando menos. / Y las cuentas de la casa / regresan completas.",
+  "Los mayores que siguen trabajando / no lo hacen por gusto. / Al final te digo qué parte / de tu retiro no sale de tu bolsillo.",
+  "Tu patrón te puede guardar el puesto / y no pagarte ni un dólar. / Y en un negocio chico, ni el puesto. / Hay tres números que deciden",
+  "El abuelo que empaca bolsas en el súper / tenía un plan: trabajar siempre. / Al final te digo cuánto de tu retiro / puede juntarse solo, sin que tú trabajes.",
+  "Si un día no puedes trabajar, / tu incapacidad paga solo una parte, / y solo por unas pocas semanas. / Y menos de la mitad la tiene.",
+  "Retirarse no es dejar de trabajar. / Es poder escoger si trabajas o no. / Al final te digo el papel / que debes pedir por escrito.",
+  "Un seguro de vida que solo paga / si te mueres es medio seguro. / Y la otra mitad, la enfermedad, / casi nadie te la cuenta."
+ ]
+}

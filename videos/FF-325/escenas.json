@@ -1,0 +1,563 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: aportar $3,300 al año desde joven, durante treinta años, con un crecimiento de hasta 10% al año aplicado todos los años. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 1,
+  "fondo": "cruces",
+  "clave": "serif"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu retiro",
+   "contador": "retiro |$2,000 al mes",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 24,
+     "y": 92,
+     "tam": 34,
+     "cara": "neutro",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       1,
+       "más"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 78,
+     "y": 58,
+     "tam": 24,
+     "etiqueta": "$2,000 al mes",
+     "en": [
+      0,
+      "2,000"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Cuánto falta?",
+     "piensa": true,
+     "x": 26,
+     "y": 16,
+     "en": [
+      1,
+      "juntar"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "la cuenta",
+   "contador": "apartas |cada año",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 24,
+     "y": 62,
+     "tam": 24,
+     "etiqueta": "cada año"
+    },
+    {
+     "que": "persona",
+     "x": 74,
+     "y": 92,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 2,
+     "piel": 1,
+     "en": [
+      2,
+      "nadie"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¿Cuánto aparto?",
+     "piensa": true,
+     "x": 74,
+     "y": 14,
+     "en": [
+      3,
+      "cuánto"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    5
+   ],
+   "capitulo": "la trampa",
+   "contador": "regla |4%",
+   "filas": [
+    "REGLA",
+    "CUATRO"
+   ],
+   "en": [
+    5,
+    "regla"
+   ],
+   "entrada": "destello"
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    6
+   ],
+   "capitulo": "la bolsa",
+   "contador": "retiro |bolsa grande",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "id": "c",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 26,
+     "y": 32,
+     "tam": 26,
+     "etiqueta": "lo que ganas"
+    },
+    {
+     "que": "tacha",
+     "sobre": "c",
+     "en": [
+      6,
+      "ganas"
+     ]
+    },
+    {
+     "id": "b",
+     "que": "objeto",
+     "objeto": "alcancia",
+     "x": 72,
+     "y": 34,
+     "tam": 34,
+     "etiqueta": "bolsa grande",
+     "en": [
+      7,
+      "bolsa"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "4%",
+     "x": 50,
+     "y": 76,
+     "tam": 12,
+     "color": "principal",
+     "etiqueta": "cada año",
+     "en": [
+      8,
+      "4%"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cifra",
+   "desde": [
+    9
+   ],
+   "capitulo": "la cuenta",
+   "contador": "necesitas |$600,000",
+   "entrada": "ola",
+   "objeto": "cartera",
+   "valor": 600000,
+   "prefijo": "$",
+   "etiqueta": "juntados",
+   "hasta": [
+    10,
+    "juntados"
+   ],
+   "insignia": {
+    "texto": "¡LA BOLSA!",
+    "en": [
+     10,
+     "necesitas"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    11
+   ],
+   "capitulo": "lo que nadie dice",
+   "contador": "ahorro |$185,000",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 24,
+     "y": 92,
+     "tam": 32,
+     "cara": "preocupado",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "etiqueta": "SE RETIRA",
+     "cambia": {
+      "en": [
+       14,
+       "menos"
+      ],
+      "cara": "sorprendido"
+     }
+    },
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 36,
+     "tam": 30,
+     "etiqueta": "su cuenta",
+     "en": [
+      12,
+      "cuenta"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "$185,000",
+     "x": 70,
+     "y": 68,
+     "tam": 9,
+     "color": "tinta",
+     "en": [
+      13,
+      "185,000"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    15
+   ],
+   "capitulo": "lo que da",
+   "contador": "da |$617 al mes",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "torre",
+     "x": 72,
+     "y": 95,
+     "tam": 50,
+     "valor": 2000,
+     "max": 2000,
+     "etiqueta": "$2,000 al mes",
+     "en": [
+      15
+     ],
+     "hasta": [
+      15,
+      "eso"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 28,
+     "y": 95,
+     "tam": 50,
+     "valor": 617,
+     "max": 2000,
+     "color": "gris",
+     "etiqueta": "$617 al mes",
+     "en": [
+      15,
+      "da"
+     ],
+     "hasta": [
+      15,
+      "617"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    16
+   ],
+   "capitulo": "la salida",
+   "contador": "la salida |es tuyo",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 26,
+     "y": 92,
+     "tam": 32,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 1,
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "objeto",
+     "objeto": "alcancia",
+     "x": 72,
+     "y": 42,
+     "tam": 34,
+     "etiqueta": "IUL",
+     "en": [
+      16,
+      "IUL"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    18
+   ],
+   "capitulo": "cómo crece",
+   "contador": "crece |hasta 10%",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 3300,
+     "final": 597000,
+     "barras": 10,
+     "desdeTexto": "HOY",
+     "hastaTexto": "CON EL TIEMPO",
+     "etiqueta": "piso cero",
+     "x": 50,
+     "y": 88,
+     "en": [
+      18
+     ],
+     "hasta": [
+      21,
+      "cero"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "hasta 10% al año",
+     "x": 50,
+     "y": 10,
+     "color": "principal",
+     "en": [
+      19,
+      "hasta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    22
+   ],
+   "capitulo": "la cuenta",
+   "contador": "apartas |$3,300 al año",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 20,
+     "y": 92,
+     "tam": 30,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ JOVEN"
+    },
+    {
+     "que": "globo",
+     "texto": "Aparto $3,300 al año",
+     "x": 24,
+     "y": 20,
+     "en": [
+      23,
+      "3,300"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 74,
+     "y": 95,
+     "tam": 55,
+     "valor": 597000,
+     "max": 597000,
+     "etiqueta": "a los 60",
+     "en": [
+      24,
+      "podrías"
+     ],
+     "hasta": [
+      24,
+      "597,000"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    25
+   ],
+   "capitulo": "el premio",
+   "contador": "crecimiento |$500,000",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "+$500,000",
+    "etiqueta": "crecimiento",
+    "en": [
+     25,
+     "500,000"
+    ]
+   },
+   "cae": {
+    "objeto": "alcancia",
+    "letrero": "RETIRO",
+    "en": [
+     26,
+     "crecimiento"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    27
+   ],
+   "capitulo": "tu retiro",
+   "contador": "retiro |$2,000 al mes",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 26,
+     "y": 34,
+     "tam": 28,
+     "etiqueta": "$2,000 al mes"
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 92,
+     "tam": 28,
+     "cara": "feliz",
+     "gorro": "gorra",
+     "ropa": 3,
+     "en": [
+      27,
+      "son"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 74,
+     "y": 34,
+     "tam": 28,
+     "etiqueta": "cuándo empiezas",
+     "en": [
+      28,
+      "cuándo"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    29
+   ],
+   "capitulo": "tu paso",
+   "contador": "tu paso |aplicar",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Tu enlace aquí",
+     "x": 28,
+     "y": 44,
+     "en": [
+      29
+     ]
+    },
+    {
+     "id": "lk",
+     "que": "texto",
+     "texto": "LINK",
+     "x": 28,
+     "y": 84,
+     "color": "principal",
+     "en": [
+      30,
+      "link"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "lk",
+     "en": [
+      30,
+      "link"
+     ]
+    },
+    {
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 72,
+     "y": 55,
+     "tam": 36,
+     "etiqueta": "tu familia",
+     "en": [
+      32,
+      "familia"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    33
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    33,
+    "Sígueme"
+   ],
+   "compartir": [
+    34,
+    "compártelo"
+   ]
+  }
+ ]
+}

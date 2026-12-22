@@ -1,0 +1,136 @@
+{
+ "titulo": "Los $2,000 al mes que cuestan $600,000",
+ "angulo": "Casi nadie cree que $2,000 al mes en el retiro pidan $600,000 ya juntados: con el ahorro mediano de quien llega a los 55-64 años, la regla del 4% apenas da unos $617 al mes.",
+ "explicacion": "Un retiro no se paga con lo que ganas cada mes. Se paga sacando un porcentaje pequeño de una bolsa grande. La regla más usada es sacar cerca del 4% al año, y Morningstar calcula 3.9% como punto de partida seguro. Para sacar $2,000 al mes ($24,000 al año) necesitas unos $600,000 juntados, no $100,000. La buena noticia es que con $275 al mes desde los 30 años y 10% anual, llegas a cerca de $597,000 a los 60, y casi $500,000 de eso es interés y no aporte tuyo.",
+ "datos": [
+  {
+   "dato": "Tasa inicial de retiro segura según Morningstar (2025), para gasto constante ajustado por inflación",
+   "valor": 3.9,
+   "unidad": "%",
+   "fuente": "https://www.morningstar.com/retirement/whats-safe-retirement-withdrawal-rate-2026"
+  },
+  {
+   "dato": "Con la regla del 4%, $600,000 dan $24,000 al año, o $2,000 al mes antes de impuestos",
+   "valor": 600000,
+   "unidad": "$",
+   "fuente": "https://incomeforlife.org/retirement-planning-for-600k-savings/"
+  },
+  {
+   "dato": "Saldo mediano de cuentas de retiro en hogares de 55 a 64 años que sí tienen cuenta (Fed, SCF 2022)",
+   "valor": 185000,
+   "unidad": "$",
+   "fuente": "https://finance.yahoo.com/news/much-americans-ages-55-64-130100171.html"
+  },
+  {
+   "dato": "Solo 57% de los hogares de 55 a 64 años tiene una cuenta de retiro (Fed, SCF 2022)",
+   "valor": 57,
+   "unidad": "%",
+   "fuente": "https://finance.yahoo.com/news/much-americans-ages-55-64-130100171.html"
+  },
+  {
+   "dato": "Saldo mediano de retiro de hogares hispanos de edad cercana al retiro que tienen ahorros (EPI)",
+   "valor": 41000,
+   "unidad": "$",
+   "fuente": "https://www.epi.org/publication/chapter-2-retirement/"
+  },
+  {
+   "dato": "Número mágico que los estadounidenses creen necesitar para retirarse cómodos (Northwestern Mutual 2025)",
+   "valor": 1260000,
+   "unidad": "$",
+   "fuente": "https://www.napa-net.org/news/2025/4/americans-magic-number-for-retirement-drops-with-inflation/"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Retiro anual deseado: $2,000 por 12 meses",
+   "expresion": "2000*12",
+   "resultado": 24000
+  },
+  {
+   "descripcion": "Ahorro necesario con la regla del 4%",
+   "expresion": "2000*12/0.04",
+   "resultado": 600000
+  },
+  {
+   "descripcion": "Ahorro necesario con la tasa de 3.9% de Morningstar",
+   "expresion": "round(2000*12/0.039,2)",
+   "resultado": 615384.62
+  },
+  {
+   "descripcion": "Retiro mensual que da el saldo mediano de $185,000 al 4%",
+   "expresion": "round(185000*0.04/12,2)",
+   "resultado": 616.67
+  },
+  {
+   "descripcion": "Retiro mensual que da el saldo mediano hispano de $41,000 al 4%",
+   "expresion": "round(41000*0.04/12,2)",
+   "resultado": 136.67
+  },
+  {
+   "descripcion": "Aporte anual de $275 al mes",
+   "expresion": "275*12",
+   "resultado": 3300
+  },
+  {
+   "descripcion": "Total aportado de los 30 a los 60 años (30 años)",
+   "expresion": "3300*30",
+   "resultado": 99000
+  },
+  {
+   "descripcion": "Valor a los 60 con 10% anual, aporte al inicio de cada año, interés anual, empezando a los 30",
+   "expresion": "round(3300*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 597113.3
+  },
+  {
+   "descripcion": "Parte que es ganancia y no aporte tuyo",
+   "expresion": "round(3300*((1.1**30-1)/0.1)*1.1-3300*30,2)",
+   "resultado": 498113.3
+  },
+  {
+   "descripcion": "Retiro mensual al 4% sobre ese saldo a los 60",
+   "expresion": "round(3300*((1.1**30-1)/0.1)*1.1*0.04/12,2)",
+   "resultado": 1990.38
+  }
+ ],
+ "consejo": "Haz la cuenta al revés: lo que quieres sacar al mes por 12 y dividido entre 0.04 es lo que tienes que juntar. Para $2,000 al mes son $600,000. Luego calcula cuánto apartar cada mes según los años que te faltan, y deja que salga solo de tu cheque. Un IUL puede ser la salida: crece hasta 10% en un buen año, tiene piso cero y no tiene tope de dinero. Empieza lo antes posible, porque el tiempo hace casi todo el trabajo.",
+ "que_no_decir": [
+  "No prometas que el IUL da 10% garantizado cada año: 10% es el máximo de un año bueno y un año malo vale 0%.",
+  "No digas que $600,000 sirve para todos: la regla del 4% es una guía, no una garantía, y no cuenta impuestos ni Seguro Social.",
+  "No presentes la proyección de $597,113 como un resultado seguro: es un ejemplo con 10% todos los años.",
+  "No uses 'regla de multiplicar por 25' como tema central: ya se usó en el video FF-324.",
+  "No asustes con 'no vas a poder retirarte': el mensaje es que la cuenta se puede hacer y empezar a tiempo ayuda."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "Para sacar dos mil al mes en tu retiro, necesitas haber juntado mucho más de lo que crees.",
+ "gancho_pedido": "Para sacar dos mil al mes en tu retiro, necesitas haber juntado mucho más de lo que crees.",
+ "ganchos_recientes": [
+  "Después de una enfermedad grave, / la mayoría regresa al trabajo ganando menos. / Y las cuentas de la casa / regresan completas.",
+  "Los mayores que siguen trabajando / no lo hacen por gusto. / Al final te digo qué parte / de tu retiro no sale de tu bolsillo.",
+  "Tu patrón te puede guardar el puesto / y no pagarte ni un dólar. / Y en un negocio chico, ni el puesto. / Hay tres números que deciden",
+  "El abuelo que empaca bolsas en el súper / tenía un plan: trabajar siempre. / Al final te digo cuánto de tu retiro / puede juntarse solo, sin que tú trabajes.",
+  "Si un día no puedes trabajar, / tu incapacidad paga solo una parte, / y solo por unas pocas semanas. / Y menos de la mitad la tiene.",
+  "Retirarse no es dejar de trabajar. / Es poder escoger si trabajas o no. / Al final te digo el papel / que debes pedir por escrito.",
+  "Un seguro de vida que solo paga / si te mueres es medio seguro. / Y la otra mitad, la enfermedad, / casi nadie te la cuenta.",
+  "¿Cuánto necesitas juntar para retirarte? / La cuenta es una multiplicación. / Pero casi todos usan el número equivocado. / Al final te digo por cuánto multiplicas,"
+ ]
+}

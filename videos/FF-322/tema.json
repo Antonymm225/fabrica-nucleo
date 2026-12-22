@@ -1,0 +1,89 @@
+{
+ "titulo": "Retirarse es poder escoger",
+ "angulo": "Tres de cada cuatro trabajadores dicen que planean seguir trabajando después de retirarse, pero solo unos 3 de cada 10 jubilados de verdad lo hacen: 'seguir trabajando' no es un plan, es una esperanza que otros pueden cancelar.",
+ "explicacion": "Retirarse no es quedarte sin trabajar: es que trabajar sea tu decisión, no tu obligación. La encuesta de EBRI (2025) muestra que el 75% de los trabajadores planea trabajar con sueldo en el retiro, pero solo el 29% de los jubilados lo ha hecho. Además, 40% de los jubilados dejó de trabajar antes de lo que planeaba, así que el cuerpo o el patrón muchas veces deciden por ti. Lo que sí controlas es cuánto dinero tienes listo. Ejemplo: si empiezas a los 30 y apartas $300 al mes ($3,600 al año) en un IUL con crecimiento hasta 10% al año, a los 60 podrías tener unos $651,396 (proyección, no promesa), y más de 83% sería ganancia y no aporte tuyo.",
+ "datos": [
+  {
+   "dato": "Trabajadores que planean trabajar con sueldo en el retiro (EBRI/Greenwald, Retirement Confidence Survey 2025)",
+   "valor": 75,
+   "unidad": "%",
+   "fuente": "https://www.ebri.org/content/full/2025-ebri-greenwald-retirement-confidence-survey"
+  },
+  {
+   "dato": "Jubilados que de verdad han trabajado con sueldo desde que se retiraron (RCS 2025)",
+   "valor": 29,
+   "unidad": "%",
+   "fuente": "https://www.ebri.org/content/full/2025-ebri-greenwald-retirement-confidence-survey"
+  },
+  {
+   "dato": "Jubilados que dejaron de trabajar antes de lo planeado (RCS 2025)",
+   "valor": 40,
+   "unidad": "%",
+   "fuente": "https://www.ebri.org/docs/default-source/rcs/2025-rcs/rcs_25-fs-2.pdf?sfvrsn=f3e3042f_2"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Retiro: 'podrías llegar hasta medio millón'",
+   "valor": 500000,
+   "unidad": "$",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Aporte total de $300 al mes por 30 años (de los 30 a los 60)",
+   "expresion": "300*12*30",
+   "resultado": 108000
+  },
+  {
+   "descripcion": "Valor a los 60 con $3,600 al inicio de cada año, 10% anual, 30 años",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1,2)",
+   "resultado": 651396.33
+  },
+  {
+   "descripcion": "Ganancia proyectada (valor final menos aportes)",
+   "expresion": "round(3600*((1.1**30-1)/0.1)*1.1-3600*30,2)",
+   "resultado": 543396.33
+  },
+  {
+   "descripcion": "Porcentaje del total que es ganancia, no aporte tuyo",
+   "expresion": "round((3600*((1.1**30-1)/0.1)*1.1-3600*30)/(3600*((1.1**30-1)/0.1)*1.1)*100,2)",
+   "resultado": 83.42
+  }
+ ],
+ "consejo": "Decide hoy cuánto quieres que sea tu 'dinero para escoger' y apártalo automático cada mes, aunque empieces con poco. Si quieres que crezca con interés compuesto y piso cero, platica con un agente con licencia sobre un seguro de vida indexado (IUL) para ver si te conviene. Pide la ilustración por escrito y revisa costos y condiciones.",
+ "que_no_decir": [
+  "Que el 10% está garantizado o es una tasa fija: es el máximo de un buen año, y un año malo vale 0%.",
+  "Que $651,396 es seguro: es una proyección con 10% todos los años, y el promedio real casi siempre queda por debajo.",
+  "Que con esto no vas a trabajar nunca más.",
+  "Que trabajar en el retiro es malo: el punto es que sea tu elección.",
+  "Que el IUL es una cuenta de inversión o que es igual a un 401(k).",
+  "Repetir las cifras ya usadas en otros videos (27% vs 18% de trabajo por necesidad, 19 de cada 100 mayores de 65 trabajando, la mitad que se retira antes de lo planeado)."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "ahorro para el retiro",
+ "cta_iul": "biografia",
+ "idea": "Retirarse no es dejar de trabajar: es poder escoger.",
+ "gancho_pedido": "Retirarse no es dejar de trabajar: es poder escoger.",
+ "ganchos_recientes": [
+  "A los mayores les da más miedo / quedarse sin dinero que morirse. / Hay un papel de tres renglones / que le quita ese miedo a tu familia.",
+  "Sobrevivir al cáncer es buena noticia. / Volver a tu oficio igual, no siempre se puede. / Al final te digo las dos palabras / que debes buscar en tu póliza.",
+  "Uno de cada tres retirados / vive casi solo del Seguro Social. / En Estados Unidos, según el Censo, son 36%. / Al final te digo una resta de dos números",
+  "Después de una enfermedad grave, / la mayoría regresa al trabajo ganando menos. / Y las cuentas de la casa / regresan completas.",
+  "Los mayores que siguen trabajando / no lo hacen por gusto. / Al final te digo qué parte / de tu retiro no sale de tu bolsillo.",
+  "Tu patrón te puede guardar el puesto / y no pagarte ni un dólar. / Y en un negocio chico, ni el puesto. / Hay tres números que deciden",
+  "El abuelo que empaca bolsas en el súper / tenía un plan: trabajar siempre. / Al final te digo cuánto de tu retiro / puede juntarse solo, sin que tú trabajes.",
+  "Si un día no puedes trabajar, / tu incapacidad paga solo una parte, / y solo por unas pocas semanas. / Y menos de la mitad la tiene."
+ ]
+}

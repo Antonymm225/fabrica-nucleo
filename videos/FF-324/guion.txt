@@ -1,0 +1,48 @@
+# FF-324 · Finanzas Familiares · EST-01 · La cuenta del retiro: tu hueco por 25
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Cheque promedio mensual de un jubilado del Seguro Social, 2025 (SSA) = 2036 $ · https://www.ssa.gov/policy/docs/chartbooks/fast_facts/2025/fast_facts25.pdf
+# Fuente: Múltiplo de la regla: ahorrar 25 veces el gasto anual (equivale a retirar 4% al año) = 25 veces · https://en.wikipedia.org/wiki/4%25_rule
+# Fuente: Retiro anual de la regla clásica = 4 % · https://en.wikipedia.org/wiki/4%25_rule
+# Fuente: La regla se basó en simulaciones de periodos de retiro de 30 años con datos históricos de EE. UU. = 30 años · https://en.wikipedia.org/wiki/4%25_rule
+# Fuente: Saldo típico de retiro de hogares hispanos de 55 a 64 años que sí tienen cuenta (2019) = 105000 $ · https://www.epi.org/publication/chapter-2-retirement/
+# Fuente: Porcentaje de hogares hispanos de 55 a 64 años con alguna cuenta de retiro (2019) = 29.5 % · https://www.epi.org/publication/chapter-2-retirement/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+¿Cuánto necesitas juntar *para retirarte*?
+La cuenta es *una multiplicación*.
+Pero casi todos usan el *número equivocado*.
+Al final te digo *por cuánto* multiplicas,
+y qué restas *primero*.
+Se llama la *cuenta del hueco*.
+Imagina tu *gasto* de todo el año.
+Pero el *Seguro Social* ya te paga algo.
+El *cheque* promedio es [$2,036|dos mil treinta y seis] al mes.
+Son [$24,432|veinticuatro mil cuatrocientos treinta y dos] al *año*.
+Y aquí viene lo que *nadie* te dice:
+solo juntas para lo que *te falta*.
+Ese *hueco* puede ser de [$23,568|veintitrés mil quinientos sesenta y ocho] al año.
+Si no restas, tu meta *se duplica*.
+La regla sale de sacar [4%|cuatro por ciento] cada año.
+En pruebas históricas, dura unos [30|treinta] años.
+Ahora sí, la *multiplicación*:
+tu *hueco* por [25|veinticinco].
+[$23,568|veintitrés mil quinientos sesenta y ocho] por [25|veinticinco] son [$589,200|quinientos ochenta y nueve mil doscientos dólares].
+Esa es *tu meta*, en este ejemplo.
+Suena enorme, pero se junta *poco a poco*.
+Una forma es un [IUL|a yu el],
+un *seguro de vida indexado*.
+Es tuyo, y puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierde* por esa caída.
+Tiene *piso cero*.
+Si empiezas [30|treinta] años antes de retirarte,
+con [$271|doscientos setenta y uno] al mes, podrías llegar a [$589,200|quinientos ochenta y nueve mil doscientos dólares].
+Y de tu bolsillo salen unos [$98,000|noventa y ocho mil].
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien quiere *retirarse*.

@@ -1,0 +1,49 @@
+# FF-323 · Finanzas Familiares · EST-01 · El seguro que solo paga si mueres
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Más ingreso que necesita un hogar de EE.UU. con una persona con discapacidad para tener el mismo nivel de vida que uno sin discapacidad = 28 % · https://www.nationaldisabilityinstitute.org/wp-content/uploads/2020/10/extra-costs-disability-infographic.pdf
+# Fuente: Costo extra anual para un hogar con ingreso mediano que tiene un miembro con discapacidad = 17690 $ · https://www.nationaldisabilityinstitute.org/wp-content/uploads/2020/10/extra-costs-disability-infographic.pdf
+# Fuente: Adultos en edad de trabajar en EE.UU. que viven con algún tipo de discapacidad (en millones) = 20 millones · https://www.nationaldisabilityinstitute.org/wp-content/uploads/2020/10/extra-costs-disability-infographic.pdf
+# Fuente: La tasa de pobreza sube de 24% a 35% al tomar en cuenta estos costos extra de la discapacidad = 35 % · https://www.researchgate.net/publication/354474746_The_Extra_Costs_Associated_With_Living_With_a_Disability_in_the_United_States
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Un seguro de vida que solo paga
+si te mueres es *medio seguro*.
+Y la otra mitad, la *enfermedad*,
+casi nadie te la cuenta.
+Al final te digo las *tres preguntas*
+que debes hacerle a tu *agente*.
+Se llama *medio seguro*.
+Paga en un solo caso: *si faltas*.
+Pero si una enfermedad grave
+te deja sin *trabajar*,
+el cheque se corta *igual*.
+Y aquí viene lo que nadie te dice:
+los gastos *no* se cortan.
+Al contrario, *aparecen más*.
+Un estudio en Estados Unidos calculó
+que un hogar con *discapacidad*
+necesita [28%|veintiocho por ciento] más ingreso para vivir igual.
+En el hogar mediano son
+[$17,690|diecisiete mil seiscientos noventa] al *año*.
+Unos [$1,474|mil cuatrocientos setenta y cuatro] al *mes*,
+justo cuando ya *no hay cheque*.
+Por eso existe el [IUL|a yu el],
+un *seguro de vida indexado*.
+Si te da una enfermedad *crónica*,
+*crítica* o *terminal*,
+puedes usar parte del dinero *en vida*.
+Sin esperar a que *faltes*.
+Es tuyo y puede crecer *hasta un* [10%|diez por ciento].
+Si el mercado cae, *no pierde* por esa caída.
+Tiene *piso cero*.
+Cada póliza es distinta: ahora sí, las *tres preguntas*.
+Una: ¿cómo define *crónica*, crítica, terminal?
+Dos: ¿cuánto puedo *adelantar* en vida?
+Tres: ¿tiene *costo extra*?
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien trabaja con *su cuerpo*.

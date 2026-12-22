@@ -1,0 +1,89 @@
+{
+ "titulo": "El seguro que solo paga si mueres",
+ "angulo": "Cuando te incapacitas, a tu casa le sale más caro que cuando faltas: el sueldo se corta igual, pero además aparecen gastos extra cada mes, y un seguro que solo paga si mueres no responde en ese caso.",
+ "explicacion": "Un seguro de vida tradicional paga en una sola situación: que mueras. Pero cuando una enfermedad grave te deja sin trabajar, la casa pierde tu sueldo y además gasta más. El estudio del National Disability Institute calcula que un hogar con una persona con discapacidad necesita 28% más ingreso para vivir igual que otro sin discapacidad. En el hogar mediano eso son $17,690 al año, unos $1,474 al mes, y ese dinero se necesita justo cuando no hay cheque. Por eso un seguro de vida con beneficios en vida, que te deja usar parte del dinero si tienes una enfermedad crónica, crítica o terminal, cubre los dos casos y no solo uno.",
+ "datos": [
+  {
+   "dato": "Más ingreso que necesita un hogar de EE.UU. con una persona con discapacidad para tener el mismo nivel de vida que uno sin discapacidad",
+   "valor": 28,
+   "unidad": "%",
+   "fuente": "https://www.nationaldisabilityinstitute.org/wp-content/uploads/2020/10/extra-costs-disability-infographic.pdf"
+  },
+  {
+   "dato": "Costo extra anual para un hogar con ingreso mediano que tiene un miembro con discapacidad",
+   "valor": 17690,
+   "unidad": "$",
+   "fuente": "https://www.nationaldisabilityinstitute.org/wp-content/uploads/2020/10/extra-costs-disability-infographic.pdf"
+  },
+  {
+   "dato": "Adultos en edad de trabajar en EE.UU. que viven con algún tipo de discapacidad (en millones)",
+   "valor": 20,
+   "unidad": "millones",
+   "fuente": "https://www.nationaldisabilityinstitute.org/wp-content/uploads/2020/10/extra-costs-disability-infographic.pdf"
+  },
+  {
+   "dato": "La tasa de pobreza sube de 24% a 35% al tomar en cuenta estos costos extra de la discapacidad",
+   "valor": 35,
+   "unidad": "%",
+   "fuente": "https://www.researchgate.net/publication/354474746_The_Extra_Costs_Associated_With_Living_With_a_Disability_in_the_United_States"
+  },
+  {
+   "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+   "valor": 10,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  },
+  {
+   "dato": "Piso del IUL: no pierde por la caída del mercado",
+   "valor": 0,
+   "unidad": "%",
+   "fuente": "https://interno/regla-de-la-marca-iul"
+  }
+ ],
+ "calculos": [
+  {
+   "descripcion": "Costo extra por mes de vivir con una discapacidad (solo el extra, sin contar el sueldo que dejas de cobrar)",
+   "expresion": "round(17690/12,2)",
+   "resultado": 1474.17
+  },
+  {
+   "descripcion": "Ingreso mediano del hogar implícito en el estudio (17,690 es el 28%)",
+   "expresion": "round(17690/0.28,2)",
+   "resultado": 63178.57
+  },
+  {
+   "descripcion": "Costo extra acumulado en 3 años de enfermedad o incapacidad",
+   "expresion": "round(17690*3,2)",
+   "resultado": 53070.0
+  },
+  {
+   "descripcion": "Costo extra en los primeros 5 meses, mientras el Seguro Social por incapacidad todavía no paga",
+   "expresion": "round(17690/12*5,2)",
+   "resultado": 7370.83
+  }
+ ],
+ "consejo": "Pregúntale a tu agente si tu póliza o la que vas a contratar trae beneficios en vida por enfermedad crónica, crítica o terminal. Pide por escrito cómo define cada una, cuánto puedes adelantar y si tiene costo extra. Una póliza que solo paga si mueres protege a tu familia en un caso y la deja sola en el otro.",
+ "que_no_decir": [
+  "No digas que incapacitarte siempre cuesta más que morir: el estudio mide el costo extra de vivir con una discapacidad, no compara contra la muerte.",
+  "No prometas que el beneficio en vida cubre todo ni que aplica a cualquier enfermedad: depende de la póliza y de cómo defina la enfermedad.",
+  "No uses las cifras del estudio como si fueran de tu hogar: son promedios del hogar mediano.",
+  "No menciones la espera de 5 meses del Seguro Social, el cheque promedio de incapacidad, ni que los $17,690 'ya los pierdes': esos datos ya salieron en otros videos o no aplican.",
+  "No incluyas cifras de lo que se junta en el IUL ni proyecciones de ahorro o retiro.",
+  "No digas que el seguro tradicional 'no sirve': sí paga a tu familia si mueres."
+ ],
+ "con_iul": true,
+ "beneficio_iul": "beneficios en vida si te enfermas",
+ "cta_iul": "biografia",
+ "idea": "El seguro de vida que solo sirve si te mueres es la mitad de un seguro.",
+ "gancho_pedido": "El seguro de vida que solo sirve si te mueres es la mitad de un seguro.",
+ "ganchos_recientes": [
+  "Sobrevivir al cáncer es buena noticia. / Volver a tu oficio igual, no siempre se puede. / Al final te digo las dos palabras / que debes buscar en tu póliza.",
+  "Uno de cada tres retirados / vive casi solo del Seguro Social. / En Estados Unidos, según el Censo, son 36%. / Al final te digo una resta de dos números",
+  "Después de una enfermedad grave, / la mayoría regresa al trabajo ganando menos. / Y las cuentas de la casa / regresan completas.",
+  "Los mayores que siguen trabajando / no lo hacen por gusto. / Al final te digo qué parte / de tu retiro no sale de tu bolsillo.",
+  "Tu patrón te puede guardar el puesto / y no pagarte ni un dólar. / Y en un negocio chico, ni el puesto. / Hay tres números que deciden",
+  "El abuelo que empaca bolsas en el súper / tenía un plan: trabajar siempre. / Al final te digo cuánto de tu retiro / puede juntarse solo, sin que tú trabajes.",
+  "Si un día no puedes trabajar, / tu incapacidad paga solo una parte, / y solo por unas pocas semanas. / Y menos de la mitad la tiene.",
+  "Retirarse no es dejar de trabajar. / Es poder escoger si trabajas o no. / Al final te digo el papel / que debes pedir por escrito."
+ ]
+}

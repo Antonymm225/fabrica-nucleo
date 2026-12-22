@@ -1,0 +1,47 @@
+# FF-325 · Finanzas Familiares · EST-01 · Lo que cuestan $2,000 al mes
+# Escrito por Claude (API) desde la ficha tema.json. Cifras verificadas con Python en la revisión.
+# Fuente: Tasa inicial de retiro segura según Morningstar (2025), para gasto constante ajustado por inflación = 3.9 % · https://www.morningstar.com/retirement/whats-safe-retirement-withdrawal-rate-2026
+# Fuente: Con la regla del 4%, $600,000 dan $24,000 al año, o $2,000 al mes antes de impuestos = 600000 $ · https://incomeforlife.org/retirement-planning-for-600k-savings/
+# Fuente: Saldo mediano de cuentas de retiro en hogares de 55 a 64 años que sí tienen cuenta (Fed, SCF 2022) = 185000 $ · https://finance.yahoo.com/news/much-americans-ages-55-64-130100171.html
+# Fuente: Solo 57% de los hogares de 55 a 64 años tiene una cuenta de retiro (Fed, SCF 2022) = 57 % · https://finance.yahoo.com/news/much-americans-ages-55-64-130100171.html
+# Fuente: Saldo mediano de retiro de hogares hispanos de edad cercana al retiro que tienen ahorros (EPI) = 41000 $ · https://www.epi.org/publication/chapter-2-retirement/
+# Fuente: Número mágico que los estadounidenses creen necesitar para retirarse cómodos (Northwestern Mutual 2025) = 1260000 $ · https://www.napa-net.org/news/2025/4/americans-magic-number-for-retirement-drops-with-inflation/
+# Fuente: Crecimiento del IUL: decir siempre 'hasta un 10% al año' = 10 % · https://interno/regla-de-la-marca-iul
+# Fuente: Piso del IUL: no pierde por la caída del mercado = 0 % · https://interno/regla-de-la-marca-iul
+# Fuente: Retiro: 'podrías llegar hasta medio millón' = 500000 $ · https://interno/regla-de-la-marca-iul
+# BLOQUE 1
+Para sacar [$2,000|dos mil dólares] al mes en tu *retiro*,
+necesitas juntar mucho *más* de lo que crees.
+Casi nadie hace esta *cuenta* a tiempo.
+Al final te digo cuánto apartar al *año*
+para llegar, y es menos de lo que piensas.
+Se llama la *regla* del [4%|cuatro por ciento].
+Un retiro no se paga con lo que *ganas*.
+Se paga sacando un poquito de una *bolsa grande*.
+Cada año sacas cerca del [4%|cuatro por ciento].
+Para sacar [$24,000|veinticuatro mil dólares] al año,
+necesitas unos [$600,000|seiscientos mil dólares] *juntados*.
+Y aquí viene lo que *nadie* te dice.
+En Estados Unidos, quien tiene *cuenta* de retiro
+y ya casi se retira, tiene unos [$185,000|ciento ochenta y cinco mil dólares].
+La mitad tiene *menos* que eso.
+Con la regla, eso da [$617|seiscientos diecisiete dólares] al mes.
+Una salida es el [IUL|a yu el],
+un *seguro de vida indexado*.
+Es tuyo, y tu dinero puede crecer
+*hasta un* [10%|diez por ciento] al año.
+Si el mercado cae, *no pierdes* por esa caída.
+Tiene *piso cero*.
+Ahora sí, cuánto apartar al *año*:
+[$3,300|tres mil trescientos dólares], si empiezas *joven*.
+A los [60|sesenta] podrías llegar a unos [$597,000|quinientos noventa y siete mil dólares].
+Casi [$500,000|quinientos mil dólares] de eso
+es *crecimiento*, no dinero que pusiste tú.
+Con la regla, son casi [$2,000|dos mil dólares] al mes.
+Lo que juntas depende de *cuándo* empiezas.
+Si quieres aplicar a un [IUL|a yu el],
+te dejo el *link* en mi biografía.
+Un *asesor certificado* ve tu caso a detalle
+y busca la mejor *opción* para tu familia.
+*Sígueme* para más videos de finanzas,
+y compártelo con quien sueña con *retirarse*.

@@ -1,0 +1,720 @@
+{
+ "marca": "finanzas-familiares",
+ "estilo": "EST-01",
+ "musica": "jugueton",
+ "aviso": "Ejemplo: aportas la misma cantidad cada mes durante 30 años, con crecimiento de hasta 10% al año. Contenido educativo, no es asesoría financiera.",
+ "con_iul": true,
+ "visual": {
+  "paleta": 4,
+  "fondo": "rayas",
+  "clave": "negra"
+ },
+ "escenas": [
+  {
+   "tipo": "lienzo",
+   "desde": [
+    0
+   ],
+   "capitulo": "tu retiro",
+   "contador": "retiro |tu decisión",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 28,
+     "y": 92,
+     "tam": 34,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ"
+    },
+    {
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 72,
+     "y": 55,
+     "tam": 30,
+     "en": [
+      0,
+      "dejar"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "Hoy yo decido si trabajo.",
+     "piensa": false,
+     "cola": -1,
+     "x": 32,
+     "y": 22,
+     "en": [
+      1,
+      "escoger"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    2
+   ],
+   "capitulo": "el papel",
+   "contador": "papel |por escrito",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "recibo",
+     "x": 50,
+     "y": 8,
+     "tam": 82,
+     "titulo": "El papel",
+     "en": [
+      2
+     ],
+     "renglones": [
+      {
+       "texto": "Lo que te da",
+       "valor": "???",
+       "en": [
+        2,
+        "papel"
+       ]
+      },
+      {
+       "texto": "Lo que dice",
+       "valor": "???",
+       "en": [
+        3,
+        "escrito"
+       ]
+      }
+     ],
+     "marca": {
+      "fila": 1,
+      "en": [
+       3,
+       "escrito"
+      ],
+      "texto": "¿Cuál?"
+     }
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 24,
+     "cara": "sorprendido",
+     "gorro": "gorra",
+     "ropa": 2,
+     "en": [
+      2,
+      "final"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "tablero",
+   "desde": [
+    4
+   ],
+   "capitulo": "la trampa",
+   "contador": "plan |esperanza",
+   "entrada": "destello",
+   "filas": [
+    "PLAN",
+    "ESPERAR"
+   ],
+   "en": [
+    4,
+    "esperanza"
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    5
+   ],
+   "capitulo": "lo que planean",
+   "contador": "retiro |75% vs 29%",
+   "entrada": "corte",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 15,
+     "y": 95,
+     "tam": 28,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "PLANEAN",
+     "en": [
+      5,
+      "Aquí"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 37,
+     "y": 95,
+     "tam": 50,
+     "valor": 75,
+     "max": 75,
+     "prefijo": "",
+     "etiqueta": "75%",
+     "en": [
+      5,
+      "75"
+     ],
+     "hasta": [
+      6,
+      "trabajando"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 63,
+     "y": 95,
+     "tam": 28,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 2,
+     "etiqueta": "LO HACEN",
+     "en": [
+      7,
+      "solo"
+     ],
+     "cambia": {
+      "en": [
+       8,
+       "verdad"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "torre",
+     "x": 85,
+     "y": 95,
+     "tam": 50,
+     "valor": 29,
+     "max": 75,
+     "color": "gris",
+     "prefijo": "",
+     "etiqueta": "29%",
+     "en": [
+      7,
+      "29"
+     ],
+     "hasta": [
+      8,
+      "hecho"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    9
+   ],
+   "capitulo": "lo que pasa",
+   "contador": "dejaron |40%",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 95,
+     "tam": 30,
+     "cara": "sorprendido",
+     "gorro": "casco",
+     "etiqueta": "TÚ",
+     "cambia": {
+      "en": [
+       12,
+       "cuerpo"
+      ],
+      "cara": "preocupado"
+     }
+    },
+    {
+     "que": "cifra",
+     "texto": "40%",
+     "x": 50,
+     "y": 30,
+     "tam": 11,
+     "etiqueta": "antes de tiempo",
+     "color": "principal",
+     "en": [
+      10,
+      "40"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 78,
+     "y": 95,
+     "tam": 30,
+     "cara": "enojado",
+     "gorro": "sombrero",
+     "ropa": 3,
+     "piel": 1,
+     "etiqueta": "EL PATRÓN",
+     "en": [
+      12,
+      "patrón"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    13
+   ],
+   "capitulo": "no es plan",
+   "contador": "esperanza |no plan",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "cal",
+     "que": "objeto",
+     "objeto": "calendario",
+     "x": 28,
+     "y": 30,
+     "tam": 30,
+     "etiqueta": "TRABAJAR SIEMPRE"
+    },
+    {
+     "que": "tacha",
+     "sobre": "cal",
+     "en": [
+      13,
+      "plan"
+     ]
+    },
+    {
+     "id": "car",
+     "que": "objeto",
+     "objeto": "cartera",
+     "x": 72,
+     "y": 30,
+     "tam": 30,
+     "etiqueta": "DINERO LISTO",
+     "en": [
+      15,
+      "dinero"
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 95,
+     "tam": 30,
+     "cara": "neutro",
+     "gorro": "gorra",
+     "ropa": 1,
+     "en": [
+      14,
+      "esperanza"
+     ],
+     "cambia": {
+      "en": [
+       15,
+       "controlas"
+      ],
+      "cara": "feliz"
+     }
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    16
+   ],
+   "capitulo": "el ejemplo",
+   "contador": "aportas |cada mes",
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "id": "yo",
+     "que": "persona",
+     "x": 22,
+     "y": 93,
+     "tam": 32,
+     "cara": "feliz",
+     "gorro": "casco",
+     "etiqueta": "TÚ A LOS 30"
+    },
+    {
+     "id": "alc",
+     "que": "objeto",
+     "objeto": "alcancia",
+     "x": 72,
+     "y": 33,
+     "tam": 28,
+     "etiqueta": "LO MISMO AL MES",
+     "en": [
+      17,
+      "apartas"
+     ]
+    },
+    {
+     "que": "dinero",
+     "de": "yo",
+     "a": "alc",
+     "en": [
+      17,
+      "apartas"
+     ],
+     "hasta": [
+      17,
+      "mes"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "todos los meses",
+     "color": "verde",
+     "x": 72,
+     "y": 72,
+     "en": [
+      18,
+      "ningún"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    19
+   ],
+   "capitulo": "el IUL",
+   "contador": "IUL |hasta 10%",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "grafica",
+     "inicio": 1000,
+     "final": 651000,
+     "barras": 12,
+     "desdeTexto": "HOY",
+     "hastaTexto": "EN 30 AÑOS",
+     "etiqueta": "Tu IUL",
+     "x": 50,
+     "y": 88,
+     "hasta": [
+      21,
+      "año"
+     ]
+    },
+    {
+     "que": "texto",
+     "texto": "crece hasta 10% al año",
+     "color": "verde",
+     "x": 50,
+     "y": 10,
+     "en": [
+      21,
+      "hasta"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    22
+   ],
+   "capitulo": "piso cero",
+   "contador": "piso |0%",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 22,
+     "y": 94,
+     "tam": 30,
+     "cara": "preocupado",
+     "gorro": "gorra",
+     "ropa": 2,
+     "cambia": {
+      "en": [
+       23,
+       "cero"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "texto",
+     "texto": "El mercado cae",
+     "color": "gris",
+     "x": 50,
+     "y": 10,
+     "en": [
+      22,
+      "mercado"
+     ]
+    },
+    {
+     "que": "cifra",
+     "texto": "0%",
+     "x": 62,
+     "y": 34,
+     "tam": 12,
+     "etiqueta": "piso",
+     "color": "verde",
+     "en": [
+      23,
+      "piso"
+     ]
+    },
+    {
+     "que": "check",
+     "x": 82,
+     "y": 76,
+     "en": [
+      23,
+      "cero"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "oscura",
+   "desde": [
+    24
+   ],
+   "capitulo": "el premio",
+   "contador": "en 30 años |$651,000",
+   "entrada": "corte",
+   "cifra": {
+    "texto": "$651,000",
+    "etiqueta": "para tu retiro",
+    "en": [
+     25,
+     "651,000"
+    ]
+   },
+   "cae": {
+    "objeto": "alcancia",
+    "letrero": "RETIRO",
+    "en": [
+     25,
+     "retiro"
+    ]
+   }
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    26
+   ],
+   "capitulo": "quién pone",
+   "contador": "ganancia |83%",
+   "entrada": "ola",
+   "elementos": [
+    {
+     "que": "persona",
+     "x": 13,
+     "y": 95,
+     "tam": 26,
+     "cara": "neutro",
+     "gorro": "casco",
+     "cambia": {
+      "en": [
+       28,
+       "empieces"
+      ],
+      "cara": "feliz"
+     }
+    },
+    {
+     "que": "torre",
+     "x": 40,
+     "y": 95,
+     "tam": 52,
+     "valor": 108000,
+     "max": 543000,
+     "prefijo": "$",
+     "color": "gris",
+     "etiqueta": "TÚ PUSISTE",
+     "en": [
+      26,
+      "pusiste"
+     ],
+     "hasta": [
+      26,
+      "108,000"
+     ]
+    },
+    {
+     "que": "torre",
+     "x": 72,
+     "y": 95,
+     "tam": 52,
+     "valor": 543000,
+     "max": 543000,
+     "prefijo": "$",
+     "etiqueta": "GANANCIA",
+     "en": [
+      27,
+      "Más"
+     ],
+     "hasta": [
+      27,
+      "ganancia"
+     ]
+    },
+    {
+     "que": "globo",
+     "texto": "¡Yo escojo cuándo!",
+     "piensa": false,
+     "cola": -1,
+     "x": 16,
+     "y": 30,
+     "en": [
+      28,
+      "escoges"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    29
+   ],
+   "capitulo": "qué hacer",
+   "contador": [
+    {
+     "en": [
+      29
+     ],
+     "texto": "paso |1 de 3"
+    },
+    {
+     "en": [
+      30
+     ],
+     "texto": "paso |2 de 3"
+    },
+    {
+     "en": [
+      31
+     ],
+     "texto": "paso |3 de 3"
+    }
+   ],
+   "entrada": "cuadritos",
+   "elementos": [
+    {
+     "que": "lista",
+     "x": 50,
+     "y": 10,
+     "en": [
+      29
+     ],
+     "items": [
+      {
+       "texto": "Pide la ilustración",
+       "en": [
+        29,
+        "ilustración"
+       ]
+      },
+      {
+       "texto": "Que sea por escrito",
+       "en": [
+        30,
+        "escrito"
+       ]
+      },
+      {
+       "texto": "Revisa costos y condiciones",
+       "en": [
+        31,
+        "condiciones"
+       ]
+      }
+     ]
+    },
+    {
+     "que": "persona",
+     "x": 50,
+     "y": 96,
+     "tam": 22,
+     "cara": "feliz",
+     "gorro": "casco",
+     "ropa": 1,
+     "en": [
+      31,
+      "antes"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "lienzo",
+   "desde": [
+    32
+   ],
+   "capitulo": "siguiente paso",
+   "contador": "link |en biografía",
+   "entrada": "destello",
+   "elementos": [
+    {
+     "id": "cel",
+     "que": "celular",
+     "modo": "mensaje",
+     "texto": "Aquí está tu link",
+     "x": 28,
+     "y": 50
+    },
+    {
+     "id": "fam",
+     "que": "objeto",
+     "objeto": "familia",
+     "x": 74,
+     "y": 55,
+     "tam": 34,
+     "etiqueta": "TU FAMILIA",
+     "en": [
+      34,
+      "caso"
+     ]
+    },
+    {
+     "que": "flecha",
+     "de": "cel",
+     "a": "fam",
+     "en": [
+      35,
+      "opción"
+     ]
+    }
+   ]
+  },
+  {
+   "tipo": "cierre",
+   "desde": [
+    36
+   ],
+   "capitulo": "síguenos",
+   "contador": "finanzas |familiares",
+   "entrada": "ola",
+   "nombre": "Finanzas Familiares",
+   "sub": "dinero claro para tu familia",
+   "seguir": [
+    36,
+    "Sígueme"
+   ],
+   "compartir": [
+    37,
+    "compártelo"
+   ]
+  }
+ ]
+}

@@ -1,0 +1,230 @@
+{
+ "ficha": {
+  "titulo": "Los dos mil al mes que cuestan seiscientos mil",
+  "angulo": "Dos mil al mes suena a poco, pero el hogar hispano típico que sí tiene una cuenta IRA ($35,000) solo sacaría unos $117 al mes: el sueldo de retiro se compra con un montón de dinero ya guardado.",
+  "explicacion": "Dos mil al mes son $24,000 al año. La regla más usada para sacar dinero sin quedarte en cero (la regla del 4%) dice que necesitas unos $600,000 ya juntados. Los hogares hispanos que tienen una cuenta IRA tienen un saldo mediano de $35,000, y con eso sacarías unos $117 al mes. Si empiezas a los 30 y llegas a los 60, apartar unos $276 al mes al 10% anual (el máximo de un buen año, no una promesa) llega a los $600,000. Y esos $600,000 son sobre todo crecimiento, no dinero que tú pusiste.",
+  "datos": [
+   {
+    "dato": "Retiro mensual que quiere la persona (meta del video)",
+    "valor": 2000,
+    "unidad": "$",
+    "fuente": "Meta definida por el equipo para el video"
+   },
+   {
+    "dato": "Tasa inicial de retiro 'segura' estimada por Morningstar para quien se retira en 2026",
+    "valor": 3.9,
+    "unidad": "%",
+    "fuente": "https://www.morningstar.com/retirement/morningstars-retirement-income-research-finding-your-safe-withdrawal-rate"
+   },
+   {
+    "dato": "Regla del 4% de Bill Bengen (1994): retiro inicial de 4% del saldo, ajustado por inflación, fue 'seguro' en casi todos los periodos de 30 años",
+    "valor": 4,
+    "unidad": "%",
+    "fuente": "https://www.morningstar.com/retirement/morningstars-retirement-income-research-finding-your-safe-withdrawal-rate"
+   },
+   {
+    "dato": "Saldo mediano en IRA de hogares hispanos que tienen IRA (SCF 2022)",
+    "valor": 35000,
+    "unidad": "$",
+    "fuente": "https://www.congress.gov/crs_external_products/R/HTML/R48456.web.html"
+   },
+   {
+    "dato": "Porcentaje de hogares hispanos con IRA (SCF 2022)",
+    "valor": 11.5,
+    "unidad": "%",
+    "fuente": "https://www.congress.gov/crs_external_products/R/HTML/R48456.web.html"
+   },
+   {
+    "dato": "Cifra que los estadounidenses creen que necesitan para retirarse cómodos (Northwestern Mutual 2025)",
+    "valor": 1260000,
+    "unidad": "$",
+    "fuente": "https://news.northwesternmutual.com/2025-04-14-Americans-Believe-They-Will-Need-1-26-Million-to-Retire-Comfortably-According-to-Northwestern-Mutual-2025-Planning-Progress-Study"
+   },
+   {
+    "dato": "Crecimiento máximo anual del IUL en un buen año (piso 0%), de la ficha",
+    "valor": 10,
+    "unidad": "%",
+    "fuente": "Ficha del producto"
+   },
+   {
+    "dato": "Crecimiento del IUL: decir siempre 'hasta un 10% al año'",
+    "valor": 10,
+    "unidad": "%",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   },
+   {
+    "dato": "Piso del IUL: no pierde por la caída del mercado",
+    "valor": 0,
+    "unidad": "%",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   },
+   {
+    "dato": "Retiro: 'podrías llegar hasta medio millón'",
+    "valor": 500000,
+    "unidad": "$",
+    "fuente": "https://interno/regla-de-la-marca-iul"
+   }
+  ],
+  "calculos": [
+   {
+    "descripcion": "Retiro anual deseado",
+    "expresion": "2000*12",
+    "resultado": 24000
+   },
+   {
+    "descripcion": "Saldo necesario con regla del 4%",
+    "expresion": "24000/0.04",
+    "resultado": 600000
+   },
+   {
+    "descripcion": "Saldo necesario con 3.9% (Morningstar 2026)",
+    "expresion": "round(24000/0.039,2)",
+    "resultado": 615384.62
+   },
+   {
+    "descripcion": "Cuánto es el saldo necesario comparado con el saldo mediano hispano con IRA ($35,000), veces",
+    "expresion": "round(600000/35000,2)",
+    "resultado": 17.14
+   },
+   {
+    "descripcion": "Retiro al año que da $35,000 al 4%",
+    "expresion": "35000*0.04",
+    "resultado": 1400
+   },
+   {
+    "descripcion": "Retiro al mes que da $35,000 al 4%",
+    "expresion": "round(35000*0.04/12,2)",
+    "resultado": 116.67
+   },
+   {
+    "descripcion": "Factor de crecimiento de aportar $1 al inicio de cada año por 30 años (de los 30 a los 60) al 10% anual",
+    "expresion": "round(((1.1**30-1)/0.1)*1.1,2)",
+    "resultado": 180.94
+   },
+   {
+    "descripcion": "Aporte anual para llegar a $600,000 a los 60 empezando a los 30",
+    "expresion": "round(600000/(((1.1**30-1)/0.1)*1.1),2)",
+    "resultado": 3315.95
+   },
+   {
+    "descripcion": "Aporte mensual equivalente",
+    "expresion": "round(600000/(((1.1**30-1)/0.1)*1.1)/12,2)",
+    "resultado": 276.33
+   },
+   {
+    "descripcion": "Total que pones de tu bolsillo en 30 años con ese aporte",
+    "expresion": "round(600000/(((1.1**30-1)/0.1)*1.1)*30,2)",
+    "resultado": 99478.61
+   },
+   {
+    "descripcion": "Parte de los $600,000 que es crecimiento y no aporte tuyo",
+    "expresion": "round(600000-600000/(((1.1**30-1)/0.1)*1.1)*30,2)",
+    "resultado": 500521.39
+   },
+   {
+    "descripcion": "Ejemplo redondo: $250 al mes ($3,000 al año) de los 30 a los 60 al 10% anual, saldo a los 60",
+    "expresion": "round(3000*(((1.1**30-1)/0.1)*1.1),2)",
+    "resultado": 542830.27
+   },
+   {
+    "descripcion": "Total aportado con $3,000 al año por 30 años",
+    "expresion": "3000*30",
+    "resultado": 90000
+   },
+   {
+    "descripcion": "Ganancia del ejemplo de $3,000 al año",
+    "expresion": "round(3000*(((1.1**30-1)/0.1)*1.1)-90000,2)",
+    "resultado": 452830.27
+   },
+   {
+    "descripcion": "Retiro mensual que daría ese saldo de $542,830 al 4%",
+    "expresion": "round(3000*(((1.1**30-1)/0.1)*1.1)*0.04/12,2)",
+    "resultado": 1809.43
+   }
+  ],
+  "consejo": "Haz la cuenta al revés: decide cuánto quieres sacar al mes, multiplícalo por 12 y divídelo entre 0.04 para saber tu meta. Luego mira cuánto necesitas apartar cada mes desde hoy. Empieza con una cantidad que no te asuste, por ejemplo $250 al mes. El IUL te permite ahorrar esa cantidad con crecimiento de hasta 10% en un buen año, piso cero en un mal año y sin tope en el dinero que juntas. Pídele a un agente con licencia que te muestre la ilustración por escrito, con la versión que no supone el 10% todos los años.",
+  "que_no_decir": [
+   "Que el 10% es una tasa fija o garantizada: es el máximo de un buen año, y un mal año vale 0%.",
+   "Que $276 al mes te garantiza $600,000: es una proyección al 10% cada año, y el promedio real casi siempre queda por debajo.",
+   "Que la regla del 4% es una garantía o una ley: es una guía histórica, y Morningstar la mueve entre 3.7% y 4.1% según el año.",
+   "Que $35,000 es lo que ahorra el hispano promedio: es la mediana solo de los hogares hispanos que tienen IRA, y solo 11.5% de los hogares hispanos la tiene.",
+   "Que con los $2,000 al mes ya no necesitas el Seguro Social: el cálculo no lo incluye.",
+   "Que sacar dinero del IUL es libre de impuestos y de límites sin condiciones.",
+   "Que los $2,000 de hoy compran lo mismo dentro de 30 años: la inflación le quita poder de compra."
+  ],
+  "con_iul": true,
+  "beneficio_iul": "ahorro para el retiro",
+  "cta_iul": "biografia",
+  "idea": "Para sacar dos mil al mes en tu retiro, necesitas haber juntado mucho más de lo que crees.",
+  "gancho_pedido": "Para sacar dos mil al mes en tu retiro, necesitas haber juntado mucho más de lo que crees.",
+  "ganchos_recientes": [
+   "Después de una enfermedad grave, / la mayoría regresa al trabajo ganando menos. / Y las cuentas de la casa / regresan completas.",
+   "Los mayores que siguen trabajando / no lo hacen por gusto. / Al final te digo qué parte / de tu retiro no sale de tu bolsillo.",
+   "Tu patrón te puede guardar el puesto / y no pagarte ni un dólar. / Y en un negocio chico, ni el puesto. / Hay tres números que deciden",
+   "El abuelo que empaca bolsas en el súper / tenía un plan: trabajar siempre. / Al final te digo cuánto de tu retiro / puede juntarse solo, sin que tú trabajes.",
+   "Si un día no puedes trabajar, / tu incapacidad paga solo una parte, / y solo por unas pocas semanas. / Y menos de la mitad la tiene.",
+   "Retirarse no es dejar de trabajar. / Es poder escoger si trabajas o no. / Al final te digo el papel / que debes pedir por escrito.",
+   "Un seguro de vida que solo paga / si te mueres es medio seguro. / Y la otra mitad, la enfermedad, / casi nadie te la cuenta.",
+   "¿Cuánto necesitas juntar para retirarte? / La cuenta es una multiplicación. / Pero casi todos usan el número equivocado. / Al final te digo por cuánto multiplicas,"
+  ]
+ },
+ "video": {
+  "ganchos": [
+   "Para cobrar dos mil dólares al mes en tu retiro, / necesitas haber juntado mucho más de lo que crees. / Y esa cuenta casi nadie te la hace. / Al final te doy el número exacto: cuánto apartar cada mes, empezando hoy.",
+   "Dos mil al mes en tu retiro suena a poco. / Y aun así es mucho más de lo que crees. / Hay una cuenta que lo explica, / y al final te digo cuánto apartar para llegar.",
+   "El que te vende un plan de retiro empieza la cuenta por el final. / Primero te dice cuánto quieres sacar, / y de ahí sale una cifra que asusta. / Al final te doy el número que sí puedes pagar.",
+   "Dos roofers sueñan con cobrar dos mil al mes al retirarse. / Uno junta seiscientos mil. El otro, treinta y cinco mil. / Y la diferencia no es el sueldo. / Al final te digo cuánto aparta el primero.",
+   "Cada año que esperas, / esos dos mil al mes se alejan un poco más. / Y la cuenta de cuánto apartar hoy / te la hago antes de que termine el video.",
+   "¿Cuántas veces cabe tu ahorro de retiro en el que necesitas? / Diecisiete. / Y no, no es un error de la calculadora. / Al final te digo cuánto apartar al mes.",
+   "Hay una cuenta de tu retiro que ya está hecha, / y nadie te la ha mostrado. / Dice cuánto debes tener guardado para cobrar dos mil. / Al final te doy el número de cada mes.",
+   "Nunca digas que te retiras con dos mil al mes / sin hacer primero esta cuenta. / Te va a cambiar lo que haces con tu quincena. / Al final te doy el número exacto."
+  ],
+  "gancho_elegido": "El primero: abre directo con lo que el roofer sueña cobrar (dos mil al mes), le suelta la sorpresa de que necesita mucho más de lo que cree, y deja una promesa concreta (el número exacto de cuánto apartar cada mes) que da ganas de quedarse a verlo.",
+  "titulo": "Los dos mil al mes que cuestan seiscientos mil",
+  "lineas": [
+   "Para cobrar [$2,000|dos mil dólares] al mes en tu *retiro*,",
+   "necesitas haber juntado *mucho más* de lo que crees.",
+   "Y esa cuenta casi *nadie* te la hace.",
+   "Al final te doy el *número exacto*:",
+   "cuánto apartar cada mes, empezando *hoy*.",
+   "Se llama la *regla* del [4%|cuatro por ciento].",
+   "[$2,000|dos mil dólares] al mes son [$24,000|veinticuatro mil] al *año*.",
+   "Y puedes sacar cada año solo el [4%|cuatro por ciento]",
+   "de lo que ya tienes *guardado*.",
+   "Entonces divide [$24,000|veinticuatro mil] entre ese [4%|cuatro por ciento].",
+   "Te da [$600,000|seiscientos mil dólares]: eso es lo que debes *juntar*.",
+   "Y aquí viene lo que *nadie* te dice.",
+   "El hogar hispano *típico* con cuenta [IRA|i erre a]",
+   "tiene guardados [$35,000|treinta y cinco mil dólares].",
+   "Con eso, sacarías solo [$117|ciento diecisiete] al *mes*.",
+   "Eso no alcanza ni para *vivir*.",
+   "Y los [$600,000|seiscientos mil dólares] son [17|diecisiete] veces *esa cifra*.",
+   "Por eso, lo que cuenta es el *tiempo*.",
+   "Un [IUL|a yu el], un *seguro de vida indexado*,",
+   "es tuyo y puede crecer",
+   "*hasta un* [10%|diez por ciento] al año.",
+   "Si el mercado cae, *no pierde* por esa caída.",
+   "Tiene *piso cero*.",
+   "Ahora sí, el *número exacto*:",
+   "Si empiezas a los [30|treinta] con [$276|doscientos setenta y seis] al mes,",
+   "a los [60|sesenta] podrías llegar a unos [$600,000|seiscientos mil].",
+   "Eso depende de *cuándo* empieces.",
+   "De esos [$600,000|seiscientos mil], tú pones unos [$99,000|noventa y nueve mil].",
+   "El resto lo pone el *crecimiento*.",
+   "Si quieres aplicar a un [IUL|a yu el],",
+   "te dejo el *link* en mi biografía.",
+   "Un *asesor certificado* ve tu caso a detalle",
+   "y busca la mejor *opción* para tu familia.",
+   "*Sígueme* para más videos de finanzas,",
+   "y compártelo con quien sueña con su *retiro*."
+  ],
+  "escenas_json": "[{\"tipo\":\"lienzo\",\"desde\":[0],\"capitulo\":\"tu retiro\",\"contador\":\"meta |$2,000 al mes\",\"elementos\":[{\"que\":\"persona\",\"x\":26,\"y\":92,\"tam\":36,\"cara\":\"feliz\",\"gorro\":\"casco\",\"cambia\":{\"en\":[1,\"mucho\"],\"cara\":\"preocupado\"}},{\"que\":\"globo\",\"texto\":\"¿$2,000 al mes? Suena fácil.\",\"piensa\":true,\"cola\":-1,\"x\":28,\"y\":22},{\"que\":\"objeto\",\"objeto\":\"billete\",\"x\":72,\"y\":50,\"tam\":30,\"etiqueta\":\"$2,000 al mes\",\"en\":[0,\"2,000\"]},{\"que\":\"texto\",\"texto\":\"MUCHO MÁS\",\"color\":\"principal\",\"x\":72,\"y\":80,\"tam\":5,\"en\":[1,\"mucho\"]}]},{\"tipo\":\"lienzo\",\"desde\":[3],\"capitulo\":\"tu número\",\"contador\":\"apartar |cada mes\",\"entrada\":\"corte\",\"elementos\":[{\"que\":\"persona\",\"x\":72,\"y\":93,\"tam\":34,\"cara\":\"neutro\",\"gorro\":\"gorra\",\"ropa\":2,\"etiqueta\":\"TÚ HOY\"},{\"que\":\"globo\",\"texto\":\"¿Cuánto aparto al mes?\",\"piensa\":true,\"cola\":1,\"x\":70,\"y\":22,\"en\":[3,\"número\"]},{\"que\":\"objeto\",\"objeto\":\"calendario\",\"x\":28,\"y\":50,\"tam\":32,\"giro\":-6,\"etiqueta\":\"CADA MES\",\"en\":[4,\"cada\"]}]},{\"tipo\":\"tablero\",\"desde\":[5],\"capitulo\":\"la regla\",\"filas\":[\"REGLA\",\"CUATRO\"],\"en\":[5,\"regla\"],\"entrada\":\"destello\"},{\"tipo\":\"lienzo\",\"desde\":[6],\"capitulo\":\"la cuenta\",\"contador\":\"al año |$24,000\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"recibo\",\"x\":50,\"y\":8,\"tam\":82,\"titulo\":\"Tu retiro\",\"en\":[6],\"renglones\":[{\"texto\":\"Quieres al mes\",\"valor\":\"$2,000\",\"en\":[6,\"2,000\"]},{\"texto\":\"Son al año\",\"valor\":\"$24,000\",\"en\":[6,\"24,000\"]},{\"texto\":\"Puedes sacar al año\",\"valor\":\"4%\",\"en\":[7,\"4%\"]}],\"marca\":{\"fila\":2,\"en\":[7,\"4%\"],\"texto\":\"¡OJO!\"}},{\"que\":\"persona\",\"x\":50,\"y\":95,\"tam\":24,\"cara\":\"preocupado\",\"gorro\":\"casco\",\"etiqueta\":\"TÚ\",\"en\":[8,\"tienes\"]}]},{\"tipo\":\"lienzo\",\"desde\":[9],\"capitulo\":\"la meta\",\"contador\":\"juntar |$600,000\",\"entrada\":\"ola\",\"elementos\":[{\"que\":\"cifra\",\"contar\":true,\"valor\":600000,\"prefijo\":\"$\",\"x\":50,\"y\":46,\"tam\":14,\"en\":[9,\"divide\"],\"hasta\":[10,\"600,000\"],\"etiqueta\":\"hay que juntar\",\"color\":\"principal\"},{\"que\":\"persona\",\"x\":50,\"y\":95,\"tam\":24,\"cara\":\"sorprendido\",\"gorro\":\"gorra\",\"ropa\":3,\"en\":[11,\"nadie\"]}]},{\"tipo\":\"lienzo\",\"desde\":[12],\"capitulo\":\"lo que hay\",\"contador\":\"IRA típica |$35,000\",\"entrada\":\"corte\",\"elementos\":[{\"que\":\"objeto\",\"objeto\":\"casa\",\"x\":24,\"y\":28,\"tam\":28,\"etiqueta\":\"HOGAR CON IRA\",\"en\":[12,\"hogar\"]},{\"que\":\"cifra\",\"texto\":\"$35,000\",\"x\":72,\"y\":28,\"tam\":9,\"etiqueta\":\"guardados\",\"color\":\"tinta\",\"en\":[13,\"35,000\"]},{\"que\":\"persona\",\"x\":24,\"y\":93,\"tam\":30,\"cara\":\"preocupado\",\"gorro\":\"gorra\",\"ropa\":1,\"en\":[14,\"Con\"]},{\"que\":\"cifra\",\"texto\":\"$117\",\"x\":70,\"y\":76,\"tam\":9,\"etiqueta\":\"al mes\",\"color\":\"principal\",\"en\":[14,\"117\"]}]},{\"tipo\":\"lienzo\",\"desde\":[15],\"capitulo\":\"la diferencia\",\"contador\":\"veces |17\",\"entrada\":\"destello\",\"elementos\":[{\"que\":\"objeto\",\"objeto\":\"cartera\",\"x\":25,\"y\":30,\"tam\":30,\"etiqueta\":\"NO ALCANZA\"},{\"que\":\"torre\",\"x\":58,\"y\":95,\"tam\":40,\"valor\":35000,\"max\":600000,\"color\":\"gris\",\"etiqueta\":\"$35,000\",\"en\":[16,\"los\"],\"hasta\":[16,\"son\"]},{\"que\":\"torre\",\"x\":86,\"y\":95,\"tam\":55,\"valor\":600000,\"max\":600000,\"etiqueta\":\"$600,000\",\"en\":[16,\"son\"],\"hasta\":[16,\"cifra\"]}]},{\"tipo\":\"lienzo\",\"desde\":[17],\"capitulo\":\"la salida\",\"contador\":\"clave |el tiempo\",\"entrada\":\"cuadritos\",\"elementos\":[{\"que\":\"persona\",\"x\":50,\"y\":94,\"tam\":32,\"cara\":\"feliz\",\"gorro\":\"gorra\",\"ropa\":4},{\"que\":\"objeto\",\"objeto\":\"calendario\",\"x\":22,\"y\":38,\"tam\":28,\"etiqueta\":\"EL TIEMPO\",\"en\":[17,\"tiempo\"]},{\"que\":\"texto\",\"texto\":\"IUL\",\"color\":\"principal\",\"x\":78,\"y\":38,\"tam\":9,\"en\":[18,\"IUL\"]}]},{\"tipo\":\"lienzo\",\"desde\":[19],\"capitulo\":\"cómo crece\",\"contador\":\"IUL |hasta 10%\",\"entrada\":\"ola\",\"elementos\":[{\"que\":\"grafica\",\"inicio\":3000,\"final\":600000,\"barras\":12,\"desdeTexto\":\"HOY\",\"hastaTexto\":\"AL RETIRO\",\"etiqueta\":\"hasta 10% al año\",\"x\":50,\"y\":88,\"en\":[19,\"es\"],\"hasta\":[20,\"año\"]},{\"que\":\"texto\",\"texto\":\"PISO CERO\",\"color\":\"verde\",\"x\":50,\"y\":14,\"tam\":6,\"en\":[22,\"piso\"]}]},{\"tipo\":\"lienzo\",\"desde\":[23],\"capitulo\":\"el número\",\"contador\":\"empiezas |a los 30\",\"entrada\":\"corte\",\"elementos\":[{\"que\":\"persona\",\"x\":18,\"y\":94,\"tam\":30,\"cara\":\"feliz\",\"gorro\":\"casco\",\"etiqueta\":\"A LOS 30\",\"cambia\":{\"en\":[26,\"cuándo\"],\"cara\":\"sorprendido\"}},{\"que\":\"cifra\",\"texto\":\"$276\",\"x\":50,\"y\":26,\"tam\":10,\"etiqueta\":\"al mes\",\"color\":\"verde\",\"en\":[24,\"276\"]},{\"que\":\"torre\",\"x\":82,\"y\":95,\"tam\":52,\"valor\":600000,\"max\":600000,\"etiqueta\":\"A LOS 60\",\"en\":[25,\"podrías\"],\"hasta\":[25,\"600,000\"]}]},{\"tipo\":\"oscura\",\"desde\":[27],\"capitulo\":\"el secreto\",\"contador\":\"pones tú |$99,000\",\"entrada\":\"destello\",\"cifra\":{\"texto\":\"$99,000\",\"etiqueta\":\"lo que pones tú\",\"en\":[27,\"99,000\"]},\"cae\":{\"objeto\":\"alcancia\",\"letrero\":\"CRECE\",\"en\":[28,\"crecimiento\"]}},{\"tipo\":\"lienzo\",\"desde\":[29],\"capitulo\":\"aplica\",\"contador\":\"paso |último\",\"entrada\":\"cuadritos\",\"elementos\":[{\"id\":\"cel\",\"que\":\"celular\",\"modo\":\"mensaje\",\"texto\":\"Aquí está tu link\",\"x\":22,\"y\":50},{\"id\":\"lk\",\"que\":\"texto\",\"texto\":\"LINK\",\"color\":\"principal\",\"x\":50,\"y\":28,\"tam\":6,\"en\":[30,\"link\"]},{\"que\":\"flecha\",\"de\":\"cel\",\"a\":\"lk\",\"en\":[30,\"link\"]},{\"que\":\"objeto\",\"objeto\":\"familia\",\"x\":78,\"y\":62,\"tam\":32,\"en\":[31,\"asesor\"]}]},{\"tipo\":\"cierre\",\"desde\":[33],\"capitulo\":\"síguenos\",\"contador\":\"finanzas |familiares\",\"entrada\":\"ola\",\"nombre\":\"Finanzas Familiares\",\"sub\":\"dinero claro para tu familia\",\"seguir\":[33,\"Sígueme\"],\"compartir\":[34,\"compártelo\"]}]",
+  "aviso": "Ejemplo: meta supuesta de $2,000 al mes con la regla del 4% como guía, y $276 al mes de los 30 a los 60 suponiendo hasta 10% de crecimiento cada año. Contenido educativo, no es asesoría financiera."
+ },
+ "errores": [
+  "dato sin enlace de fuente: Retiro mensual que quiere la persona (meta del video)",
+  "dato sin enlace de fuente: Crecimiento máximo anual del IUL en un buen año (piso 0%), de la ficha",
+  "línea 24: la cifra 30 no sale de la ficha del tema (datos o cálculos)",
+  "línea 25: la cifra 60 no sale de la ficha del tema (datos o cálculos)"
+ ]
+}
